@@ -1,6 +1,6 @@
 # المطوّرون | Authors
 
-> صفحة المطوّرين هذه ليست للرياء ولا للشهرة. أضفناها لأن الخدمات التي نعتمد عليها تطلب تعريف المطوّرين، ولأن الترخيص يحتاجه، وهذا يحمينا قانونياً.
+>  الخدمات التي نعتمد عليها تطلب تعريف المطوّرين، ولأن الترخيص يحتاجه، وهذا يحمينا قانونياً.
 >
 > This page is not for fame or display. We added it because the services we rely on require identified developers, and the license needs it, which protects us legally.
 
