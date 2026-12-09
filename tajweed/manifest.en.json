@@ -1,0 +1,349 @@
+{
+  "name": "Tajweed Interactive Curriculum",
+  "name_ar": "Open Interactive Tajweed Curriculum",
+  "version": "2.0.0",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed",
+  "total_modules": 10,
+  "total_files": 50,
+  "scholarly_sources": [
+    "Al-Muqaddimah al-Jazariyyah — Imam Ibn al-Jazari (المقدمة الجزرية)",
+    "Tuhfat al-Atfal wal-Ghilman fi Tajweed al-Quran — Shaykh Sulayman al-Jamzuri (تحفة الأطفال والغلمان في تجويد القرآن)",
+    "Al-Tahdid fi al-Itqan wal-Tasdid — Imam Abu 'Amr al-Dani (التحديد في الإتقان والتسديد)",
+    "Ghayat al-Murid fi 'Ilm al-Tajweed — Shaykh 'Atiyyah Qabil Nasr (غاية المريد في علم التجويد)",
+    "Haqq al-Tilawah — Shaykh Husni Shaykh 'Uthman (حق التلاوة)"
+  ],
+  "modules": [
+    {
+      "id": "01_Basics_and_Makharij",
+      "title_ar": "Basics of Tajweed and Articulation Points of Letters",
+      "title_en": "Basics of Tajweed & Letter Articulations",
+      "files": [
+        {
+          "file": "01_intro_and_importance.json",
+          "type": "lesson",
+          "title_ar": "Introduction to Tajweed and Its Importance"
+        },
+        {
+          "file": "02_makharij_jawf_halq.json",
+          "type": "lesson",
+          "title_ar": "Articulation Points of al-Jawf and the Throat"
+        },
+        {
+          "file": "03_makharij_lisan.json",
+          "type": "lesson",
+          "title_ar": "Articulation Points of the Tongue"
+        },
+        {
+          "file": "04_makharij_shafatain_khayshum.json",
+          "type": "lesson",
+          "title_ar": "Articulation Points of the Lips and al-Khayshum"
+        },
+        {
+          "file": "05_boss_level_makharij.json",
+          "type": "boss_level",
+          "title_ar": "Final Articulation Points Exam"
+        }
+      ]
+    },
+    {
+      "id": "02_Sifat_Al_Huroof",
+      "title_ar": "Characteristics of Letters",
+      "title_en": "Letter Characteristics (Sifat)",
+      "files": [
+        {
+          "file": "01_sifat_intro.json",
+          "type": "lesson",
+          "title_ar": "Introduction to Characteristics (Sifat)"
+        },
+        {
+          "file": "02_sifat_with_opposites.json",
+          "type": "lesson",
+          "title_ar": "Characteristics with Opposites"
+        },
+        {
+          "file": "03_sifat_without_opposites_1.json",
+          "type": "lesson",
+          "title_ar": "Characteristics Without Opposites (Part 1)"
+        },
+        {
+          "file": "04_sifat_without_opposites_2.json",
+          "type": "lesson",
+          "title_ar": "Characteristics Without Opposites (Part 2)"
+        },
+        {
+          "file": "05_boss_level_sifat.json",
+          "type": "boss_level",
+          "title_ar": "Final Characteristics Exam"
+        }
+      ]
+    },
+    {
+      "id": "03_Nun_Sakinah_and_Tanween",
+      "title_ar": "Nun Sakinah and Tanween",
+      "title_en": "Nun Sakinah & Tanween Rules",
+      "files": [
+        {
+          "file": "01_izhar_halqi.json",
+          "type": "lesson",
+          "title_ar": "Izhar Halqi (Clear Throat Pronunciation)"
+        },
+        {
+          "file": "02_idgham.json",
+          "type": "lesson",
+          "title_ar": "Idgham (With and Without Ghunnah)"
+        },
+        {
+          "file": "03_iqlab.json",
+          "type": "lesson",
+          "title_ar": "Iqlab (Conversion)"
+        },
+        {
+          "file": "04_ikhfa_haqiqi.json",
+          "type": "lesson",
+          "title_ar": "Ikhfa' Haqiqi (Real Concealment)"
+        },
+        {
+          "file": "05_boss_level_nun.json",
+          "type": "boss_level",
+          "title_ar": "Final Nun Sakinah Exam"
+        }
+      ]
+    },
+    {
+      "id": "04_Meem_Sakinah_and_Mushaddadah",
+      "title_ar": "Meem Sakinah and Mushaddadah",
+      "title_en": "Meem Sakinah & Mushaddadah Rules",
+      "files": [
+        {
+          "file": "01_ikhfa_shafawi.json",
+          "type": "lesson",
+          "title_ar": "Ikhfa' Shafawi (Labial Concealment)"
+        },
+        {
+          "file": "02_idgham_shafawi.json",
+          "type": "lesson",
+          "title_ar": "Idgham Shafawi (Labial Merging)"
+        },
+        {
+          "file": "03_izhar_shafawi.json",
+          "type": "lesson",
+          "title_ar": "Izhar Shafawi (Labial Clear Pronunciation)"
+        },
+        {
+          "file": "04_nun_meem_mushaddadah.json",
+          "type": "lesson",
+          "title_ar": "Doubled Nun and Meem (Mushaddadah)"
+        },
+        {
+          "file": "05_boss_level_meem.json",
+          "type": "boss_level",
+          "title_ar": "Final Meem Sakinah Exam"
+        }
+      ]
+    },
+    {
+      "id": "05_Madd_Rules_Part_1",
+      "title_ar": "Rules of Madd (Part 1)",
+      "title_en": "Madd Rules (Part 1)",
+      "files": [
+        {
+          "file": "01_madd_tabii.json",
+          "type": "lesson",
+          "title_ar": "Natural Madd (Original Madd)"
+        },
+        {
+          "file": "02_madd_awad.json",
+          "type": "lesson",
+          "title_ar": "Madd al-'Iwad (Substitute Prolongation)"
+        },
+        {
+          "file": "03_madd_badal.json",
+          "type": "lesson",
+          "title_ar": "Madd al-Badal (Exchange Prolongation)"
+        },
+        {
+          "file": "04_madd_silah_sughra.json",
+          "type": "lesson",
+          "title_ar": "Madd al-Silah al-Sughra (Minor Connecting Prolongation)"
+        },
+        {
+          "file": "05_boss_level_madd_1.json",
+          "type": "boss_level",
+          "title_ar": "Madd Exam (Part 1)"
+        }
+      ]
+    },
+    {
+      "id": "06_Madd_Rules_Part_2",
+      "title_ar": "Rules of Madd (Part 2)",
+      "title_en": "Madd Rules (Part 2)",
+      "files": [
+        {
+          "file": "01_madd_muttasil.json",
+          "type": "lesson",
+          "title_ar": "Connected Madd (Madd Muttasil)"
+        },
+        {
+          "file": "02_madd_munfasil_and_kubra.json",
+          "type": "lesson",
+          "title_ar": "Separated Madd (Madd Munfasil) and Major Connecting Prolongation (Silah Kubra)"
+        },
+        {
+          "file": "03_madd_aaridh_and_leen.json",
+          "type": "lesson",
+          "title_ar": "Temporary Madd for Stopping ('Arid lil-Sukun) and Leen Madd"
+        },
+        {
+          "file": "04_madd_laazim.json",
+          "type": "lesson",
+          "title_ar": "Necessary Madd (Madd Lazim)"
+        },
+        {
+          "file": "05_boss_level_madd_2.json",
+          "type": "boss_level",
+          "title_ar": "Madd Exam (Part 2)"
+        }
+      ]
+    },
+    {
+      "id": "07_Tafkheem_and_Tarqeeq",
+      "title_ar": "Tafkheem (Heaviness) and Tarqeeq (Lightness)",
+      "title_en": "Tafkheem & Tarqeeq",
+      "files": [
+        {
+          "file": "01_tafkheem_and_tarqeeq_basics.json",
+          "type": "lesson",
+          "title_ar": "Basics of Tafkheem and Tarqeeq"
+        },
+        {
+          "file": "02_laam_lafth_aljalalah.json",
+          "type": "lesson",
+          "title_ar": "The Lam of the Divine Name (Lafz al-Jalalah)"
+        },
+        {
+          "file": "03_raa_tafkheem.json",
+          "type": "lesson",
+          "title_ar": "Tafkheem of Ra' and Its Cases"
+        },
+        {
+          "file": "04_raa_tarqeeq_and_jawaaz.json",
+          "type": "lesson",
+          "title_ar": "Tarqeeq of Ra' and Permissible Cases"
+        },
+        {
+          "file": "05_boss_level_tafkheem.json",
+          "type": "boss_level",
+          "title_ar": "Tafkheem and Tarqeeq Exam"
+        }
+      ]
+    },
+    {
+      "id": "08_Relations_Between_Letters",
+      "title_ar": "Relationships Between Letters",
+      "title_en": "Letter Relationships",
+      "files": [
+        {
+          "file": "01_mutamathilayn.json",
+          "type": "lesson",
+          "title_ar": "Identical Letters (Al-Mutamathilan)"
+        },
+        {
+          "file": "02_mutajanisayn.json",
+          "type": "lesson",
+          "title_ar": "Homogeneous Letters (Al-Mutajanisan)"
+        },
+        {
+          "file": "03_mutaqaribayn.json",
+          "type": "lesson",
+          "title_ar": "Close Letters (Al-Mutaqariban)"
+        },
+        {
+          "file": "04_types_of_relations.json",
+          "type": "lesson",
+          "title_ar": "Types of Relationships (Small / Large / Absolute)"
+        },
+        {
+          "file": "05_boss_level_relations.json",
+          "type": "boss_level",
+          "title_ar": "Final Letter Relationships Exam"
+        }
+      ]
+    },
+    {
+      "id": "09_Hamzat_and_Waqf",
+      "title_ar": "Hamzahs and Stopping (Waqf)",
+      "title_en": "Hamzah Rules & Stopping (Waqf)",
+      "files": [
+        {
+          "file": "01_hamzat_wasl_verbs.json",
+          "type": "lesson",
+          "title_ar": "Hamzat al-Wasl in Verbs",
+          "title_en": "Hamzat Al-Wasl in Verbs"
+        },
+        {
+          "file": "02_hamzat_wasl_nouns.json",
+          "type": "lesson",
+          "title_ar": "Hamzat al-Wasl in Nouns",
+          "title_en": "Hamzat Al-Wasl in Nouns"
+        },
+        {
+          "file": "03_waqf_types.json",
+          "type": "lesson",
+          "title_ar": "Types of Waqf (Complete / Sufficient / Good / Repulsive)",
+          "title_en": "Types of Waqf"
+        },
+        {
+          "file": "04_waqf_signs.json",
+          "type": "lesson",
+          "title_ar": "Waqf Signs in the Mushaf",
+          "title_en": "Waqf Signs in the Quran"
+        },
+        {
+          "file": "05_boss_level_waqf.json",
+          "type": "boss_level",
+          "title_ar": "Final Hamzahs and Waqf Exam",
+          "title_en": "Boss Level: Hamzat & Waqf"
+        }
+      ]
+    },
+    {
+      "id": "10_Maqtoo_Mawsool_and_Conclusion",
+      "title_ar": "Al-Maqtoo', al-Mawsool, and Tajweed Conclusion",
+      "title_en": "Maqtoo, Mawsool & Course Conclusion",
+      "files": [
+        {
+          "file": "01_maqtoo_and_mawsool_basics.json",
+          "type": "lesson",
+          "title_ar": "Basics of al-Maqtoo' and al-Mawsool",
+          "title_en": "Maqtoo & Mawsool Basics"
+        },
+        {
+          "file": "02_taat_al_taneeth.json",
+          "type": "lesson",
+          "title_ar": "Feminine Ta' Forms (Open / Tied)",
+          "title_en": "Feminine Taa Rules"
+        },
+        {
+          "file": "03_special_words_and_exceptions.json",
+          "type": "lesson",
+          "title_ar": "Special Words, Sakt, and Ishmam",
+          "title_en": "Special Words, Sakt & Ishmam"
+        },
+        {
+          "file": "04_tajweed_mastery_final.json",
+          "type": "lesson",
+          "title_ar": "Tajweed Conclusion: Definition, Recitation Levels, and Rulings",
+          "title_en": "Tajweed Mastery Final Summary"
+        },
+        {
+          "file": "05_boss_level_grand_finale.json",
+          "type": "boss_level",
+          "title_ar": "Comprehensive Grand Finale Exam",
+          "title_en": "Grand Finale Boss Level"
+        }
+      ]
+    }
+  ]
+}

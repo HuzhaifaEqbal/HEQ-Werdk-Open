@@ -53,7 +53,19 @@ EXACT_MATCH_KEYS = {
     "matn",
 }
 
-SKIP_DIRS = {".git", "node_modules", "__pycache__"}
+SKIP_DIRS = {
+    ".git",
+    "node_modules",
+    "__pycache__",
+    "audio",
+    "images",
+    "icons",
+    "fonts",
+    "logo",
+    "map_decorations",
+    "wallper",
+    "quran",
+}
 
 
 def is_id_or_path_key(key: str) -> bool:
