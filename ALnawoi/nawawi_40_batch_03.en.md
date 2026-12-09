@@ -1,0 +1,14 @@
+# Al-Nawawi's Forty Hadiths — Batch 03
+
+## Scope
+Hadiths 21–30 of the Al-Nawawi's Forty Hadiths file.
+
+## Fields
+The file maintains the same JSON schema used in Batch 01: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`. Each item in `isnadChain` includes `step`, `narratorId`, `name`, `role`, `generation`, `grade`, `deathYearHijri`, `city`.
+
+## Developer Notes
+- The file is a UTF-8 JSON array; do not rely on key order, and use `hadithId` as a stable identifier.
+- The isnad is ordered from the compiler's teacher to the Companion as reported in the chain cited in `takhrij`.
+- `deathYearHijri: null` means the year of death is not established here and should not be converted to zero.
+- The grading of the hadith is attributed to the cited takhrij; some hadiths have multiple chains, wordings, and gradings.
+- The text is vocalized according to the well-known wording in al-Nawawi's compilation, but the vocalization requires scholarly review before production publication, especially where narrations differ.
