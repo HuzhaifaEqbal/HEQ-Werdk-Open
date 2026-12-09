@@ -51,6 +51,7 @@ EXACT_MATCH_KEYS = {
     "path",
     "icon",
     "matn",
+    "timestamp",
 }
 
 SKIP_DIRS = {
