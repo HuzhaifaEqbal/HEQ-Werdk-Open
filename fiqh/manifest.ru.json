@@ -1,0 +1,203 @@
+{
+  "name": "Fiqh & Daily Worship Interactive Curriculum",
+  "name_ar": "Открытый интерактивный курс по фикху и ежедневным видам поклонения",
+  "version": "2.0.0",
+  "madhhab": "Шафиитский мазхаб (المذهب الشافعي)",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh",
+  "total_nodes": 5,
+  "total_files": 31,
+  "nodes": [
+    {
+      "id": "01_Taharah",
+      "title_ar": "Раздел очищения (Тахарат)",
+      "title_en": "Taharah (Purification)",
+      "files": [
+        {
+          "file": "01_water_and_purity.json",
+          "type": "lesson",
+          "title_ar": "Виды воды, постановления о нечистотах и истинджа"
+        },
+        {
+          "file": "02_wudu_fard_and_sunnah.json",
+          "type": "lesson",
+          "title_ar": "Шесть обязательных столпов малого омовения (вуду) и его сунны"
+        },
+        {
+          "file": "03_nullifiers_of_wudu.json",
+          "type": "lesson",
+          "title_ar": "Четыре действия, нарушающие малое омовение (вуду)"
+        },
+        {
+          "file": "04_ghusl_and_major_purification.json",
+          "type": "lesson",
+          "title_ar": "Причины обязательности большого омовения (гусль), его столпы и сунны"
+        },
+        {
+          "file": "05_tayammum_and_wiping.json",
+          "type": "lesson",
+          "title_ar": "Протирание кожаных носков (хуффов) и таяммум"
+        },
+        {
+          "file": "06_boss_level_taharah.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый комплексный тест по разделу очищения (Тахарат)"
+        }
+      ]
+    },
+    {
+      "id": "02_Salah/level_1",
+      "title_ar": "Раздел молитвы (Намаз — уровень 1)",
+      "title_en": "Salah (Prayer) - Level 1",
+      "files": [
+        {
+          "file": "01_prayer_times_and_adhan.json",
+          "type": "lesson",
+          "title_ar": "Времена пяти обязательных молитв и азан"
+        },
+        {
+          "file": "02_conditions_of_prayer.json",
+          "type": "lesson",
+          "title_ar": "Условия действительности молитвы"
+        },
+        {
+          "file": "03_pillars_and_sunnahs.json",
+          "type": "lesson",
+          "title_ar": "Столпы (арканы) молитвы и её сунны"
+        },
+        {
+          "file": "04_abd_hayat_and_sujood.json",
+          "type": "lesson",
+          "title_ar": "Сунны аб‘ад и хайат и земной поклон забывчивости (суджуд ас-сахв)"
+        },
+        {
+          "file": "05_nullifiers_and_disliked_acts.json",
+          "type": "lesson",
+          "title_ar": "Нарушающие молитву действия и её нежелательные элементы"
+        },
+        {
+          "file": "06_boss_level_salah.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый комплексный тест по разделу молитвы (уровень 1)"
+        }
+      ]
+    },
+    {
+      "id": "02_Salah/level_2",
+      "title_ar": "Раздел молитвы (Намаз — уровень 2)",
+      "title_en": "Salah (Prayer) - Level 2",
+      "files": [
+        {
+          "file": "01_congregational_prayer_and_imamate.json",
+          "type": "lesson",
+          "title_ar": "Коллективная молитва (джамаат) и имамат"
+        },
+        {
+          "file": "02_traveler_prayer.json",
+          "type": "lesson",
+          "title_ar": "Молитва путника (сокращение и объединение)"
+        },
+        {
+          "file": "03_friday_prayer.json",
+          "type": "lesson",
+          "title_ar": "Пятничная молитва (Джуму‘а) и её постановления"
+        },
+        {
+          "file": "04_special_prayers_and_funerals.json",
+          "type": "lesson",
+          "title_ar": "Праздничные молитвы, молитва затмения и заупокойная молитва (джаназа)"
+        },
+        {
+          "file": "05_prostrations_sahw_tilawah_shukr.json",
+          "type": "lesson",
+          "title_ar": "Земные поклоны забывчивости, чтения Корана и благодарности"
+        },
+        {
+          "file": "06_boss_level_salah_l2.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый комплексный тест по разделу молитвы (уровень 2)"
+        }
+      ]
+    },
+    {
+      "id": "04_Sawm/level_1",
+      "title_ar": "Раздел поста (Саум — уровень 1)",
+      "title_en": "Sawm (Fasting) - Level 1",
+      "files": [
+        {
+          "file": "01_fasting_definition_and_conditions.json",
+          "type": "lesson",
+          "title_ar": "Определение поста и его условия"
+        },
+        {
+          "file": "02_moon_sighting_and_laylat_al_qadr.json",
+          "type": "lesson",
+          "title_ar": "Установление начала месяца и Ночь предопределения (Ляйлят аль-Кадр)"
+        },
+        {
+          "file": "03_fasting_intention_and_abstinence.json",
+          "type": "lesson",
+          "title_ar": "Столпы поста и намерение"
+        },
+        {
+          "file": "04_fasting_sunnahs_and_etiquette.json",
+          "type": "lesson",
+          "title_ar": "Сунны поста и его этикет"
+        },
+        {
+          "file": "05_fasting_invalidators_and_disliked_acts.json",
+          "type": "lesson",
+          "title_ar": "Нарушающие пост действия и нежелательное в посте"
+        },
+        {
+          "file": "06_boss_level_sawm.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый комплексный тест по разделу поста (уровень 1)"
+        }
+      ]
+    },
+    {
+      "id": "04_Sawm/level_2",
+      "title_ar": "Раздел поста (Саум — уровень 2)",
+      "title_en": "Sawm (Fasting) - Level 2",
+      "files": [
+        {
+          "file": "01_fasting_excuses_and_redemption.json",
+          "type": "lesson",
+          "title_ar": "Уважительные причины для разговения и фидья (искупительное кормление)"
+        },
+        {
+          "file": "02_fasting_expiation_and_holding_time.json",
+          "type": "lesson",
+          "title_ar": "Великая каффара (искупление) и воздержание из уважения к времени"
+        },
+        {
+          "file": "03_fasting_voluntary_and_prohibited_days.json",
+          "type": "lesson",
+          "title_ar": "Добровольный пост и запретные дни"
+        },
+        {
+          "file": "04_fasting_i'tikaf_sunnah_and_invalidators.json",
+          "type": "lesson",
+          "title_ar": "Постановления об и‘тикафе (уединении в мечети), его сунны и нарушающие действия"
+        },
+        {
+          "file": "05_fasting_vows_and_continuity_rules.json",
+          "type": "lesson",
+          "title_ar": "Постановления об обете (назре) и правилах непрерывности"
+        },
+        {
+          "file": "06_boss_level_sawm_l2.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый комплексный тест по разделу поста (уровень 2)"
+        },
+        {
+          "file": "fasting_enrichment_misconceptions.json",
+          "type": "enrichment",
+          "title_ar": "Дополнительный справочник: ошибочные представления и желательные действия"
+        }
+      ]
+    }
+  ]
+}
