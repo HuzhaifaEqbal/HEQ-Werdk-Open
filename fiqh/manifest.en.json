@@ -1,0 +1,203 @@
+{
+  "name": "Fiqh & Daily Worship Interactive Curriculum",
+  "name_ar": "Open Interactive Fiqh and Daily Worship Curriculum",
+  "version": "2.0.0",
+  "madhhab": "Shafi'i",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh",
+  "total_nodes": 5,
+  "total_files": 31,
+  "nodes": [
+    {
+      "id": "01_Taharah",
+      "title_ar": "Taharah (Purification) Node",
+      "title_en": "Taharah (Purification)",
+      "files": [
+        {
+          "file": "01_water_and_purity.json",
+          "type": "lesson",
+          "title_ar": "Types of Water, Impurities, and Istinja' (Cleansing After Relieving Oneself)"
+        },
+        {
+          "file": "02_wudu_fard_and_sunnah.json",
+          "type": "lesson",
+          "title_ar": "The Six Obligatory Acts of Wudu (Ablution) and Its Sunnahs"
+        },
+        {
+          "file": "03_nullifiers_of_wudu.json",
+          "type": "lesson",
+          "title_ar": "The Four Nullifiers of Wudu"
+        },
+        {
+          "file": "04_ghusl_and_major_purification.json",
+          "type": "lesson",
+          "title_ar": "Causes, Pillars, and Sunnahs of Ghusl (Full Ritual Bath)"
+        },
+        {
+          "file": "05_tayammum_and_wiping.json",
+          "type": "lesson",
+          "title_ar": "Wiping Over Leather Socks (Khuffayn) and Tayammum (Dry Ablution)"
+        },
+        {
+          "file": "06_boss_level_taharah.json",
+          "type": "boss_level",
+          "title_ar": "Comprehensive Royal Exam for the Taharah Node"
+        }
+      ]
+    },
+    {
+      "id": "02_Salah/level_1",
+      "title_ar": "Salah (Prayer) Node (Level 1)",
+      "title_en": "Salah (Prayer) - Level 1",
+      "files": [
+        {
+          "file": "01_prayer_times_and_adhan.json",
+          "type": "lesson",
+          "title_ar": "Times of the Five Prayers and the Adhan (Call to Prayer)"
+        },
+        {
+          "file": "02_conditions_of_prayer.json",
+          "type": "lesson",
+          "title_ar": "Conditions for the Validity of Prayer"
+        },
+        {
+          "file": "03_pillars_and_sunnahs.json",
+          "type": "lesson",
+          "title_ar": "Pillars and Sunnahs of Prayer"
+        },
+        {
+          "file": "04_abd_hayat_and_sujood.json",
+          "type": "lesson",
+          "title_ar": "Ab'ad and Hay'at Sunnahs and the Prostration of Forgetfulness (Sujud al-Sahw)"
+        },
+        {
+          "file": "05_nullifiers_and_disliked_acts.json",
+          "type": "lesson",
+          "title_ar": "Nullifiers and Disliked Acts of Prayer"
+        },
+        {
+          "file": "06_boss_level_salah.json",
+          "type": "boss_level",
+          "title_ar": "Comprehensive Royal Exam for the Salah Node (Level 1)"
+        }
+      ]
+    },
+    {
+      "id": "02_Salah/level_2",
+      "title_ar": "Salah (Prayer) Node (Level 2)",
+      "title_en": "Salah (Prayer) - Level 2",
+      "files": [
+        {
+          "file": "01_congregational_prayer_and_imamate.json",
+          "type": "lesson",
+          "title_ar": "Congregational Prayer and Imamate (Leading Prayer)"
+        },
+        {
+          "file": "02_traveler_prayer.json",
+          "type": "lesson",
+          "title_ar": "The Traveler's Prayer (Shortening and Combining)"
+        },
+        {
+          "file": "03_friday_prayer.json",
+          "type": "lesson",
+          "title_ar": "Friday Prayer (Jumu'ah) and Its Rulings"
+        },
+        {
+          "file": "04_special_prayers_and_funerals.json",
+          "type": "lesson",
+          "title_ar": "The Two Eids, Eclipse, and Funeral Prayers"
+        },
+        {
+          "file": "05_prostrations_sahw_tilawah_shukr.json",
+          "type": "lesson",
+          "title_ar": "Prostrations of Forgetfulness, Recitation, and Gratitude"
+        },
+        {
+          "file": "06_boss_level_salah_l2.json",
+          "type": "boss_level",
+          "title_ar": "Comprehensive Royal Exam for the Salah Node (Level 2)"
+        }
+      ]
+    },
+    {
+      "id": "04_Sawm/level_1",
+      "title_ar": "Sawm (Fasting) Node (Level 1)",
+      "title_en": "Sawm (Fasting) - Level 1",
+      "files": [
+        {
+          "file": "01_fasting_definition_and_conditions.json",
+          "type": "lesson",
+          "title_ar": "Definition and Conditions of Fasting"
+        },
+        {
+          "file": "02_moon_sighting_and_laylat_al_qadr.json",
+          "type": "lesson",
+          "title_ar": "Establishing the Month and Laylat al-Qadr (the Night of Decree)"
+        },
+        {
+          "file": "03_fasting_intention_and_abstinence.json",
+          "type": "lesson",
+          "title_ar": "Pillars of Fasting and the Intention"
+        },
+        {
+          "file": "04_fasting_sunnahs_and_etiquette.json",
+          "type": "lesson",
+          "title_ar": "Sunnahs and Etiquette of Fasting"
+        },
+        {
+          "file": "05_fasting_invalidators_and_disliked_acts.json",
+          "type": "lesson",
+          "title_ar": "Invalidators and Disliked Acts of Fasting"
+        },
+        {
+          "file": "06_boss_level_sawm.json",
+          "type": "boss_level",
+          "title_ar": "Comprehensive Royal Exam for the Sawm Node (Level 1)"
+        }
+      ]
+    },
+    {
+      "id": "04_Sawm/level_2",
+      "title_ar": "Sawm (Fasting) Node (Level 2)",
+      "title_en": "Sawm (Fasting) - Level 2",
+      "files": [
+        {
+          "file": "01_fasting_excuses_and_redemption.json",
+          "type": "lesson",
+          "title_ar": "Excuses Permitting Breaking the Fast and Fidyah (Redemption Feeding)"
+        },
+        {
+          "file": "02_fasting_expiation_and_holding_time.json",
+          "type": "lesson",
+          "title_ar": "The Major Kaffarah (Expiation) and Abstaining Out of Respect for the Time"
+        },
+        {
+          "file": "03_fasting_voluntary_and_prohibited_days.json",
+          "type": "lesson",
+          "title_ar": "Voluntary Fasting and Prohibited Days"
+        },
+        {
+          "file": "04_fasting_i'tikaf_sunnah_and_invalidators.json",
+          "type": "lesson",
+          "title_ar": "Rulings, Sunnahs, and Invalidators of I'tikaf (Spiritual Retreat in the Mosque)"
+        },
+        {
+          "file": "05_fasting_vows_and_continuity_rules.json",
+          "type": "lesson",
+          "title_ar": "Rulings of Nadhr (Vows) and Continuity"
+        },
+        {
+          "file": "06_boss_level_sawm_l2.json",
+          "type": "boss_level",
+          "title_ar": "Comprehensive Royal Exam for the Sawm Node (Level 2)"
+        },
+        {
+          "file": "fasting_enrichment_misconceptions.json",
+          "type": "enrichment",
+          "title_ar": "Enrichment Supplement: Misconceptions and Recommended Acts"
+        }
+      ]
+    }
+  ]
+}

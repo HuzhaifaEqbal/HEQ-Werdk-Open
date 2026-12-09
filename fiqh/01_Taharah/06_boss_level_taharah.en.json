@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q1",
+    "type": "multiple_choice",
+    "question_text": "A piece of a dead pig fell into a basin of water measuring three qullat (more than two qullat [qullatan]), and the taste of the water changed very slightly. What is the ruling on this water according to the Shafi'is?",
+    "image_url": "{{CDN_IMAGE_BOSS_WATER_CONTAMINATION}}",
+    "options": [
+      "Impure water that is invalid to use, because the water changed—even slightly—due to najasah (impurity)",
+      "Purifying water, because the impurity fell into a very large volume of water",
+      "Pure but non-purifying water, used for ordinary purposes rather than acts of worship",
+      "Excused water, due to how slight the degree of change is"
+    ],
+    "correct_answer_index": 0,
+    "explanation": "If impurity falls into a large volume of water (two qullat or more) and changes any of its three characteristics (color, taste, or odor), it becomes impure by scholarly consensus (ijma'), whether the change is major or slight."
+  },
+  {
+    "id": "q2",
+    "type": "multiple_choice",
+    "question_text": "A person performing wudu (ablution) wiped hair from his head that hung down and extended past the boundary of the head toward the chest, without wiping any part of the skin or hair adjacent to his head. What is the ruling on his wiping of the hair and his wudu?",
+    "image_url": "{{CDN_IMAGE_BOSS_WUDU_HAIR_LIMIT}}",
+    "options": [
+      "His wiping is invalid and his wudu does not suffice, because what was wiped extended beyond the boundary of the head",
+      "His wiping is valid, because the hair is unconditionally attached to the head",
+      "Wiping is valid yet makruh (disliked) if the hair is long",
+      "It suffices him for wiping the head provided the hair is wet"
+    ],
+    "correct_answer_index": 0,
+    "explanation": "A condition for wiping hair in wudu according to the Shafi'is is that the wiped portion of hair be within the boundary of the head; whatever extends and hangs beyond it does not suffice to wipe."
+  },
+  {
+    "id": "q3",
+    "type": "multiple_choice",
+    "question_text": "A man touched the fingernail or hair of a non-mahram woman without a barrier. What is the effect of this touch on his wudu according to the Shafi'is?",
+    "image_url": "{{CDN_IMAGE_BOSS_TOUCHING_LIMITS}}",
+    "options": [
+      "His wudu is not nullified, because nails and hair are not among the outer skin that nullifies wudu",
+      "His wudu is nullified unconditionally, just like touching skin",
+      "His wudu is nullified only if the touch was with desire",
+      "His wudu is invalidated if the touch was with both hands together"
+    ],
+    "correct_answer_index": 0,
+    "explanation": "The nullifier according to the Shafi'is is restricted to skin-to-skin contact; as for hair, teeth, and nails, touching them does not nullify wudu according to the relied-upon position."
+  },
+  {
+    "id": "q4",
+    "type": "multiple_choice",
+    "question_text": "A man performed ghusl (full ritual bath) from janabah (major ritual impurity) and covered his body and hair with water, but he left unwashed the inner part of the ear canal and hidden folds of the body that water reaches without hardship. What is the ruling on his ghusl?",
+    "image_url": "{{CDN_IMAGE_BOSS_GHUSL_BODY_PARTS}}",
+    "options": [
+      "His ghusl is invalid due to not covering the entire exterior of the body with water",
+      "His ghusl is valid, because the ears and folds of the body are only sunnah (recommended)",
+      "His ghusl is valid, and he only needs to repeat the prayer",
+      "The ghusl is valid, and performing wudu afterward suffices him"
+    ],
+    "correct_answer_index": 0,
+    "explanation": "One of the pillars of ghusl is covering the entire exterior of the body with water, including the visible part of the ear canals, body folds, the navel, and underneath the fingernails."
+  },
+  {
+    "id": "q5",
+    "type": "multiple_choice",
+    "question_text": "A person performed wudu and put on pure khuffayn (leather socks) covering the obligatory area; then one of them tore with a large tear through which the ankle became visible while walking. He then broke his wudu and wanted to wipe over them. What is the ruling on his wiping?",
+    "image_url": "{{CDN_IMAGE_BOSS_KHUFF_TORN}}",
+    "options": [
+      "It is not permissible for him to wipe and he must wash both feet, because the khuff tore and the fard (obligatory) area shows through it",
+      "It is permissible for him to wipe over the intact portion only",
+      "He wipes over the intact khuff and wears another over the torn one",
+      "Wiping is permissible provided the tear does not exceed the area of three fingers"
+    ],
+    "correct_answer_index": 0,
+    "explanation": "It is a condition for a khuff wiped over according to the Shafi'is that it cover the obligatory area to be washed; if it tears with a tear through which the obligatory area becomes visible, wiping over it is no longer valid."
+  }
+]
