@@ -1,0 +1,48 @@
+{
+  "name": "An-Nawawi 40 Hadiths Interactive Dataset",
+  "name_ar": "Al-Nawawi's Forty Hadiths — Open Hadith and Isnad Dataset",
+  "version": "2.0.0",
+  "author": "Imam Yahya ibn Sharaf al-Nawawi al-Dimashqi",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi",
+  "total_hadiths": 40,
+  "notes": "The current release contains the 40 approved hadiths (1 to 40); hadiths 41 and 42 are currently being studied and reviewed to complete the full collection.",
+  "files": [
+    {
+      "file": "nawawi_40_complete.json",
+      "type": "complete",
+      "range": "1 - 40",
+      "title_ar": "Complete Text of Al-Nawawi's Forty Hadiths (40 Hadiths) with Isnad Chains and Fiqh Benefits",
+      "title_en": "Available 40 Hadiths with Isnad Graph Chains & Fiqh Points"
+    },
+    {
+      "file": "nawawi_40_batch_01.json",
+      "type": "batch",
+      "range": "1 - 10",
+      "title_ar": "Batch 1: Hadiths 1 to 10 (Intentions, Pillars of the Religion, Divine Decree...)",
+      "title_en": "Batch 1: Hadiths 1 to 10"
+    },
+    {
+      "file": "nawawi_40_batch_02.json",
+      "type": "batch",
+      "range": "11 - 20",
+      "title_ar": "Batch 2: Hadiths 11 to 20 (Scrupulousness, Sincere Advice, Leaving What Does Not Concern One...)",
+      "title_en": "Batch 2: Hadiths 11 to 20"
+    },
+    {
+      "file": "nawawi_40_batch_03.json",
+      "type": "batch",
+      "range": "21 - 30",
+      "title_ar": "Batch 3: Hadiths 21 to 30 (Steadfastness, Charity, Righteousness and Sin...)",
+      "title_en": "Batch 3: Hadiths 21 to 30"
+    },
+    {
+      "file": "nawawi_40_batch_04.json",
+      "type": "batch",
+      "range": "31 - 40",
+      "title_ar": "Batch 4: Hadiths 31 to 40 (Asceticism, No Harm, Burden of Proof, Repentance and Wilayah...)",
+      "title_en": "Batch 4: Hadiths 31 to 40"
+    }
+  ]
+}
