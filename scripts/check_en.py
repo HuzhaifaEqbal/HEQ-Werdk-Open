@@ -52,6 +52,8 @@ EXACT_MATCH_KEYS = {
     "icon",
     "matn",
     "timestamp",
+    "period",
+    "modernCountry",
 }
 
 SKIP_DIRS = {
