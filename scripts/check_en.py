@@ -109,7 +109,7 @@ def compare_nodes(
     unresolved_markers: list[tuple[str, str, str]],
 ):
     in_alnawoi = rel_file.replace("\\", "/").startswith("ALnawoi/")
-    in_quran_oasis = rel_file.replace("\\", "/").startswith("quran_oasis/")
+    in_quran_oasis = rel_file.replace("\\", "/").startswith("quran_oasis/juz_")
 
     # Type check (note: in Python bool is a subclass of int)
     if type(ar) is not type(en):
