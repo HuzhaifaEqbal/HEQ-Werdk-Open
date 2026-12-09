@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q10_grand_1",
+    "type": "multiple_choice",
+    "question_text": "In Allah the Exalted's words {ءَآمِّينَ} [[quran-meaning:5:2]], several rules combine: madd al-badal (exchange prolongation), heavy word-based necessary madd (madd lazim kalimi muthaqqal), and hamzah (ء). How is it recited by applying the rule of 'the stronger of two causes' (aqwa al-sababayn)?",
+    "options": [
+      "It is prolonged for 2 vowel counts (harakat) because madd al-badal prevails.",
+      "It is prolonged for 6 vowel counts obligatorily because necessary madd (madd lazim) is the strongest of all prolongations and overrides what is weaker.",
+      "It is prolonged for 4 vowel counts as a connected madd (madd muttasil).",
+      "All the durations are added together."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "The rule of the stronger of two causes settles the matter: necessary madd (madd lazim) is the strongest prolongation, and madd al-badal is the weakest. Since both combine on a single letter, we apply the necessary madd, prolong the alif (ا) for 6 vowel counts obligatorily, and cancel madd al-badal."
+  },
+  {
+    "id": "q10_grand_2",
+    "type": "multiple_choice",
+    "question_text": "When stopping on the word {عَلِيمٌ} at the end of an ayah, what type of madd (prolongation) arises and how is it treated?",
+    "options": [
+      "Natural madd (madd tabi'i), prolonged for 2 vowel counts only.",
+      "Temporary madd for stopping (madd 'arid lil-sukun), in which short (2), moderate (4), or full (6) prolongation is permissible.",
+      "Necessary madd (madd lazim), prolonged for 6 vowel counts obligatorily.",
+      "Leen madd (madd al-leen), prolonged for 4 vowel counts."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Stopping on the meem (م) makes it unvowelled, and before it is a madd letter (ya' [ي] preceded by a kasrah), so a temporary madd for stopping (madd 'arid lil-sukun) arises, in which all three lengths are permissible upon stopping."
+  },
+  {
+    "id": "q10_grand_3",
+    "type": "multiple_choice",
+    "question_text": "What is the ruling on the lam (ل) of the Divine Name (lafz al-jalalah) in the ayah {قَالُوا اللَّهُمَّ} [[quran-meaning:8:32]] (when joining the verb to the Divine Name)?",
+    "options": [
+      "Tarqeeq (lightness) due to the presence of the distinguishing alif (ا).",
+      "Taghliz (heaviness), because the plural waw (و) is dropped when connecting due to two unvowelled letters meeting, and recitation moves directly from the lam (ل) of (قَالُوا) with a dammah, so what precedes the lam (ل) of the Divine Name carries a dammah.",
+      "Both ways are permissible.",
+      "Tarqeeq (lightness) because the default state of lam (ل) is lightness."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "When connecting, the plural waw (و) drops because two unvowelled letters meet, so we move from the lam (ل) of (قالو) with a dammah to the lam (ل) of the Divine Name, and a preceding letter with a dammah requires taghliz (heaviness)."
+  },
+  {
+    "id": "q10_grand_4",
+    "type": "multiple_choice",
+    "question_text": "In Allah the Exalted's words {فِيهِ هُدًى} [[quran-meaning:2:2]], the ha' (هـ) is not prolonged (minor connecting prolongation, madd al-silah al-sughra, does not occur). What is the precise tajweed reason that the condition for silah is not met here?",
+    "options": [
+      "Because the ha' (هـ) is followed by an unvowelled letter.",
+      "Because the pronoun ha' (ha' al-kinayah, هـ) is preceded by an unvowelled letter (the madd/leen ya' [ي] in فِيهِ) rather than a vowelled letter.",
+      "Because the ha' (هـ) does not carry a dammah.",
+      "Because the two words are in two different ayahs."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "The essential condition for silah is that the ha' (هـ) falls between two vowelled letters. In the word (فِيهِ), what precedes the ha' (هـ) is an unvowelled ya' (ي), so the condition is not met and the kasrah is pronounced short without prolongation."
+  },
+  {
+    "id": "q10_grand_5",
+    "type": "multiple_choice",
+    "question_text": "All letters of isti'la' (elevation: خص ضغط قظ) are always given tafkheem (heaviness). However, which of the following letters is considered relatively the 'weakest' among them due to the characteristic of infitah (openness)?",
+    "options": [
+      "Ta' (ط)",
+      "Za' (ظ)",
+      "Kha' (خ)",
+      "Sad (ص)"
+    ],
+    "correct_answer_index": 2,
+    "explanation": "The open (munfatihah) letters of isti'la' (خ، غ، ق) have weaker tafkheem (heaviness) than the covered (mutbaqah) letters (ص، ض، ط، ظ). The weakest rank among them is when these letters carry a kasrah."
+  },
+  {
+    "id": "q10_grand_6",
+    "type": "multiple_choice",
+    "question_text": "What is the practical difference between 'complete idgham' (idgham kamil) and 'incomplete idgham' (idgham naqis) with respect to whether the letter's essence or characteristic remains?",
+    "options": [
+      "Complete: the letter disappears in both essence and characteristic. Incomplete: the letter disappears in essence while its strong characteristic remains.",
+      "Complete: the characteristic of ghunnah remains. Incomplete: every trace disappears.",
+      "Both remove the letter completely.",
+      "Complete idgham occurs in nun (ن) only."
+    ],
+    "correct_answer_index": 0,
+    "explanation": "In complete idgham, the merged letter blends entirely into the letter it merges into (in both essence and characteristic, such as nun [ن] into meem [م]). In incomplete idgham, the essence merges while a strong characteristic remains to indicate it (such as the table [الطاولة] into ta' [ت] with itbaq, or nun [ن] into waw [و] with ghunnah)."
+  },
+  {
+    "id": "q10_grand_7",
+    "type": "multiple_choice",
+    "question_text": "How do we start with hamzat al-wasl (connecting hamzah) in the verb {امْشُوا} compared to the verb {اسْتَحْفِظُوا}?",
+    "options": [
+      "Both with a dammah.",
+      "(امشوا) is started with a kasrah (because its dammah is temporary for the plural waw [و] and its original vowel is a kasrah), whereas (استمحفظوا) is started with a dammah (because its dammah on the third letter is original).",
+      "Both with a kasrah.",
+      "The first with a fathah and the second with a kasrah."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "This rule is among the finer points of the science: a temporary dammah is treated like a kasrah when starting (اِمشوا), while an original dammah keeps hamzat al-wasl with a dammah (اُستحفظوا)."
+  },
+  {
+    "id": "q10_grand_8",
+    "type": "multiple_choice",
+    "question_text": "What is the tajweed ruling when two small identical letters (mutamathilan saghir) meet, as in {قَد دَّخَلُوا} [[quran-meaning:5:61]]?",
+    "options": [
+      "Obligatory izhar (clear pronunciation).",
+      "Obligatory complete idgham (merging) because they are identical and the first is unvowelled.",
+      "Ikhfa' shafawi (labial concealment).",
+      "Permissibility of both ways."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Small identical letters (mutamathilan saghir: unvowelled followed by vowelled) carry the ruling of complete idgham according to all reciters without exception (except for madd letters and ha' al-sakt in their exceptional cases)."
+  },
+  {
+    "id": "q10_grand_9",
+    "type": "multiple_choice",
+    "question_text": "What are the four obligatory sakts established in the narration of Hafs from 'Asim via the Shatibiyyah path?",
+    "options": [
+      "عِوَجَا ۜ قَيِّمًا [[quran-meaning:18:1-2]] (Al-Kahf), مَرْقَدِنَا ۜ هَذَا [[quran-meaning:36:52]] (Ya-Sin), مَنْ ۜ رَاقٍ [[quran-meaning:75:27]] (Al-Qiyamah), بَلْ ۜ رَانَ [[quran-meaning:83:14]] (Al-Mutaffifin).",
+      "الحمد لله [[quran-meaning:1:2]], الرحمن الرحيم [[quran-meaning:1:3]], مالك يوم الدين [[quran-meaning:1:4]], إياك نعبد [[quran-meaning:1:5]].",
+      "Sakts at the beginning of every surah.",
+      "There are no obligatory sakts; rather, they are optional."
+    ],
+    "correct_answer_index": 0,
+    "explanation": "These are the four core obligatory sakts for Hafs, and they are considered an essential milestone of mastery for everyone studying advanced rules of tajweed."
+  },
+  {
+    "id": "q10_grand_10",
+    "type": "multiple_choice",
+    "question_text": "After completing this comprehensive map of the ten modules, what is the supreme purpose of learning and applying the science of tajweed?",
+    "options": [
+      "Showing off knowledge in front of reciters.",
+      "Safeguarding the tongue from mistakes (lahn) and error in the Book of Allah the Mighty and Majestic, and attaining great reward by establishing recitation as it was revealed to our Prophet Muhammad (peace and blessings be upon him).",
+      "Obtaining a paper certificate only.",
+      "Extreme speed in completing a full recitation (khatm)."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "The primary purpose is safeguarding the tongue and connecting the heart to the speech of Allah the Mighty and Majestic in recitation, reflection, and proper performance that pleases Him, glorified be He."
+  }
+]
