@@ -1,0 +1,349 @@
+{
+  "name": "Tajweed Interactive Curriculum",
+  "name_ar": "Открытая интерактивная программа по таджвиду",
+  "version": "2.0.0",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed",
+  "total_modules": 10,
+  "total_files": 50,
+  "scholarly_sources": [
+    "Аль-Мукаддима аль-Джазарийя (المقدمة الجزرية) — имам Ибн аль-Джазари",
+    "Тухфат аль-атфаль валь-гильман фи таджвид аль-Кур’ан (تحفة الأطفال والغلمان في تجويد القرآن) — шейх Сулейман аль-Джамзури",
+    "Ат-Тахдид филь-иткан ват-тасдид (التحديد في الإتقان والتسديد) — имам Абу ‘Амр ад-Дани",
+    "Гаят аль-мурид фи ‘ильм ат-таджвид (غاية المريد في علم التجويد) — шейх ‘Атыйя Кабиль Наср",
+    "Хакк ат-тилява (حق التلاوة) — шейх Хусни Шейх ‘Усман"
+  ],
+  "modules": [
+    {
+      "id": "01_Basics_and_Makharij",
+      "title_ar": "Основы таджвида и места образования букв (махаридж)",
+      "title_en": "Basics of Tajweed & Letter Articulations",
+      "files": [
+        {
+          "file": "01_intro_and_importance.json",
+          "type": "lesson",
+          "title_ar": "Введение в таджвид и его важность"
+        },
+        {
+          "file": "02_makharij_jawf_halq.json",
+          "type": "lesson",
+          "title_ar": "Махаридж полости рта (джауф) и горла (хальк)"
+        },
+        {
+          "file": "03_makharij_lisan.json",
+          "type": "lesson",
+          "title_ar": "Махаридж языка (лисан)"
+        },
+        {
+          "file": "04_makharij_shafatain_khayshum.json",
+          "type": "lesson",
+          "title_ar": "Махаридж губ (шафатайн) и носовой полости (хайшум)"
+        },
+        {
+          "file": "05_boss_level_makharij.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по махариджам"
+        }
+      ]
+    },
+    {
+      "id": "02_Sifat_Al_Huroof",
+      "title_ar": "Свойства букв (сыфат)",
+      "title_en": "Letter Characteristics (Sifat)",
+      "files": [
+        {
+          "file": "01_sifat_intro.json",
+          "type": "lesson",
+          "title_ar": "Введение в свойства букв"
+        },
+        {
+          "file": "02_sifat_with_opposites.json",
+          "type": "lesson",
+          "title_ar": "Парные свойства (имеющие противоположность)"
+        },
+        {
+          "file": "03_sifat_without_opposites_1.json",
+          "type": "lesson",
+          "title_ar": "Непарные свойства (часть 1)"
+        },
+        {
+          "file": "04_sifat_without_opposites_2.json",
+          "type": "lesson",
+          "title_ar": "Непарные свойства (часть 2)"
+        },
+        {
+          "file": "05_boss_level_sifat.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по свойствам букв"
+        }
+      ]
+    },
+    {
+      "id": "03_Nun_Sakinah_and_Tanween",
+      "title_ar": "Нун с сукуном и танвин",
+      "title_en": "Nun Sakinah & Tanween Rules",
+      "files": [
+        {
+          "file": "01_izhar_halqi.json",
+          "type": "lesson",
+          "title_ar": "Гортанный изхар (изхар хальки)"
+        },
+        {
+          "file": "02_idgham.json",
+          "type": "lesson",
+          "title_ar": "Идгам (с гунной и без гунны)"
+        },
+        {
+          "file": "03_iqlab.json",
+          "type": "lesson",
+          "title_ar": "Икляб"
+        },
+        {
+          "file": "04_ikhfa_haqiqi.json",
+          "type": "lesson",
+          "title_ar": "Истинная ихфа (ихфа хакики)"
+        },
+        {
+          "file": "05_boss_level_nun.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по правилам нун"
+        }
+      ]
+    },
+    {
+      "id": "04_Meem_Sakinah_and_Mushaddadah",
+      "title_ar": "Мим с сукуном и удвоенные нун и мим",
+      "title_en": "Meem Sakinah & Mushaddadah Rules",
+      "files": [
+        {
+          "file": "01_ikhfa_shafawi.json",
+          "type": "lesson",
+          "title_ar": "Губная ихфа (ихфа шафави)"
+        },
+        {
+          "file": "02_idgham_shafawi.json",
+          "type": "lesson",
+          "title_ar": "Губной идгам (идгам шафави)"
+        },
+        {
+          "file": "03_izhar_shafawi.json",
+          "type": "lesson",
+          "title_ar": "Губной изхар (изхар шафави)"
+        },
+        {
+          "file": "04_nun_meem_mushaddadah.json",
+          "type": "lesson",
+          "title_ar": "Удвоенные нун и мим"
+        },
+        {
+          "file": "05_boss_level_meem.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по правилам мим"
+        }
+      ]
+    },
+    {
+      "id": "05_Madd_Rules_Part_1",
+      "title_ar": "Правила мадда (часть 1)",
+      "title_en": "Madd Rules (Part 1)",
+      "files": [
+        {
+          "file": "01_madd_tabii.json",
+          "type": "lesson",
+          "title_ar": "Естественный мадд (мадд таби‘и)"
+        },
+        {
+          "file": "02_madd_awad.json",
+          "type": "lesson",
+          "title_ar": "Мадд ‘ивад"
+        },
+        {
+          "file": "03_madd_badal.json",
+          "type": "lesson",
+          "title_ar": "Мадд бадаль"
+        },
+        {
+          "file": "04_madd_silah_sughra.json",
+          "type": "lesson",
+          "title_ar": "Мадд сыля сугра (малый)"
+        },
+        {
+          "file": "05_boss_level_madd_1.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по мадду (часть 1)"
+        }
+      ]
+    },
+    {
+      "id": "06_Madd_Rules_Part_2",
+      "title_ar": "Правила мадда (часть 2)",
+      "title_en": "Madd Rules (Part 2)",
+      "files": [
+        {
+          "file": "01_madd_muttasil.json",
+          "type": "lesson",
+          "title_ar": "Слитный мадд (мадд муттасиль)"
+        },
+        {
+          "file": "02_madd_munfasil_and_kubra.json",
+          "type": "lesson",
+          "title_ar": "Раздельный мадд (мунфасиль) и сыля кубра"
+        },
+        {
+          "file": "03_madd_aaridh_and_leen.json",
+          "type": "lesson",
+          "title_ar": "Мадд ‘арид лис-сукун и мадд лин"
+        },
+        {
+          "file": "04_madd_laazim.json",
+          "type": "lesson",
+          "title_ar": "Обязательный мадд (мадд лязим)"
+        },
+        {
+          "file": "05_boss_level_madd_2.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по мадду (часть 2)"
+        }
+      ]
+    },
+    {
+      "id": "07_Tafkheem_and_Tarqeeq",
+      "title_ar": "Твёрдость и мягкость (тафхим и таркик)",
+      "title_en": "Tafkheem & Tarqeeq",
+      "files": [
+        {
+          "file": "01_tafkheem_and_tarqeeq_basics.json",
+          "type": "lesson",
+          "title_ar": "Основы тафхима и таркика"
+        },
+        {
+          "file": "02_laam_lafth_aljalalah.json",
+          "type": "lesson",
+          "title_ar": "Буква лям в имени Всевышнего (ляфз аль-джаляля)"
+        },
+        {
+          "file": "03_raa_tafkheem.json",
+          "type": "lesson",
+          "title_ar": "Твёрдое произнесение ра (тафхим) и его случаи"
+        },
+        {
+          "file": "04_raa_tarqeeq_and_jawaaz.json",
+          "type": "lesson",
+          "title_ar": "Мягкое произнесение ра (таркик) и допустимые случаи"
+        },
+        {
+          "file": "05_boss_level_tafkheem.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по тафхиму и таркику"
+        }
+      ]
+    },
+    {
+      "id": "08_Relations_Between_Letters",
+      "title_ar": "Взаимоотношения между буквами",
+      "title_en": "Letter Relationships",
+      "files": [
+        {
+          "file": "01_mutamathilayn.json",
+          "type": "lesson",
+          "title_ar": "Одинаковые буквы (мутамасилян)"
+        },
+        {
+          "file": "02_mutajanisayn.json",
+          "type": "lesson",
+          "title_ar": "Однородные буквы (мутаджанисан)"
+        },
+        {
+          "file": "03_mutaqaribayn.json",
+          "type": "lesson",
+          "title_ar": "Сближенные буквы (мутакарибан)"
+        },
+        {
+          "file": "04_types_of_relations.json",
+          "type": "lesson",
+          "title_ar": "Виды отношений (малые / большие / свободные)"
+        },
+        {
+          "file": "05_boss_level_relations.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по отношениям букв"
+        }
+      ]
+    },
+    {
+      "id": "09_Hamzat_and_Waqf",
+      "title_ar": "Хамзы и правила остановки (вакф)",
+      "title_en": "Hamzah Rules & Stopping (Waqf)",
+      "files": [
+        {
+          "file": "01_hamzat_wasl_verbs.json",
+          "type": "lesson",
+          "title_ar": "Хамза васль в глаголах",
+          "title_en": "Hamzat Al-Wasl in Verbs"
+        },
+        {
+          "file": "02_hamzat_wasl_nouns.json",
+          "type": "lesson",
+          "title_ar": "Хамза васль в именах",
+          "title_en": "Hamzat Al-Wasl in Nouns"
+        },
+        {
+          "file": "03_waqf_types.json",
+          "type": "lesson",
+          "title_ar": "Виды остановки (полная / достаточная / хорошая / недопустимая)",
+          "title_en": "Types of Waqf"
+        },
+        {
+          "file": "04_waqf_signs.json",
+          "type": "lesson",
+          "title_ar": "Знаки остановки в мусхафе",
+          "title_en": "Waqf Signs in the Quran"
+        },
+        {
+          "file": "05_boss_level_waqf.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый экзамен по хамзам и вакфу",
+          "title_en": "Boss Level: Hamzat & Waqf"
+        }
+      ]
+    },
+    {
+      "id": "10_Maqtoo_Mawsool_and_Conclusion",
+      "title_ar": "Раздельное и слитное написание и заключение таджвида",
+      "title_en": "Maqtoo, Mawsool & Course Conclusion",
+      "files": [
+        {
+          "file": "01_maqtoo_and_mawsool_basics.json",
+          "type": "lesson",
+          "title_ar": "Основы раздельного и слитного написания (макту‘ и маусуль)",
+          "title_en": "Maqtoo & Mawsool Basics"
+        },
+        {
+          "file": "02_taat_al_taneeth.json",
+          "type": "lesson",
+          "title_ar": "Буквы та женского рода (открытая / закрытая)",
+          "title_en": "Feminine Taa Rules"
+        },
+        {
+          "file": "03_special_words_and_exceptions.json",
+          "type": "lesson",
+          "title_ar": "Особые слова, сакты и ишмам",
+          "title_en": "Special Words, Sakt & Ishmam"
+        },
+        {
+          "file": "04_tajweed_mastery_final.json",
+          "type": "lesson",
+          "title_ar": "Заключение таджвида: определение, темпы и постановления",
+          "title_en": "Tajweed Mastery Final Summary"
+        },
+        {
+          "file": "05_boss_level_grand_finale.json",
+          "type": "boss_level",
+          "title_ar": "Большой итоговый экзамен курса",
+          "title_en": "Grand Finale Boss Level"
+        }
+      ]
+    }
+  ]
+}
