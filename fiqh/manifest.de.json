@@ -1,0 +1,203 @@
+{
+  "name": "Interaktives Curriculum für Fiqh und tägliche Gottesdienste",
+  "name_ar": "Offenes interaktives Curriculum für Fiqh und tägliche Gottesdienste",
+  "version": "2.0.0",
+  "madhhab": "Schāfi'ī-Rechtsschule",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh",
+  "total_nodes": 5,
+  "total_files": 31,
+  "nodes": [
+    {
+      "id": "01_Taharah",
+      "title_ar": "Knoten: Tahāra (Reinheit)",
+      "title_en": "Tahāra (Reinheit)",
+      "files": [
+        {
+          "file": "01_water_and_purity.json",
+          "type": "lesson",
+          "title_ar": "Arten des Wassers, Bestimmungen der Unreinheiten und Istindschā'"
+        },
+        {
+          "file": "02_wudu_fard_and_sunnah.json",
+          "type": "lesson",
+          "title_ar": "Die sechs Pflichten des Wudū' und seine Sunnahs"
+        },
+        {
+          "file": "03_nullifiers_of_wudu.json",
+          "type": "lesson",
+          "title_ar": "Die vier Aufheber des Wudū'"
+        },
+        {
+          "file": "04_ghusl_and_major_purification.json",
+          "type": "lesson",
+          "title_ar": "Gründe, Säulen und Sunnahs des Ghusl"
+        },
+        {
+          "file": "05_tayammum_and_wiping.json",
+          "type": "lesson",
+          "title_ar": "Das Streichen über die Ledersocken (Chuffain) und Tayammum"
+        },
+        {
+          "file": "06_boss_level_taharah.json",
+          "type": "boss_level",
+          "title_ar": "Umfassende Abschlussprüfung (Boss Level) für den Knoten Tahāra"
+        }
+      ]
+    },
+    {
+      "id": "02_Salah/level_1",
+      "title_ar": "Knoten: Salāh (Gebet) – Stufe 1",
+      "title_en": "Salāh (Gebet) – Stufe 1",
+      "files": [
+        {
+          "file": "01_prayer_times_and_adhan.json",
+          "type": "lesson",
+          "title_ar": "Zeiten der fünf Gebete und der Adhān"
+        },
+        {
+          "file": "02_conditions_of_prayer.json",
+          "type": "lesson",
+          "title_ar": "Gültigkeitsbedingungen des Gebets"
+        },
+        {
+          "file": "03_pillars_and_sunnahs.json",
+          "type": "lesson",
+          "title_ar": "Säulen und Sunnahs des Gebets"
+        },
+        {
+          "file": "04_abd_hayat_and_sujood.json",
+          "type": "lesson",
+          "title_ar": "Sunan al-Ab'ād, Sunan al-Hai'āt und die Niederwerfung der Vergesslichkeit"
+        },
+        {
+          "file": "05_nullifiers_and_disliked_acts.json",
+          "type": "lesson",
+          "title_ar": "Ungültigmacher und verpönte Handlungen im Gebet"
+        },
+        {
+          "file": "06_boss_level_salah.json",
+          "type": "boss_level",
+          "title_ar": "Umfassende Abschlussprüfung (Boss Level) für den Knoten Salāh (Stufe 1)"
+        }
+      ]
+    },
+    {
+      "id": "02_Salah/level_2",
+      "title_ar": "Knoten: Salāh (Gebet) – Stufe 2",
+      "title_en": "Salāh (Gebet) – Stufe 2",
+      "files": [
+        {
+          "file": "01_congregational_prayer_and_imamate.json",
+          "type": "lesson",
+          "title_ar": "Gemeinschaftsgebet und Vorbeteramt (Imāma)"
+        },
+        {
+          "file": "02_traveler_prayer.json",
+          "type": "lesson",
+          "title_ar": "Gebet des Reisenden (Verkürzung und Zusammenlegung)"
+        },
+        {
+          "file": "03_friday_prayer.json",
+          "type": "lesson",
+          "title_ar": "Freitagsgebet und seine Bestimmungen"
+        },
+        {
+          "file": "04_special_prayers_and_funerals.json",
+          "type": "lesson",
+          "title_ar": "Festtags-, Finsternis- und Totengebet"
+        },
+        {
+          "file": "05_prostrations_sahw_tilawah_shukr.json",
+          "type": "lesson",
+          "title_ar": "Niederwerfung der Vergesslichkeit, der Rezitation und des Dankes"
+        },
+        {
+          "file": "06_boss_level_salah_l2.json",
+          "type": "boss_level",
+          "title_ar": "Umfassende Abschlussprüfung (Boss Level) für den Knoten Salāh (Stufe 2)"
+        }
+      ]
+    },
+    {
+      "id": "04_Sawm/level_1",
+      "title_ar": "Knoten: Saum (Fasten) – Stufe 1",
+      "title_en": "Saum (Fasten) – Stufe 1",
+      "files": [
+        {
+          "file": "01_fasting_definition_and_conditions.json",
+          "type": "lesson",
+          "title_ar": "Definition und Bedingungen des Fastens"
+        },
+        {
+          "file": "02_moon_sighting_and_laylat_al_qadr.json",
+          "type": "lesson",
+          "title_ar": "Feststellung des Monatsbeginns und Lailat al-Qadr"
+        },
+        {
+          "file": "03_fasting_intention_and_abstinence.json",
+          "type": "lesson",
+          "title_ar": "Säulen des Fastens und die Absicht (Niyya)"
+        },
+        {
+          "file": "04_fasting_sunnahs_and_etiquette.json",
+          "type": "lesson",
+          "title_ar": "Sunnahs und Verhaltensregeln des Fastens"
+        },
+        {
+          "file": "05_fasting_invalidators_and_disliked_acts.json",
+          "type": "lesson",
+          "title_ar": "Ungültigmacher und verpönte Handlungen beim Fasten"
+        },
+        {
+          "file": "06_boss_level_sawm.json",
+          "type": "boss_level",
+          "title_ar": "Umfassende Abschlussprüfung (Boss Level) für den Knoten Saum (Stufe 1)"
+        }
+      ]
+    },
+    {
+      "id": "04_Sawm/level_2",
+      "title_ar": "Knoten: Saum (Fasten) – Stufe 2",
+      "title_en": "Saum (Fasten) – Stufe 2",
+      "files": [
+        {
+          "file": "01_fasting_excuses_and_redemption.json",
+          "type": "lesson",
+          "title_ar": "Entschuldigungen zum Fastenbrechen und Fidya (Ersatzleistung / Speisung)"
+        },
+        {
+          "file": "02_fasting_expiation_and_holding_time.json",
+          "type": "lesson",
+          "title_ar": "Die große Kaffāra (Sühneleistung) und Imsāk (Enthaltung) aus Achtung vor der Zeit"
+        },
+        {
+          "file": "03_fasting_voluntary_and_prohibited_days.json",
+          "type": "lesson",
+          "title_ar": "Freiwilliges Fasten und verbotene Tage"
+        },
+        {
+          "file": "04_fasting_i'tikaf_sunnah_and_invalidators.json",
+          "type": "lesson",
+          "title_ar": "Bestimmungen, Sunnahs und Ungültigmacher des I'tikāf"
+        },
+        {
+          "file": "05_fasting_vows_and_continuity_rules.json",
+          "type": "lesson",
+          "title_ar": "Bestimmungen des Nadhr (Gelübdes) und der Aufeinanderfolge"
+        },
+        {
+          "file": "06_boss_level_sawm_l2.json",
+          "type": "boss_level",
+          "title_ar": "Umfassende Abschlussprüfung (Boss Level) für den Knoten Saum (Stufe 2)"
+        },
+        {
+          "file": "fasting_enrichment_misconceptions.json",
+          "type": "enrichment",
+          "title_ar": "Vertiefungsanhang: Häufige Missverständnisse und Empfehlungen"
+        }
+      ]
+    }
+  ]
+}
