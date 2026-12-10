@@ -1,0 +1,85 @@
+{
+  "steps": [
+    {
+      "type": "concept",
+      "title": "Mutadschanisan – Definition und Grundregel",
+      "content": "Mutadschanisan (zwei gleichartige Buchstaben) sind zwei Buchstaben, die im Artikulationsort (Machradsch) übereinstimmen und sich in der Eigenschaft (Sifah) unterscheiden. Beispiel: Ta (ط) und Ta (ت) (derselbe Artikulationsort, aber Ta (ط) ist Mutbaq und Musta'li, während Ta (ت) Munfatih und Mustafil ist). Die Grundregel ist Izhar (wegen des Unterschieds in der Eigenschaft), außer wenn es sich um Mutadschanisan Saghir handelt, bei dem in bestimmten Fällen Idgham eintritt.",
+      "example": "Worte Allahs des Erhabenen: (فَلَمَّا أَثْقَلَت دَّعَوَا اللَّهَ رَبَّهُمَا) [Al-A'raf: 189] [[quran-meaning:7:189]] – Ta (ت) und Dal (د) sind Mutadschanisan, da sie im Artikulationsort übereinstimmen und sich in der Eigenschaft unterscheiden, und das Ta (ت) wird mit dem Dal (د) verschmolzen.",
+      "audio_example": "https://heq-cdn.b-cdn.net/quran/al_husary/murattal/007/189.mp3",
+      "visual_example": "<svg viewBox=\"0 0 220 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"220\" height=\"120\" fill=\"#F8F9FA\" rx=\"8\"/><text x=\"110\" y=\"22\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"9.5\" fill=\"#2C3E50\">Mutadschanisan (gleicher Ort, andere Art)</text><rect x=\"15\" y=\"36\" width=\"60\" height=\"70\" rx=\"5\" fill=\"#E3F2FD\" stroke=\"#2196F3\" stroke-width=\"1\"/><text x=\"45\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#1565C0\">ط ، د ، ت</text><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"7.5\" fill=\"#0D47A1\">Zungenspitze +</text><text x=\"45\" y=\"94\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"7.5\" fill=\"#0D47A1\">ob. Schneidez.</text><rect x=\"80\" y=\"36\" width=\"60\" height=\"70\" rx=\"5\" fill=\"#F3E5F5\" stroke=\"#AB47BC\" stroke-width=\"1\"/><text x=\"110\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#6A1B9A\">ظ ، ذ ، ث</text><text x=\"110\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"7.5\" fill=\"#4A148C\">Zungenspitze +</text><text x=\"110\" y=\"94\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"7.5\" fill=\"#4A148C\">Zahnspitzen</text><rect x=\"145\" y=\"36\" width=\"60\" height=\"70\" rx=\"5\" fill=\"#E8F5E9\" stroke=\"#4CAF50\" stroke-width=\"1\"/><text x=\"175\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#1B5E20\">ب ، م</text><text x=\"175\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"8\" fill=\"#2E7D32\">Beide</text><text x=\"175\" y=\"94\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"8\" fill=\"#2E7D32\">Lippen</text></svg>"
+    },
+    {
+      "type": "question",
+      "question_type": "multiple_choice",
+      "question_text": "Was ist die Definition von „Mutadschanisan“ in den Tadschwid-Regeln?",
+      "options": [
+        "Zwei Buchstaben, die sowohl im Artikulationsort als auch in der Eigenschaft übereinstimmen.",
+        "Zwei Buchstaben, die im Artikulationsort übereinstimmen und sich in der Eigenschaft unterscheiden.",
+        "Zwei Buchstaben, die sich im Artikulationsort unterscheiden und in der Eigenschaft übereinstimmen.",
+        "Zwei Buchstaben, die im Artikulationsort nahestehen und sich in der Eigenschaft unterscheiden."
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Mutadschanisan sind zwei Buchstaben, die im Artikulationsort übereinstimmen und sich in der Eigenschaft unterscheiden. Beispiel: Ta (ط) und Ta (ت) (ihr Artikulationsort ist derselbe, doch Ta (ط) ist Mutbaq und Ta (ت) ist Munfatih)."
+    },
+    {
+      "type": "concept",
+      "title": "Fälle des Idgham bei Mutadschanisan Saghir",
+      "content": "Mutadschanisan Saghir wird nur in bestimmten Fällen verschmolzen, die als sechs Hauptfälle gezählt werden. Die bekanntesten sind: (قَدْ تَبَيَّنَ) Dal (د) in Ta (ت) als vollständiges Idgham (Idgham Kamil); (بَسَطَتَّ) Ta (ط) in Ta (ت) als unvollständiges Idgham (Idgham Naqis); (لَهِمَّتْ طَائِفَةٌ) Ta (ت) in Ta (ط) als vollständiges Idgham.",
+      "example": "Worte Allahs des Erhabenen: (قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ) [Al-Baqarah: 256] [[quran-meaning:2:256]] – Das vokallose Dal (د) in (قَد) wird vollständig mit dem vokalisierten Ta (ت) in (تَّبَيَّنَ) verschmolzen.",
+      "audio_example": "https://heq-cdn.b-cdn.net/quran/al_husary/murattal/002/256.mp3"
+    },
+    {
+      "type": "question",
+      "question_type": "multiple_choice",
+      "question_text": "In den Worten Allahs des Erhabenen {قَد تَّبَيَّنَ الرُّشْدُ} [[quran-meaning:2:256]] treffen ein vokalloses Dal (د) und ein vokalisiertes Ta (ت) aufeinander. Welche Regel gilt für sie und wie werden sie gelesen?",
+      "options": [
+        "Izhar, weil Dal (د) und Ta (ت) zwei verschiedene Buchstaben sind.",
+        "Ichfa des Dal (د) mit Ghunnah vor dem Ta (ت).",
+        "Idgham des Dal (د) in das Ta (ت) (vollständiges Idgham), sodass sie zu einem verdoppelten Ta (ت) werden (قَتَّبَيَّنَ).",
+        "Umwandlung (Qalb) des Dal (د) in ein Ta (ت) mit Izhar."
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Dal (د) und Ta (ت) sind Mutadschanisan (derselbe Artikulationsort bei unterschiedlicher Eigenschaft). Dal (د) ist Sakin und Ta (ت) ist vokalisiert = Mutadschanisan Saghir. Die Regel ist vollständiges Idgham: Das Dal (د) wird in das Ta (ت) verschmolzen, und sie werden zu einem verdoppelten Ta (ت)."
+    },
+    {
+      "type": "concept",
+      "title": "Vollständiges Idgham (Kamil) und unvollständiges Idgham (Naqis)",
+      "content": "Vollständiges Idgham (Idgham Kamil) ist ein Idgham, das den ersten Buchstaben mit seinem Laut und all seinen Eigenschaften vollständig beseitigt. Unvollständiges Idgham (Idgham Naqis) ist ein Idgham, das den Laut des ersten Buchstabens beseitigt, aber einige seiner Eigenschaften bewahrt. Beispiel: (بَسَطَتَّ يَدَكَ) – das vokallose Ta (ط) wird in das vokalisierte Ta (ت) verschmolzen, doch die Eigenschaften Isti'la und Itbaq des Ta (ط) bleiben erhalten.",
+      "example": "Worte Allahs des Erhabenen: (لَئِن بَسَطتَ إِلَيَّ يَدَكَ لِتَقْتُلَنِي) [Al-Ma'idah: 28] [[quran-meaning:5:28]] – Das Ta (ط) in (بَسَطتَ) wird in das Ta (ت) als unvollständiges Idgham verschmolzen, wobei die Eigenschaften Itbaq und Isti'la des Ta (ط) erhalten bleiben.",
+      "audio_example": "https://heq-cdn.b-cdn.net/quran/al_husary/murattal/005/028.mp3"
+    },
+    {
+      "type": "question",
+      "question_type": "multiple_choice",
+      "question_text": "Was ist der Unterschied zwischen „vollständigem Idgham“ und „unvollständigem Idgham“ bei Mutadschanisan?",
+      "options": [
+        "Das vollständige wird 4 Harakat gedehnt und das unvollständige 2 Harakat.",
+        "Das vollständige beseitigt den ersten Buchstaben mit all seinen Eigenschaften. Das unvollständige beseitigt seinen Laut, doch einige seiner Eigenschaften bleiben erhalten (wie das Itbaq beim Ta (ط), wenn es in das Ta (ت) verschmolzen wird).",
+        "Das vollständige tritt in zwei Wörtern auf und das unvollständige in einem Wort.",
+        "Das vollständige gilt für Isti'la-Buchstaben und das unvollständige für Istifal-Buchstaben."
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Vollständiges Idgham beseitigt den ersten Buchstaben mit all seinen Eigenschaften im zweiten Buchstaben. Unvollständiges Idgham hingegen beseitigt den Laut des ersten Buchstabens, behält aber einige seiner Eigenschaften bei (z. B. بسطت يدك – das Ta (ط) wird in das Ta (ت) verschmolzen, doch die Eigenschaft Itbaq des Ta (ط) bleibt bestehen)."
+    },
+    {
+      "type": "concept",
+      "title": "Ausdrückliche Quran-Beispiele für Mutadschanisan",
+      "content": "Zu den bekanntesten Beispielen für Mutadschanisan im Edlen Quran gehören: (إِذْ ظَلَمُوا) – Dhal (ذ) in Zha (ظ): unvollständiges Idgham. (قُل رَّبِّ) – Lam (ل) in Ra (ر): vollständiges Idgham. (فَأُلْقِيَ السَّحَرَةُ سُجَّدًا) – mehrere Beispiele. Und (اركب معنا): vokalloses Lam (ل) + vokalisiertes Ra (ر) = Idgham.",
+      "example": "Worte Allahs des Erhabenen: (وَلَن يَنفَعَكُمُ الْيَوْمَ إِذ ظَّلَمْتُمْ) [Az-Zuchruf: 39] [[quran-meaning:43:39]] – Das vokallose Dhal (ذ) in (إِذ) wird mit dem Zha (ظ) in (ظَّلَمْتُمْ) verschmolzen, da sie denselben Artikulationsort haben (Mutadschanisan).",
+      "audio_example": "https://heq-cdn.b-cdn.net/quran/al_husary/murattal/043/039.mp3"
+    },
+    {
+      "type": "question",
+      "question_type": "multiple_choice",
+      "question_text": "In den Worten Allahs des Erhabenen {إِذ ظَّلَمُوا} [[quran-meaning:4:64]] treffen das vokallose Dhal (ذ) und das vokalisierte Zha (ظ) aufeinander. Welche Regel gilt für diese beiden Buchstaben und welche Art von Idgham liegt vor?",
+      "options": [
+        "Izhar des Dhal (ذ), weil Dhal (ذ) und Zha (ظ) verschieden sind.",
+        "Vollständiges Idgham des Dhal (ذ) in das Zha (ظ), weil sie Mutadschanisan Saghir sind.",
+        "Unvollständiges Idgham des Dhal (ذ) in das Zha (ظ) unter Beibehaltung der Eigenschaft des Dhal (ذ) (Istifal).",
+        "Ichfa des Dhal (ذ) mit kurzer Ghunnah vor dem Zha (ظ)."
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Dhal (ذ) und Zha (ظ) sind Mutadschanisan (derselbe Artikulationsort, beide kommen von der Zungenspitze mit den Spitzen der oberen Schneidezähne). Beim Verschmelzen des vokallosen Dhal (ذ) in das vokalisierte Zha (ظ) ist das Idgham unvollständig unter Beibehaltung der Istitalah für das Zha (ظ)."
+    }
+  ]
+}

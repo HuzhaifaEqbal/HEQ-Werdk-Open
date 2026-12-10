@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q10_grand_1",
+    "type": "multiple_choice",
+    "question_text": "Im Wort Allahs, des Erhabenen {ءَآمِّينَ} [[quran-meaning:5:2]] treffen mehrere Regeln zusammen: Madd Badal, Madd Lazim Kalimi Muthaqqal und eine Hamzah (ء). Wie wird es in Anwendung der Regel des (stärkeren der beiden Gründe / Aqwa as-Sababayn) gelesen?",
+    "options": [
+      "Es wird 2 Takte gedehnt, weil Madd Badal überwiegt.",
+      "Es wird verpflichtend 6 Takte gedehnt, weil (Madd Lazim) die absolut stärkste Dehnung ist und alles andere aufhebt.",
+      "Es wird 4 Takte gedehnt wie ein Madd Muttasil.",
+      "Alle Dehnungsmaße werden zusammengezählt."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Die Regel des stärkeren der beiden Gründe entscheidet die Frage: Madd Lazim ist die stärkste Dehnung und Madd Badal die schwächste. Da beide auf demselben Buchstaben zusammentreffen, wenden wir Madd Lazim an, dehnen das Alif (ا) verpflichtend 6 Takte und lassen den Madd Badal wegfallen."
+  },
+  {
+    "id": "q10_grand_2",
+    "type": "multiple_choice",
+    "question_text": "Beim Anhalten auf dem Wort {عَلِيمٌ} am Ende einer Ayah: Welche Art von Madd entsteht dabei, und wie wird er behandelt?",
+    "options": [
+      "Madd Tabi'i, der nur 2 Takte gedehnt wird.",
+      "Madd Arid lis-Sukun, bei dem Qasr (2), Tawassut (4) oder Ischba (6) zulässig sind.",
+      "Madd Lazim mit verpflichtend 6 Takten.",
+      "Madd Lin, der 4 Takte gedehnt wird."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Anhalten auf dem Mim (م) macht es vokallos, und davor steht ein Dehnungsbuchstabe (ein Ya (ي) mit vorausgehender Kasrah); so entsteht ein (Madd Arid lis-Sukun), bei dem beim Anhalten alle drei Maße zulässig sind."
+  },
+  {
+    "id": "q10_grand_3",
+    "type": "multiple_choice",
+    "question_text": "Was ist das Urteil für das Lam (ل) im Namen Allahs (Lafz al-Dschalalah) in der Ayah {قَالُوا اللَّهُمَّ} [[quran-meaning:8:32]] (beim Verbinden des Verbs mit dem Namen Allahs)?",
+    "options": [
+      "Tarqiq (Abschwächung) wegen des vorhandenen trennenden Alif (ا).",
+      "Taghliz (Verstärkung); denn das Plural-Waw (و) entfällt beim Verbinden wegen des Zusammentreffens zweier vokalloser Buchstaben, und die Lesung geht vom Lam (ل) mit Dammah in (قَالُوا) über, sodass vor dem Lam (ل) des Namens Allahs eine Dammah steht.",
+      "Beide Möglichkeiten sind erlaubt.",
+      "Tarqiq (Abschwächung), weil der Grundzustand des Lam (ل) die Abschwächung ist."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Beim Verbinden fällt das Plural-Waw (و) wegen des Zusammentreffens zweier vokalloser Buchstaben weg; wir gehen also vom Lam (ل) mit Dammah in (قالو) zum Lam (ل) des Namens Allahs über, und ein vorausgehender Buchstabe mit Dammah erfordert (Taghliz / Verstärkung)."
+  },
+  {
+    "id": "q10_grand_4",
+    "type": "multiple_choice",
+    "question_text": "Im Wort Allahs, des Erhabenen {فِيهِ هُدًى} [[quran-meaning:2:2]] wird das Ha (ه) nicht gedehnt (es tritt kein Madd Silah Sughra ein). Was ist der genaue Tajweed-Grund dafür, dass die Bedingung für Silah hier nicht erfüllt ist?",
+    "options": [
+      "Weil nach dem Ha (ه) ein vokalloser Buchstabe steht.",
+      "Weil dem Ha al-Kinayah ein vokalloser Buchstabe vorausgeht (das Dehnungs-/Lin-Ya (ي) in فيه) und kein vokalisierter Buchstabe.",
+      "Weil das Ha (ه) keine Dammah trägt.",
+      "Weil die beiden Wörter in zwei verschiedenen Ayat stehen."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Die Grundbedingung für Madd Silah ist, dass das Ha (ه) zwischen zwei vokalisierten Buchstaben steht. Im Wort (فِيهِ) steht vor dem Ha (ه) ein vokalloses Ya (ي); daher ist die Bedingung nicht erfüllt und die Kasrah wird kurz ohne Dehnung ausgesprochen."
+  },
+  {
+    "id": "q10_grand_5",
+    "type": "multiple_choice",
+    "question_text": "Alle Buchstaben des Isti'la (خص ضغط قظ) werden immer verstärkt (Mufakhkham) gesprochen. Welcher der folgenden Buchstaben gilt jedoch wegen der Eigenschaft des Infitah verhältnismäßig als (der schwächste) unter ihnen?",
+    "options": [
+      "Das Ta (ط)",
+      "Das Dha (ظ)",
+      "Das Kha (خ)",
+      "Das Sad (ص)"
+    ],
+    "correct_answer_index": 2,
+    "explanation": "Die geöffneten (Munfatih) Isti'la-Buchstaben (خ، غ، ق) haben einen schwächeren Tafkhim als die geschlossenen (Mutbaq) Buchstaben (ص، ض، ط، ظ). Und die schwächste Stufe unter ihnen sind jene, die eine Kasrah tragen."
+  },
+  {
+    "id": "q10_grand_6",
+    "type": "multiple_choice",
+    "question_text": "Was ist der praktische Unterschied zwischen (vollständigem Idgham / Idgham Kamil) und (unvollständigem Idgham / Idgham Naqis) hinsichtlich des Verbleibens des Wesens oder der Eigenschaft des Buchstabens?",
+    "options": [
+      "Vollständig: Der Buchstabe vergeht nach Wesen und Eigenschaft. Unvollständig: Der Buchstabe vergeht nach Wesen, doch seine starke Eigenschaft bleibt bestehen.",
+      "Vollständig: Die Eigenschaft der Ghunnah bleibt erhalten. Unvollständig: Jede Spur verschwindet.",
+      "Beide lassen den Buchstaben vollständig verschwinden.",
+      "Vollständiger Idgham kommt nur beim Nun (ن) vor."
+    ],
+    "correct_answer_index": 0,
+    "explanation": "Beim vollständigen Idgham verschmilzt der einzufügende Buchstabe völlig mit dem aufnehmenden Buchstaben (nach Wesen und Eigenschaft, wie Nun (ن) in Mim (م)); beim unvollständigen hingegen verschmilzt das Wesen, während eine starke Eigenschaft erhalten bleibt, die auf ihn hinweist (wie der Tisch im Ta (ت) mit Itbaq, oder das Nun (ن) im Waw (و) mit Ghunnah)."
+  },
+  {
+    "id": "q10_grand_7",
+    "type": "multiple_choice",
+    "question_text": "Wie beginnen wir die Hamzat al-Wasl beim Verb {امْشُوا} im Vergleich zum Verb {اسْتَحْفِظُوا}?",
+    "options": [
+      "Beide mit Dammah.",
+      "امشوا beginnen wir mit Kasrah (weil seine Dammah wegen des Plural-Waw (و) vorübergehend ist und sein Ursprung Kasrah ist), und استمحفظوا beginnen wir mit Dammah (weil seine Dammah auf dem dritten Buchstaben ursprünglich ist).",
+      "Beide mit Kasrah.",
+      "Das erste mit Fathah und das zweite mit Kasrah."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Diese Regel gehört zu den Feinheiten des Wissens: Die vorübergehende Dammah wird beim Beginnen wie eine Kasrah behandelt (اِمشوا), während die ursprüngliche Dammah die Hamzat al-Wasl mit Dammah belässt (اُستحفظوا)."
+  },
+  {
+    "id": "q10_grand_8",
+    "type": "multiple_choice",
+    "question_text": "Was ist die Tajweed-Regel beim Zusammentreffen zweier (kleiner identischer Buchstaben / Mutamathilan Saghir) wie {قَد دَّخَلُوا} [[quran-meaning:5:61]]?",
+    "options": [
+      "Verpflichtender Izhar.",
+      "Verpflichtender vollständiger Idgham wegen ihrer Identität und der Vokallosigkeit des ersten Buchstabens.",
+      "Ikhfa Schafawi.",
+      "Zulässigkeit beider Möglichkeiten."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Für Mutamathilan Saghir (vokallos gefolgt von vokalisiert) gilt bei allen Rezitatoren ausnahmslos der vollständige Idgham (mit Ausnahme der Dehnungsbuchstaben und des Ha as-Sakt in ihren Ausnahmefällen)."
+  },
+  {
+    "id": "q10_grand_9",
+    "type": "multiple_choice",
+    "question_text": "Welches sind die vier verpflichtenden Saktat, die in der Überlieferung von Hafs nach Asim über den Weg der Schatibiyyah maßgeblich sind?",
+    "options": [
+      "عِوَجَا ۜ قَيِّمًا (al-Kahf) [[quran-meaning:18:1-2]], مَرْقَدِنَا ۜ هَذَا (Ya-Sin) [[quran-meaning:36:52]], مَنْ ۜ رَاقٍ (al-Qiyamah) [[quran-meaning:75:27]], بَلْ ۜ رَانَ (al-Mutaffifin) [[quran-meaning:83:14]].",
+      "الحمد لله, الرحمن الرحيم, مالك يوم الدين, إياك نعبد.",
+      "Saktat am Anfang jeder Surah.",
+      "Es gibt keine verpflichtenden Saktat, sondern sie sind freiwillig."
+    ],
+    "correct_answer_index": 0,
+    "explanation": "Dies sind die vier Grundlagen des verpflichtenden Sakt bei Hafs, und sie bilden eine wesentliche Station der Meisterschaft für jeden, der die fortgeschrittenen Tajweed-Regeln studiert."
+  },
+  {
+    "id": "q10_grand_10",
+    "type": "multiple_choice",
+    "question_text": "Nach dem Abschluss dieser umfassenden Übersicht über alle zehn Teile: Was ist das höchste Ziel des Erlernens und Anwendens der Wissenschaft des Tajweed?",
+    "options": [
+      "Das Prahlen mit Wissen vor anderen Rezitatoren.",
+      "Das Bewahren der Zunge vor Lahn und Fehlern im Buch Allahs, des Allmächtigen und Erhabenen, und das Erlangen großen Lohns durch das Verrichten der Rezitation, wie sie auf unseren Propheten Muhammad (Allahs Segen und Frieden auf ihm) herabgesandt wurde.",
+      "Lediglich der Erwerb eines Zertifikats auf Papier.",
+      "Höchstgeschwindigkeit beim vollständigen Durchlesen (Khatm)."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das grundlegende Ziel ist das Bewahren der Zunge und das Verbinden des Herzens mit dem Wort Allahs, des Allmächtigen und Erhabenen – durch Rezitation, Nachsinnen und eine richtige Ausführung, die Ihm, dem Gepriesenen, wohlgefällig ist."
+  }
+]

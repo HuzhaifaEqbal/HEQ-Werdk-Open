@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q5_boss_1",
+    "type": "multiple_choice",
+    "question_text": "Hinsichtlich des Weiterlesens (Wasl) und Anhaltens (Waqf) gibt es eine Dehnung, die beim „Weiterlesen“ gilt und beim „Anhalten“ entfällt, und eine andere genau umgekehrt: Sie gilt beim „Anhalten“ und entfällt beim „Weiterlesen“. Welche beiden sind es in dieser Reihenfolge?",
+    "options": [
+      "Madd badal (Austauschdehnung) beim Weiterlesen und Madd tabi'i (natürliche Dehnung) beim Anhalten.",
+      "Madd silah sughra (kleine Verbindungsdehnung) beim Weiterlesen und Madd 'iwad (Ersatzdehnung) beim Anhalten.",
+      "Madd 'iwad beim Weiterlesen und Madd silah sughra beim Anhalten.",
+      "Madd tabi'i beim Weiterlesen und Madd badal beim Anhalten."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Madd silah gilt nur beim „Weiterlesen“ (Wasl) und entfällt beim Anhalten (wir halten mit Sukun auf dem Ha (ه) an). Das Madd 'iwad hingegen gilt nur beim „Anhalten“ (Waqf) auf dem Tanwin und entfällt beim Weiterlesen (wir verbinden mit dem Nun (ن) des Tanwin)."
+  },
+  {
+    "id": "q5_boss_2",
+    "type": "multiple_choice",
+    "question_text": "Lies den edlen Vers: {إِنَّهُۥ كَانَ تَوَّابًا} [[quran-meaning:110:3]]. Welche Dehnungen kommen in diesem Vers der Reihe nach vor (unter der Annahme, dass am Ende angehalten wird)?",
+    "options": [
+      "Silah kubra, Badal, 'Iwad.",
+      "Silah sughra, Tabi'i, 'Iwad.",
+      "Tabi'i, Silah sughra, Badal.",
+      "Silah sughra, Tabi'i, Tabi'i."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "In (إِنَّهُۥ) liegt ein Madd silah sughra von zwei Harakat (Vokallängen) vor. In (كَانَ) ein natürliches Madd-Alif (ا) von zwei Harakat. Und auf (تَوَّابًا) halten wir mit Madd 'iwad von zwei Harakat an. (Und das Alif (ا) in توّاب ist ebenfalls ein Madd tabi'i.)"
+  },
+  {
+    "id": "q5_boss_3",
+    "type": "multiple_choice",
+    "question_text": "Warum wurden Madd 'iwad, Madd badal und Madd silah sughra unter der Bezeichnung „Anhänge des Madd tabi'i“ eingeordnet und nicht unter dem abgeleiteten Madd (Madd far'i)?",
+    "options": [
+      "Weil sie alle nur um zwei Harakat gedehnt werden und ihre Dehnung nicht davon abhängt, dass danach eine Hamzah (ء) oder ein Sukun folgt.",
+      "Weil sie alle beim Anhalten entfallen und beim Weiterlesen bestehen bleiben.",
+      "Weil sie alle nur den Buchstaben Alif (ا) betreffen, ohne Waw (و) und Ya (ي).",
+      "Weil sie Buchstaben ersetzen, die im Wortstamm weggefallen sind."
+    ],
+    "correct_answer_index": 0,
+    "explanation": "Das Madd tabi'i und seine Anhänge haben eine wesentliche Eigenschaft gemeinsam: Ihr Maß beträgt zwei Harakat, und nach ihnen folgt kein Grund, der eine Verlängerung erfordert (wie Hamzah (ء) oder Sukun). Sie werden „Anhänge“ genannt, weil sich ihre Bedingungen geringfügig vom ursprünglichen Madd tabi'i unterscheiden."
+  },
+  {
+    "id": "q5_boss_4",
+    "type": "multiple_choice",
+    "question_text": "Das Wort {قُرْءَانٌ} enthält in seiner Mitte eine Dehnungsregel. Welche Dehnung ist das und wie lang ist ihr Maß?",
+    "options": [
+      "Madd tabi'i, wird um zwei Harakat gedehnt.",
+      "Madd badal, wird um zwei Harakat gedehnt, weil die Hamzah (ء) dem Madd-Buchstaben Alif (ا) vorausgeht.",
+      "Madd silah, wird um 4 Harakat gedehnt.",
+      "Es enthält überhaupt keine Dehnung."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Im Wort (قُرْءَان) steht die Hamzah mit Fathah (ءَ) und danach der Madd-Buchstabe Alif (ا). Genau das ist die Definition des „Madd badal“ (jede gedehnte Hamzah), und es wird bei Hafs um zwei Harakat gedehnt."
+  },
+  {
+    "id": "q5_boss_5",
+    "type": "multiple_choice",
+    "question_text": "Auf welches der folgenden Wörter wenden wir die Regel des „Madd silah sughra“ (nicht) an, weil eine Bedingung fehlt?",
+    "options": [
+      "{بِهِۦ كَثِيرًا} [[quran-meaning:2:26]] (das Ha (ه) steht zwischen Ba (ب) mit Kasrah und Kaf (ك) mit Fathah).",
+      "{إِنَّهُۥ هُوَ} [[quran-meaning:?]] (das Ha (ه) steht zwischen Nun (ن) mit Shaddah und Fathah und Ha (ه) mit Dammah).",
+      "{مِنْهُ آيَاتٌ} [[quran-meaning:3:7]] (das Ha (ه) steht zwischen vokallosem Nun (ن) und gedehnter Hamzah (ء)).",
+      "{لَهُۥ مَا فِي} [[quran-meaning:?]] (das Ha (ه) steht zwischen Lam (ل) mit Fathah und Mim (م) mit Fathah)."
+    ],
+    "correct_answer_index": 2,
+    "explanation": "Im Wort {مِنْهُ} geht dem Ha al-kinayah (ه) ein vokalloser Buchstabe voraus, nämlich das Nun (ن). Bedingung für das Madd silah ist jedoch, dass das Ha (ه) zwischen zwei vokalisierten Buchstaben steht. Daher wird das Ha (ه) nur mit kurzer Dammah ohne Dehnung gelesen."
+  },
+  {
+    "id": "q5_boss_6",
+    "type": "multiple_choice",
+    "question_text": "Wir haben über die Ausnahmen beim Madd silah bei Hafs gesprochen. Beim Wort {يَرْضَهُ لَكُمْ} [[quran-meaning:39:7]] sind die Bedingungen des Silah erfüllt (Ha (ه) zwischen zwei vokalisierten Buchstaben), dennoch dehnte er es nicht. Beim Wort {فِيهِ مُهَانًا} [[quran-meaning:25:69]] hingegen fehlt die Bedingung (dem Ha (ه) geht ein vokalloser Buchstabe voraus), und dennoch dehnte er es. Welche ausnahmsweise Dehnung ist das?",
+    "options": [
+      "Madd badal, gedehnt um 4 Harakat.",
+      "Madd silah sughra, gedehnt um zwei Harakat.",
+      "Madd muttasil (verbundene Dehnung), gedehnt um 5 Harakat.",
+      "Madd 'iwad, gedehnt um zwei Harakat."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Wort {فِيهِ مُهَانًا} in Surah Al-Furqan wird trotz fehlender Bedingung mit (Madd silah sughra) im Maß von zwei Harakat gelesen (فِيهِي مُهَانا), um die Abscheulichkeit und lange Dauer der Strafe zu verdeutlichen. Dies gehört zu den Besonderheiten der Lesart von Hafs."
+  },
+  {
+    "id": "q5_boss_7",
+    "type": "multiple_choice",
+    "question_text": "Wie halten wir im Wort Allahs des Erhabenen {جَزَاءً عِنْدَ رَبِّهِمْ} [[quran-meaning:?]] gemäß den Regeln des Tajwid auf dem Wort {جَزَاءً} an?",
+    "options": [
+      "Wir halten mit Sukun auf der Hamzah (ء) an (جَزَاءْ).",
+      "Wir halten mit Madd 'iwad von zwei Harakat an, obwohl nach der Hamzah (ء) kein Alif (ا) geschrieben ist (جَزَاءَا).",
+      "Wir halten mit einem deutlich ausgesprochenen vokallosen Nun (ن) an (جَزَاءَنْ).",
+      "Wir halten mit einer Ikhfa-Ghunnah von zwei Harakat an."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Nach einer Hamzah (ء) mit Tanwin Fathah wird im Mushaf kein Alif (ا) geschrieben, um die Aufeinanderfolge gleicher Zeichen zu vermeiden. Beim Anhalten wenden wir jedoch (Madd 'iwad) wie bei jedem Wort mit Tanwin Fathah an und sprechen ein Alif (ا) mit zwei Harakat Dehnung aus (جَزَاءَا)."
+  },
+  {
+    "id": "q5_boss_8",
+    "type": "multiple_choice",
+    "question_text": "Regel des „stärkeren Grundes“: Wenn im selben Wort ein Madd badal und ein Madd muttasil zusammentreffen, wie im Wort {رِئَاءَ} (Hamzah (ء), danach Alif (ا) und nach dem Alif (ا) eine Hamzah (ء)), was tun wir dann?",
+    "options": [
+      "Wir wenden nur das Madd badal an und lesen zwei Harakat, weil die Hamzah (ء) vorangeht.",
+      "Wir lassen beide Dehnungen völlig weg und lesen mit Qasr.",
+      "Wir wenden die stärkere Dehnung (Madd muttasil) an, lassen die schwächere (Madd badal) wegfallen und dehnen 4 oder 5 Harakat.",
+      "Wir addieren beide Dehnungen und dehnen 6 Harakat."
+    ],
+    "correct_answer_index": 2,
+    "explanation": "Das Madd muttasil ist stärker als das Madd badal. Wenn zwei Dehnungsgründe auf demselben Madd-Buchstaben zusammentreffen, wird der stärkere Grund angewendet und der schwächere entfällt. Daher lesen wir es als Madd muttasil mit 4 oder 5 Harakat."
+  },
+  {
+    "id": "q5_boss_9",
+    "type": "multiple_choice",
+    "question_text": "Was ist der Unterschied zwischen dem Waw (و) im Wort {يَقُولُ} und dem Waw (و) im Wort {قَوْلٌ}?",
+    "options": [
+      "Das Waw (و) in {يَقُولُ} ist ein „Lin“-Buchstabe, weil es vokallos ist und davor Dammah steht; und in {قَوْل} ist es ein „Madd“-Buchstabe, weil es vokallos ist und davor Fathah steht.",
+      "Das Waw (و) in {يَقُولُ} ist ein „Madd“-Buchstabe (Madd tabi'i), weil es vokallos ist und davor eine (passende) Dammah steht; und in {قَوْل} ist es ein „Lin“-Buchstabe, weil davor eine Fathah steht.",
+      "Beide sind Buchstaben des Madd tabi'i.",
+      "Beide sind Lin-Buchstaben, die nicht gedehnt werden."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Bedingung für einen Madd-Buchstaben ist, dass der vorangehende Vokal zu ihm passt (Waw (و) mit Dammah davor, Ya (ي) mit Kasrah davor). Wenn Waw (و) oder Ya (ي) vokallos sind und davor eine (Fathah) steht, werden sie nur „Lin“-Buchstaben genannt und nicht als Madd tabi'i gedehnt."
+  },
+  {
+    "id": "q5_boss_10",
+    "type": "multiple_choice",
+    "question_text": "Wenn wir das Wort Allahs des Erhabenen {شَجَرَةً} mit dem Folgenden verbinden, welche Regel gilt für das Tanwin? Und wie halten wir darauf an, wenn wir zum Anhalten gezwungen sind?",
+    "options": [
+      "Beim Weiterlesen: Ghunnah; beim Anhalten: Madd 'iwad mit Alif (ا) (شَجَرَتَا).",
+      "Beim Weiterlesen: je nach dem folgenden Buchstaben (z. B. Ikhfa); beim Anhalten: ein vokalloses, behauchtes Ha (ه) (شَجَرَهْ).",
+      "Beim Weiterlesen und Anhalten: Wir lesen es als vokalloses Ta marbutah (ة).",
+      "Beim Weiterlesen: Madd 'iwad; beim Anhalten: Izhar."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Ta marbutah (ة) ist die einzige Ausnahme vom Madd 'iwad. Beim Weiterlesen wird es wie jedes Tanwin behandelt und unterliegt den Regeln des vokallosen Nun (ن) und des Tanwin. Beim Anhalten setzen wir darauf ein Sukun und sprechen es als reines (Ha (ه)) aus."
+  }
+]

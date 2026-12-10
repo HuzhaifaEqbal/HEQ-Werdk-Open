@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q6_boss_1",
+    "type": "multiple_choice",
+    "question_text": "Die Gelehrten des Tajwid haben eine Regel für die Rangfolge der Stärke der Dehnungen aufgestellt, zusammengefasst in dem Vers: (أقوى المدود لازمٌ فما اتصل.. فَعَارِضٌ فَذُو انفصالٍ فَبَدَل). Wie lautet demnach die richtige Reihenfolge von der stärksten zur schwächsten Dehnung?",
+    "options": [
+      "Muttasil, Lazim, Munfasil, 'Arid, Badal.",
+      "Lazim, Muttasil, 'Arid, Munfasil, Badal.",
+      "Lazim, 'Arid, Muttasil, Badal, Munfasil.",
+      "'Arid, Muttasil, Lazim, Munfasil, Badal."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Madd lazim (verpflichtende Dehnung) ist am stärksten (wegen der Ursprünglichkeit seines Sukun und der Einigkeit der Rezitatoren über 6 Harakat (Vokallängen)), gefolgt vom Madd muttasil (verbundene Dehnung) (wegen ihrer Einigkeit über die Dehnung bei Unterschieden im Maß), dann dem Madd 'arid lis-sukun (Dehnung durch vorübergehendes Sukun), dann dem Madd munfasil (getrennte Dehnung), und am schwächsten ist das Madd badal (Austauschdehnung) (weil sein Grund dem Madd-Buchstaben vorausgeht und seine Kürzung zulässig ist)."
+  },
+  {
+    "id": "q6_boss_2",
+    "type": "multiple_choice",
+    "question_text": "Im Wort {ءَآمِّينَ} (in Surah Al-Ma'idah) treffen zwei Dehnungen auf demselben Alif (ا) zusammen: eine Hamzah (ء) vor dem Alif (ا) (Madd badal) und ein Mim (م) mit Shaddah nach dem Alif (ا) (Madd lazim). Wie wird es gemäß der Regel des stärkeren Grundes gelesen?",
+    "options": [
+      "Wir lassen beide Dehnungen wegfallen und lesen es mit Qasr (zwei Harakat).",
+      "Wir wenden nur das Madd badal an und lesen zwei Harakat, weil die Hamzah (ء) vorangeht.",
+      "Wir wenden das Madd lazim an, weil es am stärksten ist, lesen es also zwingend 6 Harakat und lassen das Badal wegfallen.",
+      "Wir addieren die Maße beider Dehnungen (6 + 2 = 8 Harakat)."
+    ],
+    "correct_answer_index": 2,
+    "explanation": "Die Regel des (stärkeren Grundes) besagt, dass beim Zusammentreffen zweier Dehnungsgründe auf einem Buchstaben der stärkere angewendet und der schwächere vernachlässigt wird. Da das (Madd lazim) die stärkste und das (Madd badal) die schwächste Dehnung ist, dehnen wir das Alif (ا) zwingend um 6 Harakat."
+  },
+  {
+    "id": "q6_boss_3",
+    "type": "multiple_choice",
+    "question_text": "Lies das Wort Allahs des Erhabenen: {فِيهِ آيَاتٌ} [[quran-meaning:3:97]]. Wenn wir das Wort (فِيهِ) mit dem Wort (آيَاتٌ) verbinden möchten, entsteht dabei ein Madd silah kubra (große Verbindungsdehnung)?",
+    "options": [
+      "Ja, weil nach dem Ha (ه) eine Hamzat al-qat' (ء) folgt.",
+      "Nein, weil dem Ha al-kinayah (ه) hier ein vokalloser Buchstabe (das Ya (ي)) vorausgeht, sodass die Bedingung des Silah nicht erfüllt ist; es wird nur mit Kasrah ohne Dehnung gelesen.",
+      "Ja, es wird ausnahmsweise als Madd silah kubra um 4 oder 5 Harakat gedehnt.",
+      "Nein, weil das Madd silah kubra nur beim Ha (ه) mit Dammah vorkommt."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Bedingung für das Madd silah (sowohl sughra als auch kubra) ist, dass das Ha al-kinayah (ه) zwischen zwei vokalisierten Buchstaben steht. Im Wort (فِيهِ) ist der Buchstabe vor dem Ha (ه) ein (vokalloses Ya (ي)), sodass die Bedingung nicht erfüllt ist; die Kasrah wird daher nur kurz ausgesprochen (فِيهِ آيات)."
+  },
+  {
+    "id": "q6_boss_4",
+    "type": "multiple_choice",
+    "question_text": "Wenn du das Madd munfasil mit Tawassut (4 Harakat) liest und im selben Vers auf ein Madd muttasil stößt, wie lang musst du das Madd muttasil gemäß der Regel der Angemessenheit (Tanasub) dehnen?",
+    "options": [
+      "Nur zwei Harakat.",
+      "Vier oder fünf Harakat (das Madd muttasil darf nicht kürzer sein als das Madd munfasil).",
+      "Zwingend sechs Harakat.",
+      "Es darf beliebig gedehnt werden, da kein Zusammenhang zwischen beiden besteht."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Imam Ibn al-Jazari sagt: „Die Aussprache ist bei Gleichartigem gleich.“ Außerdem ist das Madd muttasil „stärker“ als das Madd munfasil. Wenn du also das Munfasil mit 4 Harakat liest, musst du das Muttasil mit 4 Harakat oder mehr lesen; das Muttasil darf niemals schwächer oder kürzer als das Munfasil sein."
+  },
+  {
+    "id": "q6_boss_5",
+    "type": "multiple_choice",
+    "question_text": "Wie halten wir auf dem Wort {شَيْءٍ} an, wenn es am Versende steht?",
+    "options": [
+      "Wir halten mit Madd 'iwad (Ersatzdehnung mit Alif (ا)) an, weil es Tanwin Kasrah trägt.",
+      "Wir halten nur mit Sukun auf der Hamzah (ء) ohne Dehnung an, weil das Ya (ي) ein Lin-Buchstabe ist, der nicht gedehnt wird.",
+      "Es entsteht ein Madd lin (weiche Dehnung) 'arid lis-sukun, sodass beim Anhalten 2, 4 oder 6 Harakat zulässig sind.",
+      "Wir halten wegen der Hamzah (ء) mit Madd muttasil von 4 Harakat an."
+    ],
+    "correct_answer_index": 2,
+    "explanation": "Das Ya (ي) in (شَيْء) ist vokallos und trägt davor eine Fathah; es ist also ein (Lin)-Buchstabe. Wenn wir mit Sukun auf der Hamzah (ء) anhalten, entsteht ein (Madd lin), das dem Madd 'arid lis-sukun angegliedert ist, sodass beim Anhalten 2, 4 oder 6 Harakat zulässig sind."
+  },
+  {
+    "id": "q6_boss_6",
+    "type": "multiple_choice",
+    "question_text": "Die drei Wörter {ءَآلْآنَ}, {ءَآللَّهُ} und {ءَآلذَّكَرَيْنِ} werden „Madd al-farq“ (Unterscheidungsdehnung) genannt. Welcher ursprünglichen Dehnungsart gehören diese Wörter an, und warum heißt es Madd al-farq?",
+    "options": [
+      "Madd munfasil; es unterscheidet zwischen ähnlichen Wörtern.",
+      "Madd lazim kalimi (muthaqqal in الله und الذكرين, und mukhaffaf in آلآن); es heißt Madd al-farq, weil es zwischen der (Frage)-Form und der (Aussage)-Form unterscheidet.",
+      "Madd badal; es unterscheidet zwischen Hamzat al-qat' und Hamzat al-wasl.",
+      "Madd muttasil; es unterscheidet zwischen einfachem und zusammengesetztem Wort."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Ursprünglich sind diese Wörter Aussagesätze (الله، الذكرين، الآن). Dann trat die Frage-Hamzah (ء) mit Fathah davor, und die Hamzat al-wasl wurde durch ein Alif (ا) ersetzt, das verpflichtend 6 Harakat gedehnt wird, damit man beim Hören zwischen der Frage (آلله أذن لكم؟) [[quran-meaning:10:59]] und der Aussage unterscheiden kann; dies ist eine Form des Madd lazim."
+  },
+  {
+    "id": "q6_boss_7",
+    "type": "multiple_choice",
+    "question_text": "Die getrennten Buchstaben am Anfang der Suren werden nach ihrer Dehnungslänge eingeteilt. Welche Buchstaben im Wort Allahs des Erhabenen {كٓهيعٓصٓ} [[quran-meaning:19:1]] werden als Madd lazim (6 Harakat) gedehnt?",
+    "options": [
+      "Alle fünf Buchstaben werden um 6 Harakat gedehnt.",
+      "Kaf (ك), 'Ayn (ع) und Sad (ص).",
+      "Nur Ha (ه) und Ya (ي).",
+      "Nur Kaf (ك) und Sad (ص); das 'Ayn (ع) zu dehnen ist ein Fehler."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Die Buchstaben, die um 6 Harakat gedehnt werden, sind in dem Merkspruch (نقص عسلكم) zusammengefasst; hier sind es: Kaf (ك), 'Ayn (ع) und Sad (ص) (wobei bei 'Ayn (ع) auch 4 Harakat zulässig sind, da in seiner Mitte ein Lin-Buchstabe steht). Ha (ه) und Ya (ي) hingegen gehören zu den Buchstaben von (حي طهر) und werden nur um zwei Harakat als Madd tabi'i (harfi tabi'i) gedehnt."
+  },
+  {
+    "id": "q6_boss_8",
+    "type": "multiple_choice",
+    "question_text": "Wenn wir das Wort Allahs des Erhabenen {خَوْفٌ} mit dem Wort Allahs des Erhabenen {وَأَمَنَهُم} [[quran-meaning:?]] verbinden, wie lang wird das Waw (و) im Wort (خَوْفٌ) gedehnt?",
+    "options": [
+      "Zwei Harakat wie beim Madd tabi'i.",
+      "Es wird überhaupt nicht gedehnt; das Madd lin entfällt beim Weiterlesen und wird nur mit seiner weichen Eigenschaft (Rakhawah) ausgesprochen.",
+      "Vier Harakat wegen des Ikhfa.",
+      "Sechs Harakat wegen des Wegfalls des Anhaltens."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Madd lin gilt (nur beim Anhalten / Waqf). Wenn wir es mit dem Folgenden verbinden, entfällt die Dehnung vollständig, weil ein vokalloses Waw (و) mit Fathah davor beim Weiterlesen nicht gedehnt wird – im Gegensatz zum Madd-Waw (و), das immer um zwei Harakat gedehnt wird."
+  },
+  {
+    "id": "q6_boss_9",
+    "type": "multiple_choice",
+    "question_text": "Lies das Wort Allahs des Erhabenen {طسٓمٓ} [[quran-meaning:?]]. Wir dehnen das Sin (س) um 6 Harakat und das Mim (م) um 6 Harakat. Welche Art von Madd lazim (harfi muthaqqal oder mukhaffaf) liegt hier im Buchstaben (Sin (س)) vor?",
+    "options": [
+      "Harfi mukhaffaf, weil der Buchstabe Sin (س) im Schriftbild des Mushaf keine Shaddah trägt.",
+      "Harfi muthaqqal, weil das Ende von Sin (س) (ein vokalloses Nun (ن)) in den Anfang von Mim (م) verschmolzen (Idgham) wird und so ein Mim (م) mit Shaddah und Ghunnah entsteht.",
+      "Kalimi muthaqqal wegen der Ghunnah.",
+      "Beide sind Harfi mukhaffaf, weil keine ursprüngliche Shaddah vorliegt."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "Das Sin (س) wird als (س ي نْ) buchstabiert und das Mim (م) als (م ي مْ). Beim Verbinden lesen wir (س ي نْ م ي مْ), sodass das vokallose Nun (ن) vollständig mit Ghunnah in das folgende Mim (م) verschmolzen wird (Idgham). Durch dieses Idgham und die Shaddah wird das Sin (س) zu einem Madd harfi (muthaqqal)."
+  },
+  {
+    "id": "q6_boss_10",
+    "type": "multiple_choice",
+    "question_text": "Im Wort {يُرَآءُونَ} treffen ein Madd muttasil (رَآءُ) und ein Madd badal (ءُو) zusammen. Wenn wir auf diesem Wort mit vorübergehendem Sukun anhalten, wie viele Dehnungen ergeben sich insgesamt im Wort?",
+    "options": [
+      "Nur zwei Dehnungen (Muttasil und Badal).",
+      "Drei Dehnungen: Madd muttasil (Alif (ا) gefolgt von Hamzah (ء)), Madd badal (Hamzah (ء) gefolgt von Waw (و)) und Madd 'arid lis-sukun (Waw (و) gefolgt von Nun (ن), das beim Anhalten ein Sukun erhält).",
+      "Badal und Muttasil entfallen und nur das 'Arid bleibt bestehen.",
+      "Man darf darauf überhaupt nicht anhalten."
+    ],
+    "correct_answer_index": 1,
+    "explanation": "In diesem Wort treffen 3 Regeln zusammen: 1. Das Alif (ا) wird 4 oder 5 Harakat gedehnt (Madd muttasil). 2. Dem Waw (و) geht eine Hamzah (ء) voraus, was ursprünglich ein (Madd badal) ist. 3. Da wir jedoch auf dem Nun (ن) anhalten, verwandelt sich das Waw (و) von einem Badal in ein (Madd 'arid lis-sukun); daher wenden wir das stärkere ('Arid) mit 2, 4 oder 6 Harakat an und lassen das Badal wegfallen."
+  }
+]
