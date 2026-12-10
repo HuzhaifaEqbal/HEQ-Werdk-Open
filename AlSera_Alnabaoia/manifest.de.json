@@ -1,0 +1,68 @@
+{
+  "name": "Interaktiver Lehrplan der Prophetischen Sira",
+  "name_ar": "Oase der edlen Prophetischen Sira — Offener interaktiver Lehrplan",
+  "version": "2.0.0",
+  "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
+  "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia",
+  "total_chapters": 8,
+  "total_lessons": 59,
+  "chapters": [
+    {
+      "id": "01",
+      "file": "01_makka_w_wlada_alrasul.json",
+      "title_ar": "Mekka vor der Entsendung, Geburt und Jugend",
+      "title_en": "Mekka vor der Entsendung, Geburt und Jugend",
+      "lessons_count": 8
+    },
+    {
+      "id": "02",
+      "file": "02_alwahy_waldawa_fi_makka.json",
+      "title_ar": "Beginn der Offenbarung und der Ruf in Mekka",
+      "title_en": "Beginn der Offenbarung und der Ruf in Mekka",
+      "lessons_count": 10
+    },
+    {
+      "id": "03",
+      "file": "03_altamhid_lilhijra.json",
+      "title_ar": "Vorbereitung auf die Hidschra und die Treueide",
+      "title_en": "Vorbereitung auf die Hidschra und die Treueide",
+      "lessons_count": 5
+    },
+    {
+      "id": "04",
+      "file": "04_alhijra_wbina_almadina.json",
+      "title_ar": "Die prophetische Hidschra und der Aufbau der Gesellschaft in Medina",
+      "title_en": "Die Hidschra und der Aufbau Medinas",
+      "lessons_count": 8
+    },
+    {
+      "id": "05",
+      "file": "05_tathbit_almujtama_waldifaa.json",
+      "title_ar": "Festigung der Gemeinschaft und Verteidigung der Botschaft",
+      "title_en": "Festigung der Gemeinschaft und Verteidigung",
+      "lessons_count": 9
+    },
+    {
+      "id": "06",
+      "file": "06_ittisaa_aldawa_wfath_makka.json",
+      "title_ar": "Ausbreitung der Botschaft, Verträge und die Eroberung Mekkas",
+      "title_en": "Ausbreitung des Islams, Verträge und die Eroberung Mekkas",
+      "lessons_count": 8
+    },
+    {
+      "id": "07",
+      "file": "07_hajjat_alwadaa_walwufud.json",
+      "title_ar": "Das Jahr der Delegationen und die Abschiedspilgerfahrt",
+      "title_en": "Das Jahr der Delegationen und die Abschiedspilgerfahrt",
+      "lessons_count": 6
+    },
+    {
+      "id": "08",
+      "file": "08_akhir_hayat_alrasul_wathar_alrisala.json",
+      "title_ar": "Die letzten Tage des Propheten (Allahs Segen und Frieden auf ihm) und das bleibende Erbe der Botschaft",
+      "title_en": "Die letzten Tage des Propheten ﷺ und das bleibende Vermächtnis",
+      "lessons_count": 5
+    }
+  ]
+}
