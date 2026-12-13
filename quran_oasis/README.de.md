@@ -1,3 +1,7 @@
+> Dieser Inhalt wurde mit Hilfe von KI übersetzt und teilweise geprüft. Wenn Sie einen Fehler finden, kontaktieren Sie uns bitte direkt, damit wir ihn korrigieren können: support@heqwerdk.com
+>
+> هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
+
 # 🕋 Koran-Oase — Entwicklerhandbuch & API-Integration für Mikro-Hifz
 ## (Quran Oasis Micro-Hifz Curriculum — Developer & API Integration Guide)
 

@@ -1,3 +1,7 @@
+> This content was translated with the help of AI and is partly reviewed. If you find a mistake, please contact us directly so we can fix it: support@heqwerdk.com
+>
+> هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
+
 # 🗺️ Interactive Geospatial Map of the Prophetic Seerah — Developer Guide
 ## (Interactive Seerah Geospatial Map & Battles Dataset — Developer Guide)
 
