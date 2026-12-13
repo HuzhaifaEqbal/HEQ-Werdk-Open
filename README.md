@@ -12,6 +12,25 @@
 
 ---
 
+## 🌐 الترجمات والإصدارات | Translations & Releases
+
+> هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
+>
+> This content was translated with the help of AI and is partly reviewed. If you find a mistake, please contact us directly so we can fix it: support@heqwerdk.com
+
+The Arabic data is the source. English, German and Russian files sit next to each Arabic file with the language code before the extension (`01_intro.json` → `01_intro.en.json`, `01_intro.de.json`, `01_intro.ru.json`). Interface dictionaries for the HEQ Werdk app are in [`ui_strings/`](ui_strings/), and the translation review reports are in [`reviews/`](reviews/).
+
+| الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
+| --- | --- | --- | --- |
+| Arabic data (`data`) | `data-v1.0.0` | 2026-12-14 | all Arabic datasets |
+| English (`translation-en`) | `translation-en-v1.0.0` | 2026-12-14 | 1301 files + `ui_strings/ar-en.json` (3791 strings) |
+| German (`translation-de`) | `translation-de-v1.0.0` | 2026-12-14 | 1301 files |
+| Russian (`translation-ru`) | `translation-ru-v1.0.0` | 2026-12-14 | 1301 files + `ui_strings/ar-ru.json` (3777 strings) |
+
+Every release is a GitHub Release with its notes and a zip to download. Any later correction raises the version number. See [`CHANGELOG.md`](CHANGELOG.md).
+
+> Quran verses and hadith texts are never machine-translated here. Wherever a meaning in another language is needed, it is quoted from a published source with its version (see **Sources** below).
+
 ## 📖 مقدمة عامة | General Introduction
 
 ### 🇸🇦 بالعربية
@@ -43,7 +62,7 @@ Developers can consume these datasets directly in mobile and web applications vi
 
 ---
 
-## ⚡ شلون بتستدعي البيانات بمشروعك؟ | How to Consume the Data
+## ⚡ كيف تستدعي البيانات في مشروعك؟ | How to Consume the Data
 
 ### 1. عبر الروابط المباشرة (Instant Endpoints)
 
@@ -51,7 +70,7 @@ Developers can consume these datasets directly in mobile and web applications vi
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@{VERSION}/{DIRECTORY}/{PATH_TO_JSON}
   ```
-  > 💡 **نصيحة للمطورين:** بتطبيقات الإنتاج (Production) بننصحك تستخدم الإصدار الثابت `@v1.1.0` بدل `@main` مشان تضمن استقرار الكاش وتتجنب أي تغييرات مفاجئة بهيكل البيانات.
+  > 💡 **نصيحة للمطورين:** في تطبيقات الإنتاج (Production) ننصحك باستخدام إصدار ثابت مثل `@v1.1.0` بدلاً من `@main`، لتضمن استقرار التخزين المؤقت وتتجنب أي تغيير مفاجئ في هيكل البيانات.
 * **رابط GitHub الخام (Raw GitHub):**
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/{DIRECTORY}/{PATH_TO_JSON}
@@ -197,7 +216,7 @@ The repo ships a Claude Code skill, `heq-app-builder`, that builds a complete Is
 
 ## 👤 من نحن | About
 
-> **ذكر أسماء المطوّرين هنا ليس للرياء ولا للشهرة. بعد ما بنينا هالمنصة وفتحنا أدواتها وبياناتها للعامة وللمطوّرين، صار لازم نعرّف عن المطوّرين، لأن الخدمات اللي منعتمد عليها بتطلب هالشي، ولأن الترخيص بيحتاجه، وهيك منكون محميين قانونياً.**
+> **ذكر أسماء المطوّرين هنا ليس للرياء ولا للشهرة. بعد أن بنينا هذه المنصة وفتحنا أدواتها وبياناتها للعامة وللمطوّرين، صار لازماً أن نعرّف بالمطوّرين، لأن الخدمات التي نعتمد عليها تطلب ذلك، ولأن الترخيص يحتاجه، وبذلك نكون محميين قانونياً.**
 >
 > *Naming the developers here is not for fame. Having opened this platform's tools and data to the public and to developers, the services we rely on and the license require us to identify who built it, which also protects us legally.*
 
@@ -207,6 +226,18 @@ The repo ships a Claude Code skill, `heq-app-builder`, that builds a complete Is
 التفاصيل الكاملة بملف [AUTHORS.md](./AUTHORS.md)، وبيانات الاستشهاد بملف [CITATION.cff](./CITATION.cff).
 
 ---
+
+## 📚 المصادر | Sources (IslamHouse)
+
+[`sources/islamhouse/`](sources/islamhouse/) holds a verbatim copy of the IslamHouse texts the HEQ Werdk app shows, kept apart from our own translations:
+
+| Data | Source | Translation | Version |
+| --- | --- | --- | --- |
+| Meanings of the Quran (English) | [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh) | English Translation — Saheeh International | v1.1.2 |
+| 75 hadiths with explanations (English) | [HadeethEnc.com](https://hadeethenc.com/en/home) | English | per item (link in each entry) |
+| 75 hadiths with explanations (Russian) | [HadeethEnc.com](https://hadeethenc.com/ru/home) | Russian | per item (link in each entry) |
+
+Provided by [IslamHouse.com](https://islamhouse.com). These texts are shown word for word as published, with their source next to each item, and stay under IslamHouse's terms, not this repository's license. They are not AI translations. The copy is refreshed with every release: `node scripts/refresh_islamhouse.cjs`.
 
 ## 📄 الترخيص وحقوق الاستخدام | License & Rights
 
