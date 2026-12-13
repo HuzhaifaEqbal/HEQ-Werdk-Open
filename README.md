@@ -216,9 +216,9 @@ The repo ships a Claude Code skill, `heq-app-builder`, that builds a complete Is
 
 ## 👤 من نحن | About
 
-> **ذكر أسماء المطوّرين هنا ليس للرياء ولا للشهرة. بعد أن بنينا هذه المنصة وفتحنا أدواتها وبياناتها للعامة وللمطوّرين، صار لازماً أن نعرّف بالمطوّرين، لأن الخدمات التي نعتمد عليها تطلب ذلك، ولأن الترخيص يحتاجه، وبذلك نكون محميين قانونياً.**
+> **نذكر أسماء المطوّرين لأن ترخيص البيانات والخدمات التي نعتمد عليها تتطلّب جهةً معروفة مسؤولة عنها.**
 >
-> *Naming the developers here is not for fame. Having opened this platform's tools and data to the public and to developers, the services we rely on and the license require us to identify who built it, which also protects us legally.*
+> **The developers are named because the data license and the services we rely on require a known, accountable owner.**
 
 - **Hothaifa Eqbal** — مؤسّس المشروع ومطوّره الرئيسي | Founder & Lead Developer
   [LinkedIn](https://www.linkedin.com/in/hothaifa-eqbal-913662397) · [GitHub](https://github.com/HuzhaifaEqbal)
