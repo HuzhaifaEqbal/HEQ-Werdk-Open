@@ -1,0 +1,2588 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Al-Baqarah",
+  "ayah_range": "84-88",
+  "verses": [
+    {
+      "ayah": 84,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَخَذْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "We took with emphasis",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِيثَـٰقَكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "The confirmed covenant in the Torah regarding the inviolability of blood and homelands.",
+          "deep": "Sanctity of the covenant: a solemn pledge taken from their forefathers forbidding them from killing one another and expelling one another from their homes—a covenant binding upon them and their people.",
+          "gloss": null,
+          "analogy": "Like a joint security treaty forbidding internal aggression among citizens of the same nation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته.",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لَا",
+          "focus": false,
+          "role": "Command (Imperative)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "That you shall not",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "تَسْفِكُونَ",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "ascension_light",
+          "simple": "A decisive prohibition against shedding one another's blood through killing and aggression.",
+          "deep": "Preserving inviolable blood: a firm prohibition against bloodshed, for shedding a believer's blood is like shedding the blood of the entire community and a violation of the core covenant.",
+          "gloss": null,
+          "analogy": "Like a major crime punished by the law with the severest penalties to preserve civil peace.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته.",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:84",
+              "excerpt": "تفسير الآيات من 84 ال 85 وهذا الفعل المذكور في هذه الآية, فعل للذين كانوا في زمن الوحي بالمدينة، وذلك أن الأوس والخزرج - وهم الأنصار - كانوا قبل مبعث النبي صلى الله عليه وسلم مشركين, وكانوا يقتتلون على عادة الجاهلية، فنزل",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "دِمَآءَكُمْ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The blood of your brothers in faith",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And that you shall not",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تُخْرِجُونَ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "time_oath",
+          "simple": "Prohibition against forcibly expelling one another from their homes and dwellings.",
+          "deep": "Prohibition of forced displacement: driving peaceful people out of their homes is blatant aggression, and He equated expelling some of them to expelling yourselves due to the unity of their bond.",
+          "gloss": null,
+          "analogy": "Like a partner forcibly evicting his co-owner from their shared property without right.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته.",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَنفُسَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your brothers, who are like one single soul",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "دِيَـٰرِكُمْ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your dwellings and villages",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Then",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "أَقْرَرْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "You acknowledged the obligation of this covenant and the prohibition of what you were forbidden from.",
+          "deep": "Proof established by acknowledgment: their forefathers acknowledged this pledge and bound themselves to it, so it became a binding proof upon their descendants that cannot be refuted.",
+          "gloss": null,
+          "analogy": "Like a notarized ratification of a treaty's clauses that prevents any claim of ignorance of its provisions.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته.",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "While you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "تَشْهَدُونَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "book_guidance",
+          "simple": "Bearing witness to its truth and presence in the Torah before you, without denying it.",
+          "deep": "Contemporary testimony: an address to the Jews of Madinah that they themselves are witnesses to this covenant written in their Book, yet they violated it through alliances and fighting.",
+          "gloss": null,
+          "analogy": "Like a witness who holds the original document, inspects its terms firsthand, and then deliberately violates it.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته.",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 85,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Then after this covenant",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "هَـٰٓؤُلَآءِ",
+          "focus": false,
+          "role": "Vocative (Direct address)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "O you present ones",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "تَقْتُلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "Kill one another by allying with polytheists against your own brothers in faith.",
+          "deep": "Shedding the blood of brothers: the Jewish tribes allied with the Aws and Khazraj, so a Jew would fight and kill his own brother to support his polytheist allies in breach of his covenant.",
+          "gloss": null,
+          "analogy": "Like a brother fighting his own brother in the ranks of a foreign army out of greed for his allies' spoils.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "ثم أنتم يا هؤلاء يقتل بعضكم بعضًا، ويُخرج بعضكم بعضًا من ديارهم، ويَتَقَوَّى كل فريق منكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:84",
+              "excerpt": "الفرق الثلاث من فرق اليهود, بنو قريظة, وبنو النضير, وبنو قينقاع، فكل فرقة منهم حالفت فرقة من أهل المدينة. فكانوا إذا اقتتلوا أعان اليهودي حليفه على مقاتليه الذين تعينهم الفرقة الأخرى من اليهود, ف",
+              "excerpt_translation": {
+                "text": "And [remember] when We took a covenant from you that you should neither shed one another’s blood nor expel one another from your homes. Then you acknowledged it, while bearing witness to it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/84",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "أَنفُسَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "People of your own faith and community",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَتُخْرِجُونَ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And you expel",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَرِيقًۭا",
+          "focus": false,
+          "role": "Indefiniteness for variety",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A faction",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مِّنكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of your co-religionists",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "دِيَـٰرِهِمْ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Their dwellings",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَظَـٰهَرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "Cooperating and backing their enemies against them in injustice and aggression.",
+          "deep": "Sinful alliance: 'tazahur' means mutual backing and cooperation; some of them backed the polytheists against their own brothers in religion in blatant sin and aggression.",
+          "gloss": null,
+          "analogy": "Like someone helping an outside competitor rob the rights of his own tribesmen and partners.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "ثم أنتم يا هؤلاء يقتل بعضكم بعضًا، ويُخرج بعضكم بعضًا من ديارهم، ويَتَقَوَّى كل فريق منكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "( ثم أنتم هؤلاء تقتلون أنفسكم وتخرجون فريقا منكم من ديارهم تظاهرون عليهم بالإثم والعدوان وإن يأتوكم أسارى تفادوهم وهو محرم عليكم إخراجهم ) قال محمد بن إسحاق بن يسار : حدثني محمد",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلَيْهِم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Against your brothers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بِٱلْإِثْمِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In sin and injustice",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَٱلْعُدْوَٰنِ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And transgression of limits",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "وَإِن",
+          "focus": false,
+          "role": "Condition",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And indeed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "يَأْتُوكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They come to you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أُسَـٰرَىٰ",
+          "focus": false,
+          "role": "Attribute / Adjective",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "As captives in the hands of enemies",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "تُفَـٰدُوهُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "You pay ransom to free them, claiming adherence to the Torah's command.",
+          "deep": "Blatant contradiction of conduct and stance: they fight and expel them, then when they are taken captive they ransom them with money, saying 'We were commanded in the Torah to ransom them'—a glaring contradiction.",
+          "gloss": null,
+          "analogy": "Like someone who shoots his neighbor and then buys him a bouquet of flowers at the hospital to pretend chivalry.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "نكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في تحريرهم من الأسر، بدفع الفدية، مع أنه محرم عليكم إخراجهم من ديارهم. ما أقبح ما تفعلون حين تؤمنون ببعض أحكام",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "( ثم أنتم هؤلاء تقتلون أنفسكم وتخرجون فريقا منكم من ديارهم تظاهرون عليهم بالإثم والعدوان وإن يأتوكم أسارى تفادوهم وهو محرم عليكم إخراجهم ) قال محمد بن إسحاق بن يسار : حدثني محمد",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَهُوَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Whereas in reality it is",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "مُحَرَّمٌ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Categorically forbidden in your scripture",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "عَلَيْكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Upon you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "إِخْرَاجُهُمْ ۚ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Expelling them from their homes",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "أَفَتُؤْمِنُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "A rebuke against them: do you believe in part of the Torah's rulings, like ransoming, and disbelieve in another part, like the prohibition of killing?",
+          "deep": "Blameworthy selective faith: condemning following whims in the Sacred Law—they take what suits their reputation and discard what conflicts with their alliances and ambitions.",
+          "gloss": null,
+          "analogy": "Like someone who strictly upholds the pay and benefits policy while completely disavowing the duties and productivity policy.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "ة، مع أنه محرم عليكم إخراجهم من ديارهم. ما أقبح ما تفعلون حين تؤمنون ببعض أحكام التوراة وتكفرون ببعضها! فليس جزاء مَن يفعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذ",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "( ثم أنتم هؤلاء تقتلون أنفسكم وتخرجون فريقا منكم من ديارهم تظاهرون عليهم بالإثم والعدوان وإن يأتوكم أسارى تفادوهم وهو محرم عليكم إخراجهم ) قال محمد بن إسحاق بن يسار : حدثني محمد",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "بِبَعْضِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In part of the rulings of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلْكِتَـٰبِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The revealed Torah",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "وَتَكْفُرُونَ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And you deny and violate",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "بِبَعْضٍۢ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Another part of it, such as the prohibition of killing",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "فَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Then what is",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "جَزَآءُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The consequence and recompense of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 31,
+          "text": "يَفْعَلُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Commits",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 32,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "That contradiction and distortion",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 33,
+          "text": "مِنكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Among you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 34,
+          "text": "إِلَّا",
+          "focus": false,
+          "role": "Restriction / Exclusivity",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Except",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 35,
+          "text": "خِزْىٌۭ",
+          "focus": true,
+          "role": "Indefiniteness for magnification",
+          "motif": "kursi_throne",
+          "simple": "Humiliation, disgrace, exposure, killing, expulsion, and exile in this worldly life.",
+          "deep": "Hastened worldly punishment: the disgrace that befell the Jews of Madinah through the execution of Banu Qurayzah, the exile of Banu al-Nadir and Banu Qaynuqa', humiliation, and the imposition of jizyah.",
+          "gloss": null,
+          "analogy": "Like a humiliating fall from the height of influence to criminal conviction accompanied by asset seizure and public disgrace.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "منون ببعض أحكام التوراة وتكفرون ببعضها! فليس جزاء مَن يفعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذ",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 36,
+          "text": "فِى",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 37,
+          "text": "ٱلْحَيَوٰةِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The life",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 38,
+          "text": "ٱلدُّنْيَا ۖ",
+          "focus": false,
+          "role": "Attribute / Adjective",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "This present worldly life",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 39,
+          "text": "وَيَوْمَ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And on the Day of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 40,
+          "text": "ٱلْقِيَـٰمَةِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Resurrection and Recompense",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 41,
+          "text": "يُرَدُّونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They will be returned and driven",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 42,
+          "text": "إِلَىٰٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 43,
+          "text": "أَشَدِّ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "warning_flame",
+          "simple": "The severest, heaviest, and most horrific torment in the depths of Hellfire.",
+          "deep": "Multiplied torment of the Hereafter: a punishment severer than that of others for combining disbelief, murder, concealing revelation, and fabricating lies against Allah.",
+          "gloss": null,
+          "analogy": "Like the maximum aggravated sentence with permanent hard labor in the harshest prison.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "فعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذاب في النار. وما الله بغافل عما تعملون.",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 44,
+          "text": "ٱلْعَذَابِ ۗ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The torment of the Fire",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 45,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And they did not",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 46,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: the All-Encompassing Watcher Who is never heedless of your tampering and fabrication.",
+          "deep": "Complete oversight: reminding them of Allah's Name, from Whom their scheming and contradiction never escape, and Who will recompense them for it in full by His justice.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "فعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذاب في النار. وما الله بغافل عما تعملون.",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي",
+              "excerpt_translation": {
+                "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 47,
+          "text": "بِغَـٰفِلٍ",
+          "focus": false,
+          "role": "Attribute / Adjective",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Unaware or absent",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 48,
+          "text": "عَمَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of what",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 49,
+          "text": "تَعْمَلُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of what you do of contradiction and sins",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 86,
+      "words": [
+        {
+          "i": 1,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Those negligent ones",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Those who",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱشْتَرَوُا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "Preferred and chose the fleeting life and the approval of allies over the bliss of the Hereafter.",
+          "deep": "The losing bargain: they preferred the transient world and its disgrace over the reward and bliss of the Hereafter, selling the everlasting for the fleeting in utter loss and ruin.",
+          "gloss": null,
+          "analogy": "Like someone selling a permanent investment property to pay for a single fleeting night's party.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:86",
+              "excerpt": "كفر ببعض الكتاب, والإيمان ببعضه فقال: { أُولَئِكَ الَّذِينَ اشْتَرَوُا الْحَيَاةَ الدُّنْيَا بِالْآخِرَةِ } توهموا أنهم إن لم يعينوا حلفاءهم حصل لهم عار, فاختاروا النار على العار، فلهذا قال: { فَلَا يُخَفَّفُ عَنْهُمُ ا",
+              "excerpt_translation": {
+                "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:86",
+              "excerpt": "\"أولئك الذين اشتروا الحياة الدنيا بالآخرة\" أي : استحبوها على الآخرة واختاروها ( فلا يخفف عنهم العذاب ) أي : لا يفتر عنهم ساعة واحدة ( ولا هم ينصرون )أي : وليس لهم ناصر ينقذهم مما هم فيه من",
+              "excerpt_translation": {
+                "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْحَيَوٰةَ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The life",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ٱلدُّنْيَا",
+          "focus": false,
+          "role": "Attribute / Adjective",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The fleeting worldly life",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "بِٱلْـَٔاخِرَةِ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In exchange for the Hereafter and its bliss",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So never",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "يُخَفَّفُ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "Will their torment be reduced for a single hour, nor will it ever abate from them.",
+          "deep": "Perpetuity of exemplary punishment: unbroken torment without reduction—no rest, no sleep, and no pauses in Hellfire.",
+          "gloss": null,
+          "analogy": "Like a continuous inferno fed by nonstop fuel without a moment's interruption.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:86",
+              "excerpt": "\"أولئك الذين اشتروا الحياة الدنيا بالآخرة\" أي : استحبوها على الآخرة واختاروها ( فلا يخفف عنهم العذاب ) أي : لا يفتر عنهم ساعة واحدة ( ولا هم ينصرون )أي : وليس لهم ناصر ينقذهم مما هم فيه من",
+              "excerpt_translation": {
+                "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:86",
+              "excerpt": "أولئك هم الذين آثروا الحياة الدنيا على الآخرة، فلا يخفف عنهم العذاب، وليس لهم ناصر ينصرهم مِن عذاب الله.",
+              "excerpt_translation": {
+                "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "عَنْهُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From them",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْعَذَابُ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The torment of Hellfire",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nor",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "هُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "يُنصَرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "They have no helper to rescue them from Allah's might and no intercessor to ward off torment from them.",
+          "deep": "Collapse of allies: all the alliances and coalitions for which they fought in this world vanish; neither ally nor helper can rescue them from Allah's might.",
+          "gloss": null,
+          "analogy": "Like someone finding himself isolated and alone before the Supreme Court after all his associates abandon him.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:86",
+              "excerpt": "\"أولئك الذين اشتروا الحياة الدنيا بالآخرة\" أي : استحبوها على الآخرة واختاروها ( فلا يخفف عنهم العذاب ) أي : لا يفتر عنهم ساعة واحدة ( ولا هم ينصرون )أي : وليس لهم ناصر ينقذهم مما هم فيه من",
+              "excerpt_translation": {
+                "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:86",
+              "excerpt": "أولئك هم الذين آثروا الحياة الدنيا على الآخرة، فلا يخفف عنهم العذاب، وليس لهم ناصر ينصرهم مِن عذاب الله.",
+              "excerpt_translation": {
+                "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 87,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَقَدْ",
+          "focus": false,
+          "role": "Oath",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And surely—oath and emphasis",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "We gave and revealed to",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The prophet of Allah, Musa",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْكِتَـٰبَ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The revealed Torah",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "وَقَفَّيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "kaaba_pillars",
+          "simple": "We sent messengers in succession after Musa, prophet after prophet, to establish the proof.",
+          "deep": "Succession of messengers: 'taqfiyah' means sending in continuous succession; Allah sent the prophets of the Children of Israel one after another, judging by the Torah and renewing the affair of religion.",
+          "gloss": null,
+          "analogy": "Like dispatching successive waves of experts to ensure precision of work and regularly renew directives.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:87",
+              "excerpt": "يمتن تعالى على بني إسرائيل أن أرسل لهم كليمه موسى, وآتاه التوراة, ثم تابع من بعده بالرسل الذين يحكمون بالتوراة, إلى أن ختم أنبياءهم بعيسى ابن مريم عليه السلام، وآتاه من الآيات البينات ما يؤمن على مث",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "ولقد أعطينا موسى التوراة، وأتبعناه برسل من بني إسرائيل، وأعطينا عيسى ابن مريم المعجزات الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا ي",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بَعْدِهِۦ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "After his passing",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "بِٱلرُّسُلِ ۖ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "With prophets and messengers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَءَاتَيْنَا",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And We gave",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "عِيسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The Messiah, Isa",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱبْنَ",
+          "focus": false,
+          "role": "Attribute / Adjective",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Son of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مَرْيَمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The chaste Maryam, peace be upon her",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْبَيِّنَـٰتِ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "hereafter_horizon",
+          "simple": "Clear miracles such as reviving the dead and healing the blind and the leper by Allah's permission.",
+          "deep": "Decisive proofs: extraordinary signs Allah brought forth at the hands of Isa, peace be upon him, to confirm his message and refute the doubts of the obstinate.",
+          "gloss": null,
+          "analogy": "Like conclusive laboratory evidence leaving no room for any scientific skepticism.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "ولقد أعطينا موسى التوراة، وأتبعناه برسل من بني إسرائيل، وأعطينا عيسى ابن مريم المعجزات الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا ي",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:87",
+              "excerpt": "يمتن تعالى على بني إسرائيل أن أرسل لهم كليمه موسى, وآتاه التوراة, ثم تابع من بعده بالرسل الذين يحكمون بالتوراة, إلى أن ختم أنبياءهم بعيسى ابن مريم عليه السلام، وآتاه من الآيات البينات ما يؤمن على مث",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَأَيَّدْنَـٰهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And We strengthened and supported him",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "بِرُوحِ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "With the noble angel",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ٱلْقُدُسِ ۗ",
+          "focus": true,
+          "role": "Genitive construct (Idafah)",
+          "motif": "ascension_light",
+          "simple": "Jibril, peace be upon him: Allah supported him with Jibril in purity, strength, and steadfastness in his call.",
+          "deep": "Support through the Holy Spirit: Jibril, peace be upon him, described with purity and holiness, accompanied Isa, peace be upon him, throughout all his states until Allah raised him to Himself.",
+          "gloss": null,
+          "analogy": "Like direct backing from a trustworthy supreme command accompanying an envoy and strengthening his mission against adversaries.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "ولقد أعطينا موسى التوراة، وأتبعناه برسل من بني إسرائيل، وأعطينا عيسى ابن مريم المعجزات الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا ي",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أَفَكُلَّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Is it that every time and whenever",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "جَآءَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Came to you with the truth",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "رَسُولٌۢ",
+          "focus": false,
+          "role": "Indefiniteness for variety",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A messenger from Allah's messengers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "With revelation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "No",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "تَهْوَىٰٓ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "That does not suit your whims, appetites, and false desires.",
+          "deep": "Following whims: they made their appetites and desires the criterion; whatever opposed their wishes, they rejected and grew arrogant against its bearer.",
+          "gloss": null,
+          "analogy": "Like someone rejecting professional advice simply because it requires extra effort that conflicts with his laziness.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "أَنفُسُكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your souls inclined to evil",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "ٱسْتَكْبَرْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "You grew haughty and arrogant against submitting to truth and obeying the messengers.",
+          "deep": "Preventing arrogance: arrogance ('istikbar') is rejecting truth and looking down on people, and it was the primary cause of their rebellion against the prophets and killing them.",
+          "gloss": null,
+          "analogy": "Like a rebel who refuses to comply with the law, imagining himself above accountability and order.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "فَفَرِيقًۭا",
+          "focus": false,
+          "role": "Indefiniteness for variety",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So a group of messengers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "كَذَّبْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "You denied them, such as Isa and Muhammad, peace be upon them both.",
+          "deep": "Record of denial: they denied truthful messengers and accused them of sorcery and madness merely because their message opposed their ambitions.",
+          "gloss": null,
+          "analogy": "Like someone attacking the integrity of judges and investigators to evade his own conviction.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "وَفَرِيقًۭا",
+          "focus": false,
+          "role": "Indefiniteness for variety",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And another group",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "تَقْتُلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "pure_olive_branch",
+          "simple": "You directly killed them, such as Zakariyya and Yahya, peace be upon them, in audacity and aggression.",
+          "deep": "The crime of killing prophets: the most horrific crime in their history—they unjustly shed the blood of prophets for forbidding them from indecencies and sins.",
+          "gloss": null,
+          "analogy": "Like criminals assassinating reformers and judges to silence the voice of truth.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو",
+              "excerpt_translation": {
+                "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 88,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَقَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And the Children of Israel said as a false excuse",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلُوبُنَا",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Our hearts",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "غُلْفٌۢ ۚ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "prayer_prostration",
+          "simple": "Covered in veils and wrappings so your speech does not penetrate them nor do they comprehend it.",
+          "deep": "False excuse of ignorance: they claimed their hearts were shielded by innate coverings preventing the Quran from reaching them, to absolve themselves of responsibility for disbelief.",
+          "gloss": null,
+          "analogy": "Like someone switching off his receiver completely and then claiming the broadcast station is broken and sending no signal.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بَل",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Rather' (bal), for retraction and refuting their claim",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَّعَنَهُمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "Expelled and distanced them from His mercy and sealed their hearts as recompense for their disbelief.",
+          "deep": "Reality of sealing and cursing: cursing ('la'n') is expulsion from Allah's mercy; what prevented their belief was not innate inability of hearts, but a divine punishment for their prolonged obstinacy and denial.",
+          "gloss": null,
+          "analogy": "Like permanent revocation of membership and privileges resulting from repeated grave violations.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: the Just, the Wise, Who seals the hearts of the obstinate after their arrogance.",
+          "deep": "Justice of divine punishment: Allah expelled them by His justice and wisdom; hearts were created receptive to guidance, yet they corrupted them with disbelief, so they were sealed.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِكُفْرِهِمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "diverging_paths",
+          "simple": "Because of their denial of the signs and their choice of misguidance with knowledge and arrogance.",
+          "deep": "Cause and reason: the preposition 'bi' denotes causation, proving that deprivation befell them due to their own sins and choice of disbelief, for Allah does not wrong anyone by an atom's weight.",
+          "gloss": null,
+          "analogy": "Like someone cutting the electrical power to his own house by hand and then blaming the utility company for the blackout.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فَقَلِيلًۭا",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "say_command",
+          "simple": "A little faith that does not avail them, or only a few of them truly believe.",
+          "deep": "Scarcity of benefit: either the small number of believers among them like Abdullah ibn Salam, or their meager belief in part of the Book while disbelieving in part, which does not save them.",
+          "gloss": null,
+          "analogy": "Like adulterated merchandise rejected by markets because of how tiny the proportion of pure substance in it is.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،",
+              "excerpt_translation": {
+                "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مَّا",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Emphatic 'ma' underscoring scarcity",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "يُؤْمِنُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They believe in Allah and His Messenger",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "How did the Children of Israel break the covenant of blood and homelands through partisan alliances, and what is the consequence of believing in part of the Book and disbelieving in part?",
+    "options": [
+      "That they upheld the inviolability of blood, protected their brothers' homes, and never fought one another",
+      "That they allied with polytheists, killed and expelled their own brothers, and then ransomed them selectively by whim—earning disgrace in this world and the severest torment in the Hereafter",
+      "That their hearts were innately incapable of understanding the Quran, so Allah excused their disbelief",
+      "That killing prophets was an individual mistake neither approved by their scholars nor their leaders"
+    ],
+    "glasses_line": "The Lens exposes the glaring contradiction between ransoming a captive and killing a brother in battle, revealing the danger of arrogance against the messengers.",
+    "inspect": [
+      "His saying, the Exalted, {تَقْتُلُونَ أَنْفُسَكُمْ وَتُخْرِجُونَ فَرِيقًا مِنْكُمْ}: highlighting the crime of shedding the blood of co-religionists and allying with enemies against them.",
+      "His saying, the Exalted, {أَفَتُؤْمِنُونَ بِبَعْضِ الْكِتَابِ وَتَكْفُرُونَ بِبَعْضٍ}: exposing the path of whim in applying divine laws—ransoming the captive while abandoning the prohibition of killing and expulsion.",
+      "His saying, the Exalted, {اسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ}: documenting their historical crimes against the prophets and messengers whenever they brought what opposed their whims.",
+      "His saying, the Exalted, {وَقَالُوا قُلُوبُنَا غُلْفٌ ۚ بَلْ لَعَنَهُمُ اللَّهُ بِكُفْرِهِمْ}: refuting the claim of ignorance due to covered hearts, and clarifying that expulsion and sealing are a punishment consequent upon their disbelief."
+    ],
+    "salvation": {
+      "action": "Adhering to the Sacred Law in its entirety without selectivity, safeguarding the blood and homelands of believers, and guarding against arrogance and rejecting truth when it opposes whims.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:85",
+          "excerpt": "ة، مع أنه محرم عليكم إخراجهم من ديارهم. ما أقبح ما تفعلون حين تؤمنون ببعض أحكام التوراة وتكفرون ببعضها! فليس جزاء مَن يفعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذ",
+          "excerpt_translation": {
+            "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:86",
+          "excerpt": "كفر ببعض الكتاب, والإيمان ببعضه فقال: { أُولَئِكَ الَّذِينَ اشْتَرَوُا الْحَيَاةَ الدُّنْيَا بِالْآخِرَةِ } توهموا أنهم إن لم يعينوا حلفاءهم حصل لهم عار, فاختاروا النار على العار، فلهذا قال: { فَلَا يُخَفَّفُ عَنْهُمُ ا",
+          "excerpt_translation": {
+            "text": "These are the people who have purchased the life of this world for the Hereafter; their punishment will not be lightened, nor will they be helped.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/86",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "broken_shackles",
+      "detected_action": "Seeing the ransoming of a captive or freeing a prisoner after fighting and displacing him",
+      "trigger_text": "Glaring Contradiction: {وَإِنْ يَأْتُوكُمْ أُسَارَىٰ تُفَادُوهُمْ وَهُوَ مُحَرَّمٌ عَلَيْكُمْ إِخْرَاجُهُمْ}. Believing in part of the Book and disbelieving in part incurs disgrace and the severest torment.",
+      "simple_explanation": "The Quran denounced those who fight and displace their brothers and then claim mercy by ransoming them as captives out of selective whim.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:85",
+          "excerpt": "ثم أنتم يا هؤلاء يقتل بعضكم بعضًا، ويُخرج بعضكم بعضًا من ديارهم، ويَتَقَوَّى كل فريق منكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في",
+          "excerpt_translation": {
+            "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:85",
+          "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي",
+          "excerpt_translation": {
+            "text": "Then here you are, killing one another and expelling a group of your people from their homes, aiding one another against them in sin and aggression. And if they come to you as captives, you ransom them, although their expulsion is forbidden to you[1]. Do you then believe in part of the Scripture and deny another part? Then what is the recompense for those who do so among you except disgrace in this life? And on the Day of Resurrection they will be subjected to the severest torment. For Allah is not unaware of what you do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/85",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "locked_box",
+      "detected_action": "Seeing a locked padlock, a sealed box, or claiming inability to understand to flee from truth",
+      "trigger_text": "The Bane of the Covering: {وَقَالُوا قُلُوبُنَا غُلْفٌ ۚ بَلْ لَعَنَهُمُ اللَّهُ بِكُفْرِهِمْ}. Excusing oneself with a heart's ignorance is a lie exposed by divine sealing as recompense for disbelief.",
+      "simple_explanation": "Allah refuted their claim that their hearts were wrapped against guidance, and clarified that expulsion and sealing are recompense for their disbelief and obstinacy.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:88",
+          "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع",
+          "excerpt_translation": {
+            "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:88",
+          "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،",
+          "excerpt_translation": {
+            "text": "They say, “Our hearts are wrapped [so nothing reaches them].” Nay, Allah has cursed them for their disbelief, so little do they believe.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/88",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "rebel_crown",
+      "detected_action": "Seeing arrogance toward advice or rebellion against messengers and scholars",
+      "trigger_text": "The Disease of Arrogance: {أَفَكُلَّمَا جَاءَكُمْ رَسُولٌ بِمَا لَا تَهْوَىٰ أَنْفُسُكُمُ اسْتَكْبَرْتُمْ}. Rejecting truth because it does not match one's whims is a historical path to ruin.",
+      "simple_explanation": "Arrogance is what drove the Children of Israel to deny the messengers and shed their blood simply because revelation opposed their whims.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:87",
+          "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟",
+          "excerpt_translation": {
+            "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:87",
+          "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو",
+          "excerpt_translation": {
+            "text": "We gave Moses the Scripture and sent a succession of messengers after him. We gave Jesus, the son of Mary, clear signs and strengthened him with the Holy Spirit[1]. Is it that every time a messenger comes to you [O Israelites] with something against your desires, you become arrogant; some of them you rejected, and others you kill?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/87",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

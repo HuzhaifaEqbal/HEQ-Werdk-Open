@@ -1,0 +1,1976 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/1?words=true&word_fields=text_uthmani&per_page=50",
+      "status": "ok",
+      "chars": 15487
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:1",
+      "status": "ok",
+      "chars": 50217
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:1",
+      "status": "ok",
+      "chars": 38079
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:1",
+      "status": "ok",
+      "chars": 1225
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:1",
+      "status": "ok",
+      "chars": 605
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:1",
+      "status": "ok",
+      "chars": 33552
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:2",
+      "status": "ok",
+      "chars": 12967
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:2",
+      "status": "ok",
+      "chars": 35404
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:2",
+      "status": "ok",
+      "chars": 1398
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:2",
+      "status": "ok",
+      "chars": 451
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:2",
+      "status": "ok",
+      "chars": 37521
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:3",
+      "status": "ok",
+      "chars": 332
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:3",
+      "status": "ok",
+      "chars": 5122
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:3",
+      "status": "ok",
+      "chars": 395
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:3",
+      "status": "ok",
+      "chars": 380
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:3",
+      "status": "ok",
+      "chars": 840
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:4",
+      "status": "ok",
+      "chars": 5141
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:4",
+      "status": "ok",
+      "chars": 34931
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:4",
+      "status": "ok",
+      "chars": 827
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:4",
+      "status": "ok",
+      "chars": 404
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:4",
+      "status": "ok",
+      "chars": 7273
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:5",
+      "status": "ok",
+      "chars": 7059
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:5",
+      "status": "ok",
+      "chars": 14421
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:5",
+      "status": "ok",
+      "chars": 1404
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:5",
+      "status": "ok",
+      "chars": 506
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:5",
+      "status": "ok",
+      "chars": 2464
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:6",
+      "status": "ok",
+      "chars": 9312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:6",
+      "status": "ok",
+      "chars": 35137
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:6",
+      "status": "ok",
+      "chars": 774
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:6",
+      "status": "ok",
+      "chars": 446
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:6",
+      "status": "ok",
+      "chars": 2299
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/1:7",
+      "status": "ok",
+      "chars": 20586
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/1:7",
+      "status": "ok",
+      "chars": 35846
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/1:7",
+      "status": "ok",
+      "chars": 698
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:7",
+      "status": "ok",
+      "chars": 803
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/1:7",
+      "status": "ok",
+      "chars": 5367
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 1,
+      "name": "Al-Fatihah",
+      "journey": {
+        "opening_question": "When you begin your prayer or intimate supplication, what is the greatest thing you hope Allah grants you each day?",
+        "options": [
+          "Guidance and steadfastness upon the straight path",
+          "Seeking help and success in the affairs of life",
+          "Attaining the mercy, forgiveness, and pleasure of Allah",
+          "Deliverance and safety from the paths of wrath and misguidance",
+          "Gratitude for Allah's apparent and hidden blessings"
+        ],
+        "glasses_line": "Do not begin with supplication and asking until you praise your Lord with His attributes of perfection, and declare your helplessness and need: You alone we worship, and You alone we ask for help.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 2,
+            "motif": "divine_name_glow"
+          },
+          {
+            "ayah": 2,
+            "word_i": 2,
+            "motif": "divine_name_glow"
+          },
+          {
+            "ayah": 4,
+            "word_i": 1,
+            "motif": "seven_ears"
+          },
+          {
+            "ayah": 5,
+            "word_i": 1,
+            "motif": "sirat_path"
+          },
+          {
+            "ayah": 5,
+            "word_i": 3,
+            "motif": "seven_ears"
+          },
+          {
+            "ayah": 6,
+            "word_i": 1,
+            "motif": "sirat_path"
+          },
+          {
+            "ayah": 7,
+            "word_i": 5,
+            "motif": "blessing_rain"
+          }
+        ],
+        "salvation": {
+          "text": "Devoting worship sincerely to Allah, seeking His help, asking Him for guidance to the straight path and steadfastness upon it, and consistently reciting and reflecting upon Al-Fatihah; for upon it rests the soundness of prayer and the righteousness of the servant.",
+          "action": "Reciting Al-Fatihah with reflection and presence of heart in every rak'ah, and sensing your intimate conversation with Allah and His response to you at every verse.",
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "1:7",
+              "excerpt": "أن الله يقول : هذا لعبدي ولعبدي ما سأل . وقوله : ( صراط الذين أنعمت عليهم )",
+              "excerpt_translation": {
+                "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "1:7",
+              "excerpt": "وفي هذا الدعاء شفاء لقلب المسلم من مرض الجحود والجهل والضلال، ودلالة على أن",
+              "excerpt_translation": {
+                "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "Beginning recitation and action by seeking blessing and help through all the names of Allah, who is characterized by vast and all-encompassing mercy.",
+          "words": [
+            {
+              "i": 1,
+              "text": "بِسْمِ",
+              "focus": true,
+              "gloss": "I begin seeking help and blessing",
+              "role": "Genitive construct (Idafah)",
+              "simple": "I begin my recitation seeking help and blessing through every name of Allah the Exalted, because the word 'name' (ism) is a singular noun in a genitive construct, thus encompassing all His names.",
+              "deep": "The preposition 'bi-' denotes seeking help and blessing, and 'ism' (name) is a singular noun annexed to Allah, thus encompassing all the Most Beautiful Names; so the reciter begins their action stripped of their own might and power, holding fast to the names of their Lord and accompanying their blessing and aid in everything they undertake.",
+              "interpretations": [],
+              "analogy": "Like one who places the seal of the supreme sovereign upon their document to guarantee its protection and enforcement.",
+              "analogy_editorial": true,
+              "motif": "rock_springs",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:1",
+                  "excerpt": "أبتدئ بكل اسم لله تعالى, لأن لفظ { اسم } مفرد مضاف, فيعم جميع الأسماء [الحسنى].",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:1",
+                  "excerpt": "أبتدئ قراءة القرآن باسم الله مستعينا به، (اللهِ) علم على الرب -تبارك وتعالى-",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱللَّهِ",
+              "focus": true,
+              "gloss": "The One worshipped in truth, alone",
+              "role": "Name of Allah",
+              "simple": "The Greatest Name; the One worshipped in truth whom hearts adore in love, veneration, and submission.",
+              "deep": "Allah is the One deified and worshipped, deserving to be singled out for worship due to the attributes of divinity He possesses; it is the proper name of the Lord, Blessed and Exalted, and the most specific of His names, so none other than Him, Glorified and Exalted, is named by it.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:1",
+                  "excerpt": "هو المألوه المعبود, المستحق لإفراده بالعبادة, لما اتصف به من صفات الألوهية وهي",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:1",
+                  "excerpt": "(اللهِ) علم على الرب -تبارك وتعالى- المعبود بحق دون سواه، وهو أخص أسماء الله",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "ٱلرَّحْمَـٰنِ",
+              "focus": true,
+              "gloss": "Possessor of vast, immense mercy",
+              "role": "Name of Allah",
+              "simple": "A name indicating His essential, vast mercy that encompasses all creatures in this world.",
+              "deep": "Al-Rahman is a name indicating that He, the Exalted, possesses vast, immense mercy that encompasses all things and extends to every living being; it is among the names exclusive to Him, the Exalted, which may not be applied to anyone else.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:1",
+                  "excerpt": "اسمان دالان على أنه تعالى ذو الرحمة الواسعة العظيمة التي وسعت كل شيء, وعمت كل",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:1",
+                  "excerpt": "ذي الرحمة العامة الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ) بالمؤمنين، وهما اسمان",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "ٱلرَّحِيمِ",
+              "focus": true,
+              "gloss": "Possessor of mercy that reaches the believers",
+              "role": "Name of Allah",
+              "simple": "A name indicating His active mercy that He bestows upon His believing allies in this world and the Hereafter.",
+              "deep": "Al-Rahim indicates conveying mercy to those shown mercy, and He has decreed it for the pious who follow His messengers; for them is absolute mercy and eternal felicity, whereas Al-Rahman describes His Essence as possessing vast mercy.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:1",
+                  "excerpt": "وكتبها للمتقين المتبعين لأنبيائه ورسله. فهؤلاء لهم الرحمة المطلقة, ومن عداهم",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:1",
+                  "excerpt": "(الرَّحِيمِ) بالمؤمنين، وهما اسمان من أسمائه تعالى، يتضمنان إثبات صفة الرحمة",
+                  "excerpt_translation": {
+                    "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "Singling out Allah exclusively for praise and gratitude for His comprehensive Lordship over all worlds and creatures.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلْحَمْدُ",
+              "focus": true,
+              "gloss": "Complete, deserved praise and gratitude",
+              "role": "Definiteness",
+              "simple": "Complete praise and pure gratitude to Allah for His attributes of perfection and His religious and worldly blessings.",
+              "deep": "The definite article 'al-' denotes encompassing all forms of praise; praise (al-hamd) is extolling Allah for His attributes of perfection and His actions revolving between grace and justice, and gratitude exclusively for Him apart from all else worshipped besides Him.",
+              "interpretations": [],
+              "analogy": "Like an outpouring of sincere gratitude springing from the heart toward one who has bestowed every kindness upon you without prior request.",
+              "analogy_editorial": true,
+              "motif": "praise_gratitude",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "1:2",
+                  "excerpt": "الشكر خالصًا لله جل ثناؤه دون سائر ما يُعبد من دونه، ودون كلِّ ما برَأَ من خلقه",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:2",
+                  "excerpt": "الثناء على الله بصفات الكمال, وبأفعاله الدائرة بين الفضل والعدل, فله الحمد",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "لِلَّهِ",
+              "focus": true,
+              "gloss": "Exclusive and rightfully belonging to Allah alone",
+              "role": "Name of Allah",
+              "simple": "The preposition 'li-' denotes entitlement and exclusivity; complete, absolute praise is deserved by none other than Him.",
+              "deep": "The preposition 'li-' indicates that all praises belong exclusively and rightfully to Allah, Mighty and Majestic, with no partner sharing in them, for He is the Bestower of the roots and branches of all blessings upon all His creation.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:2",
+                  "excerpt": "وفي ضمنه أَمْرٌ لعباده أن يحمدوه، فهو المستحق له وحده، وهو سبحانه المنشئ للخلق،",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "1:2",
+                  "excerpt": "شكر خالصًا لله جل ثناؤه دون سائر ما يُعبد من دونه، ودون كلِّ ما برَأَ من خلقه",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "رَبِّ",
+              "focus": true,
+              "gloss": "The Nurturer, Owner, Master, and Disposer of affairs",
+              "role": "Name of Allah",
+              "simple": "The Nurturer of all creation through His blessings; the Creator, Owner, Sovereign Disposer, and Rectifier of their affairs.",
+              "deep": "Al-Rabb is the Nurturer of all the worlds through His blessings, creating them and equipping them with their faculties, and providing special nurturing for His allies by rectifying their hearts and souls; when used unconditionally, 'Al-Rabb' is applied only to Allah the Exalted.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:2",
+                  "excerpt": "الرب, هو المربي جميع العالمين -وهم من سوى الله- بخلقه إياهم, وإعداده لهم",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:2",
+                  "excerpt": "والرب هو : المالك المتصرف ، ويطلق في اللغة على السيد ، وعلى المتصرف للإصلاح ،",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "ٱلْعَـٰلَمِينَ",
+              "focus": true,
+              "gloss": "Everything other than Allah, of all kinds and creatures",
+              "role": "Genitive construct (Idafah)",
+              "simple": "All creatures and classes of creation—humans, jinn, angels, and others.",
+              "deep": "Al-Alamin is the plural of 'alam' (world), which is every existent being other than Allah the Exalted; it is said to mean humans and jinn, and it is said to mean every class of creation such as the world of humans, animals, and angels—named thus because they are a sign ('alamah) of the existence of their Creator.",
+              "interpretations": [
+                {
+                  "meaning": "Everything other than Allah, of all kinds and creatures",
+                  "by": [
+                    "Qatadah",
+                    "Al-Qurtubi",
+                    "Al-Sa'di",
+                    "Ibn Kathir"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "1:2",
+                      "excerpt": "المربي جميع العالمين -وهم من سوى الله- بخلقه إياهم, وإعداده لهم الآلات, وإنعامه",
+                      "excerpt_translation": {
+                        "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Classes of creation that possess a soul, or morally accountable beings from humans and jinn",
+                  "by": [
+                    "Ibn Abbas in Al-Tabari",
+                    "Al-Farra'"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "1:2",
+                      "excerpt": "والعالم اسم لأصناف الأمم، وكل صنف منها عالَمٌ، وأهل كل قَرْن من كل صنف منها",
+                      "excerpt_translation": {
+                        "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "creation_many",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:2",
+                  "excerpt": "المربي جميع العالمين -وهم من سوى الله- بخلقه إياهم, وإعداده لهم الآلات, وإنعامه",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "1:2",
+                  "excerpt": "والعالم اسم لأصناف الأمم، وكل صنف منها عالَمٌ، وأهل كل قَرْن من كل صنف منها",
+                  "excerpt_translation": {
+                    "text": "All praise is due to Allah[1], the Lord[2] of the worlds[3],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "Repetition of the two attributes of mercy to affirm that His Lordship over the worlds is founded upon benevolence and mercy, not coercion and harshness.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلرَّحْمَـٰنِ",
+              "focus": true,
+              "gloss": "Possessor of all-encompassing mercy",
+              "role": "Name of Allah",
+              "simple": "He repeated the mention of Al-Rahman after 'Lord of the worlds' to show that His Lordship and sovereignty are filled with mercy and benevolence.",
+              "deep": "Repeating Al-Rahman Al-Rahim brings encouragement after awe; since His description as 'Lord of the worlds' (Rabb al-Alamin) carries awe and majesty, He paired it with Al-Rahman Al-Rahim for the encouragement and hope they contain, so the servant combines fear and hope.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "1:3",
+                  "excerpt": "ترهيب قرنه ب الرحمن الرحيم ، لما تضمن من الترغيب ; ليجمع في صفاته بين الرهبة",
+                  "excerpt_translation": {
+                    "text": "the Most Compassionate, the Most Merciful[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:3",
+                  "excerpt": "ذو الرحمة الواسعة العظيمة التي وسعت كل شيء، وعمت كل حي، وكتبها للمتقين المتبعين",
+                  "excerpt_translation": {
+                    "text": "the Most Compassionate, the Most Merciful[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلرَّحِيمِ",
+              "focus": true,
+              "gloss": "The Bestower of mercy upon His servants",
+              "role": "Name of Allah",
+              "simple": "The One who bestows His special mercy upon His believing servants through guidance and success in this world and forgiveness in the Hereafter.",
+              "deep": "He paired Al-Rahim with Al-Rahman to show first the vastness of His mercy, and second its delivery and reach to His creation, so that the souls of worshippers find tranquility in the vastness of His grace and forgiveness.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:3",
+                  "excerpt": "(الرَّحِيمِ) ، بالمؤمنين، وهما اسمان من أسماء الله",
+                  "excerpt_translation": {
+                    "text": "the Most Compassionate, the Most Merciful[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "1:3",
+                  "excerpt": "ليجمع في صفاته بين الرهبة منه ، والرغبة إليه ; فيكون أعون على طاعته وأمنع ; كما",
+                  "excerpt_translation": {
+                    "text": "the Most Compassionate, the Most Merciful[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "Affirming sovereignty and sole authority in judgment and justice on the Day of Recompense and Reckoning, which is the Day of Resurrection.",
+          "words": [
+            {
+              "i": 1,
+              "text": "مَـٰلِكِ",
+              "focus": true,
+              "gloss": "The Sovereign Disposer, Possessor of absolute judgment",
+              "role": "Name of Allah",
+              "simple": "The King and Owner of the Day of Resurrection, on which no one has sovereignty or judgment besides Him on that momentous Day.",
+              "deep": "It is recited as both 'Malik' (Owner) and 'Malik' (King), both being mass-transmitted (mutawatir); 'Malik' (King) is broader and stronger in sovereignty, while 'Malik' (Owner) is stronger in disposal, and the Day of Recompense is singled out because it is the Day when the dominion of all kings vanishes and all submit to His greatness.",
+              "interpretations": [
+                {
+                  "meaning": "Malik (King): Possessor of sovereignty, authority, and effective command and prohibition on the Day of Resurrection",
+                  "by": [
+                    "The recitation of Asim, Al-Kisa'i, and others",
+                    "Ibn Kathir",
+                    "Al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "1:4",
+                      "excerpt": "قرأ بعض القراء : ملك يوم الدين وقرأ آخرون : مالك . وكلاهما صحيح متواتر في السبع",
+                      "excerpt_translation": {
+                        "text": "Master[1] of the Day of Judgment.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "1:4",
+                      "excerpt": "وفيه أربع لغات : مالك وملك وملك - مخففة من ملك - ومليك . قال الشاعر :وأيام لنا",
+                      "excerpt_translation": {
+                        "text": "Master[1] of the Day of Judgment.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Malik (Owner): The Disposer of everything on that Day by virtue of His complete ownership of it",
+                  "by": [
+                    "The recitation of the majority",
+                    "Al-Tabari",
+                    "Al-Sa'di"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "1:4",
+                      "excerpt": "وتخصيص الملك بيوم الدين لا ينفيه عما عداه ، لأنه قد تقدم الإخبار بأنه رب",
+                      "excerpt_translation": {
+                        "text": "Master[1] of the Day of Judgment.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "1:4",
+                      "excerpt": "يوم يدان الناس فيه بأعمالهم, خيرها وشرها, لأن في ذلك اليوم, يظهر للخلق تمام",
+                      "excerpt_translation": {
+                        "text": "Master[1] of the Day of Judgment.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "seven_ears",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:4",
+                  "excerpt": "وتخصيص الملك بيوم الدين لا ينفيه عما عداه ، لأنه قد تقدم الإخبار بأنه رب",
+                  "excerpt_translation": {
+                    "text": "Master[1] of the Day of Judgment.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:4",
+                  "excerpt": "يوم يدان الناس فيه بأعمالهم, خيرها وشرها, لأن في ذلك اليوم, يظهر للخلق تمام",
+                  "excerpt_translation": {
+                    "text": "Master[1] of the Day of Judgment.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يَوْمِ",
+              "focus": false,
+              "gloss": "The time and period of reckoning",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:4",
+                  "excerpt": "يوم يدان الناس فيه بأعمالهم, خيرها وشرها, لأن في ذلك اليوم, يظهر للخلق تمام",
+                  "excerpt_translation": {
+                    "text": "Master[1] of the Day of Judgment.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "ٱلدِّينِ",
+              "focus": true,
+              "gloss": "Recompense, reckoning, and justice",
+              "role": "Genitive construct (Idafah)",
+              "simple": "The Day of Recompense and Reckoning on which creatures are judged for their deeds, both good and evil.",
+              "deep": "Al-Din in the speech of the Arabs means recompense and reckoning; it is said, 'As you requite, you shall be requited.' His sovereignty is specifically linked to this Day because the false claims of earthly kings cease there, and only the sovereignty of the One, the Subduer remains.",
+              "interpretations": [],
+              "analogy": "Like the day results are announced and all accounts are settled with precision, where no one's right is lost.",
+              "analogy_editorial": true,
+              "motif": "justice_scale",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:4",
+                  "excerpt": "يوم يدان الناس فيه بأعمالهم, خيرها وشرها, لأن في ذلك اليوم, يظهر للخلق تمام",
+                  "excerpt_translation": {
+                    "text": "Master[1] of the Day of Judgment.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:4",
+                  "excerpt": "وتخصيص الملك بيوم الدين لا ينفيه عما عداه ، لأنه قد تقدم الإخبار بأنه رب",
+                  "excerpt_translation": {
+                    "text": "Master[1] of the Day of Judgment.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "The covenant of pure monotheism: singling out Allah alone in worship and seeking help, and negating any partner with Him.",
+          "words": [
+            {
+              "i": 1,
+              "text": "إِيَّاكَ",
+              "focus": true,
+              "gloss": "You alone, none other",
+              "role": "Restriction / Exclusivity",
+              "simple": "We single You out alone, O our Lord, for worship and submission, so we worship none besides You.",
+              "deep": "Fronting the object 'iyyaka' (You alone) definitively denotes restriction and exclusivity—meaning: we worship You and worship none other. It also contains a shift from the third person to direct address, like one who ascended through praise until standing in intimate converse before his Lord.",
+              "interpretations": [],
+              "analogy": "Like turning one's face completely toward the sole source of light, turning away from all shadows.",
+              "analogy_editorial": true,
+              "motif": "sirat_path",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:5",
+                  "excerpt": "نخصك وحدك بالعبادة والاستعانة, لأن تقديم المعمول يفيد الحصر, وهو إثبات الحكم",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "1:5",
+                  "excerpt": "رجع من الغيبة إلى الخطاب على التلوين ; لأن من أول السورة إلى هاهنا خبرا عن الله",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "نَعْبُدُ",
+              "focus": true,
+              "gloss": "We submit, humble ourselves, and yield in obedience and love",
+              "role": "Emphasis",
+              "simple": "We obey You and submit to You with the utmost love, humility, and veneration; for worship is the purpose of creation for which they were created.",
+              "deep": "Worship combines perfection of love with perfection of humility, fear, and hope; placing worship before seeking help is placing ends before means, because worshipping Allah is the supreme objective for which creation was brought into being.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "prayer_prostration",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "1:5",
+                  "excerpt": "لك اللهم نَخشعُ ونَذِلُّ ونستكينُ ، إقرارًا لك يا رَبنا بالرُّبوبية لا",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:5",
+                  "excerpt": "العبادة } اسم جامع لكل ما يحبه الله ويرضاه من الأعمال, والأقوال الظاهرة",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "وَإِيَّاكَ",
+              "focus": true,
+              "gloss": "And from You alone, none besides You",
+              "role": "Restriction / Exclusivity",
+              "simple": "And we single You out alone in seeking help and success in all our religious and worldly affairs.",
+              "deep": "Repeating the pronoun 'wa iyyaka' (and You alone) gives seeking help its own independent restriction and emphasis; for the servant possesses neither benefit nor harm for himself except through his Lord's help and facilitation, so aid is sought from none other than Him, Glorified is He.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "seven_ears",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:5",
+                  "excerpt": "ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة. وفي",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:5",
+                  "excerpt": "نخصك وحدك بالعبادة والاستعانة, لأن تقديم المعمول يفيد الحصر, وهو إثبات الحكم",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "نَسْتَعِينُ",
+              "focus": true,
+              "gloss": "We seek aid, support, and strength",
+              "role": "Seeking refuge",
+              "simple": "We seek help from You alone to obey You and in all affairs of our lives, for whatever You do not assist in cannot come to be.",
+              "deep": "Seeking help (al-isti'anah) is relying upon Allah the Exalted in attaining benefits and warding off harms with complete trust in Him; combining worship and seeking help encompasses the entire religion: disavowing shirk through worship, and disavowing one's own might and power through seeking help.",
+              "interpretations": [],
+              "analogy": "Like a child walking while holding his strong father's hand, knowing that without that hand he would stumble and fall at every step.",
+              "analogy_editorial": true,
+              "motif": "dua_hands_ascend",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:5",
+                  "excerpt": "الاستعانة } هي الاعتماد على الله تعالى في جلب المنافع, ودفع المضار, مع الثقة به",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:5",
+                  "excerpt": "ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة. وفي",
+                  "excerpt_translation": {
+                    "text": "You alone we worship, and You alone we ask for help.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 6,
+          "core_idea": "The greatest supplication for guidance: facilitation, direction, and steadfastness upon the clear straight path leading to Allah.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱهْدِنَا",
+              "focus": true,
+              "gloss": "Direct us, grant us success, and make us steadfast",
+              "role": "Command (Imperative)",
+              "simple": "A supplication and earnest plea: direct us, guide us, grant us success in treading the path of truth, and make us steadfast upon it.",
+              "deep": "Guidance here encompasses guidance of direction as well as guidance of facilitation and steadfastness; for the guided one needs steadfastness and increase in knowledge and action, which is why the believer asks Him in every rak'ah to keep him upon the truth and increase him in it.",
+              "interpretations": [
+                {
+                  "meaning": "Direct us, guide us, grant us success, and inspire us",
+                  "by": [
+                    "Ibn Abbas",
+                    "Al-Qurtubi",
+                    "Al-Sa'di",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "1:6",
+                      "excerpt": "أي: دلنا وأرشدنا, ووفقنا للصراط المستقيم, وهو الطريق الواضح الموصل إلى الله,",
+                      "excerpt_translation": {
+                        "text": "Guide us to the straight path,",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "1:6",
+                      "excerpt": "اهدنا : دعاء ورغبة من المربوب إلى الرب ، والمعنى : دلنا على الصراط المستقيم",
+                      "excerpt_translation": {
+                        "text": "Guide us to the straight path,",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Grant us steadfastness upon it and keep us continuously upon it",
+                  "by": [
+                    "Ali ibn Abi Talib",
+                    "Ibn Mas'ud",
+                    "Al-Tabari (preferred it)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "1:6",
+                      "excerpt": "الثبات والتوفيق ، فالسعيد من وفقه الله تعالى لسؤاله ؛ فإنه تعالى قد تكفل بإجابة",
+                      "excerpt_translation": {
+                        "text": "Guide us to the straight path,",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Like one walking at a desolate crossroads, asking a trusted expert to lead him step by step until he arrives safely.",
+              "analogy_editorial": true,
+              "motif": "sirat_path",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:6",
+                  "excerpt": "أي: دلنا وأرشدنا, ووفقنا للصراط المستقيم, وهو الطريق الواضح الموصل إلى الله,",
+                  "excerpt_translation": {
+                    "text": "Guide us to the straight path,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "1:6",
+                  "excerpt": "اهدنا : دعاء ورغبة من المربوب إلى الرب ، والمعنى : دلنا على الصراط المستقيم",
+                  "excerpt_translation": {
+                    "text": "Guide us to the straight path,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلصِّرَٰطَ",
+              "focus": true,
+              "gloss": "The clear path and way",
+              "role": "Definiteness",
+              "simple": "The broad, clear path that leads to Allah, His Paradise, and His pleasure.",
+              "deep": "Al-Sirat in the speech of the Arabs is the clear road with no crookedness in it; it is recited with both sad and sin (al-sirat), and it refers to the true religion, the Quran, and following the Prophet (peace and blessings be upon him).",
+              "interpretations": [],
+              "analogy": "Like a wide, paved, well-lit highway leading directly to the destination without wandering or detours.",
+              "analogy_editorial": true,
+              "motif": "blessing_rain",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:6",
+                  "excerpt": "وهو الطريق الواضح الموصل إلى الله, وإلى جنته, وهو معرفة الحق والعمل به, فاهدنا",
+                  "excerpt_translation": {
+                    "text": "Guide us to the straight path,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:6",
+                  "excerpt": "وهو الإسلام، الذي هو الطريق الواضح الموصل إلى رضوان الله وإلى جنته، الذي دلّ",
+                  "excerpt_translation": {
+                    "text": "Guide us to the straight path,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "ٱلْمُسْتَقِيمَ",
+              "focus": true,
+              "gloss": "Upright, with no crookedness in it",
+              "role": "Attribute / Adjective",
+              "simple": "Even and upright, with no inclination or deviation from truth and justice.",
+              "deep": "The path is described as straight because there is no crookedness in it away from the truth; it is the path of moderation between excess and negligence, leading whoever treads it with certainty to Allah's pleasure and Paradise.",
+              "interpretations": [],
+              "analogy": "Like a straight line—the shortest and safest distance between two points, free of any twist.",
+              "analogy_editorial": true,
+              "motif": "sirat_path",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:6",
+                  "excerpt": "وهو الطريق الواضح الموصل إلى الله, وإلى جنته, وهو معرفة الحق والعمل به, فاهدنا",
+                  "excerpt_translation": {
+                    "text": "Guide us to the straight path,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:6",
+                  "excerpt": "وهو الإسلام، الذي هو الطريق الواضح الموصل إلى رضوان الله وإلى جنته، الذي دلّ",
+                  "excerpt_translation": {
+                    "text": "Guide us to the straight path,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 7,
+          "core_idea": "Clarifying the people of the straight path upon whom Allah has bestowed favor, and warning against the paths of those who incurred wrath and those who went astray.",
+          "words": [
+            {
+              "i": 1,
+              "text": "صِرَٰطَ",
+              "focus": true,
+              "gloss": "Way and path",
+              "role": "Apposition (Badal)",
+              "simple": "An appositive to the first 'path', to clarify its landmarks and show that it is the course of the guided ones before us.",
+              "deep": "Repeating 'sirat' (path) as a complete appositive to the first informs us that the straight path is not merely a theoretical concept, but has real travelers from among the elite servants of Allah of the past whose footsteps we follow.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "prayer_prostration",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "1:7",
+                  "excerpt": "صراط بدل من الأول بدل الشيء من الشيء ; كقولك : جاءني زيد أبوك . ومعناه : أدم",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريق الذين أنعمت عليهم من النبيين والصدِّيقين والشهداء والصالحين، فهم أهل",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "gloss": "Those who trod this path",
+              "role": "Attribute / Adjective",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريق الذين أنعمت عليهم من النبيين والصدِّيقين والشهداء والصالحين، فهم أهل",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "أَنْعَمْتَ",
+              "focus": true,
+              "gloss": "You bestowed favor and generosity through guidance and success",
+              "role": "Clarification",
+              "simple": "You bestowed upon them guidance and faith—namely the prophets, the truthful, the martyrs, and the righteous.",
+              "deep": "The favor here is the blessing of guidance to Islam and facilitation to obey Him, which is the greatest of blessings; He attributed the favor directly to His Exalted Self ('an'amta' — You bestowed favor) to honor and dignify the people of guidance, whereas the subject was omitted in 'wrath' out of refined etiquette.",
+              "interpretations": [],
+              "analogy": "Like one walking in the tracks of caravans of survivors who safely reached the shore of security.",
+              "analogy_editorial": true,
+              "motif": "blessing_rain",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريق الذين أنعمت عليهم من النبيين والصدِّيقين والشهداء والصالحين، فهم أهل",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:7",
+                  "excerpt": "صراط { الْمَغْضُوبِ عَلَيْهِمْ } الذين عرفوا الحق وتركوه كاليهود ونحوهم. وغير",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "عَلَيْهِمْ",
+              "focus": false,
+              "gloss": "Upon those who were favored",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريق الذين أنعمت عليهم من النبيين والصدِّيقين والشهداء والصالحين، فهم أهل",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "غَيْرِ",
+              "focus": true,
+              "gloss": "Diverging from and avoiding the path of those who deviate",
+              "role": "Exception",
+              "simple": "Avoiding and parting from the path of those upon whom Allah's wrath fell and those who went astray from the truth.",
+              "deep": "'Ghayr' here is an adjective or exception denoting complete distinction and separation; the path of the favored is entirely distinct from the path of the people of wrath and the people of misguidance, so faith is not complete except by parting from their ways.",
+              "interpretations": [],
+              "analogy": "Like a gate of salvation separating a green oasis of safety from a desert of wandering and ruin.",
+              "analogy_editorial": true,
+              "motif": "blessing_rain",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:7",
+                  "excerpt": "صراط { الْمَغْضُوبِ عَلَيْهِمْ } الذين عرفوا الحق وتركوه كاليهود ونحوهم. وغير",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريقتا اليهود والنصارى .وقد زعم بعض النحاة أن ( غير ) هاهنا استثنائية ، فيكون",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "ٱلْمَغْضُوبِ",
+              "focus": true,
+              "gloss": "Those upon whom Allah's displeasure fell because they knew the truth and abandoned it",
+              "role": "Attribute / Adjective",
+              "simple": "Those who knew the truth, acted obstinately, and abandoned acting upon it, such as the Jews and those who resemble them.",
+              "deep": "Those who incurred wrath are those who knew the truth and intentionally abandoned it out of obstinacy, such as the Jews and everyone who had knowledge yet did not act; thus Allah's wrath fell upon them because they opposed it knowingly and with insight.",
+              "interpretations": [
+                {
+                  "meaning": "The Jews and everyone who knew the truth, opposed it obstinately, and abandoned acting upon it",
+                  "by": [
+                    "The marfu' hadith of Adi ibn Hatim",
+                    "Ibn Abbas",
+                    "The Companions and the Successors",
+                    "Al-Tabari",
+                    "Ibn Kathir",
+                    "Al-Qurtubi",
+                    "Al-Sa'di",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "1:7",
+                      "excerpt": "طريقتا اليهود والنصارى .وقد زعم بعض النحاة أن ( غير ) هاهنا استثنائية ، فيكون",
+                      "excerpt_translation": {
+                        "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "1:7",
+                      "excerpt": "صراط { الْمَغْضُوبِ عَلَيْهِمْ } الذين عرفوا الحق وتركوه كاليهود ونحوهم. وغير",
+                      "excerpt_translation": {
+                        "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Like one who possesses a clear, illuminated map yet deliberately casts it behind his back and walks toward the abyss.",
+              "analogy_editorial": true,
+              "motif": "diverging_paths",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:7",
+                  "excerpt": "صراط { الْمَغْضُوبِ عَلَيْهِمْ } الذين عرفوا الحق وتركوه كاليهود ونحوهم. وغير",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريقتا اليهود والنصارى .وقد زعم بعض النحاة أن ( غير ) هاهنا استثنائية ، فيكون",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "عَلَيْهِمْ",
+              "focus": false,
+              "gloss": "Upon those obstinate ones",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:7",
+                  "excerpt": "ولا تجعلنا ممن سلك طريق المغضوب عليهم، الذين عرفوا الحق ولم يعملوا به، وهم",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "وَلَا",
+              "focus": true,
+              "gloss": "And to emphasize the negation and distinction",
+              "role": "Emphasis",
+              "simple": "The particle 'la' (nor) is repeated to emphasize the negation and warn against treading the path of the misguided just as warning was given against the people of wrath.",
+              "deep": "Repeating the negation particle 'la' confirms that the sought path is distinct from both paths together: neither the path of obstinate denial, nor the path of ignorance and wandering.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "book_guidance",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريقتا اليهود والنصارى .وقد زعم بعض النحاة أن ( غير ) هاهنا استثنائية ، فيكون",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "1:7",
+                  "excerpt": "ولا تجعلنا ممن سلك طريق المغضوب عليهم، الذين عرفوا الحق ولم يعملوا به، وهم",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 9,
+              "text": "ٱلضَّآلِّينَ",
+              "focus": true,
+              "gloss": "Those wandering lost from the truth due to their ignorance",
+              "role": "Attribute / Adjective",
+              "simple": "Those who lost knowledge of the truth and thus worshipped Allah upon ignorance and misguidance, such as the Christians and those who followed them.",
+              "deep": "Those who went astray are those who lacked knowledge and thus worshipped Allah without insight or guidance, such as the Christians and every ignorant person; thus the supplication combines deliverance from both paths of ruin: the path of obstinacy without action, and the path of action without knowledge.",
+              "interpretations": [
+                {
+                  "meaning": "The Christians and everyone who worshipped Allah upon ignorance and misguidance without guidance",
+                  "by": [
+                    "The marfu' hadith from the Prophet (peace and blessings be upon him)",
+                    "The generality of Quranic exegetes"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "1:7",
+                      "excerpt": "طريقتا اليهود والنصارى .وقد زعم بعض النحاة أن ( غير ) هاهنا استثنائية ، فيكون",
+                      "excerpt_translation": {
+                        "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "1:7",
+                      "excerpt": "الضَّالِّينَ } الذين تركوا الحق على جهل وضلال, كالنصارى",
+                      "excerpt_translation": {
+                        "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Like a traveler in a pitch-black night with neither compass nor map, thinking he is drawing near while he drifts farther away and wanders aimlessly.",
+              "analogy_editorial": true,
+              "motif": "diverging_paths",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "1:7",
+                  "excerpt": "الضَّالِّينَ } الذين تركوا الحق على جهل وضلال, كالنصارى",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "1:7",
+                  "excerpt": "طريقتا اليهود والنصارى .وقد زعم بعض النحاة أن ( غير ) هاهنا استثنائية ، فيكون",
+                  "excerpt_translation": {
+                    "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "prayer_standing",
+      "label_ar": "Standing in prayer and reciting Al-Fatihah",
+      "opens": {
+        "surah": 1,
+        "ayah": 1
+      },
+      "why": "Al-Fatihah is the Mother of the Quran; recitation in prayer opens with it and it is obligatory in every rak'ah, so standing in prayer reminds one of intimate converse with the Lord and reciting the Opening of the Book.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "1:1",
+          "excerpt": "يقال لها : الفاتحة ، أي فاتحة الكتاب خطا ، وبها تفتح القراءة في الصلاة ، ويقال",
+          "excerpt_translation": {
+            "text": "In the name of Allah, the Most Compassionate, the Most Merciful.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/1",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "1:7",
+          "excerpt": "وفي هذا الدعاء شفاء لقلب المسلم من مرض الجحود والجهل والضلال، ودلالة على أن",
+          "excerpt_translation": {
+            "text": "the path of those whom You have blessed[1]; not of those who incurred Your wrath[2], or of those who went astray[3].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/7",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "open_road_or_path",
+      "label_ar": "A straight, extended, clear road",
+      "opens": {
+        "surah": 1,
+        "ayah": 6
+      },
+      "why": "The straight path is the clear road leading to Allah and His Paradise with no crookedness or deviation, and seeing clear roads reminds one of this great supplication.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "1:6",
+          "excerpt": "وهو الطريق الواضح الموصل إلى الله, وإلى جنته, وهو معرفة الحق والعمل به, فاهدنا",
+          "excerpt_translation": {
+            "text": "Guide us to the straight path,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "1:6",
+          "excerpt": "وهو الإسلام، الذي هو الطريق الواضح الموصل إلى رضوان الله وإلى جنته، الذي دلّ",
+          "excerpt_translation": {
+            "text": "Guide us to the straight path,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/6",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "flowing_spring_or_rain",
+      "label_ar": "Falling rain or downpour",
+      "opens": {
+        "surah": 1,
+        "ayah": 3
+      },
+      "why": "Rain is a great manifestation of Allah's vast mercy that encompasses all things and reaches every living being, reminding one of Allah's two names: Al-Rahman Al-Rahim.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "1:3",
+          "excerpt": "ذو الرحمة الواسعة العظيمة التي وسعت كل شيء، وعمت كل حي، وكتبها للمتقين المتبعين",
+          "excerpt_translation": {
+            "text": "the Most Compassionate, the Most Merciful[1],",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "helping_hand",
+      "label_ar": "Extending a helping hand or seeking help",
+      "opens": {
+        "surah": 1,
+        "ayah": 5
+      },
+      "why": "A reminder of Allah's statement 'wa iyyaka nasta'in' (and You alone we ask for help), of complete need for Allah's aid, and of the heart's reliance upon Him alone in every movement and stillness.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "1:5",
+          "excerpt": "الاستعانة } هي الاعتماد على الله تعالى في جلب المنافع, ودفع المضار, مع الثقة به",
+          "excerpt_translation": {
+            "text": "You alone we worship, and You alone we ask for help.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "1:5",
+          "excerpt": "ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة. وفي",
+          "excerpt_translation": {
+            "text": "You alone we worship, and You alone we ask for help.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/1/5",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In Surah Al-Fatihah, verse 1:3 (Al-Rahman Al-Rahim) repeats the two names mentioned in the Basmalah; Ibn Kathir and Al-Tabari noted that their explanation preceded in the Basmalah, so we relied on the extracted texts of Al-Sa'di, Al-Qurtubi, and Al-Tafsir al-Muyassar for verse 1:3 to detail the wisdom behind repeating them here.",
+    "In verse 1:4 (Malik Yawm al-Din), the seven mass-transmitted recitations vary between 'Malik' (Owner) and 'Malik' (King); we documented both recitations in the interpretations field, supported by the extracted texts of Ibn Kathir and Al-Qurtubi."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

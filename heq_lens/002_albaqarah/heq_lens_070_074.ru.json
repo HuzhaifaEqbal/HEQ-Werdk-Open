@@ -1,0 +1,2393 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Аль-Бакара",
+  "ayah_range": "70-74",
+  "verses": [
+    {
+      "ayah": 70,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Они сказали, повторяя своё упрямство",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱدْعُ",
+          "focus": false,
+          "role": "Повеление (императив)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Попроси",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ради нас",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "simple": "Твоего Господа и Творца — повторение грубого обращения в третий раз вместо слов «наш Господь».",
+          "deep": "Укоренённость грубости: они трижды отнесли Господа к Мусе, что свидетельствует о жестокости их нрава и отсутствии прямого ощущения рабства и смирения.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "قوله : ( إن البقر تشابه علينا ) أي : لكثرتها ، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) ل",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:70",
+              "excerpt": "قال بنو إسرائيل لموسى: ادع لنا ربك يوضح لنا صفات أخرى غير ما سبق; لأن البقر -بهذه الصفات- كثير فاشْتَبَه",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُبَيِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Пусть Он разъяснит",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Нам",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Какова она",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "هِىَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Та корова",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "إِنَّ",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Воистину",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْبَقَرَ",
+          "focus": false,
+          "role": "Определённость",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Коровы вообще",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَشَـٰبَهَ",
+          "focus": true,
+          "role": "other",
+          "motif": "kaaba_pillars",
+          "simple": "Стали неясными и смешались для нас из-за множества коров со схожими качествами.",
+          "deep": "Последствие придирчивости: их многочисленные вопросы и уточнения ввергли их в растерянность и неясность после того, как дело было простым и широким, если бы они закололи любую корову.",
+          "gloss": null,
+          "analogy": "Подобно тому, кто выставляет слишком много условий при найме, так что анкеты соискателей смешиваются и он не может сделать выбор.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "قوله : ( إن البقر تشابه علينا ) أي : لكثرتها ، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) ل",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:70",
+              "excerpt": "لنا ربك يوضح لنا صفات أخرى غير ما سبق; لأن البقر -بهذه الصفات- كثير فاشْتَبَهَ علينا ماذا نختار؟ وإننا -إن شاء الله- لمهتدون إلى البقرة",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلَيْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Для нашего понимания и определения",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَإِنَّآ",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И воистину мы",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "إِن",
+          "focus": false,
+          "role": "Условие",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Воистину",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "شَآءَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Пожелает и предопределит",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "simple": "Имя Величия: их оговорка с упованием на Его волю стала причиной их спасения и нахождения нужного.",
+          "deep": "Благодать оговорки «ин ша’а-Ллах»: передаётся в преданиях, что если бы они не сказали «если пожелает Аллах», то никогда не нашли бы её; оговорка с волей Аллаха сняла с них затруднение.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:70",
+              "excerpt": "َ إِنَّ الْبَقَرَ تَشَابَهَ عَلَيْنَا } فلم نهتد إلى ما تريد { وَإِنَّا إِنْ شَاءَ اللَّهُ لَمُهْتَدُونَ }",
+              "excerpt_translation": {
+                "text": "(70) Израильтяне снова сказали ему: «Попроси своего Господа еще раз разъяснить нам, какую же корову мы должны зарезать. Все они кажутся нам одинаковыми, и мы не можем понять, что мы должны делать. Если Аллаху будет угодно, то мы поступим правильно» .",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) لمهتدون ) إليها .وقال ابن أبي حاتم : حدثنا أحمد بن يحيى",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "لَمُهْتَدُونَ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "guidance_beacon",
+          "simple": "Непременно найдём именно ту корову, которую велено заколоть, по воле Аллаха.",
+          "deep": "Достижение цели: они подтвердили решимость подчиниться и прекратить споры, соединив это с осознанием своей нужды в помощи и воле Аллаха для наставления.",
+          "gloss": null,
+          "analogy": "Подобно заблудившемуся путнику, которому наконец удаётся выйти на верную дорогу после точного указания.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:70",
+              "excerpt": "صفات- كثير فاشْتَبَهَ علينا ماذا نختار؟ وإننا -إن شاء الله- لمهتدون إلى البقرة المأمور بذبحها.",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) لمهتدون ) إليها .وقال ابن أبي حاتم : حدثنا أحمد بن يحيى",
+              "excerpt_translation": {
+                "text": "70) Они продолжили препираться, сказав: «Обратись к своему Господу! Пусть подробнее опишет её, коров с упомянутыми качествами очень много, и мы не можем определить, какая корова нужна», заверяя, что, по воле Аллаха, подыщут корову, которую нужно заколоть.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/70",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 71,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Сказал Муса",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Воистину Всевышний Аллах",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Сообщает вам",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "إِنَّهَا",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Воистину она",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَقَرَةٌۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Корова",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Не является",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ذَلُولٌۭ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "praise_gratitude",
+          "simple": "Не приучена к тяжёлому труду и работе, а ухожена и оберегаема, без изнурения.",
+          "deep": "Особое положение коровы: она не привыкла к тяжкой работе и не использовалась для пахоты, а красива, свежа и оберегаема от изнурения.",
+          "gloss": null,
+          "analogy": "Подобно роскошному автомобилю, хранимому для парада и почёта, который не использовался для перевозки тяжестей.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "ا ذلول تثير الأرض ولا تسقي الحرث ) أي : إنها ليست مذللة بالحراثة ولا معدة للسقي في السانية ، بل هي مكرمة حسنة صبيحة ( مسلمة ) صحيحة لا عيب فيها ( لا شية في",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "قال لهم موسى: إن الله يقول: إنها بقرة غير مذللة للعمل في حراثة الأرض للزراعة، وغير معدة للسقي من الساقية، وخالية من العيوب جميعها، وليس فيها علا",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تُثِيرُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Переворачивает и вспахивает",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ٱلْأَرْضَ",
+          "focus": false,
+          "role": "Определённость",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Пахотную землю",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "Соединение (союз)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И не",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَسْقِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Поливает с помощью водоподъёмного колеса",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَرْثَ",
+          "focus": false,
+          "role": "Определённость",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Посевы и растения",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مُسَلَّمَةٌۭ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "dua_hands_ascend",
+          "simple": "Чистая и свободная от всех изъянов, недостатков, хромоты и следов работы.",
+          "deep": "Полная безупречность: свободная от любого дефекта или порока, снижающего её цену или нарушающего её красоту — без кривизны, переломов и потёртостей от труда.",
+          "gloss": null,
+          "analogy": "Подобно изделию, выполненному по высочайшим стандартам качества без единого производственного брака.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "تَسْقِي الْحَرْثَ } أي: ليست بساقية، { مُسَلَّمَةٌ } من العيوب أو من العمل { لَا شِيَةَ فِيهَا } أي: لا لون فيها غير لونها الموصوف المتقدم. { قَالُوا الْآنَ جِئْتَ بِالْح",
+              "excerpt_translation": {
+                "text": "(71) Тогда святой пророк сказал: «Аллах велит вам зарезать корову, которую не принуждают униженно пахать землю и орошать ниву, которая не имеет пороков и освобождена от непосильного труда. Она совершенно желтая, поскольку на ней нет никаких пятен и отметин» . Израильтяне сказали: «Вот теперь ты разъяснил истину, как следует!» Эти слова свидетельствовали об их невежестве, ведь святой пророк с самого начала говорил им правду. Они могли зарезать любую корову, чтобы добиться желаемого, однако они стали задавать многочисленные вопросы, и Аллах усложнил их задачу. И если бы они не сказали: «Если будет угодно Аллаху» , — то они не смогли бы найти ту корову, которую искали. Но им удалось найти корову, обладающую перечисленными выше качествами, и они зарезали ее, хотя были близки к тому, чтобы не сделать этого.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "ي في السانية ، بل هي مكرمة حسنة صبيحة ( مسلمة ) صحيحة لا عيب فيها ( لا شية فيها ) أي : ليس فيها لون غير لونها .وقال عبد الرزاق ، عن معمر ، عن قتادة (",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "لَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Нет",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "شِيَةَ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "people_many",
+          "simple": "Ни отметины, ни иного цвета, отличающегося от её чистого жёлтого окраса.",
+          "deep": "Полная однородность цвета: «шийа» — цвет, отличающийся от основного окраса тела; она полностью жёлтая, без белого, чёрного или единого пятна другого цвета.",
+          "gloss": null,
+          "analogy": "Подобно ткани, окрашенной в идеально ровный, чистейший тон без малейшего оттенка различия.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "تَسْقِي الْحَرْثَ } أي: ليست بساقية، { مُسَلَّمَةٌ } من العيوب أو من العمل { لَا شِيَةَ فِيهَا } أي: لا لون فيها غير لونها الموصوف المتقدم. { قَالُوا الْآنَ جِئْتَ بِالْح",
+              "excerpt_translation": {
+                "text": "(71) Тогда святой пророк сказал: «Аллах велит вам зарезать корову, которую не принуждают униженно пахать землю и орошать ниву, которая не имеет пороков и освобождена от непосильного труда. Она совершенно желтая, поскольку на ней нет никаких пятен и отметин» . Израильтяне сказали: «Вот теперь ты разъяснил истину, как следует!» Эти слова свидетельствовали об их невежестве, ведь святой пророк с самого начала говорил им правду. Они могли зарезать любую корову, чтобы добиться желаемого, однако они стали задавать многочисленные вопросы, и Аллах усложнил их задачу. И если бы они не сказали: «Если будет угодно Аллаху» , — то они не смогли бы найти ту корову, которую искали. Но им удалось найти корову, обладающую перечисленными выше качествами, и они зарезали ее, хотя были близки к тому, чтобы не сделать этого.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "ي في السانية ، بل هي مكرمة حسنة صبيحة ( مسلمة ) صحيحة لا عيب فيها ( لا شية فيها ) أي : ليس فيها لون غير لونها .وقال عبد الرزاق ، عن معمر ، عن قتادة (",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "فِيهَا ۚ",
+          "focus": false,
+          "role": "Обстоятельство (времени/места)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "На её теле",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Они сказали",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلْـَٔـٰنَ",
+          "focus": false,
+          "role": "Обстоятельство (времени/места)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "В этот момент",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "جِئْتَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ты пришёл к нам",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِٱلْحَقِّ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "people_many",
+          "simple": "С ясным и окончательным описанием; в этом — грубость, словно его прежние слова не были истиной.",
+          "deep": "Нелепость упрямства: они заявили, что только теперь он принёс достаточное разъяснение, хотя он принёс явную истину с первого раза, но они сами медлили.",
+          "gloss": null,
+          "analogy": "Подобно тому, кто отвергает простой совет, пока его не обяжут строгим судебным решением, и лишь тогда заявляет, что теперь убедился.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "فيها علامة من لون غير لون جلدها. قالوا: الآن جئت بحقيقة وصف البقرة، فاضطروا إلى ذبحها بعد طول المراوغة، وقد قاربوا ألا يفعلوا ذلك لعنادهم. وهكذا شددوا فشدَّد الله عليهم.",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "\\\" إن شاء الله \\\" لم يهتدوا أيضا إليها، { فَذَبَحُوهَا } أي: البقرة التي وصفت بتلك الصفات، { وَمَا كَادُوا يَفْعَلُونَ } بسبب التعنت الذي جرى منهم.",
+              "excerpt_translation": {
+                "text": "(71) Тогда святой пророк сказал: «Аллах велит вам зарезать корову, которую не принуждают униженно пахать землю и орошать ниву, которая не имеет пороков и освобождена от непосильного труда. Она совершенно желтая, поскольку на ней нет никаких пятен и отметин» . Израильтяне сказали: «Вот теперь ты разъяснил истину, как следует!» Эти слова свидетельствовали об их невежестве, ведь святой пророк с самого начала говорил им правду. Они могли зарезать любую корову, чтобы добиться желаемого, однако они стали задавать многочисленные вопросы, и Аллах усложнил их задачу. И если бы они не сказали: «Если будет угодно Аллаху» , — то они не смогли бы найти ту корову, которую искали. Но им удалось найти корову, обладающую перечисленными выше качествами, и они зарезали ее, хотя были близки к тому, чтобы не сделать этого.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَذَبَحُوهَا",
+          "focus": true,
+          "role": "other",
+          "motif": "dua_hands_ascend",
+          "simple": "Они закололи её после огромных трудностей, изнурительных поисков и уплаты огромной цены.",
+          "deep": "Трудный исход: они нашли её у сироты, купили за золото весом с её шкуру и закололи после того, как все пути для них сузились.",
+          "gloss": null,
+          "analogy": "Подобно тому, кто тянет с уплатой долга, пока не оказывается вынужден продать имущество с аукциона втридорога и с огромным убытком.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "\\\" إن شاء الله \\\" لم يهتدوا أيضا إليها، { فَذَبَحُوهَا } أي: البقرة التي وصفت بتلك الصفات، { وَمَا كَادُوا يَفْعَلُونَ } بسبب التعنت الذي جرى منهم.",
+              "excerpt_translation": {
+                "text": "(71) Тогда святой пророк сказал: «Аллах велит вам зарезать корову, которую не принуждают униженно пахать землю и орошать ниву, которая не имеет пороков и освобождена от непосильного труда. Она совершенно желтая, поскольку на ней нет никаких пятен и отметин» . Израильтяне сказали: «Вот теперь ты разъяснил истину, как следует!» Эти слова свидетельствовали об их невежестве, ведь святой пророк с самого начала говорил им правду. Они могли зарезать любую корову, чтобы добиться желаемого, однако они стали задавать многочисленные вопросы, и Аллах усложнил их задачу. И если бы они не сказали: «Если будет угодно Аллаху» , — то они не смогли бы найти ту корову, которую искали. Но им удалось найти корову, обладающую перечисленными выше качествами, и они зарезали ее, хотя были близки к тому, чтобы не сделать этого.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "فيها علامة من لون غير لون جلدها. قالوا: الآن جئت بحقيقة وصف البقرة، فاضطروا إلى ذبحها بعد طول المراوغة، وقد قاربوا ألا يفعلوا ذلك لعنادهم. وهكذا شددوا فشدَّد الله عليهم.",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И едва не",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "كَادُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "Были близки к тому, чтобы не сделать этого — из-за её непомерной цены или из страха разоблачения убийцы.",
+          "deep": "Тягостность и колебания: они едва не отказались заколоть её из-за огромной цены и страха, что убийца будет раскрыт и преступление опозорит их.",
+          "gloss": null,
+          "analogy": "Подобно тому, кто колеблется перед обязательным шагом, который раскроет его проступок перед всеми и будет стоить ему всех сбережений.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "بن أسلم : وقبل ذلك والله قد جاءهم الحق .( فذبحوها وما كادوا يفعلون ) قال الضحاك ، عن ابن عباس : كادوا ألا يفعلوا ، ولم يكن ذلك الذي أرادوا ، لأنهم أرادو",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "فيها علامة من لون غير لون جلدها. قالوا: الآن جئت بحقيقة وصف البقرة، فاضطروا إلى ذبحها بعد طول المراوغة، وقد قاربوا ألا يفعلوا ذلك لعنادهم. وهكذا شددوا فشدَّد الله عليهم.",
+              "excerpt_translation": {
+                "text": "71) Муса сказал им: «Аллах говорит: «Описание этой коровы таково, что её не принуждают пахать землю или орошать ниву. Она не имеет пороков и нет в ней другой окраски помимо желтой». Тогда они сказали: «Вот теперь ты принёс подробное описание, которое точнее определяет корову». Они закололи её, хотя и были близки к тому, чтобы не делать этого по причине спора и упрямства.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/71",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "يَفْعَلُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Совершили веленное заклание",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 72,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Обстоятельство (времени/места)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И вспомните, как",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَتَلْتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Убили некоторые из вас",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "نَفْسًۭا",
+          "focus": true,
+          "role": "Неопределённость для возвеличивания",
+          "motif": "lock",
+          "simple": "Невинного человека с неприкосновенной кровью; неопределённая форма подчёркивает чудовищность преступления.",
+          "deep": "Святость человеческой жизни: неопределённая форма слова «душа» усиливает ужас убийства и подчёркивает мерзость пролития запретной крови, вызвавшего великую смуту среди колен.",
+          "gloss": null,
+          "analogy": "Подобно загадочному убийству, потрясающему устои общества и требующему расследования высшего уровня.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:72",
+              "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+              "excerpt_translation": {
+                "text": "72) Вспомните, как вы убили одного из вас, и стали защищаться. Каждый начал отводить от себя подозрение в убийстве и обвинять другого так, что возник спор меж вами. Однако Аллах раскроет убийство невинного человека, которое вы скрывали.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/72",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "فَٱدَّٰرَْٰٔتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "Вы стали препираться и перекладывать вину: каждое племя отводило обвинение в убийстве от себя и сваливало его на другое.",
+          "deep": "Взаимные обвинения и распря: исходная форма — «тадара’тум» с ассимиляцией; означает отталкивание и ожесточённый спор, когда каждая сторона отводит обвинение от себя ради самооправдания.",
+          "gloss": null,
+          "analogy": "Подобно обвиняемым, перекладывающим вину друг на друга перед следствием, чтобы отрицать преступление.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:72",
+              "excerpt": "قال البخاري : ( فادارأتم ) اختلفتم . وهكذا قال مجاهد فيما رواه ابن أبي حاتم ، عن أبيه ، عن أ",
+              "excerpt_translation": {
+                "text": "72) Вспомните, как вы убили одного из вас, и стали защищаться. Каждый начал отводить от себя подозрение в убийстве и обвинять другого так, что возник спор меж вами. Однако Аллах раскроет убийство невинного человека, которое вы скрывали.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/72",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فِيهَا ۖ",
+          "focus": false,
+          "role": "Обстоятельство (времени/места)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Относительно крови этого убитого",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "simple": "Имя Величия: Всезнающий, от Которого не сокрыта никакая тайна ни на земле, ни на небе.",
+          "deep": "Всевластие божественного знания: никакая хитрость не поможет против знания Аллаха — как бы преступники ни сговаривались скрыть следы, Аллах раскроет их и разрушит их козни.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:72",
+              "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+              "excerpt_translation": {
+                "text": "72) Вспомните, как вы убили одного из вас, и стали защищаться. Каждый начал отводить от себя подозрение в убийстве и обвинять другого так, что возник спор меж вами. Однако Аллах раскроет убийство невинного человека, которое вы скрывали.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/72",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مُخْرِجٌۭ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "sirat_path",
+          "simple": "Выводит наружу, раскрывает и обличает то, что вы скрывали и утаивали из дела преступления.",
+          "deep": "Неизбежность раскрытия истины: «выведение» здесь означает выявление скрытого и утаённого; могущество Аллаха способно нарушить привычный ход вещей и явить истину при свете дня.",
+          "gloss": null,
+          "analogy": "Подобно передовой криминалистической экспертизе, выявляющей скрытые неопровержимые улики новейшими методами.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:72",
+              "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+              "excerpt_translation": {
+                "text": "72) Вспомните, как вы убили одного из вас, и стали защищаться. Каждый начал отводить от себя подозрение в убийстве и обвинять другого так, что возник спор меж вами. Однако Аллах раскроет убийство невинного человека, которое вы скрывали.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/72",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Тот, который",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Вы являетесь",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "تَكْتُمُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "То, что вы скрывали и утаивали об убийце",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 73,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَقُلْنَا",
+          "focus": false,
+          "role": "Повеление (императив)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И Мы повелели им Нашим откровением",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱضْرِبُوهُ",
+          "focus": true,
+          "role": "Повеление (императив)",
+          "motif": "divine_name_glow",
+          "simple": "Ударьте мёртвое тело убитого частью этой заколотой коровы.",
+          "deep": "Чудо оживления мёртвого посредством мёртвого: Аллах велел ударить мёртвого частью мёртвого животного, чтобы доказать — оживление в Его руке, Пречист Он, без обычной материальной причины.",
+          "gloss": null,
+          "analogy": "Подобно живительному электрическому разряду, возвращающему биение остановившемуся сердцу в решающий миг.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:73",
+              "excerpt": "( فقلنا اضربوه ببعضها ) هذا البعض أي شيء كان من أعضاء هذه البقرة فالمعجزة حاصلة به .وخرق العادة به كائن ، وقد كان معينا في",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "بِبَعْضِهَا ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Частью и членом её тела",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "كَذَٰلِكَ",
+          "focus": false,
+          "role": "Разъяснение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Подобно этому воочию увиденному оживлению",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُحْىِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Воскрешает и возвращает к жизни",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "simple": "Имя Величия: Оживляющий и Умерщвляющий, Способный воскресить все творения.",
+          "deep": "Совершенство могущества в воскрешении: связь этого наглядного события с доказательством великого Воскресения в Судный день — Тот, Кто способен оживить одну душу, способен воскресить все творения.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:73",
+              "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلْمَوْتَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "hereafter_horizon",
+          "simple": "Воскрешает мёртвых из их могил для расчёта и воздаяния подобно этому явному оживлению.",
+          "deep": "Доказательство воскресения: то, что они увидели, как убитый стряхнул смерть и заговорил, стало наглядным очевидным свидетельством, не оставляющим сомнений в возможности воскресения.",
+          "gloss": null,
+          "analogy": "Подобно тому, как сухое семя в бесплодной земле приходит в движение и набухает после воды — наглядное доказательство жизни.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:73",
+              "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَيُرِيكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И показывает вам",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ءَايَـٰتِهِۦ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "time_oath",
+          "simple": "Свои неопровержимые знаки и ясные доказательства, указывающие на Его единственность и могущество.",
+          "deep": "Череда чудес: ясные, осязаемые знамения, отсекающие всякое оправдание и обязывающие разум к покорности и вере во встречу с Аллахом.",
+          "gloss": null,
+          "analogy": "Подобно неопровержимым научным доказательствам, опровергающим всякую противоположную гипотезу и утверждающим одну лишь истину.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:73",
+              "excerpt": "( فقلنا اضربوه ببعضها ) هذا البعض أي شيء كان من أعضاء هذه البقرة فالمعجزة حاصلة به .وخرق العادة به كائن ، وقد كان معينا في",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Чтобы",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَعْقِلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "Чтобы вы поразмыслили своим разумом и осознали, что Способный на это способен на всякую вещь.",
+          "deep": "Применение разума: здравый разум обязывает к покорности Аллаху и вере в Последний день, когда он созерцает столь сверхъестественные чудеса.",
+          "gloss": null,
+          "analogy": "Подобно постижению очевидного математического уравнения сразу при виде его ясных посылок и результатов.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:73",
+              "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+              "excerpt_translation": {
+                "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 74,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Затем, после этого великого оживления",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَسَتْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "Окаменели, огрубели и очерствели для принятия истины и восприятия увещевания.",
+          "deep": "Чудовищность падения: после лицезрения оживления мёртвого следовало бы ожидать смягчения сердец, но они окаменели, заупрямились и отвернулись от верного пути.",
+          "gloss": null,
+          "analogy": "Подобно глине, которая под сильным огнём лишь ещё больше твердеет и каменеет вместо того, чтобы размягчиться.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "قُلُوبُكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ваши сердца",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "С",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "Обстоятельство (времени/места)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "После лицезрения",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Этих великих чудес",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَهِىَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И они по твёрдости",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "كَٱلْحِجَارَةِ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "heart_seal_veil",
+          "simple": "Подобны глухим камням в своей сухости, грубости, невосприимчивости и неподатливости.",
+          "deep": "Уподобление неживому камню: они уподоблены камням, потому что не впитывают благо, не смягчаются от призыва истины и не пропускают свет веры.",
+          "gloss": null,
+          "analogy": "Подобно твёрдой глухой скале, на которую льют воду, а она стекает с неё, не проникая внутрь ни единой каплей.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَوْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Или даже",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَشَدُّ",
+          "focus": true,
+          "role": "Нарастание в описании",
+          "motif": "kaaba_pillars",
+          "simple": "Даже ещё жёстче и черствее самых твёрдых известных камней.",
+          "deep": "Восхождение в ожесточённости: их сердца превосходят камни по твёрдости, ибо от камней можно ожидать излияния воды, растрескивания и страха, тогда как их сердца наглухо заперты.",
+          "gloss": null,
+          "analogy": "Подобно веществу, превосходящему по непрозрачности и твёрдости самые прочные природные минералы.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "قَسْوَةًۭ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "По твёрдости и ожесточённости",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "وَإِنَّ",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И воистину",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Из рода",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "ٱلْحِجَارَةِ",
+          "focus": false,
+          "role": "Определённость",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Камней и скал",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "لَمَا",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Есть такие",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "يَتَفَجَّرُ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "seven_ears",
+          "simple": "Из которых пробивается и обильно хлынет вода, образуя текущие реки.",
+          "deep": "Мягкость и щедрость камня: из камней бьют источники жизни и милости, а сердца этих людей не источают ни капли страха перед Аллахом или милосердия.",
+          "gloss": null,
+          "analogy": "Подобно бурному ключу, вырывающемуся из глубин сурового скалистого утёса, чтобы оживить долину.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "مِنْهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Из того камня",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلْأَنْهَـٰرُ ۚ",
+          "focus": false,
+          "role": "Определённость",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Текущие реки",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَإِنَّ",
+          "focus": false,
+          "role": "Соединение (союз)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И воистину",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "مِنْهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Из камней",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "لَمَا",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Есть такие",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "يَشَّقَّقُ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "praise_gratitude",
+          "simple": "Которые раскалываются вдоль или поперёк, и из них выходит вода источниками или сочась.",
+          "deep": "Степени пользы: если камень не источает целые реки, он раскалывается, чтобы сочиться полезной водой, тогда как их сердца застыли — из них не пробивается ни свет, ни руководство.",
+          "gloss": null,
+          "analogy": "Подобно небольшой трещине в скале, из которой струится чистая вода, утоляющая жаждущих.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "فَيَخْرُجُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И выходит",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "مِنْهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Из его трещин",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلْمَآءُ ۚ",
+          "focus": false,
+          "role": "Определённость",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Вода",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "وَإِنَّ",
+          "focus": false,
+          "role": "Соединение (союз)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И воистину",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "مِنْهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Из скал",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "لَمَا",
+          "focus": false,
+          "role": "Усиление / подтверждение",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Есть такие",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "يَهْبِطُ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "patience_mountain",
+          "simple": "Низвергаются и скатываются с вершин гор в покорности и подчинении величию своего Господа.",
+          "deep": "Смирение неживой природы: суровые скалы падают и скатываются от страха перед Аллахом и благоговения перед Его величием, а сыны Исраила видели оживление мёртвых, но их сердца не смирились.",
+          "gloss": null,
+          "analogy": "Подобно мощному горному обвалу в покорности законам мироздания и величию Творца.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "مِنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "С",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 31,
+          "text": "خَشْيَةِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "От благоговения и страха",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 32,
+          "text": "ٱللَّهِ ۗ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "simple": "Имя Величия: Величественный, перед Чьим величием смиряются и раскалываются глухие горы.",
+          "deep": "Величие господства: покорность всех творений — даже неодушевлённых — своему Господу и подчинение Его велению, в противоположность высокомерию человека и жестокости его сердца.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "الحجارة لألين من قلوبكم عما تدعون إليه من الحق ( وما الله بغافل عما تعملون )[ وقال أبو علي الجبائي في تفسيره : ( وإن",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 33,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "И едва не",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 34,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "simple": "Имя Величия: Всевидящий Наблюдатель, от Которого не ускользнёт и пылинка деяния.",
+          "deep": "Всеохватность надзора: напоминание им об имени Аллаха, Всевидящего и Всезнающего обо всём, что они таят и совершают, чтобы отсечь всякую надежду избежать воздаяния.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "الحجارة لألين من قلوبكم عما تدعون إليه من الحق ( وما الله بغافل عما تعملون )[ وقال أبو علي الجبائي في تفسيره : ( وإن",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 35,
+          "text": "بِغَـٰفِلٍ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "hereafter_horizon",
+          "simple": "Не беспечен и не находится в неведении о тех грехах и жестокости, что вы совершаете.",
+          "deep": "Решительное предупреждение: отрицание беспечности у Аллаха подтверждает учёт каждого малого и великого их поступка, за который Он воздаст по Своей совершенной справедливости.",
+          "gloss": null,
+          "analogy": "Подобно точному задокументированному учётному механизму, фиксирующему каждую операцию без потери единой записи.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "الحجارة لألين من قلوبكم عما تدعون إليه من الحق ( وما الله بغافل عما تعملون )[ وقال أبو علي الجبائي في تفسيره : ( وإن",
+              "excerpt_translation": {
+                "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 36,
+          "text": "عَمَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "О том, что",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 37,
+          "text": "تَعْمَلُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Вы совершаете из грехов и упрямства",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Как чудо с коровой раскрыло скрытое убийство и почему сердца сынов Исраила очерствели сильнее глухих камней?",
+    "options": [
+      "Что преступление осталось нераскрытым, а камни по природе мягче сердец без всякого духовного смысла",
+      "Что Аллах оживил мёртвого ударом мёртвого в доказательство воскресения, а их сердца очерствели из-за отрицания после лицезрения знамений и превзошли камни в жестокости",
+      "Что сыны Исраила быстро исполнили заклание без колебаний и споров ради награды",
+      "Что оживление убитого было лишь вымышленным символом, а настоящего чуда не было"
+    ],
+    "glasses_line": "Линза исследует, как Аллах оживляет мёртвых ударом мёртвого, и сопоставляет смирение глухих скал с ожесточённостью упрямых сердец.",
+    "inspect": [
+      "Слова Всевышнего {وَاللَّهُ مُخْرِجٌ مَا كُنْتُمْ تَكْتُمُونَ}: подчёркивают неизбежность раскрытия истины, как бы преступники ни сговаривались скрыть преступление и перекладывать вину.",
+      "Слова Всевышнего {كَذَٰلِكَ يُحْيِي اللَّهُ الْمَوْتَىٰ}: делают очевидное чудо оживления убитого наглядным неопровержимым доказательством реальности Воскресения в Судный день.",
+      "Слова Всевышнего {فَهِيَ كَالْحِجَارَةِ أَوْ أَشَدُّ قَسْوَةً}: показывают падение душ, которые видят чудеса, а затем ожесточаются сильнее глухой скалы.",
+      "Слова Всевышнего {وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ}: поразительный контраст между смирением безмолвных камней, раскалывающихся от страха перед Аллахом, и косностью мятежных человеческих сердец."
+    ],
+    "salvation": {
+      "action": "Смягчать сердца поминанием Аллаха и осознанием Его величия, остерегаться болезни ожесточения и придирчивости и быть убеждённым, что скрытое от людей открыто Аллаху.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:74",
+          "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+          "excerpt_translation": {
+            "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:73",
+          "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+          "excerpt_translation": {
+            "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "boulder_rock",
+      "detected_action": "Вид скалы, твёрдого камня или ручья между камнями",
+      "trigger_text": "Урок камней: {وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ}. Глухая скала смиряется и смягчается — остерегайся же ожесточения своего сердца.",
+      "simple_explanation": "Скалы раскалываются, источают воду и низвергаются от страха перед Аллахом, тогда как сердца сынов Исраила очерствели после лицезрения знамений сильнее камней.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:74",
+          "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+          "excerpt_translation": {
+            "text": "(74) Проповеди и увещевания не повлияли на израильтян. Их сердца стали еще более черствыми, хотя Аллах оказал им великую милость и показал им Свои знамения. Их сердца не должны были ожесточаться, поскольку они воочию узрели знамения, которые смягчают сердца и обязывают людей повиноваться Аллаху. Всевышний также сообщил, что по своей жесткости сердца нечестивцев превзошли даже железо, поскольку железо, свинец и олово плавятся в огне в отличие от камней. Союз «или» подчеркивает, что их сердца абсолютно не уступали по своей жесткости камням, но не означает, что они превосходили их по этому критерию. Затем Аллах упомянул о превосходстве камней над сердцами нечестивцев и сказал, что среди камней есть такие, из которых бьют родники. Среди них есть такие, которые раскалываются так, что через них протекает вода. Среди них есть такие, которые падают от страха перед Аллахом. Благодаря этим качествам даже камни превосходили сердца нечестивцев, и поэтому они заслужили самое суровое предупреждение. Всевышний напомнил израильтянам о том, что Ему прекрасно известно об их великих и малых грехах, и о том, что они непременно получат заслуженное воздаяние сполна. Следует отметить, что многие комментаторы часто пересказывали на страницах своих произведений предания сынов Исраила. Совместив их с аятами Кор на, они превратили евреизмы в толкование Божьего писания. При этом они опирались на высказывание Пророка, : «Рассказывайте от имени сынов Исраила, поскольку в этом нет ничего предосудительного» . Однако я считаю, что предания сынов Исраила разрешается рассказывать в отдельности, не связывая их с мусульманскими священными текстами и не совмещая их с писанием Аллаха, поскольку толковать его можно только на основании достоверных хадисов Пророка, ﷺ. В достоверном хадисе говорится: «Не верьте людям Писания, но и не отвергайте их повествования» . И если достоверность евреизмов вызывает сомнение, тогда как мусульманская религия обязывает каждого человека уверовать в текст и смысл Священного Корана, не подвергая их даже малейшему сомнению, то запрещается понимать коранические откровения на основании этих преданий, переданных неизвестными рассказчиками, тем более что большинство их представляются недостоверными. Толкование Священного Корана не должно вызывать сомнений, однако некоторые богословы не придали этому значения, и евреизмы попали в толкования Корана. Помочь же найти прямой путь может только Аллах.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:74",
+          "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+          "excerpt_translation": {
+            "text": "74) Затем очерствели ваши сердца после таких красноречивых назиданий и превосходных чудес, и стали подобны камням, или даже превосходили их по своей жёсткости, ведь их состояние никогда не меняется, а камни изменяются и перемещаются. Среди камней есть такие, которые пробивают родники; среди них есть такие, которые раскалываются так, что через них протекает вода на землю, которой пользуются люди и животные; также среди них есть такие, которые падают с вершины гор из страха и боязни перед Аллахом, сердца же ваши не таковы. Аллах не дремлет и ведает о том, что вы совершаете, и вы получите воздаяние за свои деяния.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/74",
+            "level": "mukhtasar"
+          }
+        }
+      ]
+    },
+    {
+      "object": "crime_puzzle",
+      "detected_action": "Вид места спора, загадочного преступления или взаимных обвинений",
+      "trigger_text": "Раскрытие сокрытой истины: {وَإِذْ قَتَلْتُمْ نَفْسًا فَادَّارَأْتُمْ فِيهَا وَاللَّهُ مُخْرِجٌ مَا كُنْتُمْ تَكْتُمُونَ}. Коварство утаивания разрушается знанием Аллаха.",
+      "simple_explanation": "Как бы преступники ни спорили и ни скрывали свои злодеяния, Аллах раскрывает тайны и обличает беззаконников Своими знамениями.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:72",
+          "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+          "excerpt_translation": {
+            "text": "72) Вспомните, как вы убили одного из вас, и стали защищаться. Каждый начал отводить от себя подозрение в убийстве и обвинять другого так, что возник спор меж вами. Однако Аллах раскроет убийство невинного человека, которое вы скрывали.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/72",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:72",
+          "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+          "excerpt_translation": {
+            "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        }
+      ]
+    },
+    {
+      "object": "revival_spark",
+      "detected_action": "Вид реанимации или возвращения жизни к чему-то мёртвому",
+      "trigger_text": "Доказательство воскресения: {كَذَٰلِكَ يُحْيِي اللَّهُ الْمَوْتَىٰ وَيُرِيكُمْ آيَاتِهِ لَعَلَّكُمْ تَعْقِلُونَ}. Способный оживить убитого ударом мёртвого способен воскресить всё сущее.",
+      "simple_explanation": "Оживление убитого прямо на их глазах — наглядное доказательство, обязывающее к убеждённости в Последнем дне.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:73",
+          "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+          "excerpt_translation": {
+            "text": "73) Мы сказали вам: «Ударьте убитого частью коровы, которую вам было велено заколоть, и тогда Аллах оживит его, чтобы он сам указал на убийцу!». Они выполнили это повеление и воскрешенный рассказал об убийце. Подобно тому, как был воскрешен этот покойник, Аллах воскресит всех умерших в Судный День и покажет вам ясные доказательства своего Могущества, быть может тогда, вы разумеете и уверуете во Всевышнего Аллаха должным образом.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/73",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:73",
+          "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+          "excerpt_translation": {
+            "text": "(72 – 73) Когда израильтяне зарезали корову, им было велено ударить мертвеца частью ее. Возможно, им было указано на определенный орган коровы, а возможно, они могли ударить мертвеца любой ее частью, поскольку указание на определенный орган животного в данном случае было совершенно бессмысленно. Израильтяне выполнили это повеление, и тогда Аллах воскресил мертвеца. Тот назвал имя убийцы, и Аллах раскрыл то, что они пытались скрыть. Воскрешение мертвеца на глазах у целого народа однозначно свидетельствовало об истинности воскрешения после смерти, и это должно было заставить израильтян призадуматься и отдалиться от всего, что могло навредить им.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

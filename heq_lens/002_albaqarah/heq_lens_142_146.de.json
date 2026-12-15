@@ -1,0 +1,2271 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "al-Baqara",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "142-146"
+  },
+  "verses": [
+    {
+      "ayah": 142,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ سَيَقُولُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Es werden bald sprechen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱلسُّفَهَآءُ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Die Unwissenden und Schwachsinnigen unter denen, die gegen das Gesetz Allahs Einspruch erheben.",
+          "deep": "Die Toren (Sufaha') sind diejenigen, die ihr eigenes Wohl nicht kennen und ihre Seelen für einen erbärmlichen Preis verkaufen – unter den Juden, arabischen Beigesellern und Heuchlern.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "Wie ein unwissender Streithahn, der gegen die Verkehrsordnung protestiert, ohne deren Regeln zu kennen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:142",
+              "excerpt": "وهم الذين لا يعرفون مصالح أنفسهم, بل يضيعونها ويبيعونها بأبخس ثمن, وهم اليهود والنصارى, ومَنْ أَشبههم من المعترضين على أحكام الله وشرائعه",
+              "excerpt_translation": {
+                "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Menschen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَلَّىٰهُمْ",
+          "role": "other",
+          "focus": true,
+          "simple": "Hat sie abgewandt und ihre Gesichter im Gebet umgelenkt.",
+          "deep": "Eine Frage des Spotts und Einspruchs gegen die Änderung der Qibla von Jerusalem (Bait al-Maqdis) zur edlen Kaaba im ehrwürdigen Mekka.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "سيقول الجهال وضعاف العقول من اليهود وأمثالهم، في سخرية واعتراض: ما الذي صرف هؤلاء المسلمين عن قبلتهم التي كانوا يُصَلُّون إلى جهتها أول الإسلام",
+              "excerpt_translation": {
+                "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Für",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "قِبْلَتِهِمُ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Ihre Gebetsrichtung (Bait al-Maqdis)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلَّتِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Welche",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "كَانُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie pflegten",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "عَلَيْهَا ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Der sie sich in ihrem Gebet zuzuwenden pflegten",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "قُل",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein Befehl zur entschiedenen Antwort: Osten und Westen gehören Allah.",
+          "deep": "Ein göttlicher Befehl, ihren Einwand zum Schweigen zu bringen: Alle Himmelsrichtungen gehören Allah; wohin immer Er uns befiehlt, uns zu wenden, wenden wir uns in Gehorsam und Folgsamkeit.",
+          "interpretations": [],
+          "motif": "dawn_split",
+          "analogy": "Wie die Erklärung des Königs, dass alle Teile seines Reiches seinem Befehl unterstehen und er über sie verfügt, wie er will.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "قل لهم -أيها الرسول-: المشرق والمغرب وما بينهما ملك لله، فليست جهة من الجهات خارجة عن ملكه",
+              "excerpt_translation": {
+                "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "لِّلَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Eigentümer aller Himmelsrichtungen und Gegenden.",
+          "deep": "Feststellung des absoluten Eigentums Allahs – gepriesen sei Er: Keine Richtung hat eine eigene Heiligkeit außer durch das, was Er vorschreibt und befiehlt.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "قل لهم -أيها الرسول-: المشرق والمغرب وما بينهما ملك لله، فليست جهة من الجهات خارجة عن ملكه",
+              "excerpt_translation": {
+                "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "ٱلْمَشْرِقُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Richtung des Sonnenaufgangs",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَٱلْمَغْرِبُ ۚ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und die Richtung ihres Untergangs sowie alle übrigen Richtungen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "يَهْدِى",
+          "role": "other",
+          "focus": true,
+          "simple": "Er verleiht Gelingen und weist in Seiner Güte und Weisheit recht, wen Er will.",
+          "deep": "Rechtleitung ist eine göttliche Huld, die Er dem zuteilwerden lässt, der sich mit seinem Herzen ergeben dem Befehl seines Herrn zuwendet, ohne Starrsinn oder Hochmut.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Wie das Licht, das dem nach Führung suchenden Reisenden den Weg erhellt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا",
+              "excerpt_translation": {
+                "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "يَشَآءُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Dessen Rechtleitung Seine Weisheit erfordert",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "إِلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "صِرَٰطٍۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Weg und Religion",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "مُّسْتَقِيمٍۢ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Ein gerader, ausgewogener Pfad ohne jede Krümmung, nämlich der Islam.",
+          "deep": "Die Religion des Islam und die Qibla Ibrahims sind der Pfad, der ohne Abweichung zum Wohlgefallen Allahs und Seinem Paradies führt.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Wie eine gerade Linie, die der kürzeste und klarste Weg zwischen zwei Punkten ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا",
+              "excerpt_translation": {
+                "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 143,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَكَذَٰلِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und ebenso wie Wir euch zur edelsten Qibla rechtgeleitet haben",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "جَعَلْنَـٰكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Haben Wir euch gemacht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "أُمَّةًۭ",
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "focus": false,
+          "gloss": "Zu einer Gemeinschaft von hohem Rang",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "وَسَطًۭا",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Auserlesen, gerecht und maßvoll zwischen Übertreibung und Nachlässigkeit.",
+          "deep": "'Al-wasat' bedeutet die beste, auserlesenste und gerechteste Wahl: ausgewogen in Glaubenslehren, Sitten und Gesetzen – ohne die Übertreibung der Christen und ohne die Härte der Juden.",
+          "interpretations": [
+            {
+              "view": "'Al-wasat' bezeichnet im Sprachgebrauch der Araber die Besten und Auserlesensten",
+              "scholar": "At-Tabari und Ibn Kathir",
+              "source_book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "والوسط هاهنا : الخيار والأجود",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            },
+            {
+              "view": "Die Gerechten und Auserlesenen; alles außerhalb der Mitte sind gefährdete Extreme",
+              "scholar": "As-Sa'di",
+              "source_book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:143",
+              "excerpt": "أي: عدلا خيارا، وما عدا الوسط, فأطراف داخلة تحت الخطر، فجعل الله هذه الأمة, وسطا في كل أمور الدين",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "praise_gratitude",
+          "analogy": "Wie der Mittelpunkt eines Kreises, in dem sich alle Seiten sicher im Gleichgewicht halten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "والوسط هاهنا : الخيار والأجود",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لِّتَكُونُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Damit ihr am Tag der Auferstehung seid",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "شُهَدَآءَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Zeugen über die Völker dafür, dass ihre Gesandten ihnen die Botschaft übermittelt haben.",
+          "deep": "Eine gewaltige Ehre für die Umma Muhammads: Die Völker und Gesandten rufen sie am Tag der Auferstehung wegen ihrer Gerechtigkeit und der Wahrhaftigkeit ihres Buches als Zeugen an.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "Wie vertrauenswürdige, gerechte Zeugen am obersten Gericht, deren Zeugnis aufgrund ihrer unantastbaren Integrität angenommen wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "إنما حولناكم إلى قبلة إبراهيم ، عليه السلام ، واخترناها لكم لنجعلكم خيار الأمم ، لتكونوا يوم القيامة شهداء على الأمم",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Über",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Alle früheren Völker",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَيَكُونَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und es sei",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "ٱلرَّسُولُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Muhammad ﷺ",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "عَلَيْكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Über euch",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "شَهِيدًۭا ۗ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Der Prophet legt Zeugnis über euch ab, dass er euch die Botschaft übermittelt und euch erzogen hat.",
+          "deep": "Ein Zeugnis der Läuterung und Übermittlung: Der Prophet bezeugt über seine Umma die Übermittlung der Botschaft und ihre Standhaftigkeit darauf.",
+          "interpretations": [],
+          "motif": "balance_to_zero",
+          "analogy": "Wie der Lehrer, der seine herausragenden Schüler am feierlichen Tag der Ehrung empfiehlt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "ويكون الرسول في الآخرة -كذلك- شهيدًا عليكم أنَّه بلَّغكم رسالة ربه",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "جَعَلْنَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Wir schrieben vor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْقِبْلَةَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die frühere Qibla",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلَّتِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Welche",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "كُنتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu der du zu beten pflegtest",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "عَلَيْهَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Nämlich Bait al-Maqdis (Jerusalem)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "إِلَّا",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "Außer aus einer tiefen Weisheit, nämlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "لِنَعْلَمَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Damit es als tatsächliches Wissen sichtbar werde, an das sich die Vergeltung knüpft.",
+          "deep": "Eine göttliche Prüfung, damit Allah den Aufrichtigen in seiner Befolgung des Gesandten von dem schwankenden Heuchler unterscheide, der sich nach seiner Laune dreht.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "Wie eine unerwartete Prüfung, die den aufrichtig Hingebungsvollen vom bloßen Heuchler unterscheidet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إلا ليظهر ما علمناه في الأزل؛ علما يتعلق به الثواب والعقاب لنميز مَن يتبعك ويطيعك ويستقبل معك حيث توجهت، ومَن هو ضعيف الإيمان فينقلب مرتدًا عن دينه لشكه ونفاقه",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 21,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Welche",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "يَتَّبِعُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sich fügt und gehorcht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "ٱلرَّسُولَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Dem Propheten ﷺ",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "مِمَّن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Als derjenige, der",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "يَنقَلِبُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Abtrünnig wird und sich aus Zweifel und Heuchelei von seiner Religion abwendet.",
+          "deep": "Eine Darstellung der Enttäuschung des Heuchlers, der bei der ersten Änderung der rituellen Anbetungsbefehle fällt und auf seinen Fersen kehrtmacht.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Wie jemand, der bei Verschärfung der Prüfung rückwärts die Flucht ergreift.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إلا ليظهر ما علمناه في الأزل؛ علما يتعلق به الثواب والعقاب لنميز مَن يتبعك ويطيعك ويستقبل معك حيث توجهت، ومَن هو ضعيف الإيمان فينقلب مرتدًا عن دينه لشكه ونفاقه",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "عَلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Über",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "عَقِبَيْهِ ۚ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Auf seinen Fersen als Verlierer",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "وَإِن",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Und wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "كَانَتْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Dieses Ereignis und die Änderung der Qibla waren",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "لَكَبِيرَةً",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Schwer und drückend für die Seelen ohne Gewissheit.",
+          "deep": "Die Änderung der Qibla war sehr schwer für jeden, in dessen Herzen der Glaube nicht fest verwurzelt war, während sie für die Ehrfürchtigen leicht war.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": "Wie eine schwere Last, die nur ein kräftiger, standhafter Mensch zu heben vermag.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "وإن هذه الحال التي هي تحول المسلم في صلاته من استقبال بيت المقدس إلى استقبال الكعبة لثقيلة شاقة إلا على الذين هداهم الله ومنّ عليهم بالإيمان والتقوى",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 31,
+          "text": "إِلَّا",
+          "role": "Ausnahme",
+          "focus": false,
+          "gloss": "Außer",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 32,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Über",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 33,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Gläubigen, die",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 34,
+          "text": "هَدَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Er rechtgeleitet und gefestigt hat",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 35,
+          "text": "ٱللَّهُ ۗ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Rechtleitende, der die Herzen Seiner Freunde festigt.",
+          "deep": "Standhaftigkeit in Prüfungen und vollkommene Rechtleitung sind eine Gabe Allahs für den, der seine Absicht rein hält und sich Seinem Gesetz fügt.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "وإن هذه الحال التي هي تحول المسلم في صلاته من استقبال بيت المقدس إلى استقبال الكعبة لثقيلة شاقة إلا على الذين هداهم الله ومنّ عليهم بالإيمان والتقوى",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 36,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 37,
+          "text": "كَانَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Es entsprach niemals dem Wesen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 38,
+          "text": "ٱللَّهُ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Dankbare, der den Lohn der Rechtschaffenen nicht verloren gehen lässt.",
+          "deep": "Zu Seiner vollkommenen Gerechtigkeit und Barmherzigkeit gehört es, dass Er keine rechtschaffene Tat verloren gehen lässt, die ein Gläubiger in Befolgung Seines früheren Befehls vollbracht hat.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 39,
+          "text": "لِيُضِيعَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zunichtezumachen und verfallen zu lassen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 40,
+          "text": "إِيمَـٰنَكُمْ ۚ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": true,
+          "simple": "Euer früheres Gebet in Richtung Bait al-Maqdis vor der Änderung.",
+          "deep": "Das Gebet wurde 'Glaube' (Iman) genannt, weil es seine größte praktische Säule ist; so beruhigte Allah die Gläubigen, dass ihr früheres Gebet angenommen und voll belohnt ist.",
+          "interpretations": [
+            {
+              "view": "'Euren Glauben', das heißt: euer Gebet in Richtung Bait al-Maqdis davor",
+              "scholar": "Ibn Kathir und eine Gruppe von Gelehrten",
+              "source_book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "dua_hands_ascend",
+          "analogy": "Wie ein Guthaben, das sicher in einem garantierten Tresor verwahrt ist, von dem keine einzige Münze fehlt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 41,
+          "text": "إِنَّ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 42,
+          "text": "ٱللَّهَ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Besitzer von Erhabenheit, Großmut und weiter Barmherzigkeit.",
+          "deep": "Der mit vollkommener Güte, Barmherzigkeit und Milde gegenüber Seinen gläubigen Dienern ausgestattet ist.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 43,
+          "text": "بِٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Gegenüber allen Menschen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 44,
+          "text": "لَرَءُوفٌۭ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Überaus gütig und milde – die zarteste Form der Barmherzigkeit.",
+          "deep": "Einer der schönsten Namen Allahs: Er wehrt Unangenehmes von Seinen Dienern ab und erleichtert ihnen die Wege der Anbetung und des Gehorsams.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 45,
+          "text": "رَّحِيمٌۭ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Allbarmherzige gegenüber den Gläubigen, der sie für ihren Glauben belohnt.",
+          "deep": "Einer der schönsten Namen Allahs: Er lässt Seine Barmherzigkeit im Diesseits und Jenseits über Seine Freunde strömen und leitet sie auf den geradesten Weg.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم",
+              "excerpt_translation": {
+                "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 144,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَدْ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "نَرَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Wir wissen und sehen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "تَقَلُّبَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Das häufige Hinwenden und Aufblicken deines Gesichts zum Himmel aus Sehnsucht nach der Offenbarung.",
+          "deep": "Der Prophet wandte sein Gesicht immer wieder zum Himmel in Erwartung der Herabkunft Dschibrils mit dem Befehl, sich der edlen Kaaba, der Qibla Ibrahims, zuzuwenden.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Wie der wiederholte Blick eines sehnsüchtig Liebenden zum Fenster der Hoffnung in Erwartung einer frohen Botschaft.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:144",
+              "excerpt": "كثرة تردده في جميع جهاته, شوقا وانتظارا لنزول الوحي باستقبال الكعبة",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "وَجْهِكَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Dein edles Gesicht und deinen Blick",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In die Richtungen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلسَّمَآءِ ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Des Himmels, dem Ort der Herabsendung der Offenbarung",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "فَلَنُوَلِّيَنَّكَ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "So werden Wir dich ganz gewiss unter Unserer Fürsorge hinwenden.",
+          "deep": "Das Lam und das Nun bekräftigen die göttliche Verheißung – aus Huld Allahs und zur Ehrung Seines Propheten, indem Er seine Hoffnung erfüllte und seinem Wunsch entsprach.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Wie eine großzügige Erwiderung, die den Wunsch eines pflichtbewussten Sohnes im Handumdrehen erfüllt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "قِبْلَةًۭ",
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "focus": false,
+          "gloss": "Zu einer edlen, gesegneten Qibla",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَرْضَىٰهَا ۚ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Die du liebst und begehrst, nämlich die Kaaba, die Qibla Ibrahims.",
+          "deep": "Eine göttliche Ehrung Seines Gesandten ﷺ: Allah gewährte ihm wohlgefällig die Qibla, die er liebt, weil sie das älteste Haus und die Qibla seines Vaters, des Freundes Allahs, ist.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "Wie die Rückkehr zum Ursprung und zum alten Haus, nach dem sich die Seelen sehnen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "فَوَلِّ",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein entschiedener Befehl, das Gesicht im Gebet zur Kaaba zu wenden.",
+          "deep": "Das 'Fa' drückt raschen Gehorsam aus: ein verbindlicher Befehl an den Gesandten zur sofortigen Hinwendung von Bait al-Maqdis zur Heiligen Moschee.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Wie das Signal zum sofortigen Umlegen des Ruders direkt auf den sicheren Hafen zu.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَجْهَكَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Dein Gesicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "شَطْرَ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": true,
+          "simple": "In Richtung und gegenüber der edlen Kaaba.",
+          "deep": "'Asch-schatr' bedeutet Richtung und Ausrichtung: Wer sie direkt vor sich sieht, richtet sich auf die Kaaba selbst aus; wer weit entfernt ist, richtet sich nach ihrer Richtung aus.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "Wie das genaue Ausrichten der Kompassnadel auf den richtigen Pol.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "ٱلْمَسْجِدِ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Die Moschee",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "ٱلْحَرَامِ ۚ",
+          "role": "Eigenschaft / Attribut",
+          "focus": false,
+          "gloss": "Die Heilige in Mekka",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَحَيْثُ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Und an welchem Ort auch immer",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "كُنتُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihr euch befindet, zu Land oder zu Wasser, im Osten oder im Westen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "فَوَلُّوا۟",
+          "role": "Befehl (Imperativ)",
+          "focus": false,
+          "gloss": "So wendet euch alle",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "وُجُوهَكُمْ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Mit euren Gesichtern in euren Gebeten",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "شَطْرَهُۥ ۗ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "In ihre Richtung, um die Ausrichtung der Umma zu einen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَإِنَّ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Und wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Rabbiner der Juden und die Gelehrten der Christen, denen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "أُوتُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Das Wissen gegeben wurde über",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Tora und das Evangelium",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "لَيَعْلَمُونَ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Sie wissen mit Gewissheit aus ihren Büchern, dass deine Umwendung zur Qibla die Wahrheit ist.",
+          "deep": "Bekräftigung durch das Lam und das Bekräftigungs-Nun: Die Leute der Schrift wissen durch die Offenbarung bei ihnen, dass der abschließende Prophet sich der Qibla Ibrahims zuwenden wird.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "Wie ein Notar, der das Originalregister in Händen hält, das genau mit der Wirklichkeit übereinstimmt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وإن الذين أعطاهم الله علم الكتاب من اليهود والنصارى لَيعلمون أن تحويلك إلى الكعبة هو الحق الثابت في كتبهم",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "أَنَّهُ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Dass die Hinwendung zur Kaaba",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "ٱلْحَقُّ",
+          "role": "Bestimmtheit",
+          "focus": false,
+          "gloss": "Die feststehende Wahrheit ist",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "مِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "رَّبِّهِمْ ۗ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Ihr Schöpfer und Gesetzgeber ihrer Bestimmungen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "ٱللَّهُ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Allwissende, der alles umfasst, was sie tun.",
+          "deep": "Warnung und Drohung: Allah kennt ihre List und ihre haltlosen Einwände und wird sie ihnen vergelten.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 32,
+          "text": "بِغَـٰفِلٍ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Er ist weder vergesslich noch unachtsam, sondern erfasst ihre Taten genau.",
+          "deep": "Bekräftigung durch das 'Ba' zur Verneinung jeder Unachtsamkeit bei Allah; Er wacht über ihr Verheimlichen der Wahrheit und ihre üblen Absichten.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Wie eine präzise Kamera, die jede Bewegung ohne Unterbrechung aufzeichnet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك",
+              "excerpt_translation": {
+                "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 33,
+          "text": "عَمَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Gegenüber dem, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 34,
+          "text": "يَعْمَلُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was sie an Zweifelsäen und Starrsinn tun",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 145,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَئِنْ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Bei Allah, selbst wenn",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "أَتَيْتَ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Du brächtest und vorlegtest",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Diejenigen, die",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أُوتُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Denen gegeben wurde",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Tora und das Evangelium",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "بِكُلِّ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Mit jedem",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ءَايَةٍۢ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": false,
+          "gloss": "Argument, Beweis und Wunder",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "مَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَبِعُوا۟",
+          "role": "other",
+          "focus": true,
+          "simple": "Sie würden deiner Qibla aus Starrsinn, Hochmut und Trotz nicht folgen.",
+          "deep": "Darlegung der Ursache ihres Unglaubens: Ihre Weigerung rührt nicht von einem Mangel an Beweisen her, sondern von Eigenwillen, Starrsinn und Hochmut.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "Wie jemand, der am helllichten Tag absichtlich die Augen schließt und die Existenz der Sonne leugnet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "ولئن جئتَ -أيها الرسول- الذين أُعطوا التوراة والإنجيل بكل حجة وبرهان على أن توجُّهك إلى الكعبة في الصلاة هو الحق من عند الله، ما تبعوا قبلتك عنادًا واستكبارًا",
+              "excerpt_translation": {
+                "text": "Und selbst wenn du zu denjenigen, denen die Schrift gegeben wurde, mit jeglichen Zeichen kämest, würden sie (trotzdem) nicht deiner Gebetsrichtung folgen; und du wirst auch nicht ihrer Gebetsrichtung folgen. Und auch untereinander folgen sie nicht der Gebetsrichtung der anderen. Und würdest du (nun) ihren Neigungen folgen, nach all dem, was dir an Wissen zugekommen ist, dann gehörtest du fürwahr zu den Ungerechten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "قِبْلَتَكَ ۚ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Die edle Kaaba",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَمَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "أَنتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Du, o Prophet",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "بِتَابِعٍۢ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Abschneidend für alle falschen Hoffnungen: Du wirst ihrer abrogierten Qibla niemals folgen.",
+          "deep": "Entscheidung der klaren Abgrenzung und Abschneiden der Hoffnungen der Leute der Schrift auf eine Rückkehr des Propheten zu ihrer Qibla, nachdem Allah Seinen Befehl endgültig festgelegt hat.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Wie eine uneinnehmbare Festung, die ihr Banner nicht aufgibt, was immer andere Seiten versuchen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وما أنت بتابع قبلتهم مرة أخرى، وما بعضهم بتابع قبلة بعض",
+              "excerpt_translation": {
+                "text": "Und selbst wenn du zu denjenigen, denen die Schrift gegeben wurde, mit jeglichen Zeichen kämest, würden sie (trotzdem) nicht deiner Gebetsrichtung folgen; und du wirst auch nicht ihrer Gebetsrichtung folgen. Und auch untereinander folgen sie nicht der Gebetsrichtung der anderen. Und würdest du (nun) ihren Neigungen folgen, nach all dem, was dir an Wissen zugekommen ist, dann gehörtest du fürwahr zu den Ungerechten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "قِبْلَتَهُمْ ۚ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Ihrer nichtigen Qibla",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "بَعْضُهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ein Teil ihrer Gruppen, wie die Spaltung zwischen Juden und Christen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "بِتَابِعٍۢ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Ist ein Folger",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "قِبْلَةَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Der Qibla",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "بَعْضٍۢ ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Des anderen, wegen ihrer Zerstrittenheit und der Verschiedenheit ihrer Gelüste",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "وَلَئِنِ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Und wenn du doch",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "ٱتَّبَعْتَ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Du stimmtest zu und folgtest",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "أَهْوَآءَهُم",
+          "role": "other",
+          "focus": true,
+          "simple": "Ihren falschen Ansichten, die aus Laune statt aus Rechtleitung entspringen.",
+          "deep": "Er nannte sie 'Gelüste' (Ahwa'), weil sie bloße Eigenwünsche und sektiererischer Fanatismus sind, losgelöst von Beweis und göttlicher Offenbarung.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Wie eine trügerische Luftspiegelung, der der Durstige in der Wüste folgt und die ihn ins Verderben führt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام",
+              "excerpt_translation": {
+                "text": "Und selbst wenn du zu denjenigen, denen die Schrift gegeben wurde, mit jeglichen Zeichen kämest, würden sie (trotzdem) nicht deiner Gebetsrichtung folgen; und du wirst auch nicht ihrer Gebetsrichtung folgen. Und auch untereinander folgen sie nicht der Gebetsrichtung der anderen. Und würdest du (nun) ihren Neigungen folgen, nach all dem, was dir an Wissen zugekommen ist, dann gehörtest du fürwahr zu den Ungerechten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "مِّنۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "بَعْدِ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Nachdem",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "جَآءَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu dir kam",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "ٱلْعِلْمِ ۙ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die eindeutige Offenbarung und Gewissheit",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "إِنَّكَ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Gewiss, Du",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "إِذًۭا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Alsdann",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "لَّمِنَ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich aus der Zahl der",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 32,
+          "text": "ٱلظَّـٰلِمِينَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Ungerechten gegen sich selbst, indem sie die Wahrheit verlassen und der Laune folgen.",
+          "deep": "Eine Warnung an die gesamte Umma davor, den Leuten der Falschheit in ihrer Religion nachzugeben, nachdem der Beweis erbracht und die Wahrheit klar geworden ist.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "Wie jemand, der das helle Licht verlässt, sich entscheidet, in der Dunkelheit umherzutappen, und sich damit selbst schadet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام",
+              "excerpt_translation": {
+                "text": "Und selbst wenn du zu denjenigen, denen die Schrift gegeben wurde, mit jeglichen Zeichen kämest, würden sie (trotzdem) nicht deiner Gebetsrichtung folgen; und du wirst auch nicht ihrer Gebetsrichtung folgen. Und auch untereinander folgen sie nicht der Gebetsrichtung der anderen. Und würdest du (nun) ihren Neigungen folgen, nach all dem, was dir an Wissen zugekommen ist, dann gehörtest du fürwahr zu den Ungerechten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 146,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Diejenigen, die",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَـٰهُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Denen Wir gaben",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Tora und das Evangelium unter ihren Rabbinern",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يَعْرِفُونَهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "Sie erkennen den Propheten und seine Wahrhaftigkeit an seinen in ihren Büchern genannten Eigenschaften.",
+          "deep": "Eine unzweifelhafte, sichere Kenntnis: Sie kennen den Propheten an seinen Merkmalen, seiner Beschreibung und seinem Herkunftsort so genau, wie einer von ihnen seinen eigenen Sohn unter den Menschen erkennt.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Wie ein genetischer Fingerabdruck, der den Sohn ohne die geringste Verwechslungsmöglichkeit von anderen unterscheidet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:146",
+              "excerpt": "الذين أعطيناهم التوراة والإنجيل من أحبار اليهود وعلماء النصارى يعرفون أنَّ محمدًا صلى الله عليه وسلم رسول الله بأوصافه المذكورة في كتبهم، مثل معرفتهم أبنائهم",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, kennen sie (also die Änderung der Gebetsrichtung), wie sie ihre Söhne kennen. Aber ein Teil von ihnen verheimlicht fürwahr die Wahrheit, obwohl sie (dies) wissen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/146",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "كَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ebenso wie",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَعْرِفُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie sicher erkennen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أَبْنَآءَهُمْ ۖ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": true,
+          "simple": "Wie ihre vollkommene Gewissheit und Kenntnis ihrer eigenen Söhne.",
+          "deep": "Ein Gleichnis mit der stärksten sinnlichen und gefühlsmäßigen Erkenntnis: Ein Vater verwechselt seinen Sohn nicht unter tausenden Kindern wegen der Klarheit seiner Züge.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "Wie jemand, der seinen Sohn inmitten einer riesigen Menschenmenge sieht und ihn sofort ohne Zögern erkennt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:146",
+              "excerpt": "كما تيقنوا أبناءهم بحيث لا يشتبهون عليهم بغيرهم",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, kennen sie (also die Änderung der Gebetsrichtung), wie sie ihre Söhne kennen. Aber ein Teil von ihnen verheimlicht fürwahr die Wahrheit, obwohl sie (dies) wissen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/146",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَإِنَّ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Und wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "فَرِيقًۭا",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": false,
+          "gloss": "Eine Gruppe und große Schar",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihrer Rabbiner",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "لَيَكْتُمُونَ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Sie verbergen das Zeugnis und die Wahrheit absichtlich und aus Ungerechtigkeit.",
+          "deep": "Das Verbrechen der vorsätzlichen Verheimlichung trotz sicherer Kenntnis: Sie verheimlichten die Beschreibung des Propheten und seine Qibla aus Neid aus ihrem eigenen Inneren.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "Wie das Verstecken eines Unschuldsdokuments durch einen Zeugen, der genau weiß, dass der Unterdrückte unschuldig ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:146",
+              "excerpt": "وإن فريقًا منهم ليكتمون الحق وهم يعلمون صِدْقه، وثبوت أوصافه",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, kennen sie (also die Änderung der Gebetsrichtung), wie sie ihre Söhne kennen. Aber ein Teil von ihnen verheimlicht fürwahr die Wahrheit, obwohl sie (dies) wissen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/146",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَقَّ",
+          "role": "Bestimmtheit",
+          "focus": false,
+          "gloss": "Die Angelegenheit des Prophetentums und der Qibla",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "وَهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Während sie",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "يَعْلَمُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Während sie um seine Wahrhaftigkeit und die Echtheit seines Prophetentums wissen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Was ist die große Weisheit hinter der Änderung der Qibla zur Kaaba, und wodurch zeichnete sich die islamische Umma bei diesem Wandel aus?",
+    "options": [
+      {
+        "text": "Die Änderung war bloß ein formaler geografischer Wechsel ohne Prüfung und ohne Scheidung der Reihen der Gläubigen.",
+        "correct": false
+      },
+      {
+        "text": "Eine Prüfung für den Gehorsam und die Standhaftigkeit der Gläubigen sowie eine Ehrung der Umma, indem sie zu einer ausgewogenen, auserlesenen, gerechten Gemeinschaft als Zeugen über alle übrigen Völker gemacht wurde.",
+        "correct": true
+      },
+      {
+        "text": "Die Änderung geschah, um die Wünsche der Leute der Schrift zu befriedigen und ihrer Gebetsrichtung zu entsprechen.",
+        "correct": false
+      },
+      {
+        "text": "Die früheren Gebete der Muslime in Richtung Bait al-Maqdis waren ungültig und ihr Lohn ging verloren.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Betrachte die Verse, um das Wunder der vorherigen Ankündigung des Einspruchs der Toren, die Auszeichnung der Umma mit der Ausgewogenheit (Wasatiyya) und die vollkommene Kenntnis der Leute der Schrift über den Propheten zu sehen.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 142,
+        "word": "سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ",
+        "label": "Die wunderbare Ankündigung des Einwands der Kritiker und die entschiedene Antwort, dass alle Herrschaft Allah gehört.",
+        "motif": "justice_scale"
+      },
+      {
+        "position": 4,
+        "ayah": 143,
+        "word": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ وَسَطًۭا",
+        "label": "Die höchste Ehrenauszeichnung für die Umma: Gerechtigkeit, Vorzüglichkeit und Zeugenschaft über die Völker.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 40,
+        "ayah": 143,
+        "word": "وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَـٰنَكُمْ",
+        "label": "Eine göttliche frohe Botschaft über die Bewahrung des Lohnes der früheren Gebete der Gläubigen in Richtung Bait al-Maqdis.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 4,
+        "ayah": 146,
+        "word": "يَعْرِفُونَهُۥ كَمَا يَعْرِفُونَ أَبْنَآءَهُمْ",
+        "label": "Aufdeckung der Gewissheit der Leute der Schrift über das Prophetentum Muhammads ﷺ – gleich ihrer Gewissheit über ihre eigenen Söhne – trotz ihrer Verheimlichung der Wahrheit.",
+        "motif": "allah_rope"
+      }
+    ],
+    "salvation": {
+      "action": "Bedingungslose Hingabe an den Befehl Allahs und Gehorsam gegenüber Seinem Gesetz, wohin Er uns auch weist, sowie Stolz auf die Ausgewogenheit und Gerechtigkeit dieser gesegneten Umma.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:143",
+          "excerpt": "إنما حولناكم إلى قبلة إبراهيم ، عليه السلام ، واخترناها لكم لنجعلكم خيار الأمم ، لتكونوا يوم القيامة شهداء على الأمم",
+          "excerpt_translation": {
+            "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:142",
+          "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا",
+          "excerpt_translation": {
+            "text": "Die Toren unter den Menschen werden sagen: „Was hat sie von der Gebetsrichtung, die sie (bisher) einhielten, abgebracht?“ Sag: „Allah gehört der Osten und der Westen. Er leitet, wen Er will, auf einen geraden Weg.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/142",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "qiblah_pivot",
+      "trigger": "فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ",
+      "explanation": "Bewusstsein für die Einheit der Ausrichtung und die Übereinstimmung der Herzen der Monotheisten in Richtung Kaaba bei ihren Gebeten auf der ganzen Welt.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:144",
+          "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+          "excerpt_translation": {
+            "text": "Wir sehen ja dein Gesicht sich (suchend) zum Himmel wenden. So werden Wir dir ganz gewiss eine Gebetsrichtung zuweisen, mit der du zufrieden bist. Wende nun dein Gesicht in Richtung der geschützten Gebetsstätte (in Makkah)! Und wo immer ihr seid, wendet eure Gesichter in ihrer Richtung! Und diejenigen, denen die Schrift gegeben wurde, wissen durchaus, dass dies die Wahrheit von ihrem Herrn ist. Und Allah ist nicht unachtsam dessen, was sie tun.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/144",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "wasatiyyah_shield",
+      "trigger": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ",
+      "explanation": "Festhalten am Licht der Gerechtigkeit und islamischen Ausgewogenheit, die vor der Gefahr von Übertreibung und Nachlässigkeit bewahrt.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:143",
+          "excerpt": "أي: عدلا خيارا، وما عدا الوسط, فأطراف داخلة تحت الخطر، فجعل الله هذه الأمة, وسطا في كل أمور الدين",
+          "excerpt_translation": {
+            "text": "Und so haben Wir euch zu einer Gemeinschaft der Mitte gemacht, auf dass ihr Zeugen über die (anderen) Menschen seiet und damit der Gesandte über euch Zeuge sei. Und Wir hatten die Gebetsrichtung, die du einhieltest, nur bestimmt, um zu wissen, wer dem Gesandten folgt und wer sich auf seinen Fersen umkehrt. Und es ist fürwahr schwer außer für diejenigen, die Allah rechtgeleitet hat. Und nimmer lässt Allah zu, dass euer Glaube verloren geht. Wahrlich, Allah ist zu den Menschen gnadenvoll, (und) barmherzig.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/143",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

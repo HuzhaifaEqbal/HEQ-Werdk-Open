@@ -1,0 +1,1138 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "al-Baqara",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "153-157"
+  },
+  "verses": [
+    {
+      "ayah": 153,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰٓأَيُّهَا",
+          "role": "Anrede (Vokativ)",
+          "focus": false,
+          "gloss": "O ihr",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Diejenigen, die",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ءَامَنُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "An Allah und Seinen Gesandten geglaubt haben",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱسْتَعِينُوا۟",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ersucht Beistand und Kraft bei Allah in all euren Angelegenheiten.",
+          "deep": "Ein Gebot, bei den Mühen der Pflichten und den Lasten des Lebens Hilfe in den zwei größten Mitteln zu suchen: die Seele im Gehorsam gegenüber Allah zu bändigen und sich Ihm im Gebet zuzuwenden.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "Wie der Reisende, der sich mit ausreichend Proviant und Wasser versorgt, bevor er die rauen Wüsten durchquert.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وبالصبر على ترك المعاصي والذنوب",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "بِٱلصَّبْرِ",
+          "role": "other",
+          "focus": true,
+          "simple": "Das Zurückhalten der Seele im Gehorsam, fern von der Sünde und bei einem Unglück.",
+          "deep": "Die Geduld hat drei Arten: Geduld im Gehorsam gegenüber Allah, bis du ihn erfüllst; Geduld fern von Seinem Ungehorsam, bis du ihn unterlässt; und Geduld bei Seinen schmerzhaften Fügungen, sodass du nicht über sie grollst.",
+          "interpretations": [
+            {
+              "view": "Geduld ist das Bändigen und Zurückhalten der Seele und umfasst drei Arten.",
+              "scholar": "As-Sa'di",
+              "source_book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:153",
+              "excerpt": "فالصبر هو: حبس النفس وكفها عما تكره, فهو ثلاثة أقسام: صبرها على طاعة الله حتى تؤديها, وعن معصية الله حتى تتركها, وعلى أقدار الله المؤلمة فلا تتسخطها",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "rain_lightning",
+          "analogy": "Wie ein fester Schild, der die Schläge der Prüfungen abfängt, ohne zu zerbrechen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:153",
+              "excerpt": "فالصبر هو: حبس النفس وكفها عما تكره, فهو ثلاثة أقسام: صبرها على طاعة الله حتى تؤديها, وعن معصية الله حتى تتركها, وعلى أقدار الله المؤلمة فلا تتسخطها",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَٱلصَّلَوٰةِ ۚ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Das Verrichten des Gebets, durch das die Herzen Ruhe finden.",
+          "deep": "Das Gebet ist die Augenweide der Gläubigen und ihre Zuflucht in der Bedrängnis; es hält von Schändlichem und Verwerflichem ab und verleiht der Seele Kraft und innere Ruhe.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Wie eine grüne Oase, in die der Erschöpfte einkehrt, um seine Kraft und Sicherheit wiederzuerlangen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وبالصبر على ترك المعاصي والذنوب",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهَ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Name der Majestät: der Helfer und Beistand der Geduldigen.",
+          "deep": "Die Bestätigung von Allahs besonderem Beistand für die Geduldigen – durch Hilfe, Unterstützung, Schutz und Rechtleitung.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مَعَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Ein besonderer Beistand durch Hilfe, Gelingen und Rechtleitung.",
+          "deep": "Allahs Beistand ist zweierlei: ein allgemeiner durch Sein Wissen und Umfassen der gesamten Schöpfung, und ein besonderer für Seine geduldigen Freunde durch Seine Hilfe und Fürsorge.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "Wie die Begleitung des stärksten Beschützers, der dich bei jedem Schritt mit seinem Schutz umgibt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "ٱلصَّـٰبِرِينَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Die Standhaften, auf Lohn Hoffenden, die nicht über Allahs Fügung grollen.",
+          "deep": "Die Geduldigen sind die Erfolgreichen, die im Diesseits Allahs Beistand und im Jenseits Seinen vollkommensten Lohn erlangen.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie Helden, die auf ihren Posten standhalten, wie heftig die Speere der Gegner auch sein mögen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+              "excerpt_translation": {
+                "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 154,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "تَقُولُوا۟",
+          "role": "other",
+          "focus": true,
+          "simple": "Ein Verbot, die Märtyrer als vergängliche Tote zu bezeichnen.",
+          "deep": "Ein Verbot für die Gläubigen, den Untergang der Märtyrer zu wähnen; auch wenn sie ihre diesseitigen Körper verlassen haben, sind sie in ein erhabeneres Barzakh-Leben übergegangen.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Wie jemand, der meint, der Samen sei in der Erde gestorben, während er sich bereits in einen grünen, blühenden Baum verwandelt hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:154",
+              "excerpt": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم",
+              "excerpt_translation": {
+                "text": "Und sagt nicht über diejenigen, die auf dem Weg Allahs getötet werden, sie seien tot! Vielmehr sind sie lebendig; jedoch nehmt ihr es nicht wahr.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "لِمَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Für das, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يُقْتَلُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "den Märtyrertod erleidet",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "سَبِيلِ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "auf dem Weg und zur Unterstützung der Religion",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ٱللَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Name der Majestät, auf dessen Weg das Kostbarste und Wertvollste hingegeben wird.",
+          "deep": "Die Aufrichtigkeit im Kampf allein für Allah ist die Bedingung für das Erlangen des Ranges des Märtyrertums und der ewigen Wonne im Barzakh.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+              "excerpt_translation": {
+                "text": "Und sagt nicht über diejenigen, die auf dem Weg Allahs getötet werden, sie seien tot! Vielmehr sind sie lebendig; jedoch nehmt ihr es nicht wahr.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "أَمْوَٰتٌۢ ۚ",
+          "role": "other",
+          "focus": true,
+          "simple": "Tote ohne Regung wie die übrigen Toten.",
+          "deep": "Die Verneinung des geistigen Todes und des Todes im Barzakh; denn der Märtyrer lebt und genießt die Versorgung seines Herrn im Paradies.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:154",
+              "excerpt": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم",
+              "excerpt_translation": {
+                "text": "Und sagt nicht über diejenigen, die auf dem Weg Allahs getötet werden, sie seien tot! Vielmehr sind sie lebendig; jedoch nehmt ihr es nicht wahr.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "بَلْ",
+          "role": "other",
+          "focus": true,
+          "simple": "Eine Berichtigung zur Bestätigung ihres vollkommenen Barzakh-Lebens.",
+          "deep": "Eine Partikel der Berichtigung und Zurückweisung der Annahme des Todes; vielmehr sind sie lebendig im Inneren grüner Vögel, die im Paradies umherfliegen, wo immer sie wollen.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie die entschiedene Korrektur gegenüber jemandem, der die eingesponnene Puppe sieht und nicht weiß, dass sie nun als freier Schmetterling fliegt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+              "excerpt_translation": {
+                "text": "Und sagt nicht über diejenigen, die auf dem Weg Allahs getötet werden, sie seien tot! Vielmehr sind sie lebendig; jedoch nehmt ihr es nicht wahr.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "أَحْيَآءٌۭ",
+          "role": "other",
+          "focus": true,
+          "simple": "Lebendig bei ihrem Herrn, versorgt in einem ehrenvollen Barzakh-Leben.",
+          "deep": "Ein vollkommeneres und höheres Leben als das Leben der Menschen im Diesseits; begnadet mit Versorgung und Wohlgefallen in der Nähe des Allerbarmers.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "Wie ein geehrter Gast im königlichen Palast, der in den höchsten Stufen des Wohllebens lebt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+              "excerpt_translation": {
+                "text": "Und sagt nicht über diejenigen, die auf dem Weg Allahs getötet werden, sie seien tot! Vielmehr sind sie lebendig; jedoch nehmt ihr es nicht wahr.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَلَـٰكِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Aber",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "لَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Kein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "تَشْعُرُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ihr erfasst das Wesen ihres Lebens mit euren diesseitigen Sinnen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 155,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَنَبْلُوَنَّكُم",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Bei Allah, Wir werden euch gewiss durch Prüfungen testen, um den Wahrhaftigen vom Lügner zu unterscheiden.",
+          "deep": "Verstärkung durch das bekräftigende Lam und das schwere Nun der Bekräftigung: ein beständiges Gesetz Allahs, um die Reihen zu läutern und den standhaften Geduldigen vom verzagten Murrenden zu scheiden.",
+          "interpretations": [],
+          "motif": "four_pillars",
+          "analogy": "Wie das Schmelzen von Gold im Feuer, um das reine, lautere Metall von den Schlacken zu trennen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:155",
+              "excerpt": "أخبر تعالى أنه لا بد أن يبتلي عباده بالمحن, ليتبين الصادق من الكاذب, والجازع من الصابر",
+              "excerpt_translation": {
+                "text": "Und Wir werden euch ganz gewiss mit ein wenig Furcht und Hunger und Mangel an Besitz, Seelen und Früchten prüfen. Doch verkünde frohe Botschaft den Geduldigen,",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "بِشَىْءٍۢ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": false,
+          "gloss": "mit einem geringen, durch Allahs Barmherzigkeit erträglichen Maß",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "مِّنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْخَوْفِ",
+          "role": "other",
+          "focus": true,
+          "simple": "Die Furcht vor Feinden und Gefahren.",
+          "deep": "Die Prüfung durch Furcht, um Geduld und Vertrauen auf Allah einzuüben; so verwandelt Allah die Furcht der Gläubigen in Sicherheit und Festigung.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "Wie eine vorübergehende Dunkelheit, in der sich der Einsichtige darin übt, die Kerze der Hoffnung zu entzünden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "ولنختبرنكم بشيء يسير من الخوف، ومن الجوع، وبنقص من الأموال بتعسر الحصول عليها، أو ذهابها",
+              "excerpt_translation": {
+                "text": "Und Wir werden euch ganz gewiss mit ein wenig Furcht und Hunger und Mangel an Besitz, Seelen und Früchten prüfen. Doch verkünde frohe Botschaft den Geduldigen,",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "وَٱلْجُوعِ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "und Mangel an Nahrung und Lebensmitteln",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَنَقْصٍۢ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "und Verlust und Minderung",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "مِّنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَمْوَٰلِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "der Besitztümer durch Verderb oder Verlust",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَٱلْأَنفُسِ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "der geliebten Menschen durch Tod oder Märtyrertum",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَٱلثَّمَرَٰتِ ۗ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "der Ernten und Feldfrüchte durch Plagen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَبَشِّرِ",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Verkünde, o Prophet, den Geduldigen die frohe Botschaft eines guten Ausgangs und des Paradieses.",
+          "deep": "Ein Befehl zur frohen Botschaft – zur Ehrung der geduldigen, auf Lohn hoffenden Menschen, die die gewaltige Gabe und den großen Ersatz von Allah erlangt haben.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Wie die Verkündung des Erfolgs und die Ehrung der Standhaften nach dem Bestehen der härtesten Prüfungsstufen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة",
+              "excerpt_translation": {
+                "text": "Und Wir werden euch ganz gewiss mit ein wenig Furcht und Hunger und Mangel an Besitz, Seelen und Früchten prüfen. Doch verkünde frohe Botschaft den Geduldigen,",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "ٱلصَّـٰبِرِينَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Diejenigen, die dem Unglück mit Zufriedenheit und dem Ausspruch der Rückkehr zu Allah begegnen.",
+          "deep": "Die Beschreibung derer, die die frohe Botschaft Allahs verdienen: die Geduldigen mit ihren Zungen, Herzen und Gliedern, ohne Groll und ohne Verdruss.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie fest verankerte Berge, die von stürmischen Winden nicht erschüttert werden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة",
+              "excerpt_translation": {
+                "text": "Und Wir werden euch ganz gewiss mit ein wenig Furcht und Hunger und Mangel an Besitz, Seelen und Früchten prüfen. Doch verkünde frohe Botschaft den Geduldigen,",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 156,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Diese Geduldigen, die",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "إِذَآ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "wenn",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "أَصَـٰبَتْهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "sie trifft",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مُّصِيبَةٌۭ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": true,
+          "simple": "Alles, was das Herz oder den Körper an Widrigkeiten des Diesseits schmerzt.",
+          "deep": "Das Unglück ist allgemein und umfasst den Verlust geliebter Menschen, die Minderung des Besitzes, Krankheit und jedes Leid, das den Gläubigen trifft und bei dem er geduldig bleibt.",
+          "interpretations": [],
+          "motif": "rain_lightning",
+          "analogy": "Wie ein plötzlicher kalter Wind, dem der Kluge begegnet, indem er sein Gewand fest um sich schließt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:156",
+              "excerpt": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه",
+              "excerpt_translation": {
+                "text": "die, wenn sie ein Unglück trifft, sagen: „Wir gehören fürwahr Allah, und zu Ihm kehren wir zurück.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "قَالُوٓا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "mit Gewissheit den Ausspruch der Rückkehr zu Allah sprechen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِنَّا",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Ein Bekenntnis vollkommener Dienerschaft: Wir gehören Allah und stehen unter Seiner Lenkung.",
+          "deep": "Ein Anerkennen der absoluten Herrschaft Allahs; denn der Diener und alles, was er besitzt, gehören seinem Herrn – nimmt Er etwas davon, so hat Er lediglich Sein anvertrautes Gut zurückgenommen.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "Wie jemand, der ein anvertrautes Gut seinem rechtmäßigen Eigentümer mit zufriedener, ruhiger Seele zurückgibt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:156",
+              "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء",
+              "excerpt_translation": {
+                "text": "die, wenn sie ein Unglück trifft, sagen: „Wir gehören fürwahr Allah, und zu Ihm kehren wir zurück.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "لِلَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Name der Majestät: der wahre Eigentümer, dessen Beschluss niemand abwenden kann.",
+          "deep": "Das Zurückführen der gesamten Angelegenheit auf Allah in Ergebung, Zufriedenheit und Hingabe an Seine vollkommene Weisheit.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:156",
+              "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء",
+              "excerpt_translation": {
+                "text": "die, wenn sie ein Unglück trifft, sagen: „Wir gehören fürwahr Allah, und zu Ihm kehren wir zurück.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَإِنَّآ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "und gewiss wir",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "إِلَيْهِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "zu Seinem Urteil und Seiner Vergeltung",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "رَٰجِعُونَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "werden durch Tod und Auferstehung zu Ihm zurückkehren, damit Er uns den Lohn der Geduld voll auszahlt.",
+          "deep": "Die Gewissheit der Rückkehr zu Allah tröstet über jedes Unglück hinweg; denn das Diesseits ist ein Durchgangsort, die Begegnung ist nahe und der Lohn bei Ihm ist reichlich.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie der müde Reisende, dem die Mühsal des Weges leicht wird, weil er weiß, dass er seiner Heimat nahe ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:156",
+              "excerpt": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه",
+              "excerpt_translation": {
+                "text": "die, wenn sie ein Unglück trifft, sagen: „Wir gehören fürwahr Allah, und zu Ihm kehren wir zurück.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 157,
+      "words": [
+        {
+          "i": 1,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Jene Geduldigen, die sich zu Allah zurückwenden",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "عَلَيْهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "auf ihnen im Besonderen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "صَلَوَٰتٌۭ",
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "focus": true,
+          "simple": "duftendes Lob, rühmende Erwähnung und Vergebung ihrer Sünden von Allah.",
+          "deep": "Die Unbestimmtheit dient der Hervorhebung: Segnungen (Salawat) von Allah bedeuten Sein Lob für sie in der höchsten Versammlung, Seine Vergebung für ihre Sünden und die Erhöhung ihrer Ränge.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Wie hohe königliche Orden, die an die Brust der standhaften, treuen Menschen geheftet werden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:157",
+              "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر",
+              "excerpt_translation": {
+                "text": "Jene sind es, denen Segnungen von ihrem Herrn und Barmherzigkeit zuteil werden, und jene sind die Rechtgeleiteten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "مِّن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "رَّبِّهِمْ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": true,
+          "simple": "ihr großzügiger Herr, der Seine Freunde mit Güte und Huld erzieht.",
+          "deep": "Die Hinzufügung der Herrschaft (Rububiyya) weist auf die vollkommene Wohltat und Fürsorge für Seine geduldigen Diener hin und darauf, dass Er ihnen ihren Lohn ohne Abrechnung auszahlt.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:157",
+              "excerpt": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد",
+              "excerpt_translation": {
+                "text": "Jene sind es, denen Segnungen von ihrem Herrn und Barmherzigkeit zuteil werden, und jene sind die Rechtgeleiteten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَرَحْمَةٌۭ ۖ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Eine weite Barmherzigkeit, die sie mit Ruhe und dem Paradies überschüttet.",
+          "deep": "Die Anreihung der Barmherzigkeit an die Segnungen: Sie umfasst, dass Er ihnen im Diesseits Geduld gewährt und sie im Jenseits mit bleibender Wonne ehrt.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Wie dichter Schatten und kühles Wasser, das den Erschöpften nach der Mittagshitze der Wüste umgibt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:157",
+              "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر",
+              "excerpt_translation": {
+                "text": "Jene sind es, denen Segnungen von ihrem Herrn und Barmherzigkeit zuteil werden, und jene sind die Rechtgeleiteten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "وَأُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "und jene",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "هُمُ",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "sie allein und niemand sonst",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلْمُهْتَدُونَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "die Rechtgeleiteten auf dem Weg der Besonnenheit und der Standhaftigkeit in Krisen.",
+          "deep": "Die Beschränkung der Rechtleitung auf sie; denn sie erkannten die Wahrheit, sprachen die Rückkehr zu Allah aus, blieben beim ersten Schock standhaft und ernteten die reifen Früchte der Geduld.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Wie der geschickte Kapitän, der sein Schiff durch den Sturm steuert, ohne vom Kurs der Rettung abzuweichen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:157",
+              "excerpt": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد",
+              "excerpt_translation": {
+                "text": "Jene sind es, denen Segnungen von ihrem Herrn und Barmherzigkeit zuteil werden, und jene sind die Rechtgeleiteten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Womit wappnet sich der Gläubige gegen die Wechselfälle und Prüfungen des Lebens, und welchen Rang haben die Märtyrer und die Geduldigen bei Allah?",
+    "options": [
+      {
+        "text": "Die Rettung liegt in Verzweiflung und Groll beim Eintreten einer Prüfung und in der Annahme, die Märtyrer seien vergängliche Tote.",
+        "correct": false
+      },
+      {
+        "text": "Im Suchen von Beistand durch Geduld und Gebet, in der Gewissheit, dass die Märtyrer lebendig sind und versorgt werden, sowie im Begegnen der Prüfungen mit dem Ausspruch der Rückkehr und der Ergebung in Allah.",
+        "correct": true
+      },
+      {
+        "text": "Prüfungen sind ein Zeichen für den dauerhaften Zorn Allahs und kein Gesetz zur Läuterung von Aufrichtigkeit und Geduld.",
+        "correct": false
+      },
+      {
+        "text": "Der besondere Beistand Allahs durch Hilfe und Unterstützung gilt allen Menschen – Gläubigen wie Ungläubigen – gleichermaßen.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Untersuche die Verse, um Allahs Beistand für die Geduldigen, das Fortleben der Seelen der Märtyrer und das Bekenntnis der Rückkehr zu sehen: «إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ».",
+    "inspect": [
+      {
+        "position": 4,
+        "ayah": 153,
+        "word": "ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ",
+        "label": "Die größte geistige Waffe des Gläubigen angesichts der Schicksalsschläge der Zeit.",
+        "motif": "sirat_path"
+      },
+      {
+        "position": 10,
+        "ayah": 154,
+        "word": "بَلْ أَحْيَآءٌۭ وَلَـٰكِن لَّا تَشْعُرُونَ",
+        "label": "Das erhabene Barzakh-Leben der Märtyrer auf dem Weg Allahs und ihre bleibende Wonne.",
+        "motif": "time_oath"
+      },
+      {
+        "position": 6,
+        "ayah": 156,
+        "word": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+        "label": "Das Wort des Tauhid und der Rückkehr zu Allah, das jedes geprüfte Herz tröstet.",
+        "motif": "hereafter_horizon"
+      },
+      {
+        "position": 3,
+        "ayah": 157,
+        "word": "أُو۟لَـٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌۭ مِّن رَّبِّهِمْ وَرَحْمَةٌۭ",
+        "label": "Die dreifache Krone der Geduldigen: Allahs Segnungen, Seine gewaltige Barmherzigkeit und das Ehrenzeichen der Rechtleitung.",
+        "motif": "ascension_light"
+      }
+    ],
+    "salvation": {
+      "action": "Das Festhalten an Geduld und Gebet, die vollkommene Ergebung in Allahs Fügung durch den Ausspruch der Rückkehr und das geduldige Ertragen von Prüfungen um des Lohnes willen, um Segnungen und Barmherzigkeit zu erlangen.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:153",
+          "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+          "excerpt_translation": {
+            "text": "O die ihr glaubt, sucht Hilfe in der Geduld und im Gebet! Wahrlich, Allah ist mit den Geduldigen.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/153",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:157",
+          "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر",
+          "excerpt_translation": {
+            "text": "Jene sind es, denen Segnungen von ihrem Herrn und Barmherzigkeit zuteil werden, und jene sind die Rechtgeleiteten.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/157",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "istireja_shield",
+      "trigger": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+      "explanation": "Die Ruhe der Ergebung und das Erlöschen des Feuers der Verzweiflung, wenn man die Wirklichkeit von Allahs Eigentum und die Gewissheit der Rückkehr zu Ihm verinnerlicht.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:156",
+          "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء",
+          "excerpt_translation": {
+            "text": "die, wenn sie ein Unglück trifft, sagen: „Wir gehören fürwahr Allah, und zu Ihm kehren wir zurück.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/156",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "martyr_light",
+      "trigger": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌۭ",
+      "explanation": "Das Bewusstsein für die Heiligkeit der Aufopferung auf dem Weg Allahs und das erhabene Barzakh-Leben der rechtschaffenen Märtyrer.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:154",
+          "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+          "excerpt_translation": {
+            "text": "Und sagt nicht über diejenigen, die auf dem Weg Allahs getötet werden, sie seien tot! Vielmehr sind sie lebendig; jedoch nehmt ihr es nicht wahr.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/154",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

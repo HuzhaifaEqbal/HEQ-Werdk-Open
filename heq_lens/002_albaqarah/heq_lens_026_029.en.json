@@ -1,0 +1,2673 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:26",
+      "status": "ok",
+      "chars": 10267
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:26",
+      "status": "ok",
+      "chars": 32468
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:26",
+      "status": "ok",
+      "chars": 2873
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:26",
+      "status": "ok",
+      "chars": 798
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:26",
+      "status": "ok",
+      "chars": 6773
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:27",
+      "status": "ok",
+      "chars": 7018
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:27",
+      "status": "ok",
+      "chars": 17883
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:27",
+      "status": "ok",
+      "chars": 1896
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:27",
+      "status": "ok",
+      "chars": 392
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:27",
+      "status": "ok",
+      "chars": 3704
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:28",
+      "status": "ok",
+      "chars": 3878
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:28",
+      "status": "ok",
+      "chars": 24343
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:28",
+      "status": "ok",
+      "chars": 711
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:28",
+      "status": "ok",
+      "chars": 464
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:28",
+      "status": "ok",
+      "chars": 3788
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:29",
+      "status": "ok",
+      "chars": 8598
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:29",
+      "status": "ok",
+      "chars": 29728
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:29",
+      "status": "ok",
+      "chars": 2357
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:29",
+      "status": "ok",
+      "chars": 381
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:29",
+      "status": "ok",
+      "chars": 17290
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "Al-Baqarah",
+      "journey": {
+        "opening_question": "When Allah strikes parables using the smallest of His creatures like the mosquito and the obstinate person grows too arrogant to reflect on them, how do you see the signs of wisdom and miraculousness in minute creation and the stages of life?",
+        "options": [
+          "I reflect on Allah's wondrous handiwork in the tiniest creatures and do not disdain reflecting on the parables of the Quran",
+          "I beware of the ways of defiance: breaking Allah's covenants, severing kinship ties, and spreading corruption on earth",
+          "I contemplate the stages of my life: I was nothingness, then my Lord gave me life, then He causes me to die, then He brings me back to life",
+          "I know that Allah subjugated all that is on earth for us out of grace and mercy so we may use it to aid our obedience to Him",
+          "I have certainty that Allah turned to the heaven and fashioned them into seven heavens, and He is Knowing of all things"
+        ],
+        "glasses_line": "The parables of the Quran are guidance for the believers and a trial for the defiantly disobedient; and the One who created the mosquito, subjugated the earth, and built seven heavens alone deserves monotheistic worship.",
+        "inspect": [
+          "Striking a parable with a mosquito and what is above it shows perfection of wisdom and challenges the idols' inability to create the tiniest creature",
+          "The defiantly disobedient person breaks Allah's covenant and severs what He commanded to be joined of kinship ties and rights of faith, and his end is manifest loss",
+          "The stages of creation—from non-existence to life, then death, then resurrection—are a decisive proof compelling the intellect to monotheism",
+          "Subjugating the earth's benefits and fashioning the seven heavens prove the vastness of His dominion and the perfection of Allah's all-encompassing knowledge"
+        ],
+        "salvation": {
+          "action": "Venerating the speech of Allah and its parables, fulfilling pacts and covenants, upholding ties of kinship and loyalty to believers, and having certainty in resurrection and gathering after death.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:26",
+              "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+              "excerpt_translation": {
+                "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:26",
+              "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+              "excerpt_translation": {
+                "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:27",
+              "excerpt": "وهذا يعم العهد الذي بينهم وبينه والذي بينهم وبين عباده الذي أكده عليهم",
+              "excerpt_translation": {
+                "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 26,
+          "words": [
+            {
+              "i": 1,
+              "text": "۞ إِنَّ",
+              "focus": true,
+              "role": "Emphasis",
+              "motif": "hereafter_horizon",
+              "simple": "A particle of emphasis affirming a majestic sacred truth regarding the wisdom of striking parables.",
+              "deep": "A decisive divine rebuttal to the polytheists' and hypocrites' objection to striking parables with the fly and the spider, clarifying Allah's consummate wisdom in doing so.",
+              "gloss": null,
+              "analogy": "Like a decisive official proclamation dispelling every doubt or baseless argument raised against the leader's wisdom.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, the Wise, the All-Knowing, exalted above refraining from clarifying the truth through whatever parable He wills.",
+              "deep": "The Name of Majesty; the Great Creator who does not disdain striking parables with both His minute and grand creation to manifest His wondrous power.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of negation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "يَسْتَحْىِۦٓ",
+              "focus": true,
+              "role": "other",
+              "motif": "prayer_prostration",
+              "simple": "He does not leave off or refrain from striking parables, because one is not shy of clarifying the truth.",
+              "deep": "Modesty (al-haya') is an attribute of perfection that restrains from what is ugly, and Allah's greatness does not prevent Him from striking parables with small creatures just as He strikes them with large ones.",
+              "gloss": null,
+              "analogy": "Like a learned physician who does not disdain examining the tiniest microscopic germs in order to diagnose the illness and prescribe the cure.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لا يستحيي من الحق . المعنى لا يأمر بالحياء فيه ، ولا يمتنع من ذكره .قوله تعالى",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "أَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The infinitival 'an'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَضْرِبَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "To explain and clarify to people",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "مَثَلًۭا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A likeness and remarkable state clarifying unseen meanings",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Indefinite for minimizing or emphatic, meaning 'whatever parable it may be'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "بَعُوضَةًۭ",
+              "focus": true,
+              "role": "Indefiniteness for variety",
+              "motif": "creation_many",
+              "simple": "The insect of the mosquito—small in size, yet immense in the wonder of its creation and structure.",
+              "deep": "Striking the parable with the mosquito displays His minute power: He placed in it a hollow proboscis, wings, and a biological system that amazes minds, while idols are helpless to create it.",
+              "gloss": null,
+              "analogy": "Like a microscopic electronic chip containing billions of transistors with supreme precision.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ولو كان تمثيلا بأصغر شيء، كالبعوضة والذباب ونحو ذلك، مما ضربه الله مثلا لِعَجْز",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "فَمَا",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The coordinating 'fa' with the relative 'ma'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "فَوْقَهَا ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "What is above it in largeness, such as the fly and spider, or in smallness and minuteness.",
+              "deep": "It can mean above it in size—such as larger insects and animals—or above it in smallness and weakness, showing Allah's power running through every atom.",
+              "gloss": null,
+              "analogy": "Like a precision scale measuring colossal celestial bodies and infinitesimal atoms on one balance.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فأما المؤمنون فيعلمون حكمة الله في التمثيل بالصغير والكبير من خلقه، وأما الكفار",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "What is above it in largeness and size, such as the fly and the spider.",
+                  "who": "Qatadah, Ibn Jarir, and the majority",
+                  "sources": [
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:26",
+                      "excerpt": "فأما المؤمنون فيعلمون حكمة الله في التمثيل بالصغير والكبير من خلقه، وأما الكفار",
+                      "excerpt_translation": {
+                        "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "What is above it in smallness, minuteness, and weakness, such as a mosquito's wing.",
+                  "who": "A group of exegetes and a narration from Ibn Abbas",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:26",
+                      "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                      "excerpt_translation": {
+                        "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 12,
+              "text": "فَأَمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The detailing particle 'amma' (as for) showing the division of people regarding the parable",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Those who",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "ءَامَنُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Believed in Allah and His Messenger",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "فَيَعْلَمُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "They know with resolute certainty the wondrous wisdom of Allah in striking this parable.",
+              "deep": "Resolute knowledge: the people of faith know that Allah's speech is entirely wisdom, truth, and light, so not the slightest doubt or objection enters their hearts.",
+              "gloss": null,
+              "analogy": "Like an optics scientist who understands the precise geometric laws behind every reflection of light.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "أَنَّهُ",
+              "focus": false,
+              "role": "Emphasis",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The particle 'anna' with its pronoun referring back to the parable",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱلْحَقُّ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "book_guidance",
+              "simple": "Truthfulness, justice, and consummate wisdom matching reality.",
+              "deep": "Firm truth in which there is no doubt—the truthful speech of Al-Rahman containing guidance for hearts and removal of uncertainties.",
+              "gloss": null,
+              "analogy": "Like a self-evident mathematical truth leaving no room for doubt or dispute.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "رَّبِّهِمْ ۖ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Their Lord and Creator who nurtures them with His blessings and guides them with His Book.",
+              "deep": "Annexing Lordship to the believers' pronoun honors them and shows His care, gentleness, and strengthening of their hearts upon certainty.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "وَأَمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "'Amma' introducing the state of the contrasting second group",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Those who",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "كَفَرُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They denied and grew arrogant against accepting the truth",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "فَيَقُولُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They say in mockery, objection, and ignorance",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "مَاذَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A mocking, rejecting interrogative noun",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "أَرَادَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Intended and meant",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 26,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, Possessor of complete wisdom, to whom the disbelievers object out of their ignorance and foolishness.",
+              "deep": "The Name of Majesty; the verse quotes the disbelievers' statement made in mockery and ignorance of Allah's wisdom and planning in striking parables with lowly things.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فَيَسْخرون ويقولون: ما مراد الله مِن ضَرْب المثل بهذه الحشرات الحقيرة؟ ويجيبهم",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "وكأن في هذا, جوابا لمن أنكر ضرب الأمثال في الأشياء الحقيرة، واعترض على الله في",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 27,
+              "text": "بِهَـٰذَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "By this parable, which they deem contemptible",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 28,
+              "text": "مَثَلًۭا ۘ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An accusative noun of specification (tamyiz)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 29,
+              "text": "يُضِلُّ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "He turns away from the truth and forsakes whoever grows arrogant and mocks the Quranic parables.",
+              "deep": "Misguiding is just divine abandonment: He leaves the obstinate one to himself and his whims in recompense for his denial, so hearing the verses only increases him in blindness and error.",
+              "gloss": null,
+              "analogy": "Like one who deliberately extinguishes the road lamp with his own hand and falls into a dark pit.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ويجيبهم الله بأن المراد هو الاختبار، وتمييز المؤمن من الكافر; لذلك يصرف الله",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى، كما اقتضت حكمته وفضله هداية من",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 30,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Because of this parable and their denial of it",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 31,
+              "text": "كَثِيرًۭا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A great number of defiant deniers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 32,
+              "text": "وَيَهْدِى",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "And He grants success through the light and proofs of parables to the people of faith and certainty.",
+              "deep": "Guidance is Allah's facilitation and aid for the believer; he increases in faith and reflection upon his Lord's wondrous handiwork and wisdom in every verse and parable.",
+              "gloss": null,
+              "analogy": "Like the break of a bright dawn that dispels all confusion and clearly reveals the landmarks of the safe road.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ويوفق به غيرهم إلى مزيد من الإيمان والهداية. والله تعالى لا يظلم أحدًا; لأنه لا",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 33,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Through the parable and reflecting on its wisdom",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 34,
+              "text": "كَثِيرًۭا ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A vast multitude of truthful believers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 35,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The resumptive 'waw' and negative 'ma' preparing for restriction",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 36,
+              "text": "يُضِلُّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "He turns away from facilitation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 37,
+              "text": "بِهِۦٓ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "By this parable and the Quran",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 38,
+              "text": "إِلَّا",
+              "focus": true,
+              "role": "Exception",
+              "motif": "diverging_paths",
+              "simple": "A particle of restriction confining misguidance to those who exit obedience to Allah by their own choice.",
+              "deep": "A construction of restriction and exclusive exception confining misguidance to the rebellious, defiantly disobedient—out of Allah's justice, for He does not wrong people in the least.",
+              "gloss": null,
+              "analogy": "Like a sturdy door shut against salvation in the face of one who refused to enter and chose to stay out in the deadly open.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى، كما اقتضت حكمته وفضله هداية من",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لأنه لا يَصْرِف عن الحق إلا الخارجين عن",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 39,
+              "text": "ٱلْفَـٰسِقِينَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "guidance_beacon",
+              "simple": "Those exiting obedience to Allah and His messengers, rebelling against His commands and prohibitions.",
+              "deep": "Defiance (al-fisq) is exiting obedience; they defied by breaking covenants, severing kinship ties, and spreading corruption, so Allah requited them with deprivation of the light of guidance.",
+              "gloss": null,
+              "analogy": "Like a ripe date that bursts out of its skin, spoiling and becoming contaminated with rot.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "والفسق نوعان: نوع مخرج من الدين، وهو الفسق المقتضي للخروج من الإيمان; كالمذكور",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لأنه لا يَصْرِف عن الحق إلا الخارجين عن",
+                  "excerpt_translation": {
+                    "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 27,
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun describing the defiantly disobedient to expose their ugly traits",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "يَنقُضُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "people_many",
+              "simple": "They break and annul Allah's solemn covenants after ratifying and binding them.",
+              "deep": "Breaking (al-naqd) is undoing a firmly tied pact; they break the covenant of monotheism and the commands of the messengers after they were confirmed with proofs and evidences.",
+              "gloss": null,
+              "analogy": "Like one who unravels the strands of a tightly braided rope thread by thread until it becomes single and weak.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:27",
+                  "excerpt": "النقض : إفساد ما أبرمته من بناء أو حبل أو عهد . والنقاضة ما نقض من حبل الشعر .",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عَهْدَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Allah's injunction and covenant taken for monotheism and following",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱللَّهِ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah's supreme covenant of monotheism, obedience, and following His messengers and books.",
+              "deep": "Annexing the covenant to Allah magnifies its gravity and obligates fulfilling it; whoever breaks his Lord's covenant incurs the greatest sin and loss.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:27",
+                  "excerpt": "هو وصية الله إلى خلقه, وأمره إياهم بما أمرهم به من طاعته, ونهيه إياهم عما نهاهم",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "وهذا يعم العهد الذي بينهم وبينه والذي بينهم وبين عباده الذي أكده عليهم",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مِنۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "بَعْدِ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "After its ratification and confirmation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "مِيثَـٰقِهِۦ",
+              "focus": true,
+              "role": "other",
+              "motif": "dua_hands_ascend",
+              "simple": "Its binding and reinforcement through messengers, books, intellects, and sound innate nature.",
+              "deep": "Al-mithaq is a solemn, binding covenant; they broke it after Allah established decisive proofs against them and took their pledges to submit to His obedience.",
+              "gloss": null,
+              "analogy": "Like an official contract sealed with stamps, signatures, and witnesses that a traitor openly tears apart.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "الذي أكده عليهم بالمواثيق الثقيلة والإلزامات، فلا يبالون بتلك المواثيق; بل",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَيَقْطَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "They separate and sever what Allah obligated to be joined of kinship ties and the rights of believers.",
+              "deep": "Severing is the opposite of joining; they deliberately divide what Allah commanded to unite—maintaining family ties, harmony among believers, and loyalty to the messengers.",
+              "gloss": null,
+              "analogy": "Like one who cuts off the water and electricity network from harmonious residential neighborhoods.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "مَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Which",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "أَمَرَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "He obligated and urged",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, the Commander of kinship ties, mercy, loyalty, and reconciliation.",
+              "deep": "The Name of Majesty; Allah's command and judgment are binding truth, and severing what He ordered joined is blatant defiance and transgression of His limits.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:27",
+                  "excerpt": "هو وصية الله إلى خلقه, وأمره إياهم بما أمرهم به من طاعته, ونهيه إياهم عما نهاهم",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "بِهِۦٓ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "To be joined",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "أَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The infinitival 'an' in the position of an appositive",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "يُوصَلَ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "To be joined through faith, maintaining kinship ties, supporting the righteous, and benevolence.",
+              "deep": "Allah commanded joining the rope of monotheism, loyalty to messengers and believers, maintaining kinship ties, and kindness to creation; yet the defiantly disobedient inverted this and severed it.",
+              "gloss": null,
+              "analogy": "Like bridges of love and kinship connecting hearts and strengthening the fabric of society.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "وَيُفْسِدُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "people_many",
+              "simple": "They strive in evil, disbelief, sins, and turning people away from the path of Allah.",
+              "deep": "Spreading corruption on earth occurs through disbelief, calling to misguidance, stirring strife, severing kinship ties, and shedding blood unlawfully.",
+              "gloss": null,
+              "analogy": "Like one who plants thorns and landmines along a safe road traveled by peaceful pedestrians.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "معتاضين عنها بالفسق والقطيعة; والعمل بالمعاصي; وهو: الإفساد في الأرض. فـ {",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "فِى",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱلْأَرْضِ ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Allah's earth",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A distant demonstrative pronoun showing the lowness of their rank",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "هُمُ",
+              "focus": true,
+              "role": "Restriction / Exclusivity",
+              "motif": "balance_to_zero",
+              "simple": "A separating pronoun confining complete loss exclusively to these defiantly disobedient ones.",
+              "deep": "Restricting absolute loss to them because they forfeited eternal bliss and Allah's pleasure, exchanging them for lasting punishment.",
+              "gloss": null,
+              "analogy": "Like confining the label of total bankruptcy to a merchant whose entire fleet sank, leaving him indebted and owning nothing.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "أولئك هم الخاسرون في الدنيا",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "فحصر الخسارة فيهم; لأن خسرانهم عام في كل أحوالهم; ليس لهم نوع من الربح؛ لأن كل",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "ٱلْخَـٰسِرُونَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "balance_to_zero",
+              "simple": "The ruined ones deprived of all goodness and success in this world and the Hereafter.",
+              "deep": "Making 'the losers' definite with the generic 'al-' denotes encompassing all loss: they lost faith, their souls, and Paradise, and earned the displeasure of the Compeller.",
+              "gloss": null,
+              "analogy": "Like one who lost his provisions, mount, and destination on his journey and fell captive into his enemies' hands.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "فحصر الخسارة فيهم; لأن خسرانهم عام في كل أحوالهم; ليس لهم نوع من الربح؛ لأن كل",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "أولئك هم الخاسرون في الدنيا",
+                  "excerpt_translation": {
+                    "text": "those who break the covenant of Allah after it has been ratified, sever bonds that Allah has commanded to be maintained[1], and spread corruption in the land. It is they who are the losers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 28,
+          "words": [
+            {
+              "i": 1,
+              "text": "كَيْفَ",
+              "focus": true,
+              "role": "other",
+              "motif": "covenant_scroll",
+              "simple": "An interrogative of astonishment, rebuke, and denial at their immense disbelief and foolishness of mind.",
+              "deep": "A rhetorical question of astonished rebuke: how can disbelief occur from you when the decisive proof of Allah's power and oneness stands witnessed within your very selves?",
+              "gloss": null,
+              "analogy": "Like one marveling at someone who sees the sun blazing in the middle of the sky and then denies the existence of daytime.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "هذا استفهام بمعنى التعجب والتوبيخ والإنكار، أي: كيف يحصل منكم الكفر بالله; الذي",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "تَكْفُرُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "You deny and associate others with Him in worship",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "بِٱللَّهِ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "In Allah, the One and Only, the Giver of life and Decreer of death and resurrection.",
+              "deep": "The Name of Majesty; disbelieving in the Creator who brought man into existence after nothingness and surrounded him with His blessings is the ugliest form of ingratitude and injustice.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول تعالى محتجا على وجوده وقدرته ، وأنه الخالق المتصرف في عباده : ( كيف تكفرون",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "وَكُنتُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The circumstantial 'waw' with 'kana'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "أَمْوَٰتًۭا",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "Non-existent, having no existence in the loins of your fathers and the dust of the earth.",
+              "deep": "The first death: you were non-existent, unmentioned, and without souls—drops of fluid and lifeless dust before the breathing of the soul.",
+              "gloss": null,
+              "analogy": "Like a dry grain of wheat lying still in the soil with no pulse or life before rain falls.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "وكنتم أمواتا فأحياكم ) أي : قد كنتم عدما فأخرجكم إلى الوجود ، كما قال تعالى : (",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول: لم تكونوا شيئًا فخلقكم، ثم يميتكم، ثم يحييكم يومَ القيامة.577- حدثنا محمد",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَأَحْيَـٰكُمْ ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "Then He breathed the soul into you and brought you into living existence, hearing and seeing in this world.",
+              "deep": "The first giving of life: He created you as well-proportioned human beings and bestowed upon you life, senses, and faculties so you may benefit, reason, and worship Him.",
+              "gloss": null,
+              "analogy": "Like the dawn of life breaking in a living creature seeing light for the very first time in existence.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "وكنتم أمواتا فأحياكم ) أي : قد كنتم عدما فأخرجكم إلى الوجود ، كما قال تعالى : (",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A coordinating conjunction indicating sequence with an interval",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "يُمِيتُكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "He seizes your souls upon the completion of your appointed terms in the worldly abode.",
+              "deep": "The second death: ending worldly life and the body returning to dust and the barzakh, with none able to repel His decree and term.",
+              "gloss": null,
+              "analogy": "Like drawing the curtain on a stage of action once the allotted time expires.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يميتكم بعد انقضاء آجالكم التي حددها لكم، ثم يعيدكم أحياء يوم البعث، ثم إليه",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يميتكم عند استكمال آجالكم; ويجازيكم في القبور; ثم يحييكم بعد البعث والنشور;",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A coordinating conjunction indicating sequence with an interval",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "يُحْيِيكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "He resurrects you alive from your graves on the Day of Resurrection for reckoning and full recompense.",
+              "deep": "The second giving of life—resurrection after death: He who was able to originate creation the first time without a prior model finds repeating it even easier by rational analogy.",
+              "gloss": null,
+              "analogy": "Like reviving barren earth with a downpour of rain so it brings forth its crops lush and green.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول: لم تكونوا شيئًا فخلقكم، ثم يميتكم، ثم يحييكم يومَ القيامة.577- حدثنا محمد",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A coordinating conjunction",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "إِلَيْهِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "To Allah alone for reckoning",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "تُرْجَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "You will return to His judgment and decree so He may requite every person for what his hands put forward.",
+              "deep": "The inevitable return to Allah, so He may repay the doer of good for his goodness and requite the evildoer with His justice; for your Lord wrongs no one.",
+              "gloss": null,
+              "analogy": "Like travelers whose roads diverged yet whose final station is one and unavoidable.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم إليه ترجعون; فيجازيكم الجزاء الأوفى، فإذا كنتم في تصرفه; وتدبيره; وبره; وتحت",
+                  "excerpt_translation": {
+                    "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 29,
+          "words": [
+            {
+              "i": 1,
+              "text": "هُوَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A detached subject pronoun—namely Allah, the Sole Creator",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun in the nominative case as predicate",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "خَلَقَ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "He brought into existence, originated, and subjugated for your benefits and livelihoods everything on earth.",
+              "deep": "Reminding of the favor of creation: He created everything on the face of the earth out of mercy and kindness to humanity, which is also evidence that the default ruling on beneficial things is purity and permissibility.",
+              "gloss": null,
+              "analogy": "Like a grand palace whose owner furnished it with every piece of furniture and amenity for the comfort and honor of its resident.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:29",
+                  "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:29",
+                  "excerpt": "الأولى : \" خلق \" معناه اخترع وأوجد بعد العدم . وقد يقال في الإنسان : \" خلق \"",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "لَكُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "For your benefits and interests, O children of Adam",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Whatever it may be",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فِى",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ٱلْأَرْضِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The earth with all its vegetation, minerals, waters, and animals",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "جَمِيعًۭا",
+              "focus": true,
+              "role": "Emphasis",
+              "motif": "creation_many",
+              "simple": "Emphasis of comprehensiveness and inclusion of all the earth's bounties and benefits for humanity.",
+              "deep": "He subjugated for humanity everything on earth without exception so it may be used to cultivate the world and worship their Lord alone.",
+              "gloss": null,
+              "analogy": "Like a bountiful banquet containing every kind of wholesome food, made entirely permissible to the guest.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:29",
+                  "excerpt": "نَعَمْ والله سخر لكم ما في الأرض (100) .القول في تأويل قوله تعالى:  ثُمَّ",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A coordinating conjunction indicating sequence in narration",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ٱسْتَوَىٰٓ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "He turned, rose, and ascended to creating the heaven in a manner befitting His majesty and greatness.",
+              "deep": "An elevation (istiwa') befitting His majesty, the Exalted, without asking how and without likening Him to creation; He turned to creating the heaven while it was smoke, then perfected and fashioned its structure by His power.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "إِلَى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "'Ila' (to) conveying the implied meaning of intending and turning toward",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The upper expanse which was smoke",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "فَسَوَّىٰهُنَّ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "He perfected their creation, balanced them, and completed their structure with utmost precision, free of any flaw or rift.",
+              "deep": "Fashioning (al-taswiyah) is perfecting and balancing creation; He made them seven cohesive, masterfully built heavens with no splitting and no disparity.",
+              "gloss": null,
+              "analogy": "Like an architectural masterpiece of exact proportions, free of any defect or crack.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "سَبْعَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The number of heavens created in layers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "سَمَـٰوَٰتٍۢ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "time_oath",
+              "simple": "Seven heavens in layers, cohesive and harmonious, of utmost greatness and vastness.",
+              "deep": "Creating the seven heavens is a dazzling proof of the vastness of His dominion, might, and greatness to which all necks submit.",
+              "gloss": null,
+              "analogy": "Like colossal cosmic domes rising in layers of vastness, beauty, and light.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "وَهُوَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The resumptive 'waw' with the pronoun of Majesty",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "بِكُلِّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A word of generality and comprehensiveness",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "شَىْءٍ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Of His creation and decreed matters",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "عَلِيمٌۭ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "blessing_rain",
+              "simple": "One of Allah's Most Beautiful Names: His knowledge encompasses every minute and great thing in the universe.",
+              "deep": "Al-Alim (the All-Knowing): complete in knowledge, who knows the secret and what is even more hidden; not even an atom's weight in the heavens or earth escapes Him, and He encompasses all things.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "وهو بكل شيء عليم. فعِلْمُه -سبحانه- محيط بجميع ما",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:29",
+                  "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي",
+                  "excerpt_translation": {
+                    "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "insect_mosquito_or_spider",
+      "label_ar": "A mosquito or a tiny insect",
+      "opens": {
+        "surah": 2,
+        "ayah": 26
+      },
+      "why": "Allah struck a parable with the mosquito to demonstrate His immense wisdom and miraculousness in His tiniest creation, and as a challenge to whoever grows too arrogant to reflect on His signs.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:26",
+          "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+          "excerpt_translation": {
+            "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:26",
+          "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+          "excerpt_translation": {
+            "text": "Allah is not ashamed to give a similitude of a mosquito or even something less [significant][1]. As for those who believe, they know that this is the truth from their Lord; but those who disbelieve say, “What does Allah mean by this similitude?” He causes many to go astray thereby and guides many thereby, but He causes none to go astray except the rebellious –",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/26",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "tombstone_or_shroud",
+      "label_ar": "A grave or a scene reminding of death",
+      "opens": {
+        "surah": 2,
+        "ayah": 28
+      },
+      "why": "The stages of life and death—bringing into existence after nothingness, then causing death, then reviving for reckoning on the Day of Resurrection—are proof of Allah's power.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:28",
+          "excerpt": "فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي",
+          "excerpt_translation": {
+            "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:28",
+          "excerpt": "ثم يميتكم عند استكمال آجالكم; ويجازيكم في القبور; ثم يحييكم بعد البعث والنشور;",
+          "excerpt_translation": {
+            "text": "How can you disbelieve in Allah, when you were lifeless, then He gave you life, then He will cause you to die, then He will bring you back to life again, then to Him you will be returned?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/28",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "night_sky_seven_heavens",
+      "label_ar": "A star-studded sky or cosmic horizon",
+      "opens": {
+        "surah": 2,
+        "ayah": 29
+      },
+      "why": "Fashioning the seven layered heavens, perfecting their structure, and creating everything on earth are proofs of complete power and all-encompassing knowledge.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:29",
+          "excerpt": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد",
+          "excerpt_translation": {
+            "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:29",
+          "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي",
+          "excerpt_translation": {
+            "text": "It is He Who created for you all that is in the earth, then He turned towards the heaven and formed it into seven heavens, and He is All-Knowing of everything.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/29",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In verse 2:26, exegetes clarified its occasion of revelation as refuting the objection of the polytheists and hypocrites to striking parables with lowly things like the fly, spider, and mosquito.",
+    "In verse 2:28, exegetes documented the two deaths and two lives: dead in the loins of fathers before the breathing of the soul, then alive in this world, then dead in the graves, then alive on the Day of Resurrection and Gathering."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

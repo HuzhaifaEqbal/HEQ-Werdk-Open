@@ -1,0 +1,2673 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:26",
+      "status": "ok",
+      "chars": 10267
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:26",
+      "status": "ok",
+      "chars": 32468
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:26",
+      "status": "ok",
+      "chars": 2873
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:26",
+      "status": "ok",
+      "chars": 798
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:26",
+      "status": "ok",
+      "chars": 6773
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:27",
+      "status": "ok",
+      "chars": 7018
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:27",
+      "status": "ok",
+      "chars": 17883
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:27",
+      "status": "ok",
+      "chars": 1896
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:27",
+      "status": "ok",
+      "chars": 392
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:27",
+      "status": "ok",
+      "chars": 3704
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:28",
+      "status": "ok",
+      "chars": 3878
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:28",
+      "status": "ok",
+      "chars": 24343
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:28",
+      "status": "ok",
+      "chars": 711
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:28",
+      "status": "ok",
+      "chars": 464
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:28",
+      "status": "ok",
+      "chars": 3788
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:29",
+      "status": "ok",
+      "chars": 8598
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:29",
+      "status": "ok",
+      "chars": 29728
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:29",
+      "status": "ok",
+      "chars": 2357
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:29",
+      "status": "ok",
+      "chars": 381
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:29",
+      "status": "ok",
+      "chars": 17290
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "al-Baqara",
+      "journey": {
+        "opening_question": "Wenn Allah Gleichnisse mit Seinen kleinsten Geschöpfen wie der Mücke prägt und der Widerspenstige sich hochmütig weigert, darüber nachzusinnen: Wie erkennst du die Zeichen der Weisheit und Unnachahmlichkeit in der feinen Schöpfung und den Stufen des Lebens?",
+        "options": [
+          "Ich bedenke Allahs wunderbare Schöpfung in den kleinsten Lebewesen und bin mir nicht zu stolz, über die Gleichnisse des Korans nachzusinnen",
+          "Ich hüte mich vor den Wegen des Frevels: dem Brechen der Bündnisse Allahs, dem Zerreißen der Verwandtschaftsbande und dem Unheilstiften auf Erden",
+          "Ich denke über die Stufen meines Lebens nach: Ich war nichts, da gab mir mein Herr Leben, dann lässt Er mich sterben und erweckt mich wieder zum Leben",
+          "Ich weiß, dass Allah uns alles auf der Erde aus Huld und Barmherzigkeit dienstbar gemacht hat, damit wir uns damit im Gehorsam gegen Ihn stärken",
+          "Ich bin gewiss, dass Allah sich dem Himmel zuwandte, sie als sieben Himmel ebenmäßig gestaltete und über alles allwissend ist"
+        ],
+        "glasses_line": "Die Gleichnisse des Korans sind Rechtleitung für die Gläubigen und Prüfung für die Frevler; und Wer die Mücke erschaffen, die Erde dienstbar gemacht und sieben Himmel erbaut hat, hat allein Anspruch auf den Monotheismus.",
+        "inspect": [
+          "Das Prägen des Gleichnisses mit der Mücke und dem, was darüber hinausgeht, zeigt vollkommene Weisheit und entlarvt die Unfähigkeit der Götzen, auch nur das kleinste Geschöpf zu erschaffen",
+          "Der Frevler bricht Allahs Bund und zerreißt, was Er zu verbinden gebot – an Verwandtschaftsbanden und Rechten des Glaubens –, und sein Ende ist offenkundiger Verlust",
+          "Die Stufen der Schöpfung vom Nichts zum Leben, dann zum Tod und zur Auferstehung sind ein unwiderlegbarer Beweis, der den Verstand zum Monotheismus verpflichtet",
+          "Das Dienstbarmachen der Güter der Erde und die Gestaltung der sieben Himmel beweisen die Weite Seiner Herrschaft und die Vollkommenheit Seines allumfassenden Wissens"
+        ],
+        "salvation": {
+          "action": "Hochachtung vor Allahs Wort und Seinen Gleichnissen, Treue zu Bündnissen und Verträgen, Pflege der Verwandtschaftsbande und Loyalität zu den Gläubigen sowie feste Gewissheit über Auferstehung und Wiedererweckung nach dem Tod.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:26",
+              "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+              "excerpt_translation": {
+                "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:26",
+              "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+              "excerpt_translation": {
+                "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:27",
+              "excerpt": "وهذا يعم العهد الذي بينهم وبينه والذي بينهم وبين عباده الذي أكده عليهم",
+              "excerpt_translation": {
+                "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 26,
+          "words": [
+            {
+              "i": 1,
+              "text": "۞ إِنَّ",
+              "focus": true,
+              "role": "Bekräftigung",
+              "motif": "hereafter_horizon",
+              "simple": "Bekräftigungspartikel, die eine gewichtige religiöse Wahrheit über die Weisheit des Prägens von Gleichnissen feststellt.",
+              "deep": "Eine entschiedene Antwort Allahs auf die Beanstandung der Beigeseller und Heuchler wegen der Gleichnisse von Fliege und Spinne; so zeigte Allah Seine vollkommene Weisheit darin.",
+              "gloss": null,
+              "analogy": "Wie eine entschiedene amtliche Erklärung, die jeden Zweifel und jedes nichtige Gerede über die Weisheit des Herrschers zerstreut.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Allweise und Allwissende, ist erhaben darüber, die Darlegung der Wahrheit durch irgendein Gleichnis, das Er will, zu unterlassen.",
+              "deep": "Der Name der Majestät (Allah); der gewaltige Schöpfer, der sich nicht scheut, Gleichnisse mit Seinen feinsten wie Seinen größten Geschöpfen zu prägen, um Seine wunderbare Macht zu zeigen.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "يَسْتَحْىِۦٓ",
+              "focus": true,
+              "role": "other",
+              "motif": "prayer_prostration",
+              "simple": "Er unterlässt nicht und scheut sich nicht, Gleichnisse zu prägen, denn man schämt sich nicht, die Wahrheit darzulegen.",
+              "deep": "Schamhaftigkeit ist eine Eigenschaft der Vollkommenheit, die vor Hässlichem abhält; doch Seine Erhabenheit hindert Allah nicht daran, Gleichnisse mit kleinen Geschöpfen ebenso zu prägen wie mit großen.",
+              "gloss": null,
+              "analogy": "Wie ein gelehrter Arzt, der sich nicht zu schade ist, die winzigsten mikroskopischen Keime zu untersuchen, um die Krankheit zu erkennen und das Heilmittel zu verschreiben.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لا يستحيي من الحق . المعنى لا يأمر بالحياء فيه ، ولا يمتنع من ذكره .قوله تعالى",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "أَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Infinitivpartikel „an“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَضْرِبَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Er legt dar und verdeutlicht den Menschen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "مَثَلًۭا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ein Gleichnis und einen bemerkenswerten Zustand, der verborgene Bedeutungen veranschaulicht",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Unbestimmt zur Verringerung oder verstärkend – das heißt: welches Gleichnis auch immer",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "بَعُوضَةًۭ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Vielfalt",
+              "motif": "creation_many",
+              "simple": "Die Mücke – klein an Größe, doch gewaltig in der Wunderbarkeit ihrer Erschaffung und ihres Baus.",
+              "deep": "Das Gleichnis wurde mit der Mücke geprägt, um Seine feine Macht zu zeigen: Er stattete sie mit einem hohlen Stechrüssel, Flügeln und einem lebenden Organismus aus, der den Verstand in Staunen versetzt, während die Götzen unfähig sind, sie zu erschaffen.",
+              "gloss": null,
+              "analogy": "Wie ein winziger Mikrochip, der Milliarden Transistoren mit höchster Präzision enthält.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ولو كان تمثيلا بأصغر شيء، كالبعوضة والذباب ونحو ذلك، مما ضربه الله مثلا لِعَجْز",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "فَمَا",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion Fa mit dem Relativpronomen „ma“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "فَوْقَهَا ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Was darüber hinausgeht – an Größe wie Fliege und Spinne oder an Kleinheit und Feinheit.",
+              "deep": "Es kann bedeuten: was größer ist als sie, wie größere Insekten und Tiere, oder was sie an Kleinheit und Schwäche noch übertrifft, um zu zeigen, dass Allahs Macht jedes kleinste Teilchen durchdringt.",
+              "gloss": null,
+              "analogy": "Wie ein feines Messgerät, das gewaltige Himmelskörper und winzigste Atome mit demselben Maßstab erfasst.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فأما المؤمنون فيعلمون حكمة الله في التمثيل بالصغير والكبير من خلقه، وأما الكفار",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Was über ihr an Größe und Umfang steht, wie die Fliege und die Spinne.",
+                  "who": "Qatada, Ibn Dscharir und die Mehrheit",
+                  "sources": [
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:26",
+                      "excerpt": "فأما المؤمنون فيعلمون حكمة الله في التمثيل بالصغير والكبير من خلقه، وأما الكفار",
+                      "excerpt_translation": {
+                        "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Was über sie an Kleinheit, Feinheit und Schwäche hinausgeht, wie der Flügel einer Mücke.",
+                  "who": "Eine Gruppe von Exegeten und eine Überlieferung von Ibn Abbas",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:26",
+                      "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                      "excerpt_translation": {
+                        "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 12,
+              "text": "فَأَمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Gliederungspartikel „amma“ zur Darlegung der Spaltung der Menschen angesichts des Gleichnisses",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Bestimmtheit",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Diejenigen, die",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "ءَامَنُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An Allah und Seinen Gesandten geglaubt haben",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "فَيَعْلَمُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "So sind sie fest und sicher überzeugt von Allahs wunderbarer Weisheit im Prägen dieses Gleichnisses.",
+              "deep": "Das feste Wissen: Die Leute des Glaubens wissen, dass Allahs Wort gänzlich Weisheit, Wahrheit und Licht ist, sodass in ihren Herzen nicht der geringste Zweifel oder Widerspruch aufkommt.",
+              "gloss": null,
+              "analogy": "Wie ein Optiker, der die genauen geometrischen Gesetze hinter jeder Lichtbrechung erkennt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "أَنَّهُ",
+              "focus": false,
+              "role": "Bekräftigung",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Konjunktion „anna“ mit ihrem auf das Gleichnis bezogenen Pronomen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱلْحَقُّ",
+              "focus": true,
+              "role": "Bestimmtheit",
+              "motif": "book_guidance",
+              "simple": "Die Wahrhaftigkeit, Gerechtigkeit und vollkommene, der Wirklichkeit entsprechende Weisheit.",
+              "deep": "Die feste Wahrheit ohne jeden Zweifel: das wahrhaftige Wort des Allerbarmers, das Rechtleitung für die Herzen und Widerlegung der Zweifel enthält.",
+              "gloss": null,
+              "analogy": "Wie eine eindeutige mathematische Wahrheit, bei der es keinen Raum für Zweifel oder Streit gibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Von",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "رَّبِّهِمْ ۖ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Ihrem Herrn und Schöpfer, Der sie mit Seinen Gaben erzieht und sie durch Sein Buch rechtleitet.",
+              "deep": "Die Verbindung von „Herr“ mit dem Pronomen der Gläubigen dient ihrer Ehrung und zeigt Seine Fürsorge und Güte für sie sowie die Festigung ihrer Herzen in der Gewissheit.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "وَأَمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Gliederungspartikel „amma“ zur Darlegung des Zustands der zweiten, entgegengesetzten Gruppe",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Bestimmtheit",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Diejenigen, die",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "كَفَرُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Sie leugneten und weigerten sich hochmütig, die Wahrheit anzunehmen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "فَيَقُولُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Sie sagen spöttisch, widersprechend und unwissend",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "مَاذَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ablehnendes, spöttisches Fragewort",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "أَرَادَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Beabsichtigte und meinte",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 26,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Besitzer vollkommener Weisheit, gegen Den die Ungläubigen in ihrer Unwissenheit und Torheit Einspruch erheben.",
+              "deep": "Der Name der Majestät (Allah); der Zusammenhang des Verses gibt die Rede der Ungläubigen wieder, die aus Spott und Unkenntnis über Allahs Weisheit und Planung bei Gleichnissen mit kleinen Dingen spotten.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فَيَسْخرون ويقولون: ما مراد الله مِن ضَرْب المثل بهذه الحشرات الحقيرة؟ ويجيبهم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "وكأن في هذا, جوابا لمن أنكر ضرب الأمثال في الأشياء الحقيرة، واعترض على الله في",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 27,
+              "text": "بِهَـٰذَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Mit diesem Gleichnis, das sie geringachten",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 28,
+              "text": "مَثَلًۭا ۘ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Spezifizierender Akkusativ (Tamyiz)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 29,
+              "text": "يُضِلُّ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "Er wendet von der Wahrheit ab und lässt im Stich, wer sich hochmütig über die Gleichnisse des Korans erhebt und ihrer spottet.",
+              "deep": "Das Irreführen ist ein gerechtes Im-Stich-Lassen durch Allah: Er überlässt den Widerspenstigen sich selbst und seinen Gelüsten als Vergeltung für sein Leugnen, sodass das Hören der Verse seine Verblendung und seinen Irrtum nur noch mehrt.",
+              "gloss": null,
+              "analogy": "Wie jemand, der die Weglampe absichtlich mit eigener Hand auslöscht und in eine dunkle Grube stürzt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ويجيبهم الله بأن المراد هو الاختبار، وتمييز المؤمن من الكافر; لذلك يصرف الله",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى، كما اقتضت حكمته وفضله هداية من",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 30,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Wegen dieses Gleichnisses und ihres Leugnens desselben",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 31,
+              "text": "كَثِيرًۭا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Eine große Zahl leugnender Frevler",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 32,
+              "text": "وَيَهْدِى",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "Und Er gibt den Leuten des Glaubens und der Gewissheit durch das Licht der Gleichnisse und ihrer Beweise Gelingen.",
+              "deep": "Rechtleitung ist Allahs Beistand und Hilfe für den Gläubigen: Er nimmt zu an Glauben und an Nachsinnen über die wunderbare Schöpfung seines Herrn und Seine Weisheit in jedem Vers und Gleichnis.",
+              "gloss": null,
+              "analogy": "Wie das Anbrechen einer strahlenden Morgendämmerung, die jede Verwirrung vertreibt und die Wegzeichen des sicheren Pfades klar sichtbar macht.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ويوفق به غيرهم إلى مزيد من الإيمان والهداية. والله تعالى لا يظلم أحدًا; لأنه لا",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 33,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Durch das Gleichnis und das Nachsinnen über seine Weisheit",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 34,
+              "text": "كَثِيرًۭا ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Eine große Schar aufrichtiger Gläubiger",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 35,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Wiederaufnehmendes Waw mit der verneinenden Partikel „ma“ zur Vorbereitung der Einschränkung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 36,
+              "text": "يُضِلُّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Er wendet vom Gelingen ab",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 37,
+              "text": "بِهِۦٓ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Durch dieses Gleichnis und den Koran",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 38,
+              "text": "إِلَّا",
+              "focus": true,
+              "role": "Ausnahme",
+              "motif": "diverging_paths",
+              "simple": "Einschränkungspartikel, die das Irreführen allein auf jene beschränkt, die aus eigener Wahl den Gehorsam gegenüber Allah verlassen.",
+              "deep": "Ein Stilmittel der Einschränkung und offenen Ausnahme, das das Irreführen auf die rebellischen Frevler beschränkt – aus Gerechtigkeit Allahs, denn Er tut den Menschen kein Unrecht.",
+              "gloss": null,
+              "analogy": "Wie eine feste Tür zur Rettung, die sich vor dem schließt, der nicht eintreten wollte und lieber im tödlichen Freien blieb.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى، كما اقتضت حكمته وفضله هداية من",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لأنه لا يَصْرِف عن الحق إلا الخارجين عن",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 39,
+              "text": "ٱلْفَـٰسِقِينَ",
+              "focus": true,
+              "role": "Bestimmtheit",
+              "motif": "guidance_beacon",
+              "simple": "Diejenigen, die den Gehorsam gegenüber Allah und Seinen Gesandten verlassen und sich gegen Seine Gebote und Verbote auflehnen.",
+              "deep": "Frevel (Fisq) ist das Verlassen des Gehorsams: Sie frevelten durch das Brechen der Bündnisse, das Zerreißen der Verwandtschaftsbande und das Unheilstiften, sodass Allah ihnen mit dem Entzug des Lichts der Rechtleitung vergalt.",
+              "gloss": null,
+              "analogy": "Wie eine reife Frucht, die aus ihrer Schale platzt, verdirbt und von Fäulnis befallen wird.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "والفسق نوعان: نوع مخرج من الدين، وهو الفسق المقتضي للخروج من الإيمان; كالمذكور",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لأنه لا يَصْرِف عن الحق إلا الخارجين عن",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 27,
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Bestimmtheit",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Relativpronomen als Attribut zu den Frevlern zur Darlegung ihrer hässlichen Eigenschaften",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "يَنقُضُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "people_many",
+              "simple": "Sie brechen und lösen die bekräftigten Bündnisse Allahs nach deren Abschluss und Besiegelung.",
+              "deep": "Naqd bedeutet das Auflösen eines fest geknüpften Bundes: Sie brechen den Bund des Monotheismus und die Gebote der Gesandten, nachdem diese durch Argumente und Beweise bekräftigt wurden.",
+              "gloss": null,
+              "analogy": "Wie jemand, der die Stränge eines fest gedrehten Seiles Faden für Faden aufdröselt, bis es dünn und schwach wird.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:27",
+                  "excerpt": "النقض : إفساد ما أبرمته من بناء أو حبل أو عهد . والنقاضة ما نقض من حبل الشعر .",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عَهْدَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Allahs Vermächtnis und Bund zum Monotheismus und zur Gefolgschaft",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱللَّهِ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Der größte Bund Allahs: Monotheismus, Gehorsam und Gefolgschaft gegenüber Seinen Gesandten und Büchern.",
+              "deep": "Die Verbindung des Bundes mit Allah dient seiner Erhöhung und verpflichtet zur Treue; wer den Bund seines Herrn bricht, lädt die größte Sünde und den größten Verlust auf sich.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:27",
+                  "excerpt": "هو وصية الله إلى خلقه, وأمره إياهم بما أمرهم به من طاعته, ونهيه إياهم عما نهاهم",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "وهذا يعم العهد الذي بينهم وبينه والذي بينهم وبين عباده الذي أكده عليهم",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مِنۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Von",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "بَعْدِ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Nach seiner Festigung und Bekräftigung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "مِيثَـٰقِهِۦ",
+              "focus": true,
+              "role": "other",
+              "motif": "dua_hands_ascend",
+              "simple": "Seiner Bekräftigung und Verbindlichmachung durch die Gesandten, die Bücher, den Verstand und die gesunde natürliche Veranlagung.",
+              "deep": "Al-Mithaq ist der feierlich bekräftigte Bund; sie brachen ihn, nachdem Allah eindeutige Beweise gegen sie aufgerichtet und ihnen das Gelöbnis des Gehorsams abgenommen hatte.",
+              "gloss": null,
+              "analogy": "Wie ein amtlicher, mit Siegeln, Unterschriften und Zeugen beglaubigter Vertrag, den der Verräter offen zerreißt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "الذي أكده عليهم بالمواثيق الثقيلة والإلزامات، فلا يبالون بتلك المواثيق; بل",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَيَقْطَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Sie trennen und zerreißen, was Allah zu verbinden gebot – an Verwandtschaftsbanden und Rechten der Gläubigen.",
+              "deep": "Das Zerreißen ist das Gegenteil des Verbindens: Sie trennen absichtlich, was Allah zu vereinen gebot – die Pflege der Verwandtschaft, die Eintracht unter den Gläubigen und die Loyalität zu den Gesandten.",
+              "gloss": null,
+              "analogy": "Wie jemand, der das Wasser- und Stromnetz zu friedlich zusammenlebenden Wohnvierteln kappt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "مَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Welche",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "أَمَرَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Er verpflichtete und rief dazu auf",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, Der Verbindung, Barmherzigkeit, Loyalität und Aussöhnung gebietet.",
+              "deep": "Der Name der Majestät (Allah); Allahs Befehl und Urteil sind verbindliche Wahrheit, und das Zerreißen dessen, was Er zu verbinden gebot, ist offener Abfall und Überschreitung Seiner Grenzen.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:27",
+                  "excerpt": "هو وصية الله إلى خلقه, وأمره إياهم بما أمرهم به من طاعته, ونهيه إياهم عما نهاهم",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "بِهِۦٓ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Zu verbinden",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "أَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Infinitivpartikel „an“ in der Stellung einer Apposition",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "يُوصَلَ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "Dass es durch Glauben, Pflege der Verwandtschaftsbande, Verbundenheit mit den Rechtschaffenen und Güte verbunden werde.",
+              "deep": "Allah gebot, das Band des Monotheismus, die Loyalität zu den Gesandten und Gläubigen, die Verwandtschaftsbande und die Güte gegenüber den Geschöpfen zu wahren – doch die Frevler kehrten dies um und zerrissen es.",
+              "gloss": null,
+              "analogy": "Wie Brücken der Liebe und Verwandtschaft, die die Herzen verbinden und das Gefüge der Gesellschaft zusammenhalten.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "وَيُفْسِدُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "people_many",
+              "simple": "Sie trachten nach Bösem, Unglauben und Sünden und halten die Menschen vom Weg Allahs ab.",
+              "deep": "Das Unheilstiften auf Erden geschieht durch Unglauben, Aufruf zum Irrtum, Schüren von Zwietracht, Zerreißen der Verwandtschaftsbande und unrechtmäßiges Blutvergießen.",
+              "gloss": null,
+              "analogy": "Wie jemand, der Dornen und Minen auf einem sicheren Weg auslegt, den friedliche Fußgänger beschreiten.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "معتاضين عنها بالفسق والقطيعة; والعمل بالمعاصي; وهو: الإفساد في الأرض. فـ {",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "فِى",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱلْأَرْضِ ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Allahs Erde",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Demonstrativpronomen der Ferne, um die Niedrigkeit ihres Ranges anzuzeigen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "هُمُ",
+              "focus": true,
+              "role": "Einschränkung / Ausschließlichkeit",
+              "motif": "balance_to_zero",
+              "simple": "Trennungspronomen, das den vollständigen Verlust ausschließlich diesen Frevlern zuschreibt.",
+              "deep": "Die Beschränkung des absoluten Verlustes auf sie, weil sie sich selbst die ewige Glückseligkeit und Allahs Wohlgefallen verspielten und stattdessen bleibende Strafe eintauschten.",
+              "gloss": null,
+              "analogy": "Wie die Zuschreibung des völligen Bankrotts allein an einen Kaufmann, dessen gesamte Flotte gesunken ist und der verschuldet und mittellos zurückbleibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "أولئك هم الخاسرون في الدنيا",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "فحصر الخسارة فيهم; لأن خسرانهم عام في كل أحوالهم; ليس لهم نوع من الربح؛ لأن كل",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "ٱلْخَـٰسِرُونَ",
+              "focus": true,
+              "role": "Bestimmtheit",
+              "motif": "balance_to_zero",
+              "simple": "Die Zugrundegehenden, die jedes Guten und jedes Erfolgs im Diesseits wie im Jenseits beraubt sind.",
+              "deep": "Der bestimmte Artikel bei „Al-Khasirun“ drückt das Ausschöpfen des Verlustes aus: Sie verloren den Glauben, sich selbst und das Paradies und zogen den Zorn des Allmächtigen auf sich.",
+              "gloss": null,
+              "analogy": "Wie jemand, der auf seiner Reise Proviant, Reittier und Ziel verlor und in die Gefangenschaft seiner Feinde geriet.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "فحصر الخسارة فيهم; لأن خسرانهم عام في كل أحوالهم; ليس لهم نوع من الربح؛ لأن كل",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "أولئك هم الخاسرون في الدنيا",
+                  "excerpt_translation": {
+                    "text": "die Allahs Bund nach seiner Abmachung brechen und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und (die) auf der Erde Unheil stiften. Jene sind die Verlierer.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/27",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 28,
+          "words": [
+            {
+              "i": 1,
+              "text": "كَيْفَ",
+              "focus": true,
+              "role": "other",
+              "motif": "covenant_scroll",
+              "simple": "Frage der Verwunderung, des Tadels und der Missbilligung angesichts ihres gewaltigen Unglaubens und der Torheit ihres Verstandes.",
+              "deep": "Eine tadelnde, erstaunte Frage: Wie könnt ihr ungläubig sein, wo doch der eindeutige Beweis für Allahs Macht und Einheit in euch selbst gegenwärtig und sichtbar ist?",
+              "gloss": null,
+              "analogy": "Wie jemand, der sich über einen Menschen wundert, der die Sonne hoch am Himmel aufgehen sieht und dennoch das Dasein des Tages leugnet.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "هذا استفهام بمعنى التعجب والتوبيخ والإنكار، أي: كيف يحصل منكم الكفر بالله; الذي",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "تَكْفُرُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ihr leugnet und gesellt Ihm andere in der Anbetung bei",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "بِٱللَّهِ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "An Allah, den Einen, Einzigen, den Spender des Lebens und Bestimmer von Tod und Auferstehung.",
+              "deep": "Der Name der Majestät (Allah); der Unglaube an den Schöpfer, Der den Menschen aus dem Nichts ins Dasein rief und ihn mit Seinen Gaben umgab, ist die hässlichste Art der Undankbarkeit und des Unrechts.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول تعالى محتجا على وجوده وقدرته ، وأنه الخالق المتصرف في عباده : ( كيف تكفرون",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "وَكُنتُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Zustands-Waw mit „kana“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "أَمْوَٰتًۭا",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "Ein Nichts ohne Existenz in den Lenden eurer Väter und im Staub der Erde.",
+              "deep": "Der erste Tod: Ihr wart nichts, ohne Erwähnung und ohne Seele – Tropfen und leblose Erde vor dem Einhauchen des Geistes.",
+              "gloss": null,
+              "analogy": "Wie ein trockenes Weizenkorn, das reglos in der Erde liegt – ohne Puls und ohne Leben, bevor das Wasser fällt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "وكنتم أمواتا فأحياكم ) أي : قد كنتم عدما فأخرجكم إلى الوجود ، كما قال تعالى : (",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول: لم تكونوا شيئًا فخلقكم، ثم يميتكم، ثم يحييكم يومَ القيامة.577- حدثنا محمد",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَأَحْيَـٰكُمْ ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "Da hauchte Er euch den Geist ein und brachte euch als Lebende hervor, die im Diesseits hören und sehen.",
+              "deep": "Die erste Belebung: Er erschuf euch als wohlgeformte Menschen und schenkte euch Leben, Sinne und Verstand, damit ihr Nutzen zieht, begreift und Ihn anbetet.",
+              "gloss": null,
+              "analogy": "Wie das Aufleuchten des Morgens des Lebens in einem Lebewesen, das zum ersten Mal das Licht der Welt erblickt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "وكنتم أمواتا فأحياكم ) أي : قد كنتم عدما فأخرجكم إلى الوجود ، كما قال تعالى : (",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion, die zeitliche Abfolge und Abstand anzeigt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "يُمِيتُكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "Er nimmt eure Seelen hinweg, wenn eure festgesetzte Frist im Diesseits abgelaufen ist.",
+              "deep": "Der zweite Tod: das Ende des weltlichen Lebens und die Rückkehr des Leibes in die Erde und in den Zwischenzustand (Barzakh) – und niemand kann Seinen Beschluss und Seine Frist abwenden.",
+              "gloss": null,
+              "analogy": "Wie das Fallen des Vorhangs auf der Bühne des Handelns nach Ablauf der dafür festgesetzten Zeit.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يميتكم بعد انقضاء آجالكم التي حددها لكم، ثم يعيدكم أحياء يوم البعث، ثم إليه",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يميتكم عند استكمال آجالكم; ويجازيكم في القبور; ثم يحييكم بعد البعث والنشور;",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion für zeitliche Abfolge",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "يُحْيِيكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "Er erweckt euch am Tag der Auferstehung lebendig aus euren Gräbern zur Abrechnung und vollständigen Vergeltung.",
+              "deep": "Die zweite Belebung: die Auferstehung nach dem Tod; denn Wer zur ersten Erschaffung ohne jedes Vorbild fähig war, für Den ist die Wiedererschaffung nach vernünftigem Ermessen noch leichter.",
+              "gloss": null,
+              "analogy": "Wie das Beleben einer toten Erde durch kräftigen Regen, sodass sie grüne, frische Saat hervorbringt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول: لم تكونوا شيئًا فخلقكم، ثم يميتكم، ثم يحييكم يومَ القيامة.577- حدثنا محمد",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "إِلَيْهِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Zu Allah allein zur Abrechnung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "تُرْجَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "Ihr gelangt vor Sein Urteil und Seinen Richtspruch, damit Er jedem Menschen vergilt, was seine Hände vorausgeschickt haben.",
+              "deep": "Die unausweichliche Rückkehr zu Allah, damit Er dem Wohltäter seine Wohltat voll vergilt und den Übeltäter gerecht richtet – denn dein Herr tut niemandem Unrecht.",
+              "gloss": null,
+              "analogy": "Wie Reisende, deren Wege sich trennten, deren Endstation aber ein und dieselbe ist, der niemand entkommt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم إليه ترجعون; فيجازيكم الجزاء الأوفى، فإذا كنتم في تصرفه; وتدبيره; وبره; وتحت",
+                  "excerpt_translation": {
+                    "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 29,
+          "words": [
+            {
+              "i": 1,
+              "text": "هُوَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Selbstständiges Subjektpronomen, das heißt Allah, Der allein erschafft",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Relativpronomen im Nominativ als Prädikat",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "خَلَقَ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "Er brachte hervor, erschuf und machte alles auf der Erde zu eurem Nutzen und Lebensunterhalt dienstbar.",
+              "deep": "Die Erinnerung an die Gunst der Schöpfung: Er erschuf alles auf der Erdoberfläche aus Barmherzigkeit und Güte gegenüber dem Menschen – und ein Beweis dafür, dass die Grundregel bei nutzbaren Dingen Reinheit und Erlaubtheit ist.",
+              "gloss": null,
+              "analogy": "Wie ein gewaltiger Palast, den sein Besitzer mit allem Mobiliar und allen Einrichtungen zur Bequemlichkeit und Ehre seines Bewohners ausgestattet hat.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:29",
+                  "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:29",
+                  "excerpt": "الأولى : \" خلق \" معناه اخترع وأوجد بعد العدم . وقد يقال في الإنسان : \" خلق \"",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "لَكُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Zu eurem Nutzen und eurem Wohl, ihr Kinder Adams",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Alles, was es auch immer sei",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فِى",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ٱلْأَرْضِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Erde mit allem, was auf ihr an Pflanzen, Bodenschätzen, Wasser und Tieren ist",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "جَمِيعًۭا",
+              "focus": true,
+              "role": "Bekräftigung",
+              "motif": "creation_many",
+              "simple": "Bekräftigung der Vollständigkeit und Allumfassendheit aller Güter und Nutzen der Erde für den Menschen.",
+              "deep": "Er machte dem Menschen alles auf der Erde ausnahmslos dienstbar, damit er es für die Kultivierung der Erde und die Anbetung seines Herrn allein einsetzt.",
+              "gloss": null,
+              "analogy": "Wie eine reich gedeckte Tafel mit allen Arten von Köstlichkeiten, die dem Gast in ihrer Gesamtheit freigegeben wurde.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:29",
+                  "excerpt": "نَعَمْ والله سخر لكم ما في الأرض (100) .القول في تأويل قوله تعالى:  ثُمَّ",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion der zeitlichen Abfolge in der Erzählung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ٱسْتَوَىٰٓ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "Er wandte sich zu, erhob sich und richtete sich zur Erschaffung des Himmels, wie es Seiner Majestät und Größe gebührt.",
+              "deep": "Ein Sich-Zuwenden (Istiwa'), das Seiner Majestät gebührt, ohne Wie-Frage und ohne Vergleich: Er wandte sich zur Erschaffung des Himmels, als er noch Rauch war, festigte seinen Bau und gestaltete ihn ebenmäßig durch Seine Macht.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "إِلَى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "„Ila“ (zu), um die Bedeutung des Sich-Zuwenden und Ausrichtens einzuschließen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Höhe, die Rauch war",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "فَسَوَّىٰهُنَّ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "Er vollendete ihre Erschaffung, glich sie aus und errichtete sie in höchster Vollkommenheit ohne Mangel und ohne Riss.",
+              "deep": "Taswiya bedeutet das Vollenden und ebenmäßige Gestalten der Schöpfung: Er machte sie zu sieben fest gefügten, vollkommen erbauten Himmeln ohne Spalt und ohne Ungleichmäßigkeit.",
+              "gloss": null,
+              "analogy": "Wie ein architektonisches Bauwerk von vollkommenen Proportionen, frei von jedem Fehler und jedem Riss.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "سَبْعَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Zahl der übereinander erschaffenen Himmel",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "سَمَـٰوَٰتٍۢ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "time_oath",
+              "simple": "Sieben übereinanderliegende, fest gefügte und harmonisch geordnete Himmel von gewaltiger Größe und Weite.",
+              "deep": "Die Erschaffung der sieben Himmel ist ein strahlender Beweis für die Weite Seiner Herrschaft, Seine Allgewalt und Seine Größe, vor der sich die Nacken beugen.",
+              "gloss": null,
+              "analogy": "Wie gewaltige kosmische Kuppeln, die an Weite, Schönheit und Licht zunehmen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "وَهُوَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Wiederaufnehmendes Waw mit dem Pronomen der Majestät",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "بِكُلِّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ein Wort der Allgemeinheit und Allumfassendheit",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "شَىْءٍ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Von Seiner Schöpfung und dem in Seiner Macht Stehenden",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "عَلِيمٌۭ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "blessing_rain",
+              "simple": "Einer der schönsten Namen Allahs: Sein Wissen umfasst alles Kleine und Große im Universum.",
+              "deep": "Al-Alim: vollkommen allwissend, Der das Geheime und noch Verborgenere kennt; nicht das Gewicht eines Stäubchens in den Himmeln oder auf der Erde entgeht Ihm, und Er umfasst alles mit Seinem Wissen.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "وهو بكل شيء عليم. فعِلْمُه -سبحانه- محيط بجميع ما",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:29",
+                  "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي",
+                  "excerpt_translation": {
+                    "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "insect_mosquito_or_spider",
+      "label_ar": "Die Mücke oder das winzige Insekt",
+      "opens": {
+        "surah": 2,
+        "ayah": 26
+      },
+      "why": "Allah prägte das Gleichnis mit der Mücke, um Seine gewaltige Weisheit und Unnachahmlichkeit in Seiner feinsten Schöpfung zu zeigen und jene herauszufordern, die sich hochmütig weigern, über Seine Zeichen nachzusinnen.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:26",
+          "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,",
+          "excerpt_translation": {
+            "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:26",
+          "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا",
+          "excerpt_translation": {
+            "text": "Wahrlich, Allah schämt Sich nicht, ein Gleichnis auch nur mit einer Mücke oder mit etwas (an Größe und Bedeutung) über ihr stehendem zu prägen. Was nun diejenigen angeht, die glauben, so wissen sie, dass es die Wahrheit von ihrem Herrn ist. Was aber diejenigen angeht, die ungläubig sind, so sagen sie: „Was will denn Allah damit als Gleichnis?“ Er lässt damit viele in die Irre gehen und leitet viele damit recht, doch lässt Er damit nur die Frevler in die Irre gehen,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/26",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "tombstone_or_shroud",
+      "label_ar": "Das Grab oder die Szene des Gedenkens an den Tod",
+      "opens": {
+        "surah": 2,
+        "ayah": 28
+      },
+      "why": "Die Stufen von Leben und Tod – das Erschaffen aus dem Nichts, dann das Sterbenlassen und schließlich das Wiederbeleben zur Abrechnung am Tag der Auferstehung – sind ein Beweis für Allahs Macht.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:28",
+          "excerpt": "فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي",
+          "excerpt_translation": {
+            "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:28",
+          "excerpt": "ثم يميتكم عند استكمال آجالكم; ويجازيكم في القبور; ثم يحييكم بعد البعث والنشور;",
+          "excerpt_translation": {
+            "text": "Wie könnt ihr Allah verleugnen, wo ihr doch tot wart und Er euch dann lebendig gemacht hat? Hierauf lässt Er euch sterben und darauf macht Er euch wieder lebendig, und dann werdet ihr zu Ihm zurückgebracht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/28",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "night_sky_seven_heavens",
+      "label_ar": "Der sternenübersäte Himmel oder der kosmische Horizont",
+      "opens": {
+        "surah": 2,
+        "ayah": 29
+      },
+      "why": "Die ebenmäßige Gestaltung der sieben übereinanderliegenden Himmel, die Vollkommenheit ihres Baus und die Erschaffung von allem auf der Erde beweisen vollkommene Macht und allumfassendes Wissen.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:29",
+          "excerpt": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد",
+          "excerpt_translation": {
+            "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:29",
+          "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي",
+          "excerpt_translation": {
+            "text": "Er ist es, Der für euch alles erschuf, was auf der Erde ist und Sich danach (mit Seinem Wesen hoch) über den Himmel erhob (und diesem zuwandte) und ihn dann zu sieben Himmeln formte. Und Er weiß über alles Bescheid.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/29",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In Vers 2:26 erläuterten die Exegeten den Anlass seiner Herabsendung als Zurückweisung des Einwands der Beigeseller und Heuchler gegen das Prägen von Gleichnissen mit kleinen Dingen wie Fliege, Spinne und Mücke.",
+    "In Vers 2:28 dokumentierten die Exegeten die beiden Tode und die beiden Leben: tot in den Lenden der Väter vor dem Einhauchen des Geistes, dann lebendig im Diesseits, dann tot in den Gräbern und schließlich lebendig am Tag der Auferstehung und Wiedererweckung."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

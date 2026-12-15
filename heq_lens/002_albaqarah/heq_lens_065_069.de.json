@@ -1,0 +1,2242 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "al-Baqara",
+  "ayah_range": "65-69",
+  "verses": [
+    {
+      "ayah": 65,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَقَدْ",
+          "focus": true,
+          "role": "Schwur",
+          "motif": "patience_mountain",
+          "simple": "Schwur und Bekräftigung, um ihr Wissen über die Verwandlung und Schande, die die Übertreter traf, festzustellen.",
+          "deep": "Bekräftigung des vorhandenen Wissens: Das „Waw“ steht für den Schwur, „Lam“ und „Qad“ für die Gewissheit, um sie an ein bekanntes, bei ihnen vielfach überliefertes Ereignis zu erinnern, das nicht geleugnet werden kann.",
+          "gloss": null,
+          "analogy": "Wie das Vorzeigen einer offiziell gesiegelten Urkunde, die angesichts eines Ignorierenden nicht bestritten werden kann.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "يقول تعالى : ( ولقد علمتم ) يا معشر اليهود ، ما حل من البأس بأهل القرية التي عصت أمر الله وخالفوا عهده وميثاقه فيما أخذه عليهم من",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "أي: ولقد تقرر عندكم حالة { الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ } وهم الذين ذكر الله قصتهم مبسوطة في سورة",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "عَلِمْتُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihr habt gewusst und sicher erfahren von der Kunde eurer Vorfahren",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Jene, die",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱعْتَدَوْا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "Sie überschritten die Grenze des Gehorsams und wandten List an, um am Sabbat die verbotenen Fische zu fangen.",
+          "deep": "Umgehung des Gesetzes: Sie legten am Freitag Netze aus und gruben Becken, damit sich die Fische am Sabbat darin fingen, und holten sie am Sonntag heraus, in dem Wahn, eine List mache Verbotenes erlaubt.",
+          "gloss": null,
+          "analogy": "Wie jemand, der mit einem formalen Trick Gesetzestexte umgeht, um einer gesetzlich verbotenen Tätigkeit nachzugehen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "سبت والقيام بأمره ، إذ كان مشروعا لهم ، فتحيلوا على اصطياد الحيتان في يوم السبت ، بما وضعوه لها من الشصوص والحبائل والبرك قبل يوم السبت ، فلما جاءت يوم السبت على عادتها في الك",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:65",
+              "excerpt": "ت الله، فيما أخذه عليهم من تعظيم السبت، فاحتالوا لاصطياد السمك في يوم السبت، بوضع الشِّباك وحفر البِرَك، ثم اصطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "مِنكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Aus eurem Volk und euren Vorfahren",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فِى",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In Bezug auf",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلسَّبْتِ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "lock",
+          "simple": "Den Tag des Sabbats, an dem ihnen der Fischfang verboten war und ihnen befohlen wurde, ihn zu ehren und sich der Anbetung zu widmen.",
+          "deep": "Prüfung der Bindung: Der Sabbat war ein ihrer Anbetung gewidmeter Tag und eine Prüfung ihres Gehorsams; da prüfte Allah sie, indem die Fische an ihm zahlreich erschienen, und sie verrieten den Bund.",
+          "gloss": null,
+          "analogy": "Wie eine Ausgangssperre oder eine Prüfung der Ehrlichkeit in Abwesenheit eines unmittelbaren menschlichen Aufsehers.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "لتي عصت أمر الله وخالفوا عهده وميثاقه فيما أخذه عليهم من تعظيم السبت والقيام بأمره ، إذ كان مشروعا لهم ، فتحيلوا على اصطياد الحيتان في يوم الس",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "أي: ولقد تقرر عندكم حالة { الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ } وهم الذين ذكر الله قصتهم مبسوطة في سو",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فَقُلْنَا",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Da entschieden und befahlen Wir durch Schicksals- und Schöpfungsbefehl",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu jenen listigen Ungehorsamen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "كُونُوا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "praise_gratitude",
+          "simple": "Ein sofort wirksamer, unausbleiblicher Schöpfungsbefehl, der ihre Gestalten und Körper durch Verwandlung veränderte.",
+          "deep": "Wirksamkeit des Schöpfungsbefehls: Allahs Schicksalsbefehl „Sei, und es ist“; dadurch verwandelten sie sich unmittelbar von menschlicher Gestalt in Tiergestalten als Vergeltung für ihren Ungehorsam.",
+          "gloss": null,
+          "analogy": "Wie ein grundlegender Programmierbefehl, der die Gestalt eines Objekts im System in einem einzigen Augenblick umwandelt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "لهم هذا الذنب العظيم, أن غضب الله عليهم وجعلهم { قِرَدَةً خَاسِئِينَ } حقيرين ذليلين.",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:65",
+              "excerpt": "صطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم الله قردة منبوذين.",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "قِرَدَةً",
+          "focus": true,
+          "role": "Unbestimmtheit zur Vielfalt",
+          "motif": "seven_ears",
+          "simple": "Allah verwandelte sie in wirkliche Affen als Strafe dafür, dass sie die Gebote des Gesetzes entstellt und verdreht hatten.",
+          "deep": "Die Vergeltung entspricht der Art der Tat: Da sie mit den Bestimmungen spielten und das Wesen der religiösen Pflicht in bloßen Schein und nichtige Tricks entstellten, verwandelte Allah ihre Körper in Affen, die dem Menschen äußerlich ähneln, sich aber innerlich von ihm unterscheiden.",
+          "gloss": null,
+          "analogy": "Wie eine gefälschte Ware, die das Original äußerlich nachahmt, aber völlig frei von dessen Wirklichkeit und Wert ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "خذوها بعد انقضاء السبت . فلما فعلوا ذلك مسخهم الله إلى صورة القردة ، وهي أشبه شيء بالأناسي في الشكل الظاهر وليست بإنسان حقيقة . فكذلك أعمال هؤلاء وحيلهم لما كانت مشا",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:65",
+              "excerpt": "صطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم الله قردة منبوذين.",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "خَـٰسِـِٔينَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "people_many",
+          "simple": "Verjagt, erniedrigt, verstoßen und verächtlich – ohne Wert und ohne Würde.",
+          "deep": "Verstoßung und Erniedrigung: „Al-Chasi'“ ist der mit Schelte und Schmach Verjagte; so vereinte Allah über ihnen die Hässlichkeit der Verwandlung mit der Demütigung der Verachtung und Vertreibung aus Allahs Barmherzigkeit und der Gemeinschaft.",
+          "gloss": null,
+          "analogy": "Wie ein verstoßener Verbrecher, vor dessen Anblick alle voller Verachtung und Abscheu fliehen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "لهم هذا الذنب العظيم, أن غضب الله عليهم وجعلهم { قِرَدَةً خَاسِئِينَ } حقيرين ذليلين.",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "يقول تعالى : ( ولقد علمتم ) يا معشر اليهود ، ما حل من البأس بأهل القرية التي عصت أمر الله وخالفوا عهده وميثاقه فيما أخذه عليهم من",
+              "excerpt_translation": {
+                "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 66,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَجَعَلْنَـٰهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So machten Wir jene Strafe – oder jene Stadt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "نَكَـٰلًۭا",
+          "focus": true,
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "motif": "guidance_beacon",
+          "simple": "Eine abschreckende, warnende Strafe, die andere davon abhält, eine ähnliche Sünde zu begehen.",
+          "deep": "Allgemeine Abschreckung und Mahnung: „Nakal“ ist eine furchtbare Strafe, die den Täter züchtigt und bloßstellt, damit jeder abgeschreckt wird, der versucht ist, Allahs Heiligtümer zu verletzen.",
+          "gloss": null,
+          "analogy": "Wie eine verschärfte gerichtliche Strafe, die öffentlich bekannt gemacht wird, um die Gesellschaft zu schützen und eine Wiederholung der Tat zu verhindern.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "وجعل الله هذه العقوبة { نَكَالًا لِمَا بَيْنَ يَدَيْهَا } أي: لمن حضرها من الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أ",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب،",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لِّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für die Gemeinschaften, die",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zwischen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يَدَيْهَا",
+          "focus": true,
+          "role": "Erläuterung",
+          "motif": "seven_ears",
+          "simple": "Für die Menschen ihrer Zeit und die zeitgenössischen Ortschaften, die die Kunde ihrer Strafe erreichte.",
+          "deep": "Zeugen der Lehre: Allah machte sie zu einer gegenwärtigen Mahnung für die benachbarten Dörfer und zeitgenössischen Gemeinschaften, damit sie die Folge von Rebellion und List mit eigenen Augen sehen und sich abschrecken lassen.",
+          "gloss": null,
+          "analogy": "Wie eine dringende Warnmeldung, die sofort an alle mit dem Vorfall verbundenen Zweigstellen gesandt wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "وجعل الله هذه العقوبة { نَكَالًا لِمَا بَيْنَ يَدَيْهَا } أي: لمن حضرها من الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أ",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب،",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und für die Generationen, die kommen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "خَلْفَهَا",
+          "focus": true,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": "justice_scale",
+          "simple": "Und für die nachfolgenden Generationen nach ihnen bis zum Tag der Auferstehung, die von ihrer Kunde hören.",
+          "deep": "Fortdauer der historischen Lehre: Damit der Beweis gegenüber den Dienern in jeder späteren Epoche bestehen bleibt und niemand meint, verschlagene Tricks könnten vor Allahs Gewalt retten.",
+          "gloss": null,
+          "analogy": "Wie das Festhalten geschichtlicher Aufzeichnungen, damit sie eine bewahrte Lehre für aufeinanderfolgende Generationen bleiben.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أي: من بعدهم, فتقوم على العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "ها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين; ليعلموا أنهم",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَمَوْعِظَةًۭ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "say_command",
+          "simple": "Eine Erinnerung und Ermahnung, die aufrichtige Herzen belebt und sie zur Ehrfurcht vor Allah leitet.",
+          "deep": "Ermahnung des Herzens: Die Abschreckung (Nakal) hält durch äußere Furcht ab, während die Ermahnung (Mau'iza) Umkehr, Ehrfurcht vor Allah und Hochachtung vor Ihm tief im Herzen einpflanzt.",
+          "gloss": null,
+          "analogy": "Wie eine eindringliche erzieherische Lektion, die inneres Bewusstsein weckt, noch bevor äußere Abschreckung nötig wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "ى العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين، وأما من عداهم فلا ينتفعون بالآيات.",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين; ليعلموا أنهم على الحق، فيثبتوا عليه.",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "لِّلْمُتَّقِينَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "guidance_beacon",
+          "simple": "Für diejenigen, die Allahs Strafe fürchten, aus der Ermahnung Nutzen ziehen und auf der Wahrheit standhaft bleiben.",
+          "deep": "Die wahren Nutznießer: Die Ehrfürchtigen (Muttaqun) wurden eigens genannt, weil ihre lebendigen Herzen den Ruf der Zeichen spüren, Allahs Gewalt fürchten und auf Seinem Weg standhaft bleiben.",
+          "gloss": null,
+          "analogy": "Wie reiner, zur Aussaat bereiteter Boden – nur er lässt Pflanzen sprießen und Früchte tragen, wenn Regen auf ihn fällt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "ى العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين، وأما من عداهم فلا ينتفعون بالآيات.",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين; ليعلموا أنهم على الحق، فيثبتوا عليه.",
+              "excerpt_translation": {
+                "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 67,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sagte",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Sprecher mit Allah, Moses",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِقَوْمِهِۦٓ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für die Kinder Israels",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "إِنَّ",
+          "focus": true,
+          "role": "Bekräftigung",
+          "motif": "sirat_path",
+          "simple": "Entschiedene Bekräftigung, dass der Befehl aus Allahs Offenbarung stammt und nicht von Moses selbst.",
+          "deep": "Bekräftigung der gesetzgeberischen Quelle: Das Einleiten der Rede mit „Inna“ schneidet jedes Zögern ab und verpflichtet sie darauf, dass die Verkündigung eine Offenbarung Allahs ist, die sofortige Ergebung erfordert.",
+          "gloss": null,
+          "analogy": "Wie der Erlass eines offiziellen Befehls mit dem Siegel der obersten Führung, um jeden Zweifel an seiner Herkunft auszuräumen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "نتهم وجدالهم لموسى عليه الصلاة والسلام، حين قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Der wahre Herr, dem die absolute Entscheidung und Befehlsgewalt über Seine Diener gehört.",
+          "deep": "Rang der Alleinherrschaft: Erinnerung an die Größe des Befehlenden – gepriesen sei Er –, damit die Pflicht mit Ehrfurcht und Hochachtung verbunden wird und kein Vernünftiger es wagt, sie leichtzunehmen.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "نتهم وجدالهم لموسى عليه الصلاة والسلام، حين قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "يَأْمُرُكُمْ",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "ascension_light",
+          "simple": "Er legt euch eine verbindliche, verpflichtende Aufgabe auf, bei der ihr keine Wahl habt, sie zu unterlassen oder aufzuschieben.",
+          "deep": "Pflicht zum Gehorsam: Der Befehl erfordert sofortige Ausführung; ihre Pflicht wäre es gewesen, ohne Streit oder Widerrede rasch zu gehorchen.",
+          "gloss": null,
+          "analogy": "Wie dringende, sofort auszuführende Anweisungen, die kein Verhandeln dulden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "نتهم وجدالهم لموسى عليه الصلاة والسلام، حين قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dass",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "تَذْبَحُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihr nach dem Gesetz schlachtet",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بَقَرَةًۭ ۖ",
+          "focus": true,
+          "role": "Unbestimmtheit zur Vielfalt",
+          "motif": "four_pillars",
+          "simple": "Jede beliebige Kuh hätte ihnen genügt, wenn sie dem Befehl von Anfang an ohne Starrsinn und Erschwernis gehorcht hätten.",
+          "deep": "Erleichterung des Gesetzes durch Unbestimmtheit: Das Wort ist unbestimmt gehalten; hätten sie die nächstbeste Kuh geschlachtet, hätte sie ihnen genügt und der Gehorsam wäre erfüllt gewesen, doch sie machten es sich selbst eng, sodass es ihnen erschwert wurde.",
+          "gloss": null,
+          "analogy": "Wie jemand, der aufgefordert wird, irgendein nützliches Buch zu kaufen: Jedes Buch seiner Wahl genügt ihm ohne komplizierte Bedingungen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:67",
+              "excerpt": "أعوذ بالله أن أكون من الجاهلين ) قال : فلو لم يعترضوا [ البقر ] لأجزأت عنهم أدنى بقرة ، ولكنهم شددوا فشدد عليهم ، حتى انتهوا إلى البقرة التي أمروا بذبح",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "قَالُوٓا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Kinder Israels sprachen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "أَتَتَّخِذُنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Machst du uns",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "هُزُوًۭا ۖ",
+          "focus": true,
+          "role": "other",
+          "motif": "patience_mountain",
+          "simple": "Zum Gegenstand von Spott und Hohn – wir fragen dich nach einem Ermordeten, und du befiehlst uns, eine Kuh zu schlachten?",
+          "deep": "Schlechtes Benehmen und begrenztes Verständnis: Sie hielten Allahs Befehl für sinnlos, weil sie den Zusammenhang zwischen dem Schlachten der Kuh und der Aufdeckung des Mörders nicht begriffen, und beschuldigten ihren Propheten des Spottes.",
+          "gloss": null,
+          "analogy": "Wie ein Kranker, der das genaue Rezept des Arztes verspottet, weil er nicht weiß, wie das Medikament die Krankheit heilt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "رة إلى امتثال أمره, وعدم الاعتراض عليه، ولكنهم أبوا إلا الاعتراض, فقالوا: { أَتَتَّخِذُنَا هُزُوًا } فقال نبي الله: { أَعُوذُ بِاللَّهِ أَنْ",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Moses sprach ihnen antwortend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "أَعُوذُ",
+          "focus": true,
+          "role": "Zufluchtsuche",
+          "motif": "heart_seal_veil",
+          "simple": "Ich suche Zuflucht und Schutz bei Allah vor Torheit, vor dem Lügen über Ihn oder vor dem Verspotten Seiner Geschöpfe.",
+          "deep": "Unfehlbarkeit der Propheten: Moses' Unschuld und seine völlige Zuflucht im Schutz Allahs vor den Eigenschaften leichtfertiger Toren; denn Spott bei einer religiösen Pflicht widerspricht der Würde der Botschaft.",
+          "gloss": null,
+          "analogy": "Wie ein Schutzschild der Immunität, der den Gelehrten und Gesandten davor bewahrt, in nichtige Worte und Spielerei abzugleiten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "راض, فقالوا: { أَتَتَّخِذُنَا هُزُوًا } فقال نبي الله: { أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ } فإن الجاهل هو الذي يتكلم بالكلام الذي لا فائدة فيه, وهو الذي يستهزئ بالناس، وأما العاقل في",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "ين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن أكون من المستهزئين.",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "بِٱللَّهِ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Bei Allah, dem Erhabenen: Der einzigen Zuflucht und dem wahren Schutz in jeder Bedrängnis.",
+          "deep": "Schutzsuche bei Allah: Die Zufluchtsuche an Allah – gepriesen sei Er – zu knüpfen, festigt Aufrichtigkeit und Vertrauen und vergegenwärtigt Seine Größe, die das Herz von Torheit reinigt.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "ين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن أكون من المستهزئين.",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "راض, فقالوا: { أَتَتَّخِذُنَا هُزُوًا } فقال نبي الله: { أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ } فإن الجاهل هو الذي يتكلم بالكلام الذي ل",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أَنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Davor, dass",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "أَكُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ich werde",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Aus der Zahl",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "ٱلْجَـٰهِلِينَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "diverging_paths",
+          "simple": "Die Toren, die über Menschen spotten oder ohne Wissen über Allah sprechen.",
+          "deep": "Definition der sittlichen Unwissenheit: „Al-Dschahil“ ist hier der Leichtfertige, der Falsches redet und Diener Allahs verspottet; die Gesandten hingegen sind die vollkommensten Menschen an Verstand und Religion.",
+          "gloss": null,
+          "analogy": "Wie ein Leichtsinniger, der in schicksalhaften Lagen, die höchste Weisheit erfordern, Ernst und Scherz vermischt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ } فإن الجاهل هو الذي يتكلم بالكلام الذي لا فائدة فيه, وهو الذي يستهزئ بالناس، وأما العاقل فيرى أن من أكبر العيوب الم",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:67",
+              "excerpt": "أعوذ بالله أن أكون من الجاهلين ) قال : فلو لم يعترضوا [ البقر ] لأجزأت عنهم أدنى بقرة ، ولكنهم شددوا فشدد عليهم ، حتى انتهوا إلى البقرة التي أمروا بذبح",
+              "excerpt_translation": {
+                "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 68,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Kinder Israels sprachen voller Starrsinn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱدْعُ",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Bitte und ersuche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für uns",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Deinen Herrn und Schöpfer – worin Schroffheit in der Anrede ihres Propheten liegt, anstatt „unser Herr“ zu sagen.",
+          "deep": "Schroffheit der Ausdrucksweise und Herzenshärte: Sie ordneten den Herrn aus Starrsinn und Hochmut Moses zu und häuften tadelnswerte Fragen statt unmittelbaren Gehorsams.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:68",
+              "excerpt": "أخبر تعالى عن تعنت بني إسرائيل وكثرة سؤالهم لرسولهم . ولهذا لما ضيقوا على أنفسهم ضيق عليهم",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "قالوا: ادع لنا ربَّك يوضح لنا صفة هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا ت",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُبَيِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Er möge verdeutlichen und beschreiben",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für uns",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was sie ist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "هِىَ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Welches Alter und welche Beschaffenheit sie hat – eine grundlose Erschwernis, die ihnen Mühe einbrachte.",
+          "deep": "Spitzfindigkeit im Fragen: Die Frage nach ihrem Alter war Künstelei und Selbsterschwernis, weshalb sie der Weite der Auswahl beraubt wurden und der Kreis sich verengte.",
+          "gloss": null,
+          "analogy": "Wie jemand, der aufgefordert wird, ein Transportmittel zu beschaffen, und nach winzigen Details fragt, die die Beschaffung äußerst kompliziert machen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "{ قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَنَا مَا هِيَ } أي: ما سنها؟ { قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَ",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:68",
+              "excerpt": "تعنت بني إسرائيل وكثرة سؤالهم لرسولهم . ولهذا لما ضيقوا على أنفسهم ضيق عليهم ، ولو أنهم ذبحوا أي بقرة كانت لوقعت الموقع عنهم ، كما قال ابن عباس وعبيدة وغير واحد ، و",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Moses sprach",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich, Allah – erhaben ist Er –",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sagt euch",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنَّهَا",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich, ihre Beschaffenheit ist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَقَرَةٌۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Eine genau beschriebene Kuh",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "لَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nicht",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَارِضٌۭ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "time_oath",
+          "simple": "Weder alt noch hochbetagt noch altersschwach.",
+          "deep": "Verneinung der Altersschwäche: „Al-Farid“ bezeichnet im Arabischen die alte Kuh, die das Alter der Kraft und Regsamkeit überschritten hat und altersschwach und unfähig geworden ist.",
+          "gloss": null,
+          "analogy": "Wie eine uralte, abgenutzte Maschine, die kurz vor dem Stillstand steht und keine Leistung mehr erbringen kann.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَا فَارِضٌ } أي: كبيرة { وَلَا بِكْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا ا",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى ا",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Noch ist sie",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "بِكْرٌ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "justice_scale",
+          "simple": "Noch klein und jung, die noch nicht gekalbt und noch nicht ihre volle Kraft und Reife erreicht hat.",
+          "deep": "Verneinung unvollkommener Jugend: „Al-Bikr“ ist das junge, unberührte Rind, das noch nicht gekalbt hat und noch zart ist, ohne dass sein Körperbau und seine Kraft voll ausgebildet sind.",
+          "gloss": null,
+          "analogy": "Wie ein kleines Pflänzchen im ersten Wachstumsstadium, bevor es kräftig wird und Früchte trägt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَا فَارِضٌ } أي: كبيرة { وَلَا بِكْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا ا",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى ا",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "عَوَانٌۢ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "pure_olive_branch",
+          "simple": "Mittelalt zwischen alt und jung, in der Blüte ihrer Kraft, in bestem Zustand und bester Stärke.",
+          "deep": "Vollkommenheit der Mitte: „Al-Awan“ ist die Kuh mittleren Alters, die ein- oder zweimal gekalbt hat; das ist der beste, kräftigste, wohlgenährteste und reifste Zustand bei Nutztieren.",
+          "gloss": null,
+          "analogy": "Wie ein junger Mensch in voller Blüte seiner Lebenskraft und ausgewogenen Leistungsfähigkeit.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:68",
+              "excerpt": "بن عباس أيضا .وقال الضحاك ، عن ابن عباس ( عوان بين ذلك ) [ يقول : نصف ] بين الكبيرة والصغيرة ، وهي أقوى ما يكون من الدواب والبقر وأحسن ما تكون . وروي عن عكرمة ، ومجاهد ، وأبي العالية",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zwischen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "ذَٰلِكَ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zwischen den beiden genannten Altersstufen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَٱفْعَلُوا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "dua_hands_ascend",
+          "simple": "Ein entschiedener Befehl, das Fragen abzubrechen und sofort zur Ausführung des Schlachtens zu eilen.",
+          "deep": "Ansporn zum Gehorsam: Ein indirektes Verbot, das Zögern und Streiten fortzusetzen, und ein Hinweis darauf, dass weiteres Zaudern ihnen noch größere Mühe und Bedrängnis einbringen wird.",
+          "gloss": null,
+          "analogy": "Wie der entschiedene Ruf eines Befehlshabers, die Beratungen zu beenden und sofort mit der praktischen Umsetzung zu beginnen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "ْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا التشديد والتعنت.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Welche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "تُؤْمَرُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was euch an Schlachtung der Kuh befohlen wird",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 69,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie sprachen, in ihrem Starrsinn fortfahrend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱدْعُ",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Bitte",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für uns",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Deinen Herrn und Schöpfer – eine Wiederholung der Zuordnung der Herrschaft an Moses als Zeichen ihres fortdauernden groben Umgangs.",
+          "deep": "Beharren auf Starrsinn: Die erneute Frage zum zweiten Mal mit der Formulierung „dein Herr“ zeigt ihren anhaltenden Trotz und ihre Enge gegenüber aufrichtiger Unterwerfung.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "فعادوا إلى جدالهم قائلين: ادع لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة ال",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "{ قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَنَا مَا لَوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُبَيِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Er möge verdeutlichen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für uns",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "لَوْنُهَا ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "Eine Frage nach ihrer Farbe – eine zusätzliche Einschränkung, mit der sie es sich ohne Not selbst erschwerten.",
+          "deep": "Künstelei bei Einzelheiten: Die Farbe hat keinen Einfluss auf den eigentlichen Zweck der Opferhandlung, doch ihre Frage danach führte dazu, dass sie auf eine äußerst seltene und teure Farbe eingeschränkt wurde.",
+          "gloss": null,
+          "analogy": "Wie jemand, der sich selbst verpflichtet, ein Gerät in einer extrem seltenen Farbe zu kaufen, sodass er lange suchen und ein Vielfaches des üblichen Preises zahlen muss.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "فعادوا إلى جدالهم قائلين: ادع لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة ال",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "{ قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَنَا مَا لَوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Moses sprach",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich, Allah – erhaben ist Er –",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sagt euch",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنَّهَا",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich, sie ist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَقَرَةٌۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Eine Kuh",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "صَفْرَآءُ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "patience_mountain",
+          "simple": "Am ganzen Körper gelb, ohne dass sich Schwarz oder Weiß in ihre Farbe mischt.",
+          "deep": "Festlegung der seltenen Farbe: Ihre Beschreibung als vollständig gelb kam als entschiedenes Urteil, das den Kreis für die Suchenden verengte.",
+          "gloss": null,
+          "analogy": "Wie ein reines, lauteres Stück Gold, völlig frei von Verunreinigungen und anderen Legierungen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:69",
+              "excerpt": "وذلك قوله تعالى : ( صفراء فاقع لونها تسر الناظرين ) وكذا قال مجاهد ، ووهب بن منبه أنها كا",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَاقِعٌۭ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "rain_lightning",
+          "simple": "Tiefgelb, leuchtend in der Farbe, glänzend vor Reinheit und Lauterkeit.",
+          "deep": "Grad der Leuchtkraft: „Al-Faqi'“ bedeutet im Arabischen rein, lauter und strahlend leuchtend im Gelbton – eine große Seltenheit unter den Rindern.",
+          "gloss": null,
+          "analogy": "Wie ein klarer Sonnenstrahl am Vormittag in seinem Glanz und seiner starken Leuchtkraft.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "لَّوْنُهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Farbton ihres Gelbs",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "تَسُرُّ",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "Die Seelen erfreuen sich an ihrem Anblick, und sie weckt Freude und Heiterkeit im Herzen eines jeden, der sie sieht.",
+          "deep": "Bestechende Schönheit: Sie erreichte ein solches Maß an Ebenmaß, Frische der Farbe und Glanz, dass sie die Augen verzauberte und die Betrachter durch ihre vollkommene Schönheit erfreute.",
+          "gloss": null,
+          "analogy": "Wie ein blühender, zauberhafter Garten, der das Herz jedes Vorübergehenden weitet, dessen Blick auf ihn fällt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلنَّـٰظِرِينَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "people_many",
+          "simple": "Jeder unter den Menschen, der sie sieht und ihre außergewöhnliche Schönheit betrachtet.",
+          "deep": "Allgemeinheit der Schönheit und Bewunderung: Ihre Schönheit galt nicht nur einem bestimmten Volk, sondern jeder Mensch, der sie erblickte, fand Gefallen an ihr und wurde bei ihrem Anblick von Freude erfüllt.",
+          "gloss": null,
+          "analogy": "Wie ein unsterbliches Kunstwerk, über dessen Pracht und Schönheit sich alle Betrachter einig sind.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:69",
+              "excerpt": "وذلك قوله تعالى : ( صفراء فاقع لونها تسر الناظرين ) وكذا قال مجاهد ، ووهب بن منبه أنها كا",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Wie führt das Umgehen der Grenzen Allahs zur Verwandlung, und was ist die Folge von Selbsterschwernis und übermäßigem Fragen bei den Geboten des Gesetzes?",
+    "options": [
+      "Dass List das Verbotene erlaubt macht und übermäßiges Fragen empfehlenswert ist, um alle Einzelheiten genau zu erfahren",
+      "Dass Umgehung eine List ist, die Strafe und Verwandlung herbeiführt, und dass spitzfindiges Fragen das Weite verengt und Mühsal bringt",
+      "Dass der Sabbat nur ein Brauch war und die Forderung nach der Kuh ein Scherz des Propheten war",
+      "Dass die Strafe der Übertreter auf ihre Zeit beschränkt war und keine Lehre für spätere Generationen enthält"
+    ],
+    "glasses_line": "Die Brillenlinse deckt den Unterschied zwischen aufrichtigem Gehorsam und formaler Umgehung auf und zeigt, wie der Mensch es sich durch vieles Streiten selbst schwer macht.",
+    "inspect": [
+      "Die Worte Allahs, des Erhabenen, {كُونُوا قِرَدَةً خَاسِئِينَ}: Hervorhebung der Gefahr, mit dem Wesen der religiösen Pflicht durch Tricks zu spielen; da sie die Religion entstellten, verwandelte Allah ihre Gestalten.",
+      "Die Worte Allahs, des Erhabenen, {نَكَالًا لِمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا}: Die Strafe wurde zu einer zeitgenössischen Abschreckung und einer dauerhaften Mahnung für kommende Generationen gemacht.",
+      "Die Worte Allahs, des Erhabenen, {أَتَتَّخِذُنَا هُزُوًا}: Aufdeckung des schlechten Benehmens der Kinder Israels und ihres Wahns, die Pflichten seien Gegenstand von Spott, sowie Moses' Unschuld durch Zufluchtsuche bei Allah.",
+      "Die Worte Allahs, des Erhabenen, {صَفْرَاءُ فَاقِعٌ لَوْنُهَا}: Verdeutlichung, wie sich die uneingeschränkte Erleichterung in {بَقَرَةً} aufgrund ihrer Spitzfindigkeit in äußerst seltene Bedingungen verwandelte."
+    ],
+    "salvation": {
+      "action": "Sich zu beeilen, die Gebote Allahs aufrichtig und ergeben ohne List und Spitzfindigkeit auszuführen, in der Gewissheit, dass Erleichterung Allahs Gesetz für den Aufrichtigen ist.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:67",
+          "excerpt": "أعوذ بالله أن أكون من الجاهلين ) قال : فلو لم يعترضوا [ البقر ] لأجزأت عنهم أدنى بقرة ، ولكنهم شددوا فشدد عليهم ، حتى انتهوا إلى البقرة التي أمروا بذبح",
+          "excerpt_translation": {
+            "text": "Und als Musa zu seinem Volk sagte: „Wahrlich, Allah befiehlt euch, dass ihr eine Kuh schlachten sollt!“ Sie sagten: „Machst du dich über uns lustig?“ Er sagte: „Ich nehme Zuflucht bei Allah (davor), dass ich zu den Unwissenden gehöre!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/67",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:66",
+          "excerpt": "الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أي: من بعدهم, فتقوم على العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين",
+          "excerpt_translation": {
+            "text": "So machten Wir sie (also diese Ortschaft) zu einem warnenden Beispiel für ihre Zeitgenossen und ihre Nachfolger, und zu einer Ermahnung für die (Allah-)Fürchtenden.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/66",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "fishing_net",
+      "detected_action": "Der Anblick eines Fischernetzes, einer Falle oder eines Umgehungstricks",
+      "trigger_text": "Netze der List: {الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ}. Hinterlist und Umgehung der Gebote Allahs ziehen Schande und Strafe nach sich.",
+      "simple_explanation": "Das Auslegen von Netzen zur Umgehung des Sabbatverbots führte zu ihrer Verwandlung in erniedrigte Affen; maßgeblich sind die Wirklichkeiten, nicht die Tricks.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:65",
+          "excerpt": "سبت والقيام بأمره ، إذ كان مشروعا لهم ، فتحيلوا على اصطياد الحيتان في يوم السبت ، بما وضعوه لها من الشصوص والحبائل والبرك قبل يوم السبت ، فلما جاءت يوم السبت على عادتها في الك",
+          "excerpt_translation": {
+            "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:65",
+          "excerpt": "ت الله، فيما أخذه عليهم من تعظيم السبت، فاحتالوا لاصطياد السمك في يوم السبت، بوضع الشِّباك وحفر البِرَك، ثم اصطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم",
+          "excerpt_translation": {
+            "text": "Und ihr kennt ja diejenigen von euch, die am Sabbat übertreten haben. Da sagten Wir zu ihnen: „Werdet (in Erniedrigung) verstoßene Affen!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/65",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "yellow_cow",
+      "detected_action": "Der Anblick einer gelben Kuh oder farbenprächtigen Viehs",
+      "trigger_text": "Die seltene gelbe Kuh: {بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا تَسُرُّ النَّاظِرِينَ}. Sie machten es sich durch Streiten selbst schwer, sodass Allah es ihnen durch die Bedingung äußerst seltener Eigenschaften eng machte.",
+      "simple_explanation": "Jede beliebige Kuh hätte ihnen genügt, doch ihre vielen Fragen verpflichteten sie auf eine leuchtend gelbe, überaus teure Kuh.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:68",
+          "excerpt": "تعنت بني إسرائيل وكثرة سؤالهم لرسولهم . ولهذا لما ضيقوا على أنفسهم ضيق عليهم ، ولو أنهم ذبحوا أي بقرة كانت لوقعت الموقع عنهم ، كما قال ابن عباس وعبيدة وغير واحد ، و",
+          "excerpt_translation": {
+            "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:69",
+          "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها.",
+          "excerpt_translation": {
+            "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, welche Farbe sie haben soll!“ Er sagte: „Er (also Allah) sagt: ‚Es soll eine gelbe Kuh sein, deren Farbe intensiv ist, (und) die die Betrachter erfreut.‘“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/69",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "question_mark",
+      "detected_action": "Zögern oder vieles Streiten und Starrsinn beim Gehorchen",
+      "trigger_text": "Unheil des Starrsinns: {فَافْعَلُوا مَا تُؤْمَرُونَ}. Übermäßiges Fragen nach dem, worüber das Gesetz schweigt, bringt Mühe und Bedrängnis.",
+      "simple_explanation": "Das rasche Gehorchen rettet den Diener vor den Lasten der Verengung und Mühsal.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:68",
+          "excerpt": "صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم.",
+          "excerpt_translation": {
+            "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:68",
+          "excerpt": "ْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا التشديد والتعنت.",
+          "excerpt_translation": {
+            "text": "Sie sagten: „Bitte für uns deinen Herrn, uns deutlich zu machen, wie sie sein soll!“ Er sagte: „Er (also Allah) sagt, es soll eine Kuh sein, die weder zu alt noch zu jung zum Kalben ist, sondern dazwischen, in mittlerem Alter. Nun tut, was euch befohlen wird!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/68",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

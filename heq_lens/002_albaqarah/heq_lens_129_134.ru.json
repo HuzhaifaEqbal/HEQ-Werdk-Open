@@ -1,0 +1,1668 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "Аль-Бакара",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "129-134"
+  },
+  "verses": [
+    {
+      "ayah": 129,
+      "words": [
+        {
+          "i": 1,
+          "text": "رَبَّنَا",
+          "role": "Обращение",
+          "focus": false,
+          "gloss": "О Господь наш",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "وَٱبْعَثْ",
+          "role": "Повеление (императив)",
+          "focus": true,
+          "simple": "Мольба о том, чтобы Он послал к жителям Мекки пророка из их среды.",
+          "deep": "Мольба двух Возлюбленных — Ибрахима и Исмаила — о посылании Пророка Мухаммада ﷺ, и Аллах ответил на их мольбу.",
+          "interpretations": [],
+          "motif": "dua_hands_ascend",
+          "analogy": "Подобно просьбе прислать опытного наставника из той же среды, чтобы люди понимали его и следовали за ним.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:129",
+              "excerpt": "وقد وافقت هذه الدعوة المستجابة قدر الله السابق في تعيين محمد صلوات الله وسلامه عليه رسولا",
+              "excerpt_translation": {
+                "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "فِيهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Среди жителей этого города и нашего потомства",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَسُولًۭا",
+          "role": "Неопределённость для возвеличивания",
+          "focus": true,
+          "simple": "Великого Посланника — Печать пророков Мухаммада ﷺ.",
+          "deep": "Неопределённая форма для возвеличивания: посланника с их языком и из их рода, чтобы это возвысило их степень и облегчило принятие его призыва.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق",
+              "excerpt_translation": {
+                "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Из них самих и из их народа",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَتْلُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Читает и доносит",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "عَلَيْهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Вокруг них",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ءَايَـٰتِكَ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Аяты Великого Корана",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَيُعَلِّمُهُمُ",
+          "role": "Соединение (союз)",
+          "focus": true,
+          "simple": "Разъясняет и даёт им глубокое понимание смыслов Корана и шариата.",
+          "deep": "Присоединение обучения к чтению: цель не в одном лишь произнесении слов, а в понимании смыслов, осмыслении предписаний и действии по ним.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Подобно тому, кто вручает тебе текст и подробно раскрывает его смыслы и секреты применения.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:129",
+              "excerpt": "لفظا, وحفظا, وتحفيظا { وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ } معنى",
+              "excerpt_translation": {
+                "text": "(129) Затем они попросили Его избрать посланника из числа их потомков, дабы приумножились их слава и величие. Они пожелали, чтобы люди покорились этому посланнику и надлежащим образом познали его прекрасные качества. Они пожелали, чтобы этот посланник прочел людям откровение, позаботился о нем и помог им выучить его наизусть, обучил их толкованию Писания и мудрости, очистил их души посредством праведных деяний и привил им отвращение к порочным поступкам, которые не облагораживают человеческую душу. А затем они восхвалили могущество и мудрость Аллаха и тем самым попросили Его избрать посланника из числа их потомков благодаря этим двум качествам. Аллаху действительно подвластно все сущее, и никто не способен воспротивиться Его воле. Благодаря Своей мудрости Он все расставляет по своим местам. И поэтому Он внял их молитвам и отправил к людям благородного Пророка Мухаммада, ﷺ,пришествие которого стало милостью к потомкам Ибрахима и Исмаила, а также ко всему человечеству в целом. Именно поэтому Пророк Мухаммад, ﷺ, говорил: «Я — следствие молитвы моего предка Ибрахима» .",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ниспосланный Коран",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَٱلْحِكْمَةَ",
+          "role": "Соединение (союз)",
+          "focus": true,
+          "simple": "Пророческую Сунну и понимание целей шариата.",
+          "deep": "Мудрость (хикма) — познание тайн законодательства и умение ставить всё на свои места; также истолкована как пророческая Сунна, разъясняющая Коран.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Подобно точным весам, регулирующим применение знания в жизненных ситуациях.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق",
+              "excerpt_translation": {
+                "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَيُزَكِّيهِمْ ۚ",
+          "role": "Соединение (союз)",
+          "focus": true,
+          "simple": "Очищает их души от многобожия и порочных нравов.",
+          "deep": "Очищение (тазкийя) — избавление от скверны и духовный рост через единобожие, праведные дела и благородные нравы после исправления вероубеждения.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "Подобно очищению белой одежды от всякого пятна, чтобы она засияла белизной и свежестью.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق",
+              "excerpt_translation": {
+                "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "إِنَّكَ",
+          "role": "Усиление / подтверждение",
+          "focus": false,
+          "gloss": "Поистине, Ты",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "أَنتَ",
+          "role": "Ограничение / исключительность",
+          "focus": false,
+          "gloss": "Ты Один",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْعَزِيزُ",
+          "role": "Имя Аллаха",
+          "focus": true,
+          "simple": "Могущественный, Побеждающий, Которому ничто не может воспрепятствовать.",
+          "deep": "Одно из прекрасных имён Аллаха: Обладающий величием и мощью, исполняющий Своё веление и сокрушающий всякого упрямца.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "إنك أنت العزيز الذي لا يمتنع عليه شيء، الحكيم الذي يضع الأشياء في مواضعها",
+              "excerpt_translation": {
+                "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "ٱلْحَكِيمُ",
+          "role": "Имя Аллаха",
+          "focus": true,
+          "simple": "Ставящий каждую вещь на подобающее ей место.",
+          "deep": "Одно из прекрасных имён Аллаха: Мудрый в Своём управлении, законе и посылании посланников в предопределённое им время.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "إنك أنت العزيز الذي لا يمتنع عليه شيء، الحكيم الذي يضع الأشياء في مواضعها",
+              "excerpt_translation": {
+                "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 130,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَمَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "И никто",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "يَرْغَبُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Отворачивается и пренебрегает религией единобожия.",
+          "deep": "«Рагиба ‘ан» — отвернуться и пренебречь; это риторически-отрицательный вопрос, означающий, что ни один разумный не отвернётся от религии Ибрахима.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Подобно тому, кто отказывается от чистого пресного источника, выбирая пить солёную затхлую воду.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولا أحد يُعرض عن دين إبراهيم -وهو الإسلام- إلا سفيه جاهل",
+              "excerpt_translation": {
+                "text": "130) Только безрассудные люди отворачиваются от религии Ибрахима, и обращаются в другую религию, причиняя тем самым, несправедливость самому себе. Такие люди, ничего не зная о себе, предпочитают заблуждение истине и униженно довольствуются ею. В мирской жизни Мы избрали его посланником и товарищем, а в Последней жизни - он будет одним из праведников, которому удастся взойти на самые высокие ступени.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/130",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Вместо",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مِّلَّةِ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Религии, шариата и единобожия",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "Разъяснение",
+          "focus": false,
+          "gloss": "Возлюбленного Аллаха Ибрахима",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِلَّا",
+          "role": "Исключение",
+          "focus": false,
+          "gloss": "Кроме",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "С",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "سَفِهَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Не осознал цену своей души, унизил её и довольствовался низменным.",
+          "deep": "«Сафах» — скудоумие: кто отвернулся от единобожия, тот погубил свою душу и продал её в убыточной, обманной сделке.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Подобно купцу, растратившему своё золотое состояние, чтобы купить бесполезную пыль.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:130",
+              "excerpt": "أي: جهلها وامتهنها, ورضي لها بالدُّون, وباعها بصفقة المغبون",
+              "excerpt_translation": {
+                "text": "(130) Только глупые люди отворачиваются от религии Ибрахима после того, как узнают о его достоинствах и превосходствах. Такие люди ничего не знают о себе и пренебрегают собственной душой. Они довольствуются самым малым и продают свою душу за ничтожную цену. Что же касается последователей религии Ибрахима, то ими являются самые благоразумные и совершенные люди. Затем Всевышний Аллах поведал о судьбе Ибрахима в мирской жизни и после смерти. В этом мире он был избранником Аллаха, вдохновившим его на совершение праведных поступков, благодаря которым он стал одним из самых достойных и лучших людей. А в Последней жизни он будет одним из праведников, которым удастся взойти на самые высокие ступени.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "نَفْسَهُۥ ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Самого себя и свой разум",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَلَقَدِ",
+          "role": "Усиление / подтверждение",
+          "focus": false,
+          "gloss": "И клянусь Аллахом, Мы поистине",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱصْطَفَيْنَـٰهُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Избрали его и приблизили в земной жизни как пророка и Возлюбленного.",
+          "deep": "Избрание (истифа) — отбор лучшего и чистейшего: Аллах избрал Ибрахима в земном мире, чтобы он стал имамом для людей и правдивым посланником.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Подобно отбору уникального самоцвета среди всех прочих камней.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولقد اخترنا إبراهيم في الدنيا نبيًّا ورسولا وإنه في الآخرة لمن الصالحين",
+              "excerpt_translation": {
+                "text": "130) Только безрассудные люди отворачиваются от религии Ибрахима, и обращаются в другую религию, причиняя тем самым, несправедливость самому себе. Такие люди, ничего не зная о себе, предпочитают заблуждение истине и униженно довольствуются ею. В мирской жизни Мы избрали его посланником и товарищем, а в Последней жизни - он будет одним из праведников, которому удастся взойти на самые высокие ступени.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/130",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "В",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱلدُّنْيَا ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Земной жизни",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "وَإِنَّهُۥ",
+          "role": "Усиление / подтверждение",
+          "focus": false,
+          "gloss": "И поистине, он",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "В",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلْـَٔاخِرَةِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Последней обители",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "لَمِنَ",
+          "role": "Усиление / подтверждение",
+          "focus": false,
+          "gloss": "Непременно из числа",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "ٱلصَّـٰلِحِينَ",
+          "role": "Качество / определение",
+          "focus": true,
+          "simple": "Обладателей высших степеней в блаженстве Рая.",
+          "deep": "Пребывание среди праведников в Последней жизни означает обретение довольства Аллаха и достижение высших ступеней Рая вместе с пророками и правдивейшими.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Подобно высокому положению, которым награждают верных после долгого пути терпения.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولقد اخترنا إبراهيم في الدنيا نبيًّا ورسولا وإنه في الآخرة لمن الصالحين",
+              "excerpt_translation": {
+                "text": "130) Только безрассудные люди отворачиваются от религии Ибрахима, и обращаются в другую религию, причиняя тем самым, несправедливость самому себе. Такие люди, ничего не зная о себе, предпочитают заблуждение истине и униженно довольствуются ею. В мирской жизни Мы избрали его посланником и товарищем, а в Последней жизни - он будет одним из праведников, которому удастся взойти на самые высокие ступени.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/130",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 131,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِذْ",
+          "role": "Обстоятельство (времени/места)",
+          "focus": false,
+          "gloss": "Когда",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Сказал",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ибрахиму",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَبُّهُۥٓ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Его Творец и Воспитатель",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "أَسْلِمْ ۖ",
+          "role": "Повеление (императив)",
+          "focus": true,
+          "simple": "Покорись искренне Аллаху и подчинись Его велению без колебаний.",
+          "deep": "Божественное повеление о полной покорности, послушании и искренности в поклонении одному Аллаху, не имеющему сотоварища.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Подобно приказу полководца безоговорочно подчиниться знамени истины без малейшего промедления.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:131",
+              "excerpt": "أي : أمره الله بالإخلاص له والاستسلام والانقياد ، فأجاب إلى ذلك شرعا وقدرا",
+              "excerpt_translation": {
+                "text": "131) Аллах избрал Ибрахима за поспешность к покорности, когда Его Господь сказал ему: «Поклоняйся одному лишь Мне и подчиняйся Мне безоговорочно». Он ответил Господу: «Я покоряюсь Аллаху, Создателю рода человеческого, наделяющему их пропитанием и управляющему их делами.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/131",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "И он тотчас ответил",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أَسْلَمْتُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Я подчинился и покорился с искренностью, единобожием и любовью.",
+          "deep": "Поспешность и немедленный отклик: чистое единобожие и покорность Аллаху были неизменным качеством и нравом Возлюбленного Аллаха.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Подобно мгновенному отклику преданного воина на зов долга.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:131",
+              "excerpt": "إخلاصا وتوحيدا, ومحبة, وإنابة فكان التوحيد لله نعته",
+              "excerpt_translation": {
+                "text": "-131 Аллах велел Ибрахиму покориться и стать мусульманином, и он тотчас выполнил это повеление, засвидетельствовав свою искренность, приверженность единобожию, любовь к одному Аллаху и раскаяние перед Ним. А приверженность к единобожию стала его неотъемлемым качеством. Это качество он привил своим потомкам и завещал им всегда исповедовать такую религию. Он сделал свидетельство единобожия словом, которое вечно живет среди его потомков и передается из поколения в поколение. Некогда оно дошло до пророка Йакуба, который также завещал его своим сыновьям и потомкам.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "لِرَبِّ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Творцу и Владыке",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلْعَـٰلَمِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Всех творений",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 132,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَوَصَّىٰ",
+          "role": "other",
+          "focus": true,
+          "simple": "Завещал и заповедал своим сыновьям единобожие и Ислам перед кончиной.",
+          "deep": "Завещание религии — величайшее наследие, которое отцы оставляют сыновьям: Ибрахим берёг его и завещал детям, чтобы оно осталось пребывающим словом.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "Подобно бесценному сокровищу и завету, который отец вверяет своим детям, чтобы уберечь их от гибели.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:132",
+              "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم",
+              "excerpt_translation": {
+                "text": "132) Эти же слова Ибрахим и Йакуб завещали своим сыновьям: «Я покорился Господу миров». Обращаясь к сыновьям, они сказали: «Аллах избрал для вас религию Ислам, так придерживайтесь её до тех пор, пока вас не настигнет смерть, и умирайте, будучи покорными Аллаху в своих явных поступках и в глубине души». ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/132",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "بِهَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Эту религию и это слово («я покорился Господу миров»)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "إِبْرَٰهِـۧمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Возлюбленного Аллаха (мир ему)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "بَنِيهِ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Своим сыновьям — Исмаилу, Исхаку и другим",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَيَعْقُوبُ",
+          "role": "Соединение (союз)",
+          "focus": false,
+          "gloss": "И точно так же Якуб завещал своим сыновьям",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَـٰبَنِىَّ",
+          "role": "Обращение",
+          "focus": false,
+          "gloss": "О сыновья мои",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "role": "Усиление / подтверждение",
+          "focus": false,
+          "gloss": "Воистину",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهَ",
+          "role": "Имя Аллаха",
+          "focus": true,
+          "simple": "Имя Величия (Аллах) — Законодатель, избравший религию для Своих рабов.",
+          "deep": "Напоминание сыновьям о том, что религия — дар Всевышнего и Всемогущего Аллаха, которым недопустимо пренебрегать.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين",
+              "excerpt_translation": {
+                "text": "132) Эти же слова Ибрахим и Йакуб завещали своим сыновьям: «Я покорился Господу миров». Обращаясь к сыновьям, они сказали: «Аллах избрал для вас религию Ислам, так придерживайтесь её до тех пор, пока вас не настигнет смерть, и умирайте, будучи покорными Аллаху в своих явных поступках и в глубине души». ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/132",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "ٱصْطَفَىٰ",
+          "role": "other",
+          "focus": true,
+          "simple": "Избрал и одобрил для вас эту правую религию.",
+          "deep": "Избрание религии — величайшая милость: Аллах избрал для вас религию Ислам, так не ищите же иного закона и пути.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Подобно царской короне, которую вручают лишь самым благородным из избранных.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين",
+              "excerpt_translation": {
+                "text": "132) Эти же слова Ибрахим и Йакуб завещали своим сыновьям: «Я покорился Господу миров». Обращаясь к сыновьям, они сказали: «Аллах избрал для вас религию Ислам, так придерживайтесь её до тех пор, пока вас не настигнет смерть, и умирайте, будучи покорными Аллаху в своих явных поступках и в глубине души». ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/132",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "لَكُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Вам",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱلدِّينَ",
+          "role": "Определённость",
+          "focus": false,
+          "gloss": "Истинную религию Ислам",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "فَلَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Так остерегайтесь же",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "تَمُوتُنَّ",
+          "role": "Усиление / подтверждение",
+          "focus": true,
+          "simple": "Пребывайте стойко в Исламе, дабы смерть застала вас не иначе как на нём.",
+          "deep": "Запрет, усиленный тяжёлым «нун» усиления, умирать не в Исламе; смысл его — держаться веры каждое мгновение, ибо смерть приходит внезапно.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Подобно тому, как держатся за спасительный канат на протяжении всего пути до благополучного выхода на берег.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:132",
+              "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم",
+              "excerpt_translation": {
+                "text": "132) Эти же слова Ибрахим и Йакуб завещали своим сыновьям: «Я покорился Господу миров». Обращаясь к сыновьям, они сказали: «Аллах избрал для вас религию Ислам, так придерживайтесь её до тех пор, пока вас не настигнет смерть, и умирайте, будучи покорными Аллаху в своих явных поступках и в глубине души». ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/132",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "إِلَّا",
+          "role": "Ограничение / исключительность",
+          "focus": false,
+          "gloss": "Кроме как в одном состоянии",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَأَنتُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Будучи",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "مُّسْلِمُونَ",
+          "role": "Качество / определение",
+          "focus": true,
+          "simple": "Искренними единобожниками, покорными закону Аллаха.",
+          "deep": "Мусульмане-единобожники — преуспевшие: не расставайтесь с Исламом в дни своей жизни, чтобы умереть на нём и быть воскрешёнными в безопасности.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Подобно защитным доспехам, которые воин не снимает, пока не завершится сражение.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين",
+              "excerpt_translation": {
+                "text": "132) Эти же слова Ибрахим и Йакуб завещали своим сыновьям: «Я покорился Господу миров». Обращаясь к сыновьям, они сказали: «Аллах избрал для вас религию Ислам, так придерживайтесь её до тех пор, пока вас не настигнет смерть, и умирайте, будучи покорными Аллаху в своих явных поступках и в глубине души». ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/132",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 133,
+      "words": [
+        {
+          "i": 1,
+          "text": "أَمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Или же вы были",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "كُنتُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Вы являетесь",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "شُهَدَآءَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Присутствующими, свидетелями завещания Якуба своим сыновьям при его кончине?",
+          "deep": "Риторически-отрицательный вопрос, опровергающий утверждение иудеев и христиан, будто Якуб и его сыновья умерли не на Исламе и чистом единобожии.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Подобно тому, кто заявляет о знании тайного завещания, не присутствуя ни при его написании, ни на том собрании.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:133",
+              "excerpt": "ولما كان اليهود يزعمون أنهم على ملة إبراهيم, ومن بعده يعقوب, قال تعالى منكرا عليهم: { أَمْ كُنْتُمْ شُهَدَاءَ } أي: حضورا",
+              "excerpt_translation": {
+                "text": "(133) Всевышний опроверг слова иудеев, которые заявляли, что они исповедуют религию Ибрахима и Йакуба. Разве они находились возле Ибрахима, когда смерть подступила к нему и он почувствовал ее приближение? В тот момент он решил испытать своих сыновей и получить удовольствие от их верности его завещанию. Он спросил: «Кому вы будете поклоняться после моей смерти?» Они сказали: «Мы будем поклоняться твоему Богу и Богу Ибрахима, Исмаила и Исхака. Мы не будем приобщать к Нему сотоварищей и не будем равнять с Ним творения. Мы всегда будем покорны Ему» . Они обещали исповедовать единобожие и совершать праведные деяния, и такой ответ доставил ему великое удовольствие. Безусловно, иудеи не находились в этот момент рядом с Йакубом, поскольку в те далекие времена еще не было иудаизма. Аллах же поведал о том, что Йакуб заповедал своим сыновьям исповедовать единобожие, а не иудаизм.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "إِذْ",
+          "role": "Обстоятельство (времени/места)",
+          "focus": false,
+          "gloss": "Когда",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "حَضَرَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Приблизилась и наступили её предвестия",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَعْقُوبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "К Якубу (Исраилю), мир ему",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ٱلْمَوْتُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Предвестия кончины",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "إِذْ",
+          "role": "Обстоятельство (времени/места)",
+          "focus": false,
+          "gloss": "Когда",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Спросил, проверяя и желая успокоиться",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "لِبَنِيهِ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Своим сыновьям — родоначальникам колен",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Кому",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "تَعْبُدُونَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Вопрос-испытание и утверждение стойкости в единобожии после его смерти.",
+          "deep": "Забота пророков о величайшем деле при расставании с земным миром — сохранности вероубеждения детей и уверенности в том, что они останутся на поклонении одному Аллаху.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Подобно заботливому полководцу, проверяющему рубежи своего войска прежде, чем сойти с коня.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "133) Или же вы находились рядом с Йакубом, когда смерть подступила к нему? Когда он обратился к сыновьям спрашивая их: «Кому вы будете поклоняться после моей смерти?». Они ответили: «Мы будем поклоняться твоему Богу - Богу твоего отца Ибрахима, Исмаила и Исхака - богу Единственному, у Которого нет сотоварищей. Мы покоримся и подчинимся лишь Ему Одному».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/133",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "مِنۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "С",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "بَعْدِى",
+          "role": "Обстоятельство (времени/места)",
+          "focus": false,
+          "gloss": "После моей кончины",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "قَالُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "И они ответили единодушно",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "نَعْبُدُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Мы будем поклоняться, возвеличивать и подчиняться Ему Одному.",
+          "deep": "Открытое провозглашение единобожия: поклонение посвящается исключительно Истинному Божеству — Божеству праведных отцов.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Подобно решительной присяге на верность истинному знамени без колебаний.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "133) Или же вы находились рядом с Йакубом, когда смерть подступила к нему? Когда он обратился к сыновьям спрашивая их: «Кому вы будете поклоняться после моей смерти?». Они ответили: «Мы будем поклоняться твоему Богу - Богу твоего отца Ибрахима, Исмаила и Исхака - богу Единственному, у Которого нет сотоварищей. Мы покоримся и подчинимся лишь Ему Одному».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/133",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "إِلَـٰهَكَ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Твоему Истинному Божеству",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "وَإِلَـٰهَ",
+          "role": "Соединение (союз)",
+          "focus": false,
+          "gloss": "И Божеству",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "ءَابَآئِكَ",
+          "role": "Идафа (притяжательная конструкция)",
+          "focus": false,
+          "gloss": "Твоих пречистых предков",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "Приложение (бадаль)",
+          "focus": false,
+          "gloss": "Ибрахима — великого деда",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَإِسْمَـٰعِيلَ",
+          "role": "Соединение (союз)",
+          "focus": false,
+          "gloss": "И Исмаила — его дяди, названного отцом по преобладанию",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "وَإِسْحَـٰقَ",
+          "role": "Соединение (союз)",
+          "focus": false,
+          "gloss": "И Исхака — его отца",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "إِلَـٰهًۭا",
+          "role": "Приложение (бадаль)",
+          "focus": false,
+          "gloss": "Божеству",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "وَٰحِدًۭا",
+          "role": "Усиление / подтверждение",
+          "focus": true,
+          "simple": "Единому, Единственному, не имеющему ни сотоварища, ни равного.",
+          "deep": "Подтверждение чистого единобожия и отрицание любого многобожия или множественности божеств — такова религия всех пророков.",
+          "interpretations": [],
+          "motif": "allah_rope",
+          "analogy": "Подобно сердцу, бьющемуся лишь одной чистой любовью, в которой нет места никому другому.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "133) Или же вы находились рядом с Йакубом, когда смерть подступила к нему? Когда он обратился к сыновьям спрашивая их: «Кому вы будете поклоняться после моей смерти?». Они ответили: «Мы будем поклоняться твоему Богу - Богу твоего отца Ибрахима, Исмаила и Исхака - богу Единственному, у Которого нет сотоварищей. Мы покоримся и подчинимся лишь Ему Одному».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/133",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "И мы",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ему Одному",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "مُسْلِمُونَ",
+          "role": "Качество / определение",
+          "focus": true,
+          "simple": "Покорны и подчинены в повиновении Ему с единобожием.",
+          "deep": "Окончательное признание того, что религией Якуба и его сыновей был Ислам и покорность Аллаху, а не иудаизм и не христианство.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Подобно провозглашению единой вероучительной принадлежности всех пророков и их искренних последователей.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "133) Или же вы находились рядом с Йакубом, когда смерть подступила к нему? Когда он обратился к сыновьям спрашивая их: «Кому вы будете поклоняться после моей смерти?». Они ответили: «Мы будем поклоняться твоему Богу - Богу твоего отца Ибрахима, Исмаила и Исхака - богу Единственному, у Которого нет сотоварищей. Мы покоримся и подчинимся лишь Ему Одному».",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/133",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 134,
+      "words": [
+        {
+          "i": 1,
+          "text": "تِلْكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Те упомянутые пророки",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "أُمَّةٌۭ",
+          "role": "Неопределённость для возвеличивания",
+          "focus": false,
+          "gloss": "Великая благородная община",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "قَدْ",
+          "role": "Усиление / подтверждение",
+          "focus": false,
+          "gloss": "Уже",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "خَلَتْ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "Миновала и отошла к своему Господу и своему воздаянию.",
+          "deep": "Разъяснение того, что эпоха прежних пророков миновала, а притязания потомков на родство с ними без праведных дел — пустая надежда без основания.",
+          "interpretations": [],
+          "motif": "four_pillars",
+          "analogy": "Подобно каравану, который уже прошёл и завершил путь, а идущим следом остаётся самим запастись провизией.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:134",
+              "excerpt": "لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له",
+              "excerpt_translation": {
+                "text": "(134) О люди Писания! Каждому человеку остаются его деяния, и каждый человек получит воздаяние только за свои деяния. Никто не будет отвечать за прегрешения других, и никто не извлечет пользы из набожности и богобоязненности других людей. Вы утверждаете, что исповедуете религию Ибрахима и довольствуетесь голословными заявлениями, которые не имеют ничего общего с истиной. А ведь вы обязаны размышлять над воззрениями, которые вы исповедуете. Вы обязаны размышлять над тем, помогут они вам обрести спасение или нет.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لَهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ей одной",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Воздаяние за то, что",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "كَسَبَتْ",
+          "role": "other",
+          "focus": true,
+          "simple": "Она совершила из благих дел и покорности.",
+          "deep": "Каждый человек заложник собственных дел: пророки приобрели свои праведные деяния и получили за них награду, а их достоинство не будет передано нерадивому и упустившему.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Подобно личному банковскому счёту, которым пользуется лишь тот, кто сам его пополнял и трудился ради него.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:134",
+              "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم",
+              "excerpt_translation": {
+                "text": "134) Это - одна из миновавших общин, живших до вас и получившая воздаяние только за свои деяния. Каждая из них и каждая из вас, получит то добро или зло, которое себе уготовила. Вы не будете спрошены о деяниях других общин, и они не будут отвечать за ваши деяния. Никто не будет спрошен за грех другого человека, каждый ответит лишь за свои деяния. Деяния тех, кто жил до вас, не отвлекут вас от наблюдения за своими поступками, и ничто не принесет пользу кому-либо, после милости Аллаха, кроме его благих деяний. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/134",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَلَكُم",
+          "role": "Соединение (союз)",
+          "focus": false,
+          "gloss": "А вам, о адресаты",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Каков",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "كَسَبْتُمْ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "То, что вы сами уготовили из веры и дел.",
+          "deep": "Отчётность лична и индивидуальна: человеку поможет лишь то, что уготовили его собственные руки из следования Пророку и избегания страстей.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "Подобно личной ответственности в экзаменационном зале, где каждый экзаменуемый отвечает сам за себя.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:134",
+              "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم",
+              "excerpt_translation": {
+                "text": "134) Это - одна из миновавших общин, живших до вас и получившая воздаяние только за свои деяния. Каждая из них и каждая из вас, получит то добро или зло, которое себе уготовила. Вы не будете спрошены о деяниях других общин, и они не будут отвечать за ваши деяния. Никто не будет спрошен за грех другого человека, каждый ответит лишь за свои деяния. Деяния тех, кто жил до вас, не отвлекут вас от наблюдения за своими поступками, и ничто не принесет пользу кому-либо, после милости Аллаха, кроме его благих деяний. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/134",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَلَا",
+          "role": "Соединение (союз)",
+          "focus": false,
+          "gloss": "И не",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "تُسْـَٔلُونَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Вы не будете призваны к ответу и спрошены за чужие дела.",
+          "deep": "Правило Божественной справедливости: ни одна душа не понесёт чужого бремени, никто не будет спрошен за чужой грех, и праведность предка не поможет без собственных дел.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "Подобно строгим весам правосудия, не смешивающим дела разных тяжущихся.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:134",
+              "excerpt": "تلك أُمَّة من أسلافكم قد مضَتْ، لهم أعمالهم، ولكم أعمَالكم، ولا تُسْألون عن أعمالهم",
+              "excerpt_translation": {
+                "text": "134) Это - одна из миновавших общин, живших до вас и получившая воздаяние только за свои деяния. Каждая из них и каждая из вас, получит то добро или зло, которое себе уготовила. Вы не будете спрошены о деяниях других общин, и они не будут отвечать за ваши деяния. Никто не будет спрошен за грех другого человека, каждый ответит лишь за свои деяния. Деяния тех, кто жил до вас, не отвлекут вас от наблюдения за своими поступками, и ничто не принесет пользу кому-либо, после милости Аллаха, кроме его благих деяний. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/134",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "عَمَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "О том, что",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "كَانُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Они были",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "يَعْمَلُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Совершали в своей земной жизни",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "В чём суть завещания Ибрахима и Якуба их сыновьям, и заменяет ли одно лишь происхождение от праведных отцов личные дела?",
+    "options": [
+      {
+        "text": "Происхождение от пророков автоматически дарует потомкам спасение без необходимости придерживаться единобожия и праведных дел.",
+        "correct": false
+      },
+      {
+        "text": "Суть их завещания — единобожие, покорность Аллаху и смерть в Исламе, и никто не будет спрошен за чужие дела.",
+        "correct": true
+      },
+      {
+        "text": "Завещание Якуба состояло в следовании особой иудейской религии, отличной от религии Ибрахима и Исмаила.",
+        "correct": false
+      },
+      {
+        "text": "Задача Посланника, направленного к жителям Мекки, сводилась лишь к чтению слов без обучения мудрости и очищения душ.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Исследуй аяты, чтобы увидеть ответ на мольбу Возлюбленного Аллаха через миссию Пророка Мухаммада ﷺ, вечное завещание единобожия и принцип личной ответственности.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 129,
+        "word": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ",
+        "label": "Мольба Ибрахима и Исмаила о посылании последнего Пророка для обучения Писанию и мудрости и очищения душ.",
+        "motif": "repentance_dawn"
+      },
+      {
+        "position": 5,
+        "ayah": 131,
+        "word": "أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَـٰلَمِينَ",
+        "label": "Тайна Божественного избрания: абсолютная покорность и мгновенный отклик на чистое единобожие.",
+        "motif": "covenant_scroll"
+      },
+      {
+        "position": 1,
+        "ayah": 132,
+        "word": "وَوَصَّىٰ بِهَآ إِبْرَٰهِـۧمُ بَنِيهِ وَيَعْقُوبُ",
+        "label": "Вечное наследие единобожия и завещание стойко держаться Ислама до самой кончины.",
+        "motif": "covenant_scroll"
+      },
+      {
+        "position": 4,
+        "ayah": 134,
+        "word": "تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ",
+        "label": "Утверждение закона справедливости и личной ответственности: человеку принесёт пользу лишь им приобретённое и совершённое.",
+        "motif": "time_oath"
+      }
+    ],
+    "salvation": {
+      "action": "Стойкость в единобожии и подчинение велению Аллаха, опора на искренние праведные дела и отказ от упования на происхождение.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:132",
+          "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم",
+          "excerpt_translation": {
+            "text": "132) Эти же слова Ибрахим и Йакуб завещали своим сыновьям: «Я покорился Господу миров». Обращаясь к сыновьям, они сказали: «Аллах избрал для вас религию Ислам, так придерживайтесь её до тех пор, пока вас не настигнет смерть, и умирайте, будучи покорными Аллаху в своих явных поступках и в глубине души». ",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/132",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:134",
+          "excerpt": "لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له",
+          "excerpt_translation": {
+            "text": "(134) О люди Писания! Каждому человеку остаются его деяния, и каждый человек получит воздаяние только за свои деяния. Никто не будет отвечать за прегрешения других, и никто не извлечет пользы из набожности и богобоязненности других людей. Вы утверждаете, что исповедуете религию Ибрахима и довольствуетесь голословными заявлениями, которые не имеют ничего общего с истиной. А ведь вы обязаны размышлять над воззрениями, которые вы исповедуете. Вы обязаны размышлять над тем, помогут они вам обрести спасение или нет.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "prophetic_echo",
+      "trigger": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ",
+      "explanation": "Осознание живой связи между мольбой Возлюбленного Аллаха Ибрахима и миссией Пророка Мухаммада ﷺ.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:129",
+          "excerpt": "وقد وافقت هذه الدعوة المستجابة قدر الله السابق في تعيين محمد صلوات الله وسلامه عليه رسولا",
+          "excerpt_translation": {
+            "text": "129) «О Господь наш! Пошли к ним посланника из их среды, из потомков Исмаиля, который будет читать им ниспосланные Тобой аяты, обучать их Корану и правильному пути, очищая их от многобожия и скверны, ведь Ты - Всемогущий и Мудрый в Своих делах и предписаниях».",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/129",
+            "level": "mukhtasar"
+          }
+        }
+      ]
+    },
+    {
+      "action": "accountability_mirror",
+      "trigger": "تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ",
+      "explanation": "Бодрствование чувства личной ответственности и освобождение от обольщения родословной или пустых мечтаний.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:134",
+          "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم",
+          "excerpt_translation": {
+            "text": "134) Это - одна из миновавших общин, живших до вас и получившая воздаяние только за свои деяния. Каждая из них и каждая из вас, получит то добро или зло, которое себе уготовила. Вы не будете спрошены о деяниях других общин, и они не будут отвечать за ваши деяния. Никто не будет спрошен за грех другого человека, каждый ответит лишь за свои деяния. Деяния тех, кто жил до вас, не отвлекут вас от наблюдения за своими поступками, и ничто не принесет пользу кому-либо, после милости Аллаха, кроме его благих деяний. ",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/134",
+            "level": "mukhtasar"
+          }
+        }
+      ]
+    }
+  ]
+}

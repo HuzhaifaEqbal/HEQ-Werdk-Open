@@ -1,0 +1,2846 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "al-Baqara",
+  "ayah_range": "89-93",
+  "verses": [
+    {
+      "ayah": 89,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَمَّا",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und wenn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "جَآءَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu ihnen kam und zu ihnen gesandt wurde",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "كِتَـٰبٌۭ",
+          "focus": true,
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "motif": "book_guidance",
+          "simple": "Der gewaltige Koran, von Allah herabgesandt als Bestätigung dessen, was in der Tora steht.",
+          "deep": "Größe der letzten Offenbarung: Zur Hervorhebung unbestimmt gesetzt – ein maßgebliches, umfassendes Buch, das die Grundlage des Monotheismus und die frohen Botschaften bestätigt, die sie in ihren Büchern überlieferten.",
+          "gloss": null,
+          "analogy": "Wie der endgültige beglaubigte Erlass, der sämtliche vorausgegangenen Ankündigungen bestätigt und bekräftigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "يقول تعالى : ( ولما جاءهم ) يعني اليهود ( كتاب من عند الله ) وهو : القرآن الذي أنزل على محمد صلى الله عليه وسلم ( مصدق لما معهم ) يعني : من التوراة ، وقوله : ( وكانوا من",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:89",
+              "excerpt": "وحين جاءهم القرآن من عند الله مصدقا لما معهم من التوراة جحدوه، وأنكروا نبوة محمد صلى الله عليه وسلم، وكانوا قبل بعثته يستنصرون به على مشركي العرب، ويقولون: قَرُبَ مبعث نبيِّ آخرِ الزمان",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مِّنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "عِندِ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Aus der Offenbarung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Die Quelle der Offenbarung und Gesetzgebung, an der kein Zweifel besteht.",
+          "deep": "Heiligkeit der Quelle: Die Zuordnung des Buches zu Allah verpflichtet zu völliger Ergebung; dieses Buch nach feststehendem Ursprung bei Allah zurückzuweisen ist offene Rebellion.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "يقول تعالى : ( ولما جاءهم ) يعني اليهود ( كتاب من عند الله ) وهو : القرآن الذي أنزل على محمد صلى الله عليه وسلم ( مصدق لما معهم ) يعني : من التوراة ، وقوله : ( وكانوا من",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:89",
+              "excerpt": "وحين جاءهم القرآن من عند الله مصدقا لما معهم من التوراة جحدوه، وأنكروا نبوة محمد صلى الله عليه وسلم، وكانوا قبل بعثته يستنصرون به على مشركي العرب، ويقولون: قَرُبَ مبعث نبيِّ آخرِ الزمان",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مُصَدِّقٌۭ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "book_guidance",
+          "simple": "Übereinstimmend mit und bestätigend für das, was sich in ihren Händen von der Tora über den Monotheismus und die Beschreibung des Propheten befindet.",
+          "deep": "Übereinstimmung der Botschaften: Er kam nicht, um die Grundlagen ihrer Religion aufzuheben, sondern bestätigte sie und bekräftigte die frohen Botschaften, die sie studierten und deren Erfüllung sie erwarteten.",
+          "gloss": null,
+          "analogy": "Wie der exakt zum Original passende Schlüssel, der das verheißene Schloss ohne jedes Stocken öffnet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "يقول تعالى : ( ولما جاءهم ) يعني اليهود ( كتاب من عند الله ) وهو : القرآن الذي أنزل على محمد صلى الله عليه وسلم ( مصدق لما معهم ) يعني : من التوراة ، وقوله : ( وكانوا من",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:89",
+              "excerpt": "وحين جاءهم القرآن من عند الله مصدقا لما معهم من التوراة جحدوه، وأنكروا نبوة محمد صلى الله عليه وسلم، وكانوا قبل بعثته يستنصرون به على مشركي العرب، ويقولون: قَرُبَ مبعث نبيِّ آخرِ الزمان",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "لِّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für das, was",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مَعَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In ihren Händen von der Tora",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَكَانُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und diese Juden pflegten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "قَبْلُ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Vor der Entsendung des Propheten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "يَسْتَفْتِحُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "Um Sieg durch seine Entsendung zu bitten und den Beigesellern zu sagen: Ein Prophet wird erscheinen, und wir werden mit ihm gegen euch kämpfen.",
+          "deep": "Das frühere Bitten um Sieg: In der vorislamischen Zeit baten sie, wenn die Aus und Chazradsch gegen sie kämpften, um Sieg durch den verheißenen Propheten und drohten den Beigesellern damit, durch ihn zu siegen.",
+          "gloss": null,
+          "analogy": "Wie jemand, der seinem Gegner mit der baldigen Ankunft eines geschickten Anwalts droht, der ihm Recht verschaffen werde, sich dann aber bei dessen Ankunft sofort gegen ihn wendet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "معهم من التوراة, وقد علموا به, وتيقنوه حتى إنهم كانوا إذا وقع بينهم وبين المشركين في الجاهلية حروب, استنصروا بهذا النبي, وتوعدوهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفو",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:89",
+              "excerpt": "وحين جاءهم القرآن من عند الله مصدقا لما معهم من التوراة جحدوه، وأنكروا نبوة محمد صلى الله عليه وسلم، وكانوا قبل بعثته يستنصرون به على مشركي العرب، ويقولون: قَرُبَ مبعث نبيِّ آخرِ الزمان",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "عَلَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die arabischen Beigeseller",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "كَفَرُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die ungläubig waren und Götzen anbeteten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "فَلَمَّا",
+          "focus": false,
+          "role": "Bedingung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Als dann",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "جَآءَهُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sichtbar zu ihnen kam",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "مَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Prophet und die Offenbarung, die",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "عَرَفُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Sie erkannten seine Wahrhaftigkeit und seine in der Tora bei ihnen niedergeschriebene Beschreibung so sicher, wie man die eigenen Söhne kennt.",
+          "deep": "Sichere Erkenntnis: Ihr Unglaube beruhte nicht auf Zweifel oder Unwissenheit, sondern sie kannten die Wahrhaftigkeit seiner Botschaft und seine in ihrem Buch erwähnten Eigenschaften mit Gewissheit.",
+          "gloss": null,
+          "analogy": "Wie ein Richter, der die Echtheit von Fingerabdruck und Urkunde zweifelsfrei feststellt und sich dann aus Hass gegen die Partei weigert, danach zu urteilen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "من عند الله مصدق لما معهم وكانوا من قبل يستفتحون على الذين كفروا فلما جاءهم ما عرفوا كفروا به ) قالوا كنا قد علوناهم دهرا في الجاهلية ، ونحن أهل شرك وهم أهل كتاب ، فكانوا يق",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "كَفَرُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "envy_glance",
+          "simple": "Sie leugneten seine Botschaft und verwarfen ihn aus Neid und Missgunst, weil er unter den Arabern gesandt wurde.",
+          "deep": "Rückfall durch Neid: Nach langem Warten und Bitten um Sieg leugneten sie seine Botschaft aus Neid und Hochmut, weil er nicht aus den Kindern Israels stammte.",
+          "gloss": null,
+          "analogy": "Wie jemand, der es in einer kargen Wüste ablehnt, klares Wasser zu trinken, weil der Wasserspender nicht aus seiner eigenen Familie stammt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "من عند الله مصدق لما معهم وكانوا من قبل يستفتحون على الذين كفروا فلما جاءهم ما عرفوا كفروا به ) قالوا كنا قد علوناهم دهرا في الجاهلية ، ونحن أهل شرك وهم أهل كتاب ، فكانوا يق",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "بِهِۦ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "An Muhammad ﷺ und den Koran",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "فَلَعْنَةُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So sei Vertreibung, Entfernung und Zorn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Allahs Vertreibung, Fluch und Zorn über die widerspenstigen Leugner.",
+          "deep": "Vollkommener Fluch Allahs: Verdiente ewige Vertreibung aus Allahs Barmherzigkeit wegen Sturheit bei voller Einsicht nach vollendetem Beweis und Erkenntnis.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "من عند الله مصدق لما معهم وكانوا من قبل يستفتحون على الذين كفروا فلما جاءهم ما عرفوا كفروا به ) قالوا كنا قد علوناهم دهرا في الجاهلية ، ونحن أهل شرك وهم أهل كتاب ، فكانوا يق",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "عَلَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Trifft und lastet auf",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "ٱلْكَـٰفِرِينَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "covenant_scroll",
+          "simple": "Jedem widerspenstigen Leugner der Wahrheit nach ihrer Erkenntnis und dem Erscheinen ihrer Beweise.",
+          "deep": "Allgemeinheit der Eigenschaft und Vergeltung: Die Nennung der ausdrücklichen Eigenschaft anstelle eines Pronomens zeigt, dass die Ursache ihres Fluchs Unglaube und Leugnung sind – es umfasst also jeden, der ihnen gleicht.",
+          "gloss": null,
+          "analogy": "Wie ein allgemeines Gerichtsurteil, das jeden ausschließt, dem die Fälschung von Zeugnissen und der Angriff auf die Ordnung nachgewiesen wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:89",
+              "excerpt": "من عند الله مصدق لما معهم وكانوا من قبل يستفتحون على الذين كفروا فلما جاءهم ما عرفوا كفروا به ) قالوا كنا قد علوناهم دهرا في الجاهلية ، ونحن أهل شرك وهم أهل كتاب ، فكانوا يق",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 90,
+      "words": [
+        {
+          "i": 1,
+          "text": "بِئْسَمَا",
+          "focus": true,
+          "role": "other",
+          "motif": "diverging_paths",
+          "simple": "Wie abscheulich und schlimm ist es, was sie gewählt und wofür sie ihre Seelen verkauft haben an Unglauben und Irrtum.",
+          "deep": "Tadel des Verlustgeschäfts: Ein eindringlicher Ausdruck des Tadels, der die Niedrigkeit dessen hervorhebt, was sie für sich wählten, als sie ihren Anteil am Paradies und am Glauben für Unglauben und Sturheit verkauften.",
+          "gloss": null,
+          "analogy": "Wie jemand, der sein prächtiges eigenes Haus verkauft, um eine Fahrkarte für ein Schiff zu erwerben, das mitten auf dem Meer sicher sinken wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:90",
+              "excerpt": "قال مجاهد : ( بئسما اشتروا به أنفسهم ) يهود شروا الحق بالباطل ، وكتمان ما جاء به محمد صلى الله عليه وسلم بأن يبينوه .وقال السدي : ( بئسما اشتروا به أنفسهم",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱشْتَرَوْا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie verkauften und tauschten ein",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "بِهِۦٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Im Gegenzug dafür",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "أَنفُسَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Anteile ihrer Seelen und deren Rechtleitung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dass",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "يَكْفُرُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dass sie leugnen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِمَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Den Koran, den",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَنزَلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Geoffenbart und herabgesandt hat",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Der Wohltäter, der die Offenbarung und den Koran auf Seinen Gesandten Muhammad herabsandte.",
+          "deep": "Hoheit der Herabsendung: Das Herabsenden der Offenbarung ist Huld und Weisheit Allahs; zurückzuweisen, was Er herabgesandt hat, ist Feindschaft gegen Ihn und Hochmut gegen Seinen Willen.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بَغْيًا",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Aus Neid, Unrecht und Missgunst, weil das Prophetentum unter den Arabern und nicht unter ihnen herabgesandt wurde.",
+          "deep": "Das wahre Motiv des Unglaubens: „Baghy“ ist Neid und der Wunsch, die Gnade möge schwinden; sie lehnten Muhammad nicht wegen eines Mangels seiner Botschaft ab, sondern aus Neid in ihren eigenen Herzen.",
+          "gloss": null,
+          "analogy": "Wie ein Mitarbeiter, der die Mitarbeit an einem erfolgreichen nationalen Projekt verweigert aus Neid auf seinen Kollegen, der das Projekt meisterhaft leitet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Deswegen, weil",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "يُنَزِّلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Offenbart und herabsendet",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Der Huldvolle, der Offenbarung und Prophetentum dem gewährt, den Er nach Seiner Weisheit erwählt.",
+          "deep": "Wille der Erwählung: Allah weiß am besten, wohin Er Seine Botschaft legt; niemand kann Sein Urteil aufheben oder Seine Huld zurückweisen, sodass Neid ein Aufbegehren gegen Allahs absolute Weisheit ist.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَضْلِهِۦ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Von Seiner Offenbarung, Seinem Prophetentum und Seiner Barmherzigkeit, mit der Er auszeichnet, wen Er will.",
+          "deep": "Die Huld Allahs: Prophetentum und Offenbarung sind reine Huld, die Allah dem schenkt, dessen Seele lauter ist und den sein Herr erwählt – menschliche ethnische Maßstäbe haben darin keinen Platz.",
+          "gloss": null,
+          "analogy": "Wie eine höchste königliche Auszeichnung, die nach Maßstäben absoluter Weisheit dem Würdigsten verliehen wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Welche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "يَشَآءُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wen Er nach Seiner Weisheit erwählt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "مِنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "عِبَادِهِۦ ۖ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Seiner Geschöpfe, wie dem Propheten Muhammad ﷺ",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَبَآءُو",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So kehrten sie zurück und luden auf sich",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "بِغَضَبٍ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Schweren Zorn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "غَضَبٍۢ ۚ",
+          "focus": true,
+          "role": "Steigerung in der Beschreibung",
+          "motif": "diverging_paths",
+          "simple": "Doppelter Zorn: Zorn wegen ihres Unglaubens an Muhammad über ihren früheren Zorn wegen der Verfälschung der Tora hinaus.",
+          "deep": "Anhäufung des Zorns: Sie sammelten Gründe für Zorn durch ihren wiederholten Unglauben an einen Gesandten nach dem anderen und ein Buch nach dem anderen, sodass es ein gehäufter Zorn wurde, der ewige Strafe nach sich zieht.",
+          "gloss": null,
+          "analogy": "Wie die Anhäufung verschärfter gerichtlicher Verurteilungen, die dem Betroffenen jede Chance auf vorzeitige Entlassung nehmen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "بي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم بالنبي محمد صلى الله عليه وسلم، بعد غضب الله كذلك عليهم بسبب تحريفهم التوراة. وللجاحدين نبوَّة محمد صلى الله عليه وسل",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "وَلِلْكَـٰفِرِينَ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und für die widerspenstigen Leugner",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "عَذَابٌۭ",
+          "focus": false,
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Pein und Strafe",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "مُّهِينٌۭ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "warning_flame",
+          "simple": "Eine Strafe voller Erniedrigung, Kleinheit und Schmach, die ihren Stolz und ihre Überheblichkeit bricht.",
+          "deep": "Die Vergeltung entspricht der Art der Tat: Da sie sich aus Neid hochmütig über die Wahrheit erhoben, werden sie mit einer erniedrigenden Strafe vergolten, die ihre Seelen demütigt und sie im Feuer vor allen Geschöpfen bloßstellt.",
+          "gloss": null,
+          "analogy": "Wie eine Strafe verbunden mit der vollständigen Aberkennung aller Ränge und öffentlicher Bloßstellung in Schande und Schmach.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:90",
+              "excerpt": "بي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم بالنبي محمد صلى الله عليه وسلم، بعد غضب الله كذلك عليهم بسبب تحريفهم التوراة. وللجاحدين نبوَّة محمد صلى الله عليه وسل",
+              "excerpt_translation": {
+                "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:89",
+              "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+              "excerpt_translation": {
+                "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 91,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذَا",
+          "focus": false,
+          "role": "Bedingung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und wenn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قِيلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie wurden gerufen und es wurde gesagt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu diesen Juden",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ءَامِنُوا۟",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Glaubt und folgt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بِمَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Den Koran, den",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "أَنزَلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was herabgesandt hat",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Der Herr der Welten, an alles von dem man glauben muss, was Er auf Seine Gesandten herabgesandt hat.",
+          "deep": "Allgemeinheit der Pflicht gegenüber der Offenbarung: Was Allah herabgesandt hat, ist Wahrheit, an die man insgesamt glauben muss, ohne Trennung oder Auswahl zwischen einem Buch und dem anderen oder einem Gesandten und dem anderen.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:91",
+              "excerpt": "ى رسوله, وهو القرآن استكبروا وعتوا, و { قَالُوا نُؤْمِنُ بِمَا أُنْزِلَ عَلَيْنَا وَيَكْفُرُونَ بِمَا وَرَاءَهُ } أي: بما سواه من الكتب، مع أن الواجب أن يؤمن بما أنزل الله مطلقا, سواء أنزل عليهم, أو على غيرهم, وهذا هو",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie antworteten aus Fanatismus",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "نُؤْمِنُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wir glauben nur",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بِمَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Gegen das, was",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "أُنزِلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was in der Tora herabgesandt wurde",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلَيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "Sie beschränkten den Glauben aus abscheulichem ethnischem Fanatismus auf das, was auf ihre eigenen Propheten herabgesandt wurde.",
+          "deep": "Tadelnswerter nationaler Fanatismus: Sie behaupteten aus Parteilichkeit für die Kinder Israels, sich mit der Tora zu begnügen, obwohl die Tora selbst ihnen befiehlt, dem Koran und Muhammad zu folgen.",
+          "gloss": null,
+          "analogy": "Wie jemand, der es ablehnt, den allgemeinen Staatsgesetzen zu folgen, und an überholten Stammesbräuchen festhält.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:91",
+              "excerpt": "ى رسوله, وهو القرآن استكبروا وعتوا, و { قَالُوا نُؤْمِنُ بِمَا أُنْزِلَ عَلَيْنَا وَيَكْفُرُونَ بِمَا وَرَاءَهُ } أي: بما سواه من الكتب، مع أن الواجب أن يؤمن بما أنزل الله مطلقا, سواء أنزل عليهم, أو على غيرهم, وهذا هو",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَيَكْفُرُونَ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und sie leugnen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "بِمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Das, was kam",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "وَرَآءَهُۥ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Sie leugnen die übrigen herabgesandten Bücher wie das Evangelium und den Koran.",
+          "deep": "Widerspruch im Glauben: Der Unglaube an den Koran und das Evangelium ist Unglaube an die Tora selbst, denn der Glaube an die Offenbarung ist ein unteilbares Ganzes; wer einen Teil davon leugnet, leugnet das Ganze.",
+          "gloss": null,
+          "analogy": "Wie jemand, der einen einzigen Absatz eines Vertrages anerkennt und alle übrigen erklärenden und ergänzenden Klauseln streicht.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:91",
+              "excerpt": "ى رسوله, وهو القرآن استكبروا وعتوا, و { قَالُوا نُؤْمِنُ بِمَا أُنْزِلَ عَلَيْنَا وَيَكْفُرُونَ بِمَا وَرَاءَهُ } أي: بما سواه من الكتب، مع أن الواجب أن يؤمن بما أنزل الله مطلقا, سواء أنزل عليهم, أو على غيرهم, وهذا هو",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَهُوَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Während doch der Koran",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "ٱلْحَقُّ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "people_many",
+          "simple": "Die feststehende Wahrheit ist, an der kein Zweifel besteht, wahrhaftig in seinen Nachrichten und Bestimmungen.",
+          "deep": "Vollkommenheit der koranischen Wahrheit: Der Koran ist die absolute, von Verfälschung reine Wahrheit, die als Zeuge, Maßstab und Bestätigung für jede von Allah herabgesandte Wahrheit kam.",
+          "gloss": null,
+          "analogy": "Wie ein endgültiges gerichtliches Zeugnis, begleitet von sämtlichen Beweisen und feststehenden Indizien.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:91",
+              "excerpt": "ى رسوله, وهو القرآن استكبروا وعتوا, و { قَالُوا نُؤْمِنُ بِمَا أُنْزِلَ عَلَيْنَا وَيَكْفُرُونَ بِمَا وَرَاءَهُ } أي: بما سواه من الكتب، مع أن الواجب أن يؤمن بما أنزل الله مطلقا, سواء أنزل عليهم, أو على غيرهم, وهذا هو",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "مُصَدِّقًۭا",
+          "focus": false,
+          "role": "Eigenschaft / Attribut",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Übereinstimmend und bezeugend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "لِّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für das, was",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "مَعَهُمْ ۗ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was bei ihnen von der Tora ist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "قُلْ",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "heart_faith",
+          "simple": "Ein Befehl an den Propheten, ihnen entgegenzutreten und sie mit einer Frage zum Schweigen zu bringen, die ihre Glaubensbehauptung zunichtemacht.",
+          "deep": "Die entlarvende Frage: Er befahl ihm, sie in Bedrängnis zu bringen und zu verpflichten: Wenn ihr an die Tora glaubt, warum habt ihr dann Allahs Propheten getötet, die als Bestätigung für sie zu euch gesandt wurden?",
+          "gloss": null,
+          "analogy": "Wie das Konfrontieren eines Klägers mit dem Register seiner früheren Verbrechen und Verstöße, das seiner Behauptung von Rechtschaffenheit widerspricht.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:91",
+              "excerpt": "ما يعرفون أبناءهم ) [ البقرة : 146 ] ثم قال تعالى : ( [ قل ] فلم تقتلون أنبياء الله من قبل إن كنتم مؤمنين ) أي : إن كنتم صادقين في دعواكم الإيمان بما أنزل إليكم ، فلم قتلتم الأنبياء الذين جاءوكم بتصديق التوراة التي بأيديك",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "فَلِمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Warum also",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "تَقْتُلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "Habt ihr das Blut der Gesandten und Propheten wie Zacharias und Johannes zu Unrecht vergossen.",
+          "deep": "Das Verbrechen des Gesandtenmords: Das Töten wurde den Angesprochenen zugeschrieben, weil sie mit der Tat ihrer Vorfahren einverstanden waren und deren Weg im Bekämpfen und Leugnen der Propheten folgten.",
+          "gloss": null,
+          "analogy": "Wie jemand, der den Weg terroristischer Banden übernimmt, sich der Verbrechen ihrer Anführer rühmt und deren strafrechtliche Schuld mitträgt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:91",
+              "excerpt": "ما يعرفون أبناءهم ) [ البقرة : 146 ] ثم قال تعالى : ( [ قل ] فلم تقتلون أنبياء الله من قبل إن كنتم مؤمنين ) أي : إن كنتم صادقين في دعواكم الإيمان بما أنزل إليكم ، فلم قتلتم الأنبياء الذين جاءوكم بتصديق التوراة التي بأيديك",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "أَنۢبِيَآءَ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Gesandte und Propheten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Name der Majestät: Die unfehlbaren Gesandten und Auserwählten Allahs, die ihr zu Unrecht getötet habt.",
+          "deep": "Unantastbarkeit der Propheten Allahs: Die Zuordnung der Propheten zu Allah ist eine Ehrung und Hervorhebung ihrer Unantastbarkeit; sie zu töten ist ein offener Kampf gegen Allah und Sein Gesetz.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:91",
+              "excerpt": "ما يعرفون أبناءهم ) [ البقرة : 146 ] ثم قال تعالى : ( [ قل ] فلم تقتلون أنبياء الله من قبل إن كنتم مؤمنين ) أي : إن كنتم صادقين في دعواكم الإيمان بما أنزل إليكم ، فلم قتلتم الأنبياء الذين جاءوكم بتصديق التوراة التي بأيديك",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "قَبْلُ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Vor der Entsendung Muhammads",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "إِن",
+          "focus": false,
+          "role": "Bedingung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "كُنتُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wenn ihr wirklich wärt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "مُّؤْمِنِينَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "book_guidance",
+          "simple": "Wenn ihr in eurer Behauptung aufrichtig wärt, an das zu glauben, was euch in der Tora herabgesandt wurde.",
+          "deep": "Widerlegung der Glaubensbehauptung: Eine spöttische Bedingung, die ihre Behauptung zu Fall bringt; denn der Glaube an die Tora verbietet das Töten von Propheten, sodass euer Töten derselben ein Beweis für die Lüge eurer Glaubensbehauptung ist.",
+          "gloss": null,
+          "analogy": "Wie jemand, der behauptet, die Verkehrsregeln einzuhalten, während sein Register voller Unfälle mit Fahrerflucht ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:91",
+              "excerpt": "ما يعرفون أبناءهم ) [ البقرة : 146 ] ثم قال تعالى : ( [ قل ] فلم تقتلون أنبياء الله من قبل إن كنتم مؤمنين ) أي : إن كنتم صادقين في دعواكم الإيمان بما أنزل إليكم ، فلم قتلتم الأنبياء الذين جاءوكم بتصديق التوراة التي بأيديك",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:91",
+              "excerpt": "وإذا قال بعض المسلمين لليهود: صدِّقوا بما أنزل الله من القرآن، قالوا: نحن نصدِّق بما أنزل الله على أنبيائنا، ويجحدون ما أنزل الله بعد ذلك، وهو الحق مصدقًا لما معهم. فلو كانوا يؤمنون بكتبهم حقًا لآمنوا بال",
+              "excerpt_translation": {
+                "text": "Und wenn zu ihnen gesagt wird: „Glaubt an das, was Allah (als Offenbarung) hinabgesandt hat“, sagen sie: „Wir glauben an das, was (bereits zuvor) zu uns hinabgesandt worden ist“, verleugnen aber das, was nach diesem (offenbart) wurde, wo es doch die Wahrheit ist, das bestätigend, was ihnen (bereits) vorliegt. Sag: „Warum habt ihr denn zuvor Allahs Propheten getötet, wenn ihr gläubig seid?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/91",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 92,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ وَلَقَدْ",
+          "focus": false,
+          "role": "Schwur",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und wahrlich – Schwur und Bekräftigung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "جَآءَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu euch kam mit der Botschaft",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُّوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euer Prophet Moses (Friede sei mit ihm)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بِٱلْبَيِّنَـٰتِ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "sea_split",
+          "simple": "Die neun zwingenden Wunder wie der Stab, die Hand, die Spaltung des Meeres und die Flut.",
+          "deep": "Die zwingenden Beweise: Strahlende Zeichen, die keinen Raum für Zweifel an der Pflicht lassen, allein Allah anzubeten und Götzen sowie Standbilder zu verwerfen.",
+          "gloss": null,
+          "analogy": "Wie beglaubigte physische Beobachtungen, die jeder mit eigenen Augen sieht und die keinen Widerspruch zulassen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:92",
+              "excerpt": "( ولقد جاءكم موسى بالبينات ) أي : بالآيات الواضحات والدلائل القاطعة على أنه رسول الله ، وأنه لا إله إلا الله . والبينات هي : الطوفان ، والجراد ، وال",
+              "excerpt_translation": {
+                "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:92",
+              "excerpt": "ولقد جاءكم نبي الله موسى بالمعجزات الواضحات الدالة على صدقه، كالطوفان والجراد والقُمَّل والضفادع، وغير ذلك مما ذكره الله في القرآن العظي",
+              "excerpt_translation": {
+                "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dann, nach dem Miterleben dessen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱتَّخَذْتُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nahmt ihr an und betetet an",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلْعِجْلَ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Ihr betetet das Standbild des goldenen Kalbes als Angebeteten an, kaum dass Moses zur Verabredung gegangen war.",
+          "deep": "Torheit der Beigesellung und Schnelligkeit des Abfalls: Sie beteten eine aus Goldschmuck gegossene Statue an, die weder spricht noch nützt – nach allem, was sie von Allahs Macht und Größe mit eigenen Augen gesehen hatten.",
+          "gloss": null,
+          "analogy": "Wie jemand, der die Anweisungen eines genialen Wissenschaftlers verwirft, um einen kaputten Taschenrechner anzubeten, der niemandem Antwort gibt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:92",
+              "excerpt": "{ وَلَقَدْ جَاءَكُمْ مُوسَى بِالْبَيِّنَاتِ } أي: بالأدلة الواضحات المبينة للحق، { ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِنْ بَعْدِهِ } أي: بعد مجيئه { وَأَنْتُمْ ظَالِمُونَ } في ذلك ليس لكم عذر.",
+              "excerpt_translation": {
+                "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:92",
+              "excerpt": "غير ذلك مما ذكره الله في القرآن العظيم، ومع ذلك اتخذتم العجل معبودًا، بعد ذهاب موسى إلى ميقات ربه، وأنتم متجاوزون حدود الله.",
+              "excerpt_translation": {
+                "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "بَعْدِهِۦ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nach seinem Weggang zur Zwiesprache mit seinem Herrn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Während ihr",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ظَـٰلِمُونَ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "time_oath",
+          "simple": "Frevler, indem ihr die Anbetung an den falschen Ort – an eine hilflose Statue – richtetet.",
+          "deep": "Beigesellung ist das größte Unrecht: Ihr stelltet die Anbetung an den falschen Platz und richtetet sie an ein lebloses Ding, das für sich selbst weder Nutzen noch Schaden bewirken kann, obwohl ihr es wisst.",
+          "gloss": null,
+          "analogy": "Wie jemand, der die Leistungen und Erfolge einer großen Einrichtung einer Puppe zuschreibt, die am Eingang aufgestellt ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:92",
+              "excerpt": "{ وَلَقَدْ جَاءَكُمْ مُوسَى بِالْبَيِّنَاتِ } أي: بالأدلة الواضحات المبينة للحق، { ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِنْ بَعْدِهِ } أي: بعد مجيئه { وَأَنْتُمْ ظَالِمُونَ } في ذلك ليس لكم عذر.",
+              "excerpt_translation": {
+                "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:92",
+              "excerpt": "غير ذلك مما ذكره الله في القرآن العظيم، ومع ذلك اتخذتم العجل معبودًا، بعد ذهاب موسى إلى ميقات ربه، وأنتم متجاوزون حدود الله.",
+              "excerpt_translation": {
+                "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 93,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَخَذْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wir nahmen mit Bekräftigung und Verpflichtung ab",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِيثَـٰقَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euren bekräftigten Bund zur Annahme der Tora",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "وَرَفَعْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und Wir hoben durch Unsere Macht empor",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَوْقَكُمُ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über eure Köpfe wie ein Schattendach",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱلطُّورَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "guidance_beacon",
+          "simple": "Der Berg at-Tur: Er wurde zur Drohung und Verpflichtung über sie gehoben, damit sie den Bund ernsthaft annehmen.",
+          "deep": "Verpflichtung auf den Bund: Der Berg wurde über sie gehoben, als sie sich vor den Pflichten der Tora sträubten; da nahmen sie sie unter dem Druck der Angst an und brachen sie danach wieder.",
+          "gloss": null,
+          "analogy": "Wie die Drohung mit Lizenzentzug und Zwangsverwaltung, um eine widerspenstige Stelle zur Einhaltung der Ordnung zu zwingen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:93",
+              "excerpt": "واذكروا حين أَخَذْنا عليكم عهدًا مؤكدًا بقَبول ما جاءكم به موسى من التوراة، فنقضتم العهد، فرفعنا جبل الطور فوق رؤوسكم، وقلنا لكم: خذوا ما آتيناكم بجدٍّ، واسم",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:93",
+              "excerpt": "يعدد ، تبارك وتعالى ، عليهم خطأهم ومخالفتهم للميثاق وعتوهم وإعراضهم عنه ، حتى رفع الطور عليهم حتى قبلوه ثم خالفوه ; ولهذا قال : ( قالوا سمعنا وعصينا ) وقد تقدم تفسير ذلك .( وأشربوا في قلوبهم",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "خُذُوا۟",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Haltet fest an",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Welche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ءَاتَيْنَـٰكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was Wir euch von der Tora herabgesandt haben",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بِقُوَّةٍۢ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "Mit Ernsthaftigkeit, Eifer, Entschlossenheit und Geduld beim Befolgen der Gebote.",
+          "deep": "Die Religion mit Entschlossenheit annehmen: Gefordert ist, die Gesetze mit aufrichtiger Entschlossenheit und innerem Ringen ohne Nachlässigkeit, Versäumnis oder Selektivität anzunehmen.",
+          "gloss": null,
+          "analogy": "Wie die strikte Anwendung eines Sicherheitsprotokolls mit aller Genauigkeit und Entschlossenheit, um jedes Eindringen zu verhindern.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:93",
+              "excerpt": "{ وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُمْ بِقُوَّةٍ وَاسْمَعُوا } أي: سماع قبول وطاعة واستجابة، { قَالُوا سَمِعْنَا وَعَصَيْنَا } أي: صارت هذه حالتهم { وَأُشْرِبُوا فِي",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:93",
+              "excerpt": "ضتم العهد، فرفعنا جبل الطور فوق رؤوسكم، وقلنا لكم: خذوا ما آتيناكم بجدٍّ، واسمعوا وأطيعوا، وإلا أسقطنا الجبل عليكم، فقلتم: سمعنا قولك وعصينا أمرك; لأن عبا",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَٱسْمَعُوا۟ ۖ",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ein Hören der Annahme und des Gehorsams",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie sagten durch ihre Haltung und ihre Worte",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "سَمِعْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wir haben deine Worte mit unseren Ohren gehört",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَعَصَيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "Wir waren deinem Befehl mit unseren Herzen und Taten ungehorsam aus Auflehnung gegen das Gesetz.",
+          "deep": "Offene Rebellion: Sie vereinten bloßes äußeres Hören mit praktischem Ungehorsam, sodass dies zu ihrem Leitspruch beim Zurückweisen der Gebote Allahs wurde.",
+          "gloss": null,
+          "analogy": "Wie ein Angestellter, der den Empfang offizieller Anweisungen unterschreibt und sie dann absichtlich in den Papierkorb wirft, um ihnen zuwiderzuhandeln.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:93",
+              "excerpt": "{ وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُمْ بِقُوَّةٍ وَاسْمَعُوا } أي: سماع قبول وطاعة واستجابة، { قَالُوا سَمِعْنَا وَعَصَيْنَا } أي: صارت هذه حالتهم { وَأُشْرِبُوا فِي",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:93",
+              "excerpt": "يعدد ، تبارك وتعالى ، عليهم خطأهم ومخالفتهم للميثاق وعتوهم وإعراضهم عنه ، حتى رفع الطور عليهم حتى قبلوه ثم خالفوه ; ولهذا قال : ( قالوا سمعنا وعصينا ) وقد تقدم تفسير ذلك .( وأشربوا في قلوبهم",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "وَأُشْرِبُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "divine_name_glow",
+          "simple": "Die Liebe zur Anbetung des Kalbes durchdrang ihre Herzen, wie sich klares Wasser mit einem Getränk vermischt.",
+          "deep": "Metapher für das tiefe Eindringen der Falschheit: Ein eindringliches Sprachbild dafür, wie ihre Herzen die Liebe zur Beigesellung aufsogen, bis sie wegen ihrer maßlosen Unwissenheit und Gelüste in das Innerste ihrer Herzen drang.",
+          "gloss": null,
+          "analogy": "Wie ein Schwamm, der eine farbige Flüssigkeit aufsaugt, bis sie in all seine Poren eindringt und seine Farbe vollständig verändert.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:93",
+              "excerpt": "ل عليكم، فقلتم: سمعنا قولك وعصينا أمرك; لأن عبادة العجل قد امتزجت بقلوبكم بسبب تماديكم في الكفر. قل لهم -أيها الرسول-: قَبُحَ ما يأمركم به إيمانكم من الكفر والضلال، إن كنتم مصدِّقين بما أنزل الله عليكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:93",
+              "excerpt": "ذلك .( وأشربوا في قلوبهم العجل بكفرهم ) قال عبد الرزاق ، عن معمر ، عن قتادة : ( وأشربوا في قلوبهم العجل [ بكفرهم ] ) قال : أشربوا [ في قلوبهم ] حبه ، حتى خل",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "فِى",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In den Tiefen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "قُلُوبِهِمُ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihrer Herzen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلْعِجْلَ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Liebe zur Anbetung des Kalbes",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "بِكُفْرِهِمْ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Wegen ihres Unglaubens und ihrer anhaltenden Leugnung der Zeichen und Huld Allahs.",
+          "deep": "Grund und Ursache: Das „Ba'“ der Ursächlichkeit; dieses Durchtränktsein mit Beigesellung und Irrtum war eine Strafe infolge ihres fortwährenden Unglaubens und ihrer Ablehnung der Wahrheit.",
+          "gloss": null,
+          "analogy": "Wie Rost, der sich im Eisen festsetzt, weil es ständig ohne Schutz und Isolierung in der Feuchtigkeit liegt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:93",
+              "excerpt": "عْنَا وَعَصَيْنَا } أي: صارت هذه حالتهم { وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ } بسبب كفرهم. { قُلْ بِئْسَمَا يَأْمُرُكُمْ بِهِ إِيمَانُكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ } أي: أنتم تدعون الإيمان وتتمدحون بالدين",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:93",
+              "excerpt": "ل عليكم، فقلتم: سمعنا قولك وعصينا أمرك; لأن عبادة العجل قد امتزجت بقلوبكم بسبب تماديكم في الكفر. قل لهم -أيها الرسول-: قَبُحَ ما يأمركم به إيمانكم من الكفر والضلال، إن كنتم مصدِّقين بما أنزل الله عليكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "قُلْ",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "say_command",
+          "simple": "Ein Befehl an den Propheten, sie für diesen Widerspruch zu tadeln und zurechtzuweisen.",
+          "deep": "Tadel und Entlarvung: Er befahl ihm, ihnen entgegenzutreten und die Hässlichkeit ihres angeblichen Glaubens aufzuzeigen, der ihnen die Anbetung des Kalbes und den Vertragsbruch erlaubte.",
+          "gloss": null,
+          "analogy": "Wie das Konfrontieren eines falschen Klägers mit der Nichtigkeit seiner Behauptungen angesichts offenkundiger Beweise.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:93",
+              "excerpt": "د امتزجت بقلوبكم بسبب تماديكم في الكفر. قل لهم -أيها الرسول-: قَبُحَ ما يأمركم به إيمانكم من الكفر والضلال، إن كنتم مصدِّقين بما أنزل الله عليكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:93",
+              "excerpt": "عْنَا وَعَصَيْنَا } أي: صارت هذه حالتهم { وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ } بسبب كفرهم. { قُلْ بِئْسَمَا يَأْمُرُكُمْ بِهِ إِيمَانُكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ } أي: أنتم تدعون الإيمان وتتمدحون بالدين",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "بِئْسَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wie abscheulich und schlimm ist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "يَأْمُرُكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was euch eingibt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "بِهِۦٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dazu an Kalbsanbetung und Sünden",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "إِيمَـٰنُكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "time_oath",
+          "simple": "Euer angeblicher Glaube – worin Spott und Hohn über ihre nichtige Behauptung liegt.",
+          "deep": "Zusammenbruch der Glaubensbehauptung: Wäre ihr Glaube an die Tora wahrhaftig gewesen, hätte er ihnen die Beigesellung verboten und sie zur Gefolgschaft Muhammads ﷺ geführt – so ist ihre Behauptung nichtig.",
+          "gloss": null,
+          "analogy": "Wie jemand, der behauptet, sich an den journalistischen Ehrenkodex zu halten, während er offenkundige, völlig haltlose Lügen verbreitet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:93",
+              "excerpt": "فِي قُلُوبِهِمُ الْعِجْلَ } بسبب كفرهم. { قُلْ بِئْسَمَا يَأْمُرُكُمْ بِهِ إِيمَانُكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ } أي: أنتم تدعون الإيمان وتتمدحون بالدين الحق, وأنتم قتلتم أنبياء الله, واتخذتم العجل إلها من دون الله, لما غا",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:93",
+              "excerpt": "د امتزجت بقلوبكم بسبب تماديكم في الكفر. قل لهم -أيها الرسول-: قَبُحَ ما يأمركم به إيمانكم من الكفر والضلال، إن كنتم مصدِّقين بما أنزل الله عليكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "إِن",
+          "focus": false,
+          "role": "Bedingung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "كُنتُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wenn ihr wirklich wärt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "مُّؤْمِنِينَ",
+          "focus": false,
+          "role": "Eigenschaft / Attribut",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "An die Tora und an das, was Allah herabgesandt hat, glaubend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Warum verwarfen die Leute der Schrift den Propheten, nachdem sie zuvor durch ihn um Sieg gegen die Beigeseller gebeten hatten, und wie entlarvte der Koran ihre Behauptung, an die Tora zu glauben?",
+    "options": [
+      "Dass sie sofort nach dem Erscheinen des Propheten glaubten, weil seine Eigenschaften mit dem übereinstimmten, was in der Tora steht",
+      "Dass sie ihn aus Missgunst und Neid verwarfen, weil Allah einen Propheten unter den Arabern erwählte, und der Koran ihre Lüge in der Glaubensbehauptung durch das Register ihrer Kalbsanbetung und ihres Prophetenmords entlarvte",
+      "Dass der Koran der Tora widersprach und Allah sie deshalb für seine Ablehnung entschuldigte",
+      "Dass die Anbetung des Kalbes nur ein Symbol und keine wirkliche Beigesellung war"
+    ],
+    "glasses_line": "Die Brillenlinse deckt die Krankheit des Neides auf, die zum Leugnen der Wahrheit nach ihrer Erkenntnis treibt, und bringt die Ansprüche falschen Glaubens durch Zeugnisse aus Geschichte und Wirklichkeit zu Fall.",
+    "inspect": [
+      "Die Worte Allahs, des Erhabenen, {فَلَمَّا جَاءَهُمْ مَا عَرَفُوا كَفَرُوا بِهِ}: Entlarvung der Krankheit des Neides; sie baten um Sieg durch den verheißenen Propheten, und als er unter anderen gesandt wurde, leugneten sie ihn bei voller Einsicht.",
+      "Die Worte Allahs, des Erhabenen, {بَغْيًا أَنْ يُنَزِّلَ اللَّهُ مِنْ فَضْلِهِ}: Aufdeckung der wahren Ursache ihres Unglaubens, nämlich ihres Hochmuts gegenüber Allahs Weisheit, für Seine Botschaft zu erwählen, wen Er will.",
+      "Die Worte Allahs, des Erhabenen, {قُلْ فَلِمَ تَقْتُلُونَ أَنْبِيَاءَ اللَّهِ}: Ein zwingendes Entlarvungsargument, das ihre Behauptung des Glaubens an die Tora durch die Frage nach ihrer Tötung der wahrhaftigen Gesandten Allahs zu Fall bringt.",
+      "Die Worte Allahs, des Erhabenen, {وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ بِكُفْرِهِمْ}: Eine eindringliche Metapher, die beschreibt, wie tief die Beigesellung als verdiente Strafe für ihren anhaltenden Unglauben in die widerspenstigen Herzen eindrang."
+    ],
+    "salvation": {
+      "action": "Das Herz von der Krankheit des Neides und Hochmuts zu reinigen, sich Allahs Huld und Erwählung zu ergeben und die Wahrheit anzunehmen, wo immer sie ist und von wem auch immer sie kommt.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:89",
+          "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+          "excerpt_translation": {
+            "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:90",
+          "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+          "excerpt_translation": {
+            "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "golden_calf",
+      "detected_action": "Der Anblick einer Kalbsstatue, angebeteten Goldes oder der Bindung des Herzens an materielle Falschheit",
+      "trigger_text": "Versuchung des Kalbes: {وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ بِكُفْرِهِمْ}. Beigesellung ist eine Krankheit, die tief in Herzen eindringt, die sich vom Licht der Offenbarung abwenden.",
+      "simple_explanation": "Die Schnelligkeit ihres Rückfalls in die Anbetung einer Kalbsstatue nach dem Anblick gewaltiger Wunder offenbart die Brüchigkeit hochmütiger Herzen.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:93",
+          "excerpt": "ل عليكم، فقلتم: سمعنا قولك وعصينا أمرك; لأن عبادة العجل قد امتزجت بقلوبكم بسبب تماديكم في الكفر. قل لهم -أيها الرسول-: قَبُحَ ما يأمركم به إيمانكم من الكفر والضلال، إن كنتم مصدِّقين بما أنزل الله عليكم.",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:92",
+          "excerpt": "{ وَلَقَدْ جَاءَكُمْ مُوسَى بِالْبَيِّنَاتِ } أي: بالأدلة الواضحات المبينة للحق، { ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِنْ بَعْدِهِ } أي: بعد مجيئه { وَأَنْتُمْ ظَالِمُونَ } في ذلك ليس لكم عذر.",
+          "excerpt_translation": {
+            "text": "Und Musa war doch zu euch gekommen mit den klaren Beweisen. Aber dann nahmt ihr das Kalb an nach ihm, und habt so Unrecht getan.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/92",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "envy_barrier",
+      "detected_action": "Der Anblick von Neid auf andere wegen einer Huld, die Allah ihnen gab, oder von Aufbegehren gegen die Erwählung",
+      "trigger_text": "Unheil des Neides: {بَغْيًا أَنْ يُنَزِّلَ اللَّهُ مِنْ فَضْلِهِ عَلَىٰ مَنْ يَشَاءُ مِنْ عِبَادِهِ}. Neid verschleiert die Einsicht vor der Gefolgschaft der klaren Wahrheit.",
+      "simple_explanation": "Die Juden verwarfen den Propheten, nachdem sie seine Wahrhaftigkeit erkannt hatten, bloß weil er ein Araber war – so beraubte der Neid sie der größten Gnade.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:89",
+          "excerpt": "وهم بخروجه, وأنهم يقاتلون المشركين معه، فلما جاءهم هذا الكتاب والنبي الذي عرفوا, كفروا به, بغيا وحسدا, أن ينزل الله من فضله على من يشاء من عباده، فلعنهم الله, وغضب عليهم غضبا بعد غضب,",
+          "excerpt_translation": {
+            "text": "Und als ein Buch von Allah zu ihnen kam, das bestätigend, was ihnen bereits vorlag – und zuvor hatten sie um einen entscheidenden Sieg über diejenigen, die ungläubig waren, flehend gebeten –, als nun das zu ihnen kam, was sie kannten, verleugneten sie es. So sei Allahs Fluch über die Ungläubigen!",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/89",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:90",
+          "excerpt": "قَبُحَ ما اختاره بنو إسرائيل لأنفسهم; إذ استبدلوا الكفر بالإيمان ظلمًا وحسدًا لإنزال الله من فضله القرآن على نبي الله ورسوله محمد صلى الله عليه وسلم، فرجعوا بغضب من الله عليهم بسبب جحودهم",
+          "excerpt_translation": {
+            "text": "Wie schlimm ist das, wofür sie ihre Seelen verkauft haben: dass sie das verleugnen, was Allah hinabgesandt hat, aus Missgunst (darüber), dass Allah etwas von Seiner Huld offenbart, wem von Seinen Dienern Er will! So haben sie sich Zorn über Zorn zugezogen. Und den Ungläubigen steht schmachvolle Strafe zu.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/90",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "mountain_canopy",
+      "detected_action": "Der Anblick eines hoch aufragenden Berges, einer Drohung zur Verpflichtung oder des Zögerns beim Bund",
+      "trigger_text": "Der Berg at-Tur über den Köpfen: {وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُمْ بِقُوَّةٍ}. Zögern im Gehorsam gegenüber Allah zieht Härte und Strafe nach sich.",
+      "simple_explanation": "Allah hob den Berg wie ein Schattendach über ihre Köpfe empor, um sie auf den Bund zu verpflichten; danach wichen sie zurück und sagten: Wir haben gehört und sind ungehorsam.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:93",
+          "excerpt": "واذكروا حين أَخَذْنا عليكم عهدًا مؤكدًا بقَبول ما جاءكم به موسى من التوراة، فنقضتم العهد، فرفعنا جبل الطور فوق رؤوسكم، وقلنا لكم: خذوا ما آتيناكم بجدٍّ، واسم",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:93",
+          "excerpt": "يعدد ، تبارك وتعالى ، عليهم خطأهم ومخالفتهم للميثاق وعتوهم وإعراضهم عنه ، حتى رفع الطور عليهم حتى قبلوه ثم خالفوه ; ولهذا قال : ( قالوا سمعنا وعصينا ) وقد تقدم تفسير ذلك .( وأشربوا في قلوبهم",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir mit euch ein Abkommen trafen und den Berg über euch emporhoben (und zu euch sagten): „Haltet fest an dem, was Wir euch gegeben haben und hört.“ Sie sagten: „Wir hören, doch widersetzen wir uns.“ Und in ihre Herzen drang durch ihren Unglauben (die Liebe der Anbetung) des Kalbes ein. Sag: „Wie schlimm ist das, was euch euer Glaube gebietet, wenn ihr gläubig seid!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/93",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

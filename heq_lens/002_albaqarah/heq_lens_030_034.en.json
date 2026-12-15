@@ -1,0 +1,2492 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Al-Baqarah",
+  "ayah_range": "30-34",
+  "verses": [
+    {
+      "ayah": 30,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And mention when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah the Exalted said to the angels, informing and declaring",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "رَبُّكَ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "Your Lord, Creator, and Disposer of His creation's affairs with His consummate wisdom.",
+          "deep": "Annexing 'Lord' to the second-person pronoun honors the Prophet ﷺ and recalls the beginning of human creation and the governance of the Highest Assembly.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "يخبر تعالى بامتنانه على بني آدم ، بتنويهه بذكرهم في الملأ الأعلى قبل إيجادهم ، فقال تعالى : ( وإذ قال ربك للملا",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "هذا شروع في ذكر فضل آدم عليه السلام أبي البشر أن الله حين أراد خلقه أخبر الملائكة بذلك, وأن الله مستخلفه في الأرض. فقالت",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To the noble, pure angels",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "إِنِّى",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Inna' with the first-person pronoun of Allah, Glorified is He",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "جَاعِلٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "Creating, decreeing, and appointing as successor by My wisdom and will.",
+          "deep": "An active participle denoting certainty and realization: a decisive divine will to initiate a new phase of creation to cultivate the earth and establish justice.",
+          "gloss": null,
+          "analogy": "Like a wise master architect founding a new city and appointing someone to manage its facilities with precision.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ربك للملائكة: إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْ",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "الملائكة بذلك, وأن الله مستخلفه في الأرض. فقالت الملائكة عليهم السلام: { أَت",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فِى",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَرْضِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Planet earth, the abode of succession and testing",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "خَلِيفَةًۭ ۖ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "A successor (khalifah), succeeding one another to cultivate it and apply Allah's law upon it.",
+          "deep": "Al-khalifah is one who succeeds another—either people succeeding one another generation after generation, or Allah's vicegerent in executing His commands and rulings among His creation.",
+          "gloss": null,
+          "analogy": "Like a governor appointed by the king as his deputy to establish justice and manage the affairs of the subjects.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِد",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir al-Qurtubi",
+              "tafsir_id": 90,
+              "ayah_ref": "2:30",
+              "excerpt": "يقة \" بالقاف . والمعني بالخليفة هنا - في قول ابن مسعود وابن عباس وجميع أهل التأويل - آدم عليه السلام ، وهو خليفة الله في إمضاء أحكامه وأوامره ; لأنه أول رسول إلى الأرض ، كما في",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "meaning": "People succeeding one another to cultivate the earth",
+              "excerpt": "إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها.",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "source": "Tafsir al-Qurtubi",
+              "tafsir_id": 90,
+              "ayah_ref": "2:30",
+              "meaning": "Adam as Allah's vicegerent in executing His rulings and commands",
+              "excerpt": "والمعني بالخليفة هنا - في قول ابن مسعود وابن عباس وجميع أهل التأويل - آدم عليه السلام ، وهو خليفة الله في إمضاء أحكامه وأوامره",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "قَالُوٓا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The angels said, inquiring and seeking guidance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "أَتَجْعَلُ",
+          "focus": true,
+          "role": "other",
+          "motif": "envy_glance",
+          "simple": "A question seeking knowledge and wisdom—neither objection nor envy.",
+          "deep": "The hamzah is for seeking information; the angels asked to uncover the wisdom behind appointing the children of Adam as successors, knowing what humans are predisposed to of desire and weakness.",
+          "gloss": null,
+          "analogy": "Like a bright student politely asking his teacher about the wisdom behind a specific assignment to learn the secret of his choice.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "راض على الله ، ولا على وجه الحسد لبني آدم ، كما قد يتوهمه بعض المفسرين [ وقد وصفهم الله تعالى بأنهم لا يس",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "عمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْنا ما الحكمة في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Upon the earth",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Those among whom some will",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "يُفْسِدُ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "Cause corruption through sins, injustice, and opposing Allah's law.",
+          "deep": "Corruption (al-ifsad) is souls departing from uprightness by following desires and whims, and spreading ruin and injustice on earth after its rectification.",
+          "gloss": null,
+          "analogy": "Like one who pollutes a pure spring of water from which the villagers drink, ruining their lives.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "عليهم السلام: { أَتَجْعَلُ فِيهَا مَنْ يُفْسِدُ فِيهَا } بالمعاصي { وَيَسْفِكُ الدِّمَاءَ } [و]هذا ت",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Upon the earth",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَيَسْفِكُ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "praise_gratitude",
+          "simple": "Pour out and shed blood unjustly and aggressively.",
+          "deep": "Shedding (al-safk) means pouring out; coupling shedding blood with corruption is specifying a particular evil after a general one to highlight the enormity of murder and the gravity of its harm.",
+          "gloss": null,
+          "analogy": "Like igniting a fire that destroys the fabric of society and consumes its most precious asset.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "مَاءَ } [و]هذا تخصيص بعد تعميم, لبيان [شدة] مفسدة القتل، وهذا بحسب ظنهم أن الخليفة المجعول",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "إفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "ٱلدِّمَآءَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "lock",
+          "simple": "The inviolable blood of innocents, and the gravest violation of creation's sanctities.",
+          "deep": "Making 'blood' definite underscores the enormity of murder; human life is sacred, and taking it unlawfully is among the most heinous destructive sins.",
+          "gloss": null,
+          "analogy": "Like demolishing a finely crafted edifice that the Maker built and perfected.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "مَاءَ } [و]هذا تخصيص بعد تعميم, لبيان [شدة] مفسدة القتل، وهذا بحسب ظنهم أن الخليفة المجعول",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "إفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "وَنَحْنُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "While we, the assembly of angels, are entirely obedient to Your command",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "نُسَبِّحُ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "We declare You transcendent and free of every imperfection and flaw, and describe You with every perfection.",
+          "deep": "Glorification (al-tasbih) is absolute transcendence: perpetual worship founded on venerating Allah's majesty and declaring Him free of everything unbefitting His sacred perfection.",
+          "gloss": null,
+          "analogy": "Like purifying clear crystal of any dust or blemish touching its surface.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "ملائكة هذا ليس على وجه الاعتراض على الله ، ولا على وجه الحسد لبني آدم ، كما قد يتوهمه بعض المفسرين [ وقد وصفهم الله تعالى بأنهم لا يس",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِحَمْدِكَ",
+          "focus": true,
+          "role": "other",
+          "motif": "four_pillars",
+          "simple": "Accompanied by Your praise and extolling You for Your beautiful attributes and favors.",
+          "deep": "Pairing glorification with praise combines negation of defects with affirmation of perfections: negating imperfections through tasbih, and affirming perfections through praise and extolment.",
+          "gloss": null,
+          "analogy": "Like a polished mirror reflecting the bright rays of the sun without distortion.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "عناها: ونقدسك, فتكون اللام مفيدة للتخصيص والإخلاص، ويحتمل أن يكون: ونقدس لك أنفسنا، أي: نطهرها بالأخلاق الجميلة, كمحب",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "وَنُقَدِّسُ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "hereafter_horizon",
+          "simple": "We venerate You and purify Your remembrance and ourselves from every defilement.",
+          "deep": "Sanctification (al-taqdis) means purification and veneration: purifying hearts and deeds in veneration of Allah and pure devotion to Him alone.",
+          "gloss": null,
+          "analogy": "Like purifying a sacred sanctuary from any trace of filth and impurities.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "لك أنفسنا، أي: نطهرها بالأخلاق الجميلة, كمحبة الله وخشيته وتعظيمه, ونطهرها من الأخلاق الرذيلة. قال ا",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "لَكَ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Devoting worship and sanctification sincerely to You",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah the Exalted said in reply, clarifying His wisdom",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "إِنِّىٓ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Inna' with the first-person pronoun of Allah, Glorified is He",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "أَعْلَمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "I know with all-encompassing knowledge beyond the reach of creatures' comprehension.",
+          "deep": "Allah's all-encompassing knowledge: He, Glorified is He, knows of the great benefits and higher purposes in creating this human species what the intellects of the angels fall short of grasping.",
+          "gloss": null,
+          "analogy": "Like an architect who sees the complete vision of the magnificent edifice while the laborer sees only the trench being dug for the foundation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "قال الله لهم: إني أعلم ما لا تعلمون من المصلحة الراجحة في خلقهم.",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "تعلمون ) أي : إني أعلم من المصلحة الراجحة في خلق هذا الصنف على المفاسد التي ذكرتموها ما لا تعلمون أنتم ؛ فإني سأجعل فيهم الأنبياء ، وأرسل",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "What is hidden from you of great benefits",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The negative particle 'la'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "تَعْلَمُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You do not comprehend its true nature and hidden wisdom",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 31,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَعَلَّمَ",
+          "focus": true,
+          "role": "other",
+          "motif": "time_oath",
+          "simple": "He instilled in his mind and understanding the names of existent things and their meanings.",
+          "deep": "Divine instruction: Allah favored Adam with the blessing of perception, expression, and the ability to name things and understand their realities above all other creatures.",
+          "gloss": null,
+          "analogy": "Like loading a supercomputer with the largest database and lexicon to recognize and understand the world.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، وا",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَادَمَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "The father of humanity, whom Allah created with His Hand and favored with the light of knowledge.",
+          "deep": "Adam (peace be upon him): the manifestation of divine honoring and the beginning of human succession; Allah distinguished him with intellect and the capacity to learn and ascend.",
+          "gloss": null,
+          "analogy": "Like a brilliant student chosen by his professor to carry the torch of knowledge and lead the research laboratory.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:31",
+              "excerpt": "هذا مقام ذكر الله تعالى فيه شرف آدم على الملائكة ، بما اختصه به من علم أسماء كل شيء دونهم ، وهذا كان بعد سجودهم له ، وإنما ق",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "هذا شروع في ذكر فضل آدم عليه السلام أبي البشر أن الله حين أراد خلقه أخبر الملائك",
+              "excerpt_translation": {
+                "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلْأَسْمَآءَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "creation_many",
+          "simple": "The names of all creatures and existent things, along with their attributes and functions.",
+          "deep": "Both words and meanings together: He taught him the names of entities, actions, and benefits, thereby giving him the key to understanding, communication, and building civilization.",
+          "gloss": null,
+          "analogy": "Like a comprehensive indexing system linking every being to a precise label distinguishing it from others.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، والمصغر كالقصيعة. { ثُمَّ عَرَضَهُمْ } أي: عرض المسم",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "كُلَّهَا",
+          "focus": true,
+          "role": "Emphasis",
+          "motif": "exception_door",
+          "simple": "Verbal and semantic emphasis indicating the inclusion of all existent things without exception.",
+          "deep": "A term of encompassment and comprehensiveness: He left out no beneficial name or concept, placing them all in his awareness to manifest his immense knowledge and cognitive superiority.",
+          "gloss": null,
+          "analogy": "Like a complete digital archive containing every book and term without missing a single page.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "اءَ كُلَّهَا } أي: أسماء الأشياء, وما هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:31",
+              "excerpt": "على الملائكة ، بما اختصه به من علم أسماء كل شيء دونهم ، وهذا كان بعد سجودهم له ، وإنما ق",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Thumma' (then) for sequence and presenting the scene to the angels",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "عَرَضَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "He presented those named things and existent beings before them",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "عَلَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Over",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The angels brought near",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فَقَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Then Allah the Exalted said as a test and demonstration of inability",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَنۢبِـُٔونِى",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "justice_scale",
+          "simple": "Inform Me and tell Me the names of these presented things.",
+          "deep": "An imperative of incapacitation and manifestation of wisdom: He commanded them to inform Him to reveal their inability to know them, and to show Adam's superiority and the rationale for his succession through knowledge.",
+          "gloss": null,
+          "analogy": "Like posing a complex problem before a grand committee to highlight the distinction of the one whom the expert entrusted with the key to its solution.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "ا على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "الله في الأرض, أراد الله تعالى, أن يبين لهم من فضل آدم, ما يعرفون به فضله, وكمال حكمة الله وعلمه فـ { عَلَّمَ آدَمَ الْأَسْمَاءَ كُ",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "بِأَسْمَآءِ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of the realities and names of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "هَـٰٓؤُلَآءِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The presented things and creatures",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "إِن",
+          "focus": false,
+          "role": "Condition",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The conditional 'in' (if)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You are, in what you suppose",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "صَـٰدِقِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Truthful in thinking you are more deserving of succession and superior to this successor.",
+          "deep": "What is meant is the truthfulness of their assumption regarding their entitlement to succession; He tied the command to their truthfulness so they would know that whoever does not encompass the names of what is on earth cannot independently manage it.",
+          "gloss": null,
+          "analogy": "Like one claiming competence to manage a global project before proving mastery of the basics of its tools.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "لاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض منهم.",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "عليهم السلام, فيه إشارة إلى فضلهم على الخليفة الذي يجعله الله في الأرض, أراد الله تعالى, أن يبين لهم من ف",
+              "excerpt_translation": {
+                "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 32,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The angels said, acknowledging inability and declaring transcendence",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "سُبْحَـٰنَكَ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "We declare You transcendent and sacred above any flaw or any objection to Your wisdom.",
+          "deep": "Opening their apology with glorification: they declared the Creator, Glorified is He, free of any defect in His actions, and acknowledged that His knowledge and wisdom transcend the comprehension of all creatures.",
+          "gloss": null,
+          "analogy": "Like a noble confession from wise men before a majestic sovereign that the secret of his wisdom surpasses their knowledge.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "{ قَالُوا سُبْحَانَكَ } أي: ننزهك من الاعتراض منا عليك, ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجو",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَا",
+          "focus": true,
+          "role": "Restriction / Exclusivity",
+          "motif": "say_command",
+          "simple": "The 'la' of categorical negation conveying a decisive denial of any independent self-derived knowledge.",
+          "deep": "Negating self-derived knowledge: a full admission of absolute need for Allah, for no creature possesses an atom of knowledge except by Allah's will and inspiration.",
+          "gloss": null,
+          "analogy": "Like a completely blank page on which not a single letter appears except by the writer's ink.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:32",
+              "excerpt": "لعليم الحكيم ) هذا تقديس وتنزيه من الملائكة لله تعالى أن يحيط أحد بشيء من علمه إلا بما شاء ، وأن يعلموا شيئا إلا ما علمهم الل",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "عِلْمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Knowledge and comprehension of the realities of these things",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَنَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Belonging to us",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "إِلَّا",
+          "focus": true,
+          "role": "Exception",
+          "motif": "patience_mountain",
+          "simple": "A particle of restriction and exception proving that knowledge is purely a divine gift.",
+          "deep": "A construction of restriction: the angels confined their knowledge to what Allah bestowed upon them, acknowledging grace and favor to the All-Knowing Creator alone.",
+          "gloss": null,
+          "analogy": "Like a narrow window in a dark room through which no light enters except from the shining sun.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "ِهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Which",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "عَلَّمْتَنَآ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You taught us out of grace and favor",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "إِنَّكَ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Inna' with the second-person pronoun of Allah, Glorified is He",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَنتَ",
+          "focus": false,
+          "role": "Restriction / Exclusivity",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A separating pronoun denoting restriction and exclusivity",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱلْعَلِيمُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The One whose knowledge encompasses everything so nothing is hidden from Him.",
+          "deep": "The All-Knowing in the absolute sense: He knows what was, what will be, and what was not—how it would be if it were—encompassing every atom in the heavens and earth.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ } العليم الذي أحاط علما بكل شيء, فلا يغيب عنه ولا يعزب مثقال ذرة في السماوات والأرض, ولا أصغر من ذل",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك.",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَكِيمُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "Possessor of consummate wisdom in His creation, legislation, and governance of affairs.",
+          "deep": "Al-Hakim (the Wise), who places all things in their proper places; He creates nothing in vain, and to Him belongs absolute wisdom in favoring Adam and appointing him successor.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ذلك ولا أكبر. الحكيم: من له الحكمة التامة التي لا يخرج عنها مخلوق, ولا يشذ عنها مأمور، فما خلق شيئا إلا لحكمة: ولا أمر ب",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:32",
+              "excerpt": "عليم بكل شيء ، الحكيم في خلقك وأمرك وفي تعليمك من تشاء ومنعك من تشاء ، لك الحكمة في ذلك ، والعدل التام .قال ابن أبي حاتم : حدثنا أبو سعيد",
+              "excerpt_translation": {
+                "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 33,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah the Exalted said, calling Adam and honoring him",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "يَـٰٓـَٔادَمُ",
+          "focus": true,
+          "role": "Vocative (Direct address)",
+          "motif": "ascension_light",
+          "simple": "A call of honor and commissioning to highlight Adam's superiority before the angels.",
+          "deep": "Direct divine address: presenting Adam in this lofty heavenly gathering to expound the names, serving as living testimony to the elevated rank of knowledge.",
+          "gloss": null,
+          "analogy": "Like the chairman of the assembly calling upon the pioneering scholar to deliver his address before the world conference.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للمل",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "فحينئذ قال الله: { يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ } أي: أسماء المسميات التي عرضها الله على الملائكة; فعجزوا عنها، { فَلَمَّا أَنْبَأَهُمْ بِأَسْمَا",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "أَنۢبِئْهُم",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "seven_ears",
+          "simple": "Inform them of their names and realities which they were unable to comprehend.",
+          "deep": "A command to manifest knowledge: al-naba' is momentous, weighty news; thus Adam's informing them was a dazzling proof of his qualification for succession and cultivating the universe.",
+          "gloss": null,
+          "analogy": "Like a seasoned engineer explaining the details of his complex design before the oversight team to prove his competence.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للم",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "فعجزوا عنها، { فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ } تبين للملائكة فضل آدم عليهم; وحكمة الباري وعلمه في استخلاف هذا الخليفة، { قَالَ أَ",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بِأَسْمَآئِهِمْ ۖ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of the names of the named things and creatures",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَلَمَّآ",
+          "focus": false,
+          "role": "Condition",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The temporal linking particle 'falamma' (and when)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "أَنۢبَأَهُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Adam informed them name by name with a thorough explanation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِأَسْمَآئِهِمْ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of the names of those existent things",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah the Exalted said, reminding and affirming",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "An interrogative of affirmation and reminder",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَقُل",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Did I not tell you when you asked about succession",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "لَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To you, O assembly of angels",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنِّىٓ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Inna' with the first-person pronoun of Allah, Glorified is He",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "أَعْلَمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "I know with all-encompassing knowledge from which nothing escapes",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "غَيْبَ",
+          "focus": true,
+          "role": "Genitive construct (Idafah)",
+          "motif": "hereafter_horizon",
+          "simple": "What is unseen and hidden from the eyes and comprehension of creatures.",
+          "deep": "The absolute unseen: Allah's exclusive knowledge of the hidden secrets throughout the universe; if He knows the concealed unseen, He is even more knowing of what is witnessed.",
+          "gloss": null,
+          "analogy": "Like a sealed map inside a fortified vault whose contents are known only to the one who drew it with his own hands.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "ف هذا الخليفة، { قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ } وهو ما غاب عنا; فلم نشاهده، فإذا كان عالما بالغيب; فالشهادة م",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "الله للملائكة: لقد أخبرتكم أني أعلم ما خفي عنكم في السموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The lofty heavens and the secrets within them",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَٱلْأَرْضِ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And the earth and every creature upon it",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "وَأَعْلَمُ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And I know, Glorified is He, what is apparent and what is hidden",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Which",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "تُبْدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "seen_unseen",
+          "simple": "What you display with your tongues and limbs of words and deeds.",
+          "deep": "Contrasting the outward and inward: Allah's knowledge encompasses what the angels expressed aloud and what Iblis concealed in his chest of arrogance and envy.",
+          "gloss": null,
+          "analogy": "Like an open display screen showing every transaction before everyone.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "لسموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:33",
+              "excerpt": "نبأهم بأسمائهم قال ألم أقل لكم إني أعلم غيب السماوات والأرض وأعلم ما تبدون وما كنتم تكتمون ) قال زيد بن أسلم . قال : أنت جبري",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And that which",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You were in the past and within your consciences",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "تَكْتُمُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "hypocrisy_mask",
+          "simple": "What you conceal in your consciences and chests of secrets and thoughts.",
+          "deep": "Concealment (al-kitman) is hiding: complete encompassment of what souls keep secret, including what the accursed Iblis harbored of refusal, disobedience, and haughtiness.",
+          "gloss": null,
+          "analogy": "Like the dark depths of an ocean unseen by the eye, yet sonar detects every single movement within it.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "لسموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "َسْمَائِهِمْ } تبين للملائكة فضل آدم عليهم; وحكمة الباري وعلمه في استخلاف هذا الخليفة، { قَالَ أَلَمْ أَقُلْ لَكُمْ إِنّ",
+              "excerpt_translation": {
+                "text": "He said, “O Adam, inform them of their names.” When he informed them of their names, Allah said, “Did I not tell you that I know the unseen of the heavens and earth, and I know what you reveal and what you conceal?”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 34,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And mention when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah the Exalted said, magnifying His command",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لِلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To the angels, while Iblis was commanded along with them",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱسْجُدُوا۟",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "prayer_prostration",
+          "simple": "A prostration of greeting and honoring to Adam, and of servitude and obedience to Allah the Exalted.",
+          "deep": "A prostration of veneration and manifesting the virtue of knowledge—not a prostration of worship to other than Allah, but compliance with Allah's command in explicit obedience and honoring the father of humanity.",
+          "gloss": null,
+          "analogy": "Like a ceremonial bow before a high royal medal bestowed by the sovereign upon the honoree by royal decree.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "حانه للملائكة: اسجدوا لآدم إكرامًا له وإظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا و",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم ب",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لِـَٔادَمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To Adam in honoring and dignifying",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فَسَجَدُوٓا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "They complied and hastened to prostrate without hesitation, venerating their Lord's command.",
+          "deep": "The 'fa' denotes immediacy and promptness: all the angels hastened in immediate compliance, in a dazzling portrait of complete angelic submission to the Creator's command.",
+          "gloss": null,
+          "analogy": "Like a disciplined military unit performing an immediate salute the instant the high command's order is issued.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "دية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "إظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "إِلَّآ",
+          "focus": true,
+          "role": "Exception",
+          "motif": "exception_door",
+          "simple": "A discontinuous exception separating the rebellious disbeliever from the ranks of the obedient.",
+          "deep": "A particle of exception distinguishing the two camps: Iblis's split from the ranks of the prostrating angels, exposing the wickedness of his inner self and his rebellion.",
+          "gloss": null,
+          "analogy": "Like a door through which the arrogant rebel exits, left alone in the circle of wrath and banishment.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع عن السجود; واستكبر عن أمر الله وعلى آدم، قال: { أَأَسْجُدُ لِمَنْ خَلَقْتَ",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "إِبْلِيسَ",
+          "focus": true,
+          "role": "other",
+          "motif": "whisper_retreat",
+          "simple": "The head of evil and the supreme devil who despaired (ablasa) of Allah's mercy.",
+          "deep": "The accursed Iblis: he was from the jinn and defied his Lord's command; conceit and envy of Adam drove him to openly defy the Creator in disobedience and rebellion.",
+          "gloss": null,
+          "analogy": "Like a troubled rebel who refuses to acknowledge another's merit, so malice leads him to his own destruction.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكفره واستكباره. وفي هذه الآيات من العبر والآيات; إ",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:34",
+              "excerpt": "وهذه كرامة عظيمة من الله تعالى لآدم امتن بها على ذريته ، حيث أخبر أنه تعالى أمر الملائكة",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَبَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "He refused and declined to prostrate with obstinacy and open defiance.",
+          "deep": "Refusal (al-iba') is strong abstention despite having the ability; he refused to obey the divine command out of denial and arrogance, marking the start of his eternal fall.",
+          "gloss": null,
+          "analogy": "Like one who stubbornly refuses to board the ship of salvation despite knowing of the flood of destruction.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع عن السجود; واستكبر عن أمر الله وعلى آدم، قال: { أَأَسْجُدُ لِمَنْ خَلَقْتَ",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَٱسْتَكْبَرَ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "justice_scale",
+          "simple": "He acted haughty and arrogant within himself against Allah's command and against Adam.",
+          "deep": "Arrogance is the lethal disease of hearts: he saw himself as better than Adam because he was created from fire and Adam from clay, so corrupt analogy led him into disbelief.",
+          "gloss": null,
+          "analogy": "Like a soap bubble inflating with air until it bursts and vanishes into nothingness.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "َقْتَ طِينًا } وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكف",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "يعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَكَانَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And he was in Allah's knowledge, and became by his deed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Among the ranks of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْكَـٰفِرِينَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "seven_ears",
+          "simple": "The deniers who disobeyed Allah's command and were expelled from His mercy.",
+          "deep": "The conclusion of the scene: he became among the disbelievers in Allah's knowledge and by virtue of his rebellion—a just verdict condemning him eternally to curse and painful torment.",
+          "gloss": null,
+          "analogy": "Like one who expels himself outside the kingdom of safety, becoming a fugitive sentenced to ruin.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكفره واستكباره. وفي هذه الآيات من العبر والآيات; إ",
+              "excerpt_translation": {
+                "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Why did Allah appoint humanity as successors on earth despite the angels' knowledge that they might spread corruption and shed blood?",
+    "options": [
+      "Merely because the earth needed someone to populate it without any distinction of spiritual or intellectual qualities",
+      "Because Allah distinguished humanity with intellect, the ability to learn, carrying the trust, and establishing justice",
+      "Because the angels were not glorifying Allah with His praise, so He needed someone to worship Him",
+      "Because Iblis asked for succession, so Allah withheld it from him and gave it to Adam"
+    ],
+    "glasses_line": "Examine the dialogue of the Highest Assembly, and reflect on how Allah distinguished Adam with the weapon of knowing the names, and why the angels prostrated in obedience while Iblis rebelled out of arrogance and envy.",
+    "inspect": [
+      {
+        "ayah": 30,
+        "title": "The Question of the Highest Assembly",
+        "text": "The angels did not ask out of objection or envy, but to inquire about the divine wisdom in creating one who might spread corruption and shed blood, while they glorify and sanctify Him.",
+        "motif": "ascension_light"
+      },
+      {
+        "ayah": 31,
+        "title": "The Weapon of Knowledge and Naming",
+        "text": "Allah taught Adam the names of all things and their meanings, making knowledge the true criterion for qualification, succession, and building civilization.",
+        "motif": "time_oath"
+      },
+      {
+        "ayah": 32,
+        "title": "The Angels' Etiquette and Admission of Inability",
+        "text": "The angels acknowledged their complete inability and declared their Lord transcendent, saying, 'Exalted are You; we have no knowledge except what You have taught us,' offering a timeless lesson in intellectual humility.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 34,
+        "title": "The Test of Obedience and Iblis's Arrogance",
+        "text": "Allah commanded prostration to Adam in honor; the angels hastened in obedience, whereas Iblis revealed his arrogance and envy, refused, and became among the expelled disbelievers.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "Sense the nobility of knowledge and moral responsibility, know that succession on earth is a trust to establish justice and goodness, and beware of Iblis's arrogance and envy which plunge their bearer into the depths of loss.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:34",
+          "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم ب",
+          "excerpt_translation": {
+            "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:30",
+          "excerpt": "قال الله لهم: إني أعلم ما لا تعلمون من المصلحة الراجحة في خلقهم.",
+          "excerpt_translation": {
+            "text": "And [remember] when your Lord said to the angels, “I am going to appoint a vicegerent on earth.” They said, “Will You appoint on it someone who will spread corruption therein and shed blood, while we glorify You with Your praises and proclaim Your holiness?” He said, “I know that which you do not know.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/30",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "book",
+      "title": "The Book and the Names of Knowledge",
+      "ayah_ref": "2:31",
+      "explanation": "When you open a book or learn a new term, remember how Allah honored your father Adam by teaching him all the names so that knowledge would be the pillar of succession.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:31",
+          "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، وا",
+          "excerpt_translation": {
+            "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:31",
+          "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال",
+          "excerpt_translation": {
+            "text": "And He taught Adam the names of everything; then He presented them to the angels, and said, “Tell Me the names of these, if what you say is true.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/31",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "classroom",
+      "title": "The Classroom and Admitting Inability",
+      "ayah_ref": "2:32",
+      "explanation": "When you cannot solve a problem or do not know an answer, remember the etiquette of the angels when they said, 'Exalted are You; we have no knowledge except what You have taught us.'",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:32",
+          "excerpt": "ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ",
+          "excerpt_translation": {
+            "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:32",
+          "excerpt": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال",
+          "excerpt_translation": {
+            "text": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/32",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "mirror",
+      "title": "The Mirror and Fighting the Disease of Arrogance",
+      "ayah_ref": "2:34",
+      "explanation": "When you look at yourself, beware of self-admiration and magnifying your own worth, and remember that Iblis was ruined by his refusal and arrogance: 'he refused and was arrogant and became of the disbelievers.'",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:34",
+          "excerpt": "َقْتَ طِينًا } وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكف",
+          "excerpt_translation": {
+            "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:34",
+          "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+          "excerpt_translation": {
+            "text": "And [remember] when We said to the angels, “Prostrate before Adam[1],” so they prostrated, except Iblīs[2], who refused and was arrogant, and so became one of the disbelievers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/34",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

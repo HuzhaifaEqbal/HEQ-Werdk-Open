@@ -1,0 +1,1138 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "Al-Baqarah",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "153-157"
+  },
+  "verses": [
+    {
+      "ayah": 153,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰٓأَيُّهَا",
+          "role": "Vocative (Direct address)",
+          "focus": false,
+          "gloss": "O you who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Those who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ءَامَنُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Believed in Allah and His Messenger",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱسْتَعِينُوا۟",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "Seek aid and strength from Allah in all your affairs.",
+          "deep": "A command to seek assistance against the hardships of obligations and burdens of life through the two greatest means: restraining the soul in obedience to Allah, and turning to Him in prayer.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "Like a traveler who equips himself with ample provisions and water before crossing rugged deserts.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وبالصبر على ترك المعاصي والذنوب",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "بِٱلصَّبْرِ",
+          "role": "other",
+          "focus": true,
+          "simple": "Restraining the soul in obedience, away from disobedience, and at the time of calamity.",
+          "deep": "Patience is of three types: patience in obeying Allah until you fulfill it, patience in abstaining from His disobedience until you leave it, and patience with His painful decrees without resenting them.",
+          "interpretations": [
+            {
+              "view": "Patience is restraining and withholding the soul, and it is of three types",
+              "scholar": "Al-Sa'di",
+              "source_book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:153",
+              "excerpt": "فالصبر هو: حبس النفس وكفها عما تكره, فهو ثلاثة أقسام: صبرها على طاعة الله حتى تؤديها, وعن معصية الله حتى تتركها, وعلى أقدار الله المؤلمة فلا تتسخطها",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "rain_lightning",
+          "analogy": "Like a fortified shield that absorbs the blows of calamities without breaking.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:153",
+              "excerpt": "فالصبر هو: حبس النفس وكفها عما تكره, فهو ثلاثة أقسام: صبرها على طاعة الله حتى تؤديها, وعن معصية الله حتى تتركها, وعلى أقدار الله المؤلمة فلا تتسخطها",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَٱلصَّلَوٰةِ ۚ",
+          "role": "Conjunction",
+          "focus": true,
+          "simple": "Establishing the prayer by which hearts find tranquility.",
+          "deep": "Prayer is the coolness of the believers' eyes and their refuge in distress; it restrains from immorality and wrongdoing and supplies the soul with strength and serenity.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Like a green oasis to which the weary traveler retreats to regain his vigor and safety.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وبالصبر على ترك المعاصي والذنوب",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهَ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; the Supporter and Helper of the people of patience.",
+          "deep": "Affirming Allah's special companionship with the patient—through support, reinforcement, protection, and guidance.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مَعَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Special companionship of support, success, and right guidance.",
+          "deep": "Allah's companionship is of two kinds: general, by His knowledge and encompassing of all creation, and special, for His patient allies through His aid and care.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "Like the accompaniment of the strongest guardian who surrounds you with his protection at every step.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "ٱلصَّـٰبِرِينَ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "The steadfast who seek reward from Allah and do not resent His decree.",
+          "deep": "The people of patience are the successful ones who win Allah's companionship in this world and His fullest reward in the Hereafter.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Like heroes who hold firm in their positions no matter how fiercely the enemies' spears rain down.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+              "excerpt_translation": {
+                "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 154,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Nor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "تَقُولُوا۟",
+          "role": "other",
+          "focus": true,
+          "simple": "A prohibition against describing martyrs as dead and perished.",
+          "deep": "A prohibition to the believers against imagining that martyrs have perished; though they have departed their worldly bodies, they have transitioned to a higher life in the Barzakh.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Like one who thinks a seed has died in the soil while it has actually transformed into a lush, flourishing tree.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:154",
+              "excerpt": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم",
+              "excerpt_translation": {
+                "text": "And do not say that those martyred in Allah’s way are dead. Rather, they are alive, but you do not perceive it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "لِمَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "For that which",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يُقْتَلُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Is martyred",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "سَبِيلِ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "The path and support of the religion",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ٱللَّهِ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; for Whose sake all that is dear and precious is spent.",
+          "deep": "Sincerity in fighting for Allah alone is the condition for attaining the rank of martyrdom and eternal bliss in the Barzakh.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+              "excerpt_translation": {
+                "text": "And do not say that those martyred in Allah’s way are dead. Rather, they are alive, but you do not perceive it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "أَمْوَٰتٌۢ ۚ",
+          "role": "other",
+          "focus": true,
+          "simple": "Dead and motionless like the rest of the dead.",
+          "deep": "Negation of spiritual and Barzakh death; the martyr is alive, enjoying provision from his Lord in Paradise.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:154",
+              "excerpt": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم",
+              "excerpt_translation": {
+                "text": "And do not say that those martyred in Allah’s way are dead. Rather, they are alive, but you do not perceive it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "بَلْ",
+          "role": "other",
+          "focus": true,
+          "simple": "A particle of retraction affirming their complete life in the Barzakh.",
+          "deep": "A particle of retraction and refutation of the notion of death; rather, they are alive inside the crops of green birds roaming freely in Paradise wherever they wish.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Like a decisive correction to one who sees an empty cocoon and does not know that it is now flying as a free butterfly.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+              "excerpt_translation": {
+                "text": "And do not say that those martyred in Allah’s way are dead. Rather, they are alive, but you do not perceive it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "أَحْيَآءٌۭ",
+          "role": "other",
+          "focus": true,
+          "simple": "Alive with their Lord, provided for in a noble Barzakh life.",
+          "deep": "A life more complete and loftier than the life of the people of this world; blessed with provisions and pleasure in the nearness of the Most Merciful.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "Like an honored guest in a royal palace living in the highest ranks of bliss.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+              "excerpt_translation": {
+                "text": "And do not say that those martyred in Allah’s way are dead. Rather, they are alive, but you do not perceive it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/154",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَلَـٰكِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "But",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "لَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "No",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "تَشْعُرُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "You perceive the true nature of their life with your worldly senses",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 155,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَنَبْلُوَنَّكُم",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "By an oath, We will surely test you with trials to distinguish the truthful from the liar.",
+          "deep": "Emphasized with the lam and the heavy nun of emphasis: an ongoing divine law to purify the ranks and distinguish the steadfastly patient from the anxious and resentful.",
+          "interpretations": [],
+          "motif": "four_pillars",
+          "analogy": "Like smelting gold with fire to separate the pure, refined metal from dross.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:155",
+              "excerpt": "أخبر تعالى أنه لا بد أن يبتلي عباده بالمحن, ليتبين الصادق من الكاذب, والجازع من الصابر",
+              "excerpt_translation": {
+                "text": "We will surely test you with something of fear and famine, and loss of property, lives and fruits. But give glad tidings[1] to those who are patient.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "بِشَىْءٍۢ",
+          "role": "Indefiniteness for variety",
+          "focus": false,
+          "gloss": "With a slight, bearable measure by Allah's mercy",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "مِّنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْخَوْفِ",
+          "role": "other",
+          "focus": true,
+          "simple": "Fear of enemies and dangers.",
+          "deep": "Testing with fear so that patience and reliance on Allah are practiced, whereby Allah turns the believers' fear into security and empowerment.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "Like temporary darkness in which the insightful person trains himself to light the candle of hope.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "ولنختبرنكم بشيء يسير من الخوف، ومن الجوع، وبنقص من الأموال بتعسر الحصول عليها، أو ذهابها",
+              "excerpt_translation": {
+                "text": "We will surely test you with something of fear and famine, and loss of property, lives and fruits. But give glad tidings[1] to those who are patient.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "وَٱلْجُوعِ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "And scarcity of sustenance and food",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَنَقْصٍۢ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "And loss and diminution",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "مِّنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَمْوَٰلِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Wealth through ruin or loss",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَٱلْأَنفُسِ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Loved ones through death or martyrdom",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَٱلثَّمَرَٰتِ ۗ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Crops and harvests through blights",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَبَشِّرِ",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "Give glad tidings, O Prophet, to the patient of a good end and Paradise.",
+          "deep": "A command to give glad tidings, honoring the patient who seek reward and have won the immense grant and great divine compensation.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Like announcing the success and honoring of those who stood firm after passing the harshest stages of the test.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة",
+              "excerpt_translation": {
+                "text": "We will surely test you with something of fear and famine, and loss of property, lives and fruits. But give glad tidings[1] to those who are patient.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "ٱلصَّـٰبِرِينَ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Those who meet affliction with contentment and saying 'Inna lillahi wa inna ilayhi raji'un'.",
+          "deep": "Description of those deserving the divine glad tidings: those who are patient with their tongues, hearts, and limbs without resentment or complaint.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Like firmly anchored mountains unshaken by fierce winds.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة",
+              "excerpt_translation": {
+                "text": "We will surely test you with something of fear and famine, and loss of property, lives and fruits. But give glad tidings[1] to those who are patient.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/155",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 156,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "These patient ones who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "إِذَآ",
+          "role": "Adverbial (time/place)",
+          "focus": false,
+          "gloss": "When",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "أَصَـٰبَتْهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Befalls them",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مُّصِيبَةٌۭ",
+          "role": "Indefiniteness for variety",
+          "focus": true,
+          "simple": "Everything that pains the heart or body among worldly hardships.",
+          "deep": "Calamity is general and includes the loss of loved ones, diminution of wealth, illness, and every harm that befalls the believer and upon which he is patient.",
+          "interpretations": [],
+          "motif": "rain_lightning",
+          "analogy": "Like a sudden cold wind which the wise person meets by fastening his cloak.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:156",
+              "excerpt": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه",
+              "excerpt_translation": {
+                "text": "Those who, when afflicted by a calamity, say, “We belong to Allah, and to Him we will return.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "قَالُوٓا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "They uttered the statement of return (istirja') with certainty",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِنَّا",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "An acknowledgment of complete servitude: we belong to Allah and are under His governance.",
+          "deep": "Recognition of Allah's absolute ownership; the servant and all he possesses belong to his Master, so if He takes something from him, He has merely reclaimed His deposit.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "Like one who returns a trust to its rightful owner with a content and tranquil soul.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:156",
+              "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء",
+              "excerpt_translation": {
+                "text": "Those who, when afflicted by a calamity, say, “We belong to Allah, and to Him we will return.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "لِلَّهِ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; the True Owner Whose decree none can repel.",
+          "deep": "Referring the entire matter to Allah in submission, contentment, and surrender to His profound wisdom.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:156",
+              "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء",
+              "excerpt_translation": {
+                "text": "Those who, when afflicted by a calamity, say, “We belong to Allah, and to Him we will return.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَإِنَّآ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "And indeed we",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "إِلَيْهِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "To His judgment and recompense",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "رَٰجِعُونَ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Returning to Him through death and resurrection so He may pay us in full the reward of patience.",
+          "deep": "Certainty in the Hereafter consoles against every calamity; this world is a place of passage, the meeting is near, and the reward with Him is abundant.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Like a weary traveler for whom the hardship of the road is lightened by knowing he is close to his homeland.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:156",
+              "excerpt": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه",
+              "excerpt_translation": {
+                "text": "Those who, when afflicted by a calamity, say, “We belong to Allah, and to Him we will return.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/156",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 157,
+      "words": [
+        {
+          "i": 1,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Those patient ones who say 'Inna lillahi wa inna ilayhi raji'un'",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "عَلَيْهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Upon them exclusively",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "صَلَوَٰتٌۭ",
+          "role": "Indefiniteness for magnification",
+          "focus": true,
+          "simple": "Fragrant praise, commendation, and forgiveness from Allah for their sins.",
+          "deep": "Indefiniteness for magnification: blessings (salawat) from Allah mean His praise of them in the highest assembly, His forgiveness of their sins, and the elevation of their ranks.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Like lofty royal medals draped across the chests of the loyal and steadfast.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:157",
+              "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر",
+              "excerpt_translation": {
+                "text": "They are those upon whom are blessings and mercy from their Lord, and it is they who are guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "مِّن",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "رَّبِّهِمْ",
+          "role": "Genitive construct (Idafah)",
+          "focus": true,
+          "simple": "Their Generous Lord Who nurtures His allies with kindness and favor.",
+          "deep": "Attributing Lordship signifies perfection of benevolence and care for His patient servants and paying them their reward without measure.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:157",
+              "excerpt": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد",
+              "excerpt_translation": {
+                "text": "They are those upon whom are blessings and mercy from their Lord, and it is they who are guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَرَحْمَةٌۭ ۖ",
+          "role": "Conjunction",
+          "focus": true,
+          "simple": "A vast mercy that overflows upon them with serenity and Paradise.",
+          "deep": "Conjoining mercy to blessings: it encompasses granting them success in patience in this world and honoring them with eternal bliss in the Hereafter.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Like deep shade and cool water surrounding the exhausted traveler after the scorching desert heat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:157",
+              "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر",
+              "excerpt_translation": {
+                "text": "They are those upon whom are blessings and mercy from their Lord, and it is they who are guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "وَأُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "And those",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "هُمُ",
+          "role": "Restriction / Exclusivity",
+          "focus": false,
+          "gloss": "They alone, to the exclusion of others",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلْمُهْتَدُونَ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Those guided to the path of righteousness and steadfastness in adversities.",
+          "deep": "Restricting guidance to them because they recognized the truth, uttered the istirja', stood firm at the first shock, and reaped the ripe fruits of patience.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Like a skilled captain who steers his ship through the storm without straying from the course of safety.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:157",
+              "excerpt": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد",
+              "excerpt_translation": {
+                "text": "They are those upon whom are blessings and mercy from their Lord, and it is they who are guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/157",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "How does the believer arm himself to face life's upheavals and calamities, and what is the station of the martyrs and the patient with Allah?",
+    "options": [
+      {
+        "text": "Salvation lies in panic and resentment when affliction strikes, and in thinking that martyrs are dead and perished.",
+        "correct": false
+      },
+      {
+        "text": "Seeking aid through patience and prayer, certainty that martyrs are alive and provided for, and meeting calamities with istirja' and submission to Allah.",
+        "correct": true
+      },
+      {
+        "text": "Calamities are proof of Allah's perpetual wrath and are not a law for testing truthfulness and patience.",
+        "correct": false
+      },
+      {
+        "text": "Allah's special companionship of support and reinforcement applies equally to all people, believer and disbeliever alike.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Examine the verses to see Allah's companionship with the patient, the immortality of the martyrs' souls, and the covenant of istirja': «إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ».",
+    "inspect": [
+      {
+        "position": 4,
+        "ayah": 153,
+        "word": "ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ",
+        "label": "The believer's greatest spiritual weapon in facing the vicissitudes of time.",
+        "motif": "sirat_path"
+      },
+      {
+        "position": 10,
+        "ayah": 154,
+        "word": "بَلْ أَحْيَآءٌۭ وَلَـٰكِن لَّا تَشْعُرُونَ",
+        "label": "The lofty Barzakh life of the martyrs in the path of Allah and their enduring bliss.",
+        "motif": "time_oath"
+      },
+      {
+        "position": 6,
+        "ayah": 156,
+        "word": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+        "label": "The word of monotheism and istirja' that consoles every afflicted heart.",
+        "motif": "hereafter_horizon"
+      },
+      {
+        "position": 3,
+        "ayah": 157,
+        "word": "أُو۟لَـٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌۭ مِّن رَّبِّهِمْ وَرَحْمَةٌۭ",
+        "label": "The triple crown of the patient: Allah's blessings, His great mercy, and the badge of guidance.",
+        "motif": "ascension_light"
+      }
+    ],
+    "salvation": {
+      "action": "Holding fast to patience and prayer, absolute surrender to Allah's decree through istirja', and seeking reward in afflictions to attain blessings and mercy.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:153",
+          "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين",
+          "excerpt_translation": {
+            "text": "O you who believe, seek help in patience and prayer, for Allah is with those who are patient[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/153",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:157",
+          "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر",
+          "excerpt_translation": {
+            "text": "They are those upon whom are blessings and mercy from their Lord, and it is they who are guided.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/157",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "istireja_shield",
+      "trigger": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+      "explanation": "The serenity of surrender and the extinguishing of the fire of panic when sensing the reality of divine ownership and the inevitability of returning to Him.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:156",
+          "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء",
+          "excerpt_translation": {
+            "text": "Those who, when afflicted by a calamity, say, “We belong to Allah, and to Him we will return.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/156",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "martyr_light",
+      "trigger": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌۭ",
+      "explanation": "Sensing the sanctity of sacrifice in the path of Allah and the lofty Barzakh life of the righteous martyrs.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:154",
+          "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون",
+          "excerpt_translation": {
+            "text": "And do not say that those martyred in Allah’s way are dead. Rather, they are alive, but you do not perceive it.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/154",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

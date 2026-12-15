@@ -1,0 +1,2901 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:21",
+      "status": "ok",
+      "chars": 388
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:21",
+      "status": "ok",
+      "chars": 7628
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:21",
+      "status": "ok",
+      "chars": 952
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:21",
+      "status": "ok",
+      "chars": 415
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:21",
+      "status": "ok",
+      "chars": 4159
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:22",
+      "status": "ok",
+      "chars": 11469
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:22",
+      "status": "ok",
+      "chars": 20482
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:22",
+      "status": "ok",
+      "chars": 2049
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:22",
+      "status": "ok",
+      "chars": 448
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:22",
+      "status": "ok",
+      "chars": 5552
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:23",
+      "status": "ok",
+      "chars": 3328
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:23",
+      "status": "ok",
+      "chars": 17307
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:23",
+      "status": "ok",
+      "chars": 3675
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:23",
+      "status": "ok",
+      "chars": 439
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:23",
+      "status": "ok",
+      "chars": 2914
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:24",
+      "status": "ok",
+      "chars": 12816
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:24",
+      "status": "ok",
+      "chars": 11477
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:24",
+      "status": "ok",
+      "chars": 3675
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:24",
+      "status": "ok",
+      "chars": 389
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:24",
+      "status": "ok",
+      "chars": 6303
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:25",
+      "status": "ok",
+      "chars": 7164
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:25",
+      "status": "ok",
+      "chars": 36974
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:25",
+      "status": "ok",
+      "chars": 3479
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:25",
+      "status": "ok",
+      "chars": 726
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:25",
+      "status": "ok",
+      "chars": 5534
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "Al-Baqarah",
+      "journey": {
+        "opening_question": "When Allah addresses all humanity with the first call and first command in the Quran: {اعبدوا ربكم}, how do you reflect upon the decisive proofs of divinity in your creation, the creation of the universe, and the sending down of revelation?",
+        "options": [
+          "I reflect on the blessing of being brought into existence from nothingness and single out the Creator alone for worship",
+          "I contemplate the subjugation of the earth as a resting bed, the sky as a canopy, and sending down rain as provision",
+          "I have certainty in the miraculous nature of the Quran and the inability of humans and jinn to match its shortest surah",
+          "I guard myself against the Fire whose fuel is people and stones by adhering to monotheism",
+          "I rejoice in the bliss of the Gardens, their rivers, their fruits, and their purified spouses"
+        ],
+        "glasses_line": "The Bestowing Creator—alone in bringing the universe into existence and sending down rain—is the sole One deserving of divinity; and the Quran is His miraculous proof, a warner to the disobedient and glad tidings for the believers.",
+        "inspect": [
+          "The universal call to humanity commanding worship is built upon the proof of creating them and creating those before them",
+          "Subjugating the earth, sky, and rain is the clearest proof of monotheism, thereby invalidating the worship of rivals",
+          "The challenge to bring a surah like the Quran is a decisive proof of the message's truth and the deniers' helplessness",
+          "Glad tidings of Paradise with its rivers, fruits, purified spouses, and eternity are the reward of faith and righteous deeds"
+        ],
+        "salvation": {
+          "action": "Singling out Allah alone in pure worship, rejecting rivals and partners, holding fast to the great Quran in affirmation, and combining faith with righteous deeds to attain Allah's pleasure and Paradise.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:21",
+              "excerpt": "هذا أمر عام لكل الناس, بأمر عام, وهو العبادة الجامعة, لامتثال أوامر الله,",
+              "excerpt_translation": {
+                "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:21",
+              "excerpt": "شرع تبارك وتعالى في بيان وحدانية ألوهيته ، بأنه تعالى هو المنعم على عبيده ،",
+              "excerpt_translation": {
+                "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:22",
+              "excerpt": "المتضمن لانفراده بالخلق والرزق والتدبير، فإذا كان كل أحد مقرا بأنه ليس له شريك",
+              "excerpt_translation": {
+                "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 21,
+          "words": [
+            {
+              "i": 1,
+              "text": "يَـٰٓأَيُّهَا",
+              "focus": true,
+              "role": "Vocative (Direct address)",
+              "motif": "time_oath",
+              "simple": "A majestic universal call directed to all children of Adam to listen attentively to the command of their Creator.",
+              "deep": "A vocative particle of alert; the very first call in the noble Mushaf striking the ears of all humanity to receive the command of monotheism.",
+              "gloss": null,
+              "analogy": "Like a royal proclamation summoning all subjects of the kingdom to listen to the supreme constitution.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:21",
+                  "excerpt": "نداء من الله للبشر جميعًا: أن اعبدوا الله الذي ربَّاكم بنعمه، وخافوه ولا",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:21",
+                  "excerpt": "كل آية أولها يا أيها الناس فإنما نزلت بمكة ، وكل آية أولها يا أيها الذين آمنوا",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلنَّاسُ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "people_many",
+              "simple": "All children of Adam across every race and group, in every time and place.",
+              "deep": "A generic noun encompassing believer, disbeliever, and hypocrite; summoning all creation to remember the origin of their existence and the blessing of their Lord.",
+              "gloss": null,
+              "analogy": "Like human multitudes gathered on one plain listening to the call of life and salvation.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:21",
+                  "excerpt": "هذا أمر عام لكل الناس, بأمر عام, وهو العبادة الجامعة, لامتثال أوامر الله,",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:21",
+                  "excerpt": "فأمرَ جل ثناؤه الفريقين - اللذين أخبرَ الله عن أحدهما أنه سواءٌ عليهم أأنذروا",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ٱعْبُدُوا۟",
+              "focus": true,
+              "role": "Command (Imperative)",
+              "motif": "prayer_prostration",
+              "simple": "Single out Allah alone in worship, obedience, submission, and pure monotheism.",
+              "deep": "The very first command in the Quran; comprehensive worship encompassing carrying out commands, avoiding prohibitions, and affirming revealed reports out of love, fear, and hope.",
+              "gloss": null,
+              "analogy": "Like building a fortified shield protecting the heart and limbs from all misguidance and ruin.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:21",
+                  "excerpt": "هذا أمر عام لكل الناس, بأمر عام, وهو العبادة الجامعة, لامتثال أوامر الله,",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:21",
+                  "excerpt": "أن اعبدوا الله الذي ربَّاكم بنعمه، وخافوه ولا تخالفوا دينه; فقد أوجدكم من",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "رَبَّكُمُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Your Lord, Creator, and Master who nurtures you with His countless blessings and favors.",
+              "deep": "Al-Rabb is the Creator, Owner, and Disposer; mentioning Him here argues from the proof of Lordship for His sole entitlement to divinity and worship.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:21",
+                  "excerpt": "شرع تبارك وتعالى في بيان وحدانية ألوهيته ، بأنه تعالى هو المنعم على عبيده ،",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:21",
+                  "excerpt": "أن اعبدوا الله الذي ربَّاكم بنعمه، وخافوه ولا تخالفوا دينه; فقد أوجدكم من",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun describing 'your Lord' to present the proof of His entitlement to worship",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "خَلَقَكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "He brought you into existence from nothingness, fashioned you in the best form, and granted you life.",
+              "deep": "Arguing from creation: the One who brought you out of the darkness of non-existence into the light of existence is alone deserving of submission and worship.",
+              "gloss": null,
+              "analogy": "Like the skilled maker who invented a complex machine and is therefore the most knowledgeable about operating and maintaining it.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:21",
+                  "excerpt": "فقد أوجدكم من العدم، وأوجد الذين من قبلكم; لتكونوا من المتقين الذين رضي الله",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:21",
+                  "excerpt": "بأنه تعالى هو المنعم على عبيده ، بإخراجهم من العدم إلى الوجود وإسباغه عليهم",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَٱلَّذِينَ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Coordinated with the pronoun of those addressed",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition indicating the beginning of a time span",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "قَبْلِكُمْ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From the earlier nations and past generations",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "لَعَلَّكُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of hope and purpose indicating the fruit of worship",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "تَتَّقُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "So that you may attain protection from Allah's displeasure and punishment by adhering to His monotheism and obedience.",
+              "deep": "Taqwa is the supreme fruit of worship: placing a shield between the servant and his Lord's punishment by carrying out commands and avoiding prohibitions.",
+              "gloss": null,
+              "analogy": "Like a protective shield guarding a warrior on the battlefield from lethal arrows.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:21",
+                  "excerpt": "لتكونوا من المتقين الذين رضي الله عنهم ورضوا",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:21",
+                  "excerpt": "وقوله تعالى: { لَعَلَّكُمْ تَتَّقُونَ } يحتمل أن المعنى: أنكم إذا عبدتم الله",
+                  "excerpt_translation": {
+                    "text": "O people, worship your Lord, Who created you and those before you, so that you may become righteous;",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/21",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 22,
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A second relative pronoun describing 'your Lord' to enumerate proofs of bestowal",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "جَعَلَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "He rendered and arranged by His wisdom and mercy",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "لَكُمُ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "For your sake, benefit, and well-being",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱلْأَرْضَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The earth upon which you live",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "فِرَٰشًۭا",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "A cradle and spread-out carpet made level and stable so you may settle upon it and benefit from its livelihoods.",
+              "deep": "He made the earth like a spread-out bed made easy for dwelling, farming, building, and travel, and anchored it with firm mountains lest it sway with you.",
+              "gloss": null,
+              "analogy": "Like a plush carpet spread across a spacious home furnished with every means of comfort and safety.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:22",
+                  "excerpt": "فجعل لكم الأرض فراشا تستقرون عليها, وتنتفعون بالأبنية, والزراعة, والحراثة,",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:22",
+                  "excerpt": "بأن جعل لهم الأرض فراشا ، أي : مهدا كالفراش مقررة موطأة مثبتة بالرواسي الشامخات",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "وَٱلسَّمَآءَ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Coordinated with 'the earth'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "بِنَآءًۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "A protected, cohesive, masterfully constructed canopy above you without pillars or rifts.",
+              "deep": "He likened the sky in its precision and elevation to a structure and raised ceiling guarding the earth and its inhabitants in a wondrous cosmic order.",
+              "gloss": null,
+              "analogy": "Like a colossal architectural dome crafted with perfection, shielding those dwelling beneath it from all dangers.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:22",
+                  "excerpt": "والسماء بناء ) وهو السقف ، كما قال في الآية الأخرى : ( وجعلنا السماء سقفا",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:22",
+                  "excerpt": "ربكم الذي جعل لكم الأرض بساطًا; لتسهل حياتكم عليها، والسماء محكمة البناء، وأنزل",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَأَنزَلَ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Coordinated mention of the third blessing",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "مِنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The clouds high above",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "مَآءًۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "Fresh, pure rain descending in due measure to revive the dead earth and sustain creation.",
+              "deep": "Sending down rain is the cause of life; it waters the parched earth so it stirs and swells with vegetation after its death and drought.",
+              "gloss": null,
+              "analogy": "Like a lifeline nourishing a body exhausted by dryness and thirst, restoring it to vitality.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:22",
+                  "excerpt": "وأنزل المطر من السحاب فأخرج لكم به من ألوان الثمرات وأنواع النبات رزقًا لكم،",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:22",
+                  "excerpt": "وأنزل لهم من السماء ماء - والمراد به السحاب هاهنا - في وقته عند احتياجهم إليه ،",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "فَأَخْرَجَ",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The 'fa' of causation with the verb",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "By means of that pure water",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "مِنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition indicating partitiveness and clarification of kind",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "ٱلثَّمَرَٰتِ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Various kinds of fruits, grains, and crops",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "رِزْقًۭا",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "Sustenance, nourishment, and livelihood for you and your livestock out of His grace and benevolence.",
+              "deep": "Allah bestowed provision without any prior entitlement, so that you may use it to aid your obedience to Him and single Him out for gratitude and worship.",
+              "gloss": null,
+              "analogy": "Like a generous banquet laden with delicacies prepared by a merciful host for his guests free of charge.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:22",
+                  "excerpt": "وأنواع النبات رزقًا لكم، فلا تجعلوا لله نظراء في العبادة، وأنتم تعلمون تفرُّده",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:22",
+                  "excerpt": "رزقا لهم ولأنعامهم ، كما قرر هذا في غير موضع من القرآن . ومن أشبه آية بهذه",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "لَّكُمْ ۖ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Specifically for you so you may thank Him for His blessing",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "فَلَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The eloquent 'fa' of consequence and the prohibitive 'la'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "تَجْعَلُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "You set up and take partners",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "لِلَّهِ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "To Allah, the Great, the sole Creator, Provider, and Bestower without rival.",
+              "deep": "The Name of Majesty; a decisive prohibition against associating partners with Him after His sole authority in creation, provision, and cosmic governance has been proven by reason and observation.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:22",
+                  "excerpt": "فلا تجعلوا لله نظراء في العبادة، وأنتم تعلمون تفرُّده بالخلق والرزق، واستحقاقِه",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:22",
+                  "excerpt": "أي : لا تشركوا بالله غيره من الأنداد التي لا تنفع ولا تضر ، وأنتم تعلمون أنه لا",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "أَندَادًۭا",
+              "focus": true,
+              "role": "Indefiniteness for variety",
+              "motif": "praise_gratitude",
+              "simple": "Equals, peers, and partners from among idols that you worship or love as Allah is loved.",
+              "deep": "Al-andad is the plural of nidd (peer/equal); invalidating every object of worship besides Him—whether stone, human, or star—that neither creates anything nor provides.",
+              "gloss": null,
+              "analogy": "Like one who abandons the great king who built all glory and attributes the credit to a mute stone statue.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:22",
+                  "excerpt": "أي : لا تشركوا بالله غيره من الأنداد التي لا تنفع ولا تضر ، وأنتم تعلمون أنه لا",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:22",
+                  "excerpt": "فلا تجعلوا لله نظراء في العبادة، وأنتم تعلمون تفرُّده بالخلق والرزق، واستحقاقِه",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "وَأَنتُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The circumstantial 'waw' with the pronoun of those addressed",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "تَعْلَمُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "patience_mountain",
+              "simple": "While you know by your innate nature and intellects that there is no creator and no provider except Allah.",
+              "deep": "Binding them with the proof: they know deep down that their idols neither create nor provide, so how can they set them up as rivals in worship?",
+              "gloss": null,
+              "analogy": "Like one who acknowledges the landlord's ownership of a house yet hands the rent to a stranger whom he knows owns none of it.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:22",
+                  "excerpt": "وأنتم تعلمون تفرُّده بالخلق والرزق، واستحقاقِه",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:22",
+                  "excerpt": "المتضمن لانفراده بالخلق والرزق والتدبير، فإذا كان كل أحد مقرا بأنه ليس له شريك",
+                  "excerpt_translation": {
+                    "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 23,
+          "words": [
+            {
+              "i": 1,
+              "text": "وَإِن",
+              "focus": false,
+              "role": "Condition",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The resumptive 'waw' and the conditional 'in'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كُنتُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A deficient past verb in the jussive position as the verb of the condition",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "فِى",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "رَيْبٍۢ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "Doubt, unease, and confusion as to whether the Quran is revelation sent down from Allah.",
+              "deep": "Al-rayb is unsettling doubt; Allah challenged them if even the slightest uncertainty crossed their minds that this Quran is the miraculous speech of Allah.",
+              "gloss": null,
+              "analogy": "Like a trivial speck appearing on a clear mirror that quickly vanishes when wiped with insight.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:23",
+                  "excerpt": "في شكٍّ -وهو الريب- مما نـزّلنا على عبدنا محمد صلى الله عليه وسلم من النور",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:23",
+                  "excerpt": "وهذا دليل عقلي على صدق رسول الله صلى الله عليه وسلم, وصحة ما جاء به، فقال: {",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مِّمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Concerning what",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "نَزَّلْنَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "We sent down gradually and with wisdom",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "عَلَىٰ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Over",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "عَبْدِنَا",
+              "focus": true,
+              "role": "Genitive construct (Idafah)",
+              "motif": "allah_rope",
+              "simple": "Our Messenger Muhammad (peace and blessings be upon him), described with servitude to honor and elevate him.",
+              "deep": "Annexing servitude to the pronoun of majesty ('Our servant'); the noblest station of the Prophet is pure servitude to Allah in the context of challenge and miraculousness.",
+              "gloss": null,
+              "analogy": "Like the highest medal of honor bestowed by the supreme commander upon the most devoted of his close men.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:23",
+                  "excerpt": "في شكٍّ -وهو الريب- مما نـزّلنا على عبدنا محمد صلى الله عليه وسلم من النور",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:23",
+                  "excerpt": "ثم شرع تعالى في تقرير النبوة بعد أن قرر أنه لا إله إلا هو ، فقال مخاطبا",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "فَأْتُوا۟",
+              "focus": true,
+              "role": "Command (Imperative)",
+              "motif": "ascension_light",
+              "simple": "An imperative of incapacitation and an explicit challenge to the polytheists and all eloquent Arabs.",
+              "deep": "An imperative of incapacitation; He challenged them—masters of eloquence, language, and expression—to match the Quran with its like if they could.",
+              "gloss": null,
+              "analogy": "Like a challenge issued by an undefeated champion in the dueling arena before all contenders.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:23",
+                  "excerpt": "فهاتوا سورة تماثل سورة من القرآن، واستعينوا بمن تقدرون عليه مِن أعوانكم، إن",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:23",
+                  "excerpt": "وهذا دليل عقلي على صدق رسول الله صلى الله عليه وسلم, وصحة ما جاء به، فقال: {",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "بِسُورَةٍۢ",
+              "focus": true,
+              "role": "Indefiniteness for magnification",
+              "motif": "praise_gratitude",
+              "simple": "With a single surah comparable to it in eloquence, composition, wisdom, and miraculousness.",
+              "deep": "Making 'surah' indefinite minimizes the requirement: any surah, even the shortest surah in the Quran such as Al-Kawthar—yet they were incapable of doing so.",
+              "gloss": null,
+              "analogy": "Like a single drop of Zamzam water proving the purity and perfection of its source spring.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:23",
+                  "excerpt": "فهاتوا سورة تماثل سورة من القرآن، واستعينوا بمن تقدرون عليه مِن أعوانكم، إن",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:24",
+                  "excerpt": "يعارض بمثله أبدا وكذلك وقع الأمر ، لم يعارض من لدنه إلى زماننا هذا ولا يمكن ،",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "مِّن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "مِّثْلِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Of the like of the Quran in composition, eloquence, and truth",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "وَٱدْعُوا۟",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "And summon for help and seek the aid of",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "شُهَدَآءَكُم",
+              "focus": true,
+              "role": "other",
+              "motif": "dua_hands_ascend",
+              "simple": "Your deities, partners, helpers, and eloquent speakers to assist you and testify for you.",
+              "deep": "Witnesses (al-shuhada') here mean helpers, supporters, and their alleged deities; He called upon them to muster all their resources to match the speech of Allah.",
+              "gloss": null,
+              "analogy": "Like mobilizing all experts and assistants to try to crack an impossible cosmic code.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:23",
+                  "excerpt": "واستعينوا بمن تقدرون عليه مِن أعوانكم، إن كنتم صادقين في",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فقد تظاهرتم أنتم وشركاؤكم عليه وأعوانكم (172) ، فتبين لكم بامتحانكم واختباركم",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "مِّن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "دُونِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Other than and besides",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱللَّهِ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, the Most High, the Most Great, unique in His miraculous speech which falsehood cannot approach.",
+              "deep": "The Name of Majesty; excluding Allah the Creator, for everything other than Him among creation is weak and helpless, unable to create a fly or match a single verse.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:23",
+                  "excerpt": "ثم شرع تعالى في تقرير النبوة بعد أن قرر أنه لا إله إلا هو ، فقال مخاطبا",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:23",
+                  "excerpt": "وهذا دليل عقلي على صدق رسول الله صلى الله عليه وسلم, وصحة ما جاء به، فقال: {",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "إِن",
+              "focus": false,
+              "role": "Condition",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The conditional 'in' (if)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "كُنتُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "You are",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "صَـٰدِقِينَ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "Truthful in your claim and fabrication that the Quran is human speech.",
+              "deep": "A challenge to the truthfulness of their claim: if you fail, then acknowledge the truth of revelation and that it is sent down from One Wise and Praiseworthy.",
+              "gloss": null,
+              "analogy": "Like requiring a claimant to present decisive evidence, failing which his false claim collapses.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:23",
+                  "excerpt": "واستعينوا بمن تقدرون عليه مِن أعوانكم، إن كنتم صادقين في",
+                  "excerpt_translation": {
+                    "text": "If you are in doubt concerning that which We have sent down upon Our slave[1], then produce a chapter like it and call upon your helpers other than Allah, if you are truthful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/23",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فقد تظاهرتم أنتم وشركاؤكم عليه وأعوانكم (172) ، فتبين لكم بامتحانكم واختباركم",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 24,
+          "words": [
+            {
+              "i": 1,
+              "text": "فَإِن",
+              "focus": false,
+              "role": "Condition",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The consequential 'fa' with the conditional 'in'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "لَّمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of negation and jussive mood",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "تَفْعَلُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "You did not produce a surah like it in the past due to your inability",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "وَلَن",
+              "focus": true,
+              "role": "Emphasis",
+              "motif": "book_guidance",
+              "simple": "A particle of perpetual negation declaring the impossibility of matching the Quran ever in the future.",
+              "deep": "A decisive miracle of the unseen: the Quran declared with certainty that humans and jinn will never be able to match it until the Day of Resurrection, and reality confirmed it.",
+              "gloss": null,
+              "analogy": "Like an eternal divine lock bolted shut, proclaiming the permanent inability of creation to rival the speech of the Creator.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:24",
+                  "excerpt": "ولن : لنفي التأبيد أي : ولن تفعلوا ذلك أبدا . وهذه - أيضا - معجزة أخرى ، وهو",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فإن عجَزتم الآن -وستعجزون مستقبلا لا محالة- فاتقوا النار بالإيمان بالنبي صلى",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "تَفْعَلُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "You will never be able or capable of doing so",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَٱتَّقُوا۟",
+              "focus": true,
+              "role": "Command (Imperative)",
+              "motif": "guidance_beacon",
+              "simple": "Then place a shield between yourselves and the Fire through faith in Allah and affirming His Prophet.",
+              "deep": "A command to submit to the truth after helplessness is proven: guard yourselves against Allah's punishment through Islam and repentance before it is too late.",
+              "gloss": null,
+              "analogy": "Like fleeing to a fortified shelter from a devastating aerial bombardment that none left in the open survive.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فاتقوا النار بالإيمان بالنبي صلى الله عليه وسلم وطاعة الله تعالى. هذه النار",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:24",
+                  "excerpt": "بامتحانكم واختباركم عجزكم وعَجزُ جميع خلقي عنه, وعلمتم أنه من عندي, ثم أقمتم",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ٱلنَّارَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "warning_flame",
+              "simple": "The blazing, destructive fire of Hell which Allah prepared for the disbelievers.",
+              "deep": "The tremendous Fire of the Hereafter that never abates; kindled until it turned black, terrifying in heat and intensity.",
+              "gloss": null,
+              "analogy": "Like a raging volcanic furnace in which metals and rocks melt from its intense incandescence.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:24",
+                  "excerpt": "ولهذا قال تعالى : ( فإن لم تفعلوا ولن تفعلوا ) ولن : لنفي التأبيد أي : ولن",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "ٱلَّتِى",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun describing the Fire",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "وَقُودُهَا",
+              "focus": true,
+              "role": "other",
+              "motif": "warning_flame",
+              "simple": "Its firewood and what stokes and fuels it of bodies and stones.",
+              "deep": "Al-waqud (with a fathah on the waw) is firewood and what is cast into fire; the bodies of disbelievers are made fuel feeding its blaze to intensify their torment.",
+              "gloss": null,
+              "analogy": "Like firewood thrown into a furnace so it blazes even hotter and fiercer.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فاتقوا النار التي وقودها الناس والحجارة أعدت للكافرينقوله تعالى : فإن لم تفعلوا",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ٱلنَّاسُ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "warning_flame",
+              "simple": "The bodies of the obstinate disbelievers who became firewood fueling the Fire.",
+              "deep": "The bodies of the disobedient and disbelievers becoming fuel for Hell in recompense for their arrogance and denial of their Lord's signs.",
+              "gloss": null,
+              "analogy": "Like heaps of dry tree trunks consumed in a raging blaze.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فاتقوا النار التي وقودها الناس والحجارة أعدت للكافرينقوله تعالى : فإن لم تفعلوا",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "وَٱلْحِجَارَةُ ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "kaaba_pillars",
+              "simple": "Stone idols and brimstone rocks, which are the hottest, foulest, and most scorching.",
+              "deep": "Pairing people with stones humiliates the idols they worshipped besides Allah, and because brimstone rocks burn fiercest and smell foulest.",
+              "gloss": null,
+              "analogy": "Like blazing sulfur rocks feeding scorching fires that never die down.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فاتقوا النار التي وقودها الناس والحجارة أعدت للكافرينقوله تعالى : فإن لم تفعلوا",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "أُعِدَّتْ",
+              "focus": true,
+              "role": "other",
+              "motif": "praise_gratitude",
+              "simple": "Prepared and readied in advance as a fitting recompense to deter the deniers.",
+              "deep": "Explicit proof according to Ahl al-Sunnah that Hellfire is already created and exists now, prepared for the people of disbelief and obstinacy.",
+              "gloss": null,
+              "analogy": "Like a tightly built prison whose cells were prepared in advance awaiting hardened criminals.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "أُعِدَّتْ للكافرين بالله ورسله.",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فاتقوا النار التي وقودها الناس والحجارة أعدت للكافرينقوله تعالى : فإن لم تفعلوا",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "لِلْكَـٰفِرِينَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "blessing_rain",
+              "simple": "For the obstinate deniers who reject the message of truth.",
+              "deep": "The preposition 'li-' denotes designation: it is their abode and refuge, containing encouragement to embrace faith to escape this terrifying fate.",
+              "gloss": null,
+              "analogy": "Like a final court verdict specifying the identity of the convicts deserving punishment.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:24",
+                  "excerpt": "أُعِدَّتْ للكافرين بالله ورسله.",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:24",
+                  "excerpt": "فهاهنا أمر نصف، فيه الفيصلة بينكم وبينه، وهو أنه بشر مثلكم, ليس بأفصحكم ولا",
+                  "excerpt_translation": {
+                    "text": "But if you do not do it – and you can never do it – then beware of the Fire whose fuel will be people and stones, which is prepared for the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/24",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 25,
+          "words": [
+            {
+              "i": 1,
+              "text": "وَبَشِّرِ",
+              "focus": true,
+              "role": "Command (Imperative)",
+              "motif": "chest_whisper",
+              "simple": "Inform them of joyous news that fills their hearts with delight and optimism in Allah's mercy.",
+              "deep": "Glad tidings (al-bisharah) is conveying joyful news whose effect shows in the brightness of the face; He followed intimidation with encouragement so the servant balances hope and fear.",
+              "gloss": null,
+              "analogy": "Like a herald bringing news of pardon and triumph to captives who endured the hardship of waiting.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:25",
+                  "excerpt": "لما ذكر جزاء الكافرين, ذكر جزاء المؤمنين, أهل الأعمال الصالحات, على طريقته",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:25",
+                  "excerpt": "والبشارة أصلها الخبرُ بما يُسَرُّ به المخبَرُ, إذا كان سابقًا به كل مخبِرٍ",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun in the accusative case as a direct object",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ءَامَنُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They believed in their hearts and affirmed with their tongues",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "وَعَمِلُوا۟",
+              "focus": false,
+              "role": "Conjunction",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Coordinating action with faith",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "ٱلصَّـٰلِحَـٰتِ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "pure_olive_branch",
+              "simple": "Righteous deeds performed sincerely for Allah in accordance with the Sunnah of His Messenger.",
+              "deep": "Pairing faith with righteous deeds proves that faith is only complete through action; righteous deeds encompass both obligatory and voluntary acts.",
+              "gloss": null,
+              "analogy": "Like a good tree planted in fertile soil that yields the finest ripe fruits.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:25",
+                  "excerpt": "عطف بذكر حال أوليائه من السعداء المؤمنين به وبرسله ، الذين صدقوا إيمانهم",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "وأخبر -أيها الرسول- أهل الإيمان والعمل الصالح خبرًا يملؤهم سرورًا، بأن لهم في",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "أَنَّ",
+              "focus": false,
+              "role": "Emphasis",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The emphatic infinitival 'anna'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "لَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Specifically for them is an abode of honor",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "جَنَّـٰتٍۢ",
+              "focus": true,
+              "role": "Indefiniteness for magnification",
+              "motif": "praise_gratitude",
+              "simple": "Lush gardens and orchards filled with palaces, shade, and eternal bliss.",
+              "deep": "Al-jannat is the plural of jannah (a garden abundant in trees and shade); an abode of honor Allah prepared for His allies containing what no eye has seen.",
+              "gloss": null,
+              "analogy": "Like a lush, enchanting oasis amidst a vast desert where its resident never thirsts.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "بأن لهم في الآخرة حدائق عجيبة، تجري الأنهار تحت قصورها العالية وأشجارها",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:25",
+                  "excerpt": "والجنة: البستان.وإنما عَنى جلّ ذكره بذكر الجنة: ما في الجنة من أشجارها وثمارها",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "تَجْرِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Flowing and streaming without interruption",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "تَحْتِهَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Beneath its palaces, trees, and lofty chambers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ٱلْأَنْهَـٰرُ ۖ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "hereafter_horizon",
+              "simple": "Rivers of water, milk, clarified honey, and wine delicious to those who drink.",
+              "deep": "Rivers flowing beneath palaces and trees signify complete refreshment, perpetual delight, and uninterrupted joy.",
+              "gloss": null,
+              "analogy": "Like clear, sparkling streams gliding through green meadows, adding splendor and charm.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "تجري الأنهار تحت قصورها العالية وأشجارها الظليلة. كلَّما رزقهم الله فيها نوعًا",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:25",
+                  "excerpt": "عطف بذكر حال أوليائه من السعداء المؤمنين به وبرسله ، الذين صدقوا إيمانهم",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "كُلَّمَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A conditional particle of repetition indicating continuous bestowal",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "رُزِقُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They are fed and provided from its fruits",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "مِنْهَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From the Gardens",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Clarifying the kind",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ثَمَرَةٍۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A kind of delicious fruit",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "رِّزْقًۭا ۙ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Wholesome food and sustenance",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "قَالُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They say in delight and gladness",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "هَـٰذَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A demonstrative pronoun referring to the fruit presented to them",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Which",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "رُزِقْنَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "We were fed and provided with",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "From",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "قَبْلُ ۖ",
+              "focus": true,
+              "role": "Adverbial (time/place)",
+              "motif": "paradise_rivers",
+              "simple": "Previously in this world in resemblance, or earlier in Paradise, so their delight increases at its fresh taste.",
+              "deep": "They see fruits resembling in appearance what they knew before, yet their taste is of utmost goodness and delight such as has never crossed a human heart.",
+              "gloss": null,
+              "analogy": "Like a masterpiece familiar in shape yet crafted from pure gold and ruby.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "قالوا: قد رَزَقَنا الله هذا النوع من قبل، فإذا ذاقوه وجدوه شيئًا جديدًا في طعمه",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:25",
+                  "excerpt": "أي: هذا من جنسه, وعلى وصفه, كلها متشابهة في الحسن واللذة، ليس فيها ثمرة خاصة,",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "وَأُتُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "And it is brought and presented to them",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 26,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "That provision and fruit",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 27,
+              "text": "مُتَشَـٰبِهًۭا ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "blessing_rain",
+              "simple": "Similar in appearance, color, and beauty, yet varied in delight and flavor.",
+              "deep": "Resemblance in appearance makes it familiar to the soul, while variation in utmost goodness and flavor renews enjoyment with every single fruit.",
+              "gloss": null,
+              "analogy": "Like bouquets of roses identical in splendor and arrangement yet differing in their fragrant scent.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:25",
+                  "excerpt": "أي: هذا من جنسه, وعلى وصفه, كلها متشابهة في الحسن واللذة، ليس فيها ثمرة خاصة,",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "وإن تشابه مع سابقه في اللون والمنظر والاسم. ولهم في الجنَّات زوجات مطهَّرات من",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Similar in color and appearance, yet different and varied in taste and delight.",
+                  "who": "Ibn Abbas, Mujahid, Al-Hasan, and Qatadah",
+                  "sources": [
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:25",
+                      "excerpt": "وإن تشابه مع سابقه في اللون والمنظر والاسم. ولهم في الجنَّات زوجات مطهَّرات من",
+                      "excerpt_translation": {
+                        "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Resembling one another in quality, beauty, fragrance, and delight.",
+                  "who": "Al-Sa'di and Ikrimah",
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "2:25",
+                      "excerpt": "أي: هذا من جنسه, وعلى وصفه, كلها متشابهة في الحسن واللذة، ليس فيها ثمرة خاصة,",
+                      "excerpt_translation": {
+                        "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 28,
+              "text": "وَلَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "And specifically for them in Paradise",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 29,
+              "text": "فِيهَآ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In the abode of eternity and bliss",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 30,
+              "text": "أَزْوَٰجٌۭ",
+              "focus": true,
+              "role": "Indefiniteness for magnification",
+              "motif": "four_pillars",
+              "simple": "Spouses from the hur al-'in and righteous women of this world, complete in beauty and joy.",
+              "deep": "Making 'spouses' indefinite signifies their lofty stature and beauty, completing companionship and joy in the abode of eternity.",
+              "gloss": null,
+              "analogy": "Like guarded jewels radiant with the light of chastity, perfection, and captivating beauty.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:25",
+                  "excerpt": "ليشمل جميع أنواع التطهير، فهن مطهرات الأخلاق, مطهرات الخلق, مطهرات اللسان,",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "زوجات مطهَّرات من كل ألوان الدنس الحسيِّ كالبول والحيض، والمعنوي كالكذب وسوء",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 31,
+              "text": "مُّطَهَّرَةٌۭ ۖ",
+              "focus": true,
+              "role": "Attribute / Adjective",
+              "motif": "repentance_dawn",
+              "simple": "Purified from every physical and spiritual impurity and harm, outwardly and inwardly.",
+              "deep": "Complete purity: purified inwardly from rancor and bad character, and purified outwardly from impurities, menstruation, and all defilements.",
+              "gloss": null,
+              "analogy": "Like a spotless white garment untainted by a speck of dust or the slightest stain.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:25",
+                  "excerpt": "فهن مطهرات الأخلاق, مطهرات الخلق, مطهرات اللسان, مطهرات الأبصار، فأخلاقهن, أنهن",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:25",
+                  "excerpt": "قال ابن أبي طلحة ، عن ابن عباس : مطهرة من القذر والأذى .وقال مجاهد : من الحيض",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 32,
+              "text": "وَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "And they—the people of faith and righteous deeds",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 33,
+              "text": "فِيهَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In those Gardens",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 34,
+              "text": "خَـٰلِدُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "four_pillars",
+              "simple": "Abiding in bliss eternally—it never vanishes, never ceases, and they never exit it.",
+              "deep": "The crown and perfection of bliss is eternity: no death mars their joy and no end threatens their dominion, in complete security and everlasting felicity.",
+              "gloss": null,
+              "analogy": "Like an eternal shining sun that knows neither sunset nor eclipse.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:25",
+                  "excerpt": "وهم في الجنة ونعيمها دائمون، لا يموتون فيها ولا يخرجون",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:25",
+                  "excerpt": "أي خالدون أبدًا ، يخبرهم أن الثواب بالخير والشر مقيم على أهله أبدا لا انقطاع",
+                  "excerpt_translation": {
+                    "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "rain_falling_on_sprouts",
+      "label_ar": "Rain falling upon crops and fruits",
+      "opens": {
+        "surah": 2,
+        "ayah": 22
+      },
+      "why": "Sending down water from the sky and bringing forth fruits as provision for servants is a dazzling proof of Allah's sole authority in creation, provision, and entitlement to worship.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:22",
+          "excerpt": "المراد بالسماء هاهنا: السحاب، فأنزل منه تعالى ماء، { فَأَخْرَجَ بِهِ مِنَ",
+          "excerpt_translation": {
+            "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:22",
+          "excerpt": "وأنزل المطر من السحاب فأخرج لكم به من ألوان الثمرات وأنواع النبات رزقًا لكم،",
+          "excerpt_translation": {
+            "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "mountain_or_firm_soil",
+      "label_ar": "Level ground or a stable spread-out carpet",
+      "opens": {
+        "surah": 2,
+        "ayah": 22
+      },
+      "why": "Making the earth a resting bed and stable cradle for human life and their benefit in buildings, farming, and livelihoods.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:22",
+          "excerpt": "فجعل لكم الأرض فراشا تستقرون عليها, وتنتفعون بالأبنية, والزراعة, والحراثة,",
+          "excerpt_translation": {
+            "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:22",
+          "excerpt": "بأن جعل لهم الأرض فراشا ، أي : مهدا كالفراش مقررة موطأة مثبتة بالرواسي الشامخات",
+          "excerpt_translation": {
+            "text": "He Who made the earth a resting place for you, and the sky a canopy; and sends down rain from the sky, and brings forth fruits thereby as a provision for you. So do not set up rivals to Allah while you know[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/22",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "fresh_fruit_or_cluster",
+      "label_ar": "Resembling fruits or clusters of fruit",
+      "opens": {
+        "surah": 2,
+        "ayah": 25
+      },
+      "why": "The fruits of Paradise come similar in color and beauty yet varied in delight of taste and goodness for the people of faith and righteous deeds.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:25",
+          "excerpt": "قالوا: قد رَزَقَنا الله هذا النوع من قبل، فإذا ذاقوه وجدوه شيئًا جديدًا في طعمه",
+          "excerpt_translation": {
+            "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:25",
+          "excerpt": "عطف بذكر حال أوليائه من السعداء المؤمنين به وبرسله ، الذين صدقوا إيمانهم",
+          "excerpt_translation": {
+            "text": "And give glad tidings to those who believe and do righteous deeds that they will have gardens under which rivers flow. Every time they are provided with a provision of fruit therefrom, they will say, “This is what we were provided with before,” for they will be given fruits that resemble one another. They will have purified spouses, and they will abide therein forever.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/25",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In verse 2:21, exegetes clarified that this is the first call and first command in the Mushaf—the command to worship built upon the proof of creation and bestowal.",
+    "In verse 2:24, the Quran decisively declared their inability to bring a surah in the future ('wa lan taf'alu' — and you will never do so), a miracle of the unseen fulfilled throughout history."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

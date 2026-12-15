@@ -1,0 +1,2346 @@
+{
+  "dataset": "heq_lens",
+  "surah": 2,
+  "surah_name": "Аль-Бакара",
+  "range": "283-286",
+  "verses": [
+    {
+      "verse_number": 283,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ وَإِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "условная частица «а если»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 2,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Вы являетесь",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Над",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "سَفَرٍۢ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "пути и в поездке",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "وَلَمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и не",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "تَجِدُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "нашли",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "كَاتِبًۭا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "писца, который записал бы долг",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "فَرِهَـٰنٌۭ",
+          "focus": true,
+          "role": "Приложение (бадаль)",
+          "motif": "justice_scale",
+          "gloss": "то обеспечение залогом",
+          "simple": "Заменой письменной фиксации в пути служит передача залога в обеспечение права.",
+          "deep": "Установление залога для сохранения права кредитора, когда невозможно найти писца.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "فادفعوا إلى صاحب الحق شيئًا يكون عنده ضمانًا لحقِّه",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مَّقْبُوضَةٌۭ ۖ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "patience_mountain",
+          "gloss": "взятым в руки обладателем права",
+          "simple": "Получение залога и владение им залогодержателем — условие полноты обеспечения.",
+          "deep": "Передача во владение обеспечивает реальную гарантию, ибо непереданный залог не даёт полной надёжности.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:283",
+              "excerpt": "يقبضها صاحب الحق وتكون وثيقة عنده",
+              "excerpt_translation": {
+                "text": "(283) Из этого аята можно сделать много полезных выводов. — При заключении сделок и договоров разрешается брать залог и требовать га- рантии, которые позволят рабу получить то, что ему полагается, независи- мо от того, являются стороны праведниками или грешниками, заслуживаю- щими доверия людьми или вероломными мошенниками. Подобные гарантии позволяют людям сохранить свои права и предотвращают споры. — Самым лучшим залогом является тот, который можно взять. Однако это не означает, что залог недействителен, если его нельзя взять и унести. Упомя- нув о залоге, который можно получить на руки, Всевышний Аллах разъяс- нил, что если залог можно получить в руки, то он является надежной гаран- тией сохранения прав человека, если же его невозможно получить в руки, то такая гарантия несовершенна. — Предписание назначать залог, который можно получить в руки, свидетельс- твует о том, что если между закладчиком и берущим заклад возникают разно- гласия относительно размера долга и заклада, то окончательное слово остает- ся за берущим заклад, потому что он имеет больше прав и потому что заклад является гарантией его прав. И если его слово не будет окончательным, то со- хранение его прав не будет гарантировано в отсутствие писца и свидетелей. — Если стороны доверяют друг другу, то им разрешается заключать договора без гарантий, защищающих их права, и без свидетелей. Однако при таких об- стоятельствах они должны надлежащим образом бояться Аллаха, поскольку в противном случае человек может лишиться того, что он должен получить. Именно поэтому при таких обстоятельствах Аллах велел тем, кто несет мате- риальную ответственность, бояться Его и полностью возвращать вверенное ему на хранение имущество. — Если один человек доверяет другому свое имущество, то он оказывает ему великую честь, признавая его набожность и верность, и поэтому лицо, несу- щее материальную ответственность, должно полностью вернуть вверенное ему на хранение имущество по двум причинам: чтобы выполнить свои обя- занности перед Аллахом, который повелел поступать так, и чтобы выпол- нить свои обязанности перед тем, кто оказал ему доверие и отдал ему на хра- нение свою собственность. — Шариат категорически запрещает скрывать свидетельство, и если, несмотря на это, человек поступает так, то его сердце — важнейший орган в организ- ме — поражено грехом. Это объясняется тем, что сокрытие истинного свиде- тельства подобно лживому свидетельству и приводит к ущемлению прав лю- дей и нарушению взаимоотношений между ними. И если человек совершает подобный грех, то он несет ответственность за свой проступок и проступок то- го, кто несет материальную ответственность перед другой стороной. — Следует отметить, что брать залог разрешается как во время поездки, так и на постоянном местожительстве. Однако в обсуждаемом нами аяте упоминается залог только во время поездки, потому что при таких обстоятельствах люди обычно не могут найти писца и свидетелей и прибегают к назначению залога. В завершении этого аята Аллах напомнил о том, что Ему доподлинно извест- но обо всех деяниях рабов, дабы вдохновить людей на заключение достойных сделок и уберечь их от дурных сделок.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_saadi/2",
+                "level": "same_book"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "فَإِنْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "условная частица «если же»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "أَمِنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "доверил и положился",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 12,
+          "text": "بَعْضُكُم",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "один из вас",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "بَعْضًۭا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "на другого",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "فَلْيُؤَدِّ",
+          "focus": true,
+          "role": "Повеление (императив)",
+          "motif": "victory_crown",
+          "gloss": "то пусть полностью вернёт долг",
+          "simple": "Веление должнику вернуть долг полностью, без вероломства к тому, кто ему доверился.",
+          "deep": "Доверие между сторонами не отменяет обязанности возврата, а обязывает беречь вверенное.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "ويبقى الدَّين أمانة في ذمَّة المدين، عليه أداؤه",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 15,
+          "text": "ٱلَّذِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Тот, который",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 16,
+          "text": "ٱؤْتُمِنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "кому доверили имущество",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 17,
+          "text": "أَمَـٰنَتَهُۥ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "своё доверенное и свой долг",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "وَلْيَتَّقِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и пусть боится и страшится",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "Аллаха Наблюдающего",
+          "simple": "Имя Величия — Наблюдающего, Которого следует бояться, чтобы доверенное лицо не предало своего товарища.",
+          "deep": "Напоминание должнику о надзоре Аллаха, чтобы он не воспользовался отсутствием доказательств для отрицания долга.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "وعليه أن يراقب الله فلا يخون صاحبه",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 20,
+          "text": "رَبَّهُۥ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "своего Господа",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "И запретительная частица «لا»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "تَكْتُمُوا۟",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "time_oath",
+          "gloss": "скрывайте и утаивайте",
+          "simple": "Категорический запрет скрывать свидетельство при необходимости в нём.",
+          "deep": "Сокрытие свидетельства — утрата прав людей и содействие лжи.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "فعليه أن يظهر شهادته",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "ٱلشَّهَـٰدَةَ ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "свидетельство при необходимости",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 24,
+          "text": "وَمَن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "А кто",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 25,
+          "text": "يَكْتُمْهَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "скрывает его",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 26,
+          "text": "فَإِنَّهُۥٓ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "то поистине он",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "ءَاثِمٌۭ",
+          "focus": true,
+          "role": "Качество / определение",
+          "motif": "book_guidance",
+          "gloss": "грешный, порочный",
+          "simple": "Описание скрывающего свидетельство как обладателя порочного сердца, несущего тяжкий грех.",
+          "deep": "Отнесение греха к сердцу обусловлено тем, что сокрытие — намеренное внутреннее действие, портящее совесть.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "فهو صاحب قلب غادر فاجر",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 28,
+          "text": "قَلْبُهُۥ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "его сердце и нутро",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 29,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "а Аллах — Осведомлённый",
+          "simple": "Имя Величия — Ведающего тайны и то, что скрывают груди.",
+          "deep": "Напоминание о знании Аллаха удерживает свидетеля от сокрытия истины, даже если она скрыта от глаз людей.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "والله المُطَّلِع على السرائر",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 30,
+          "text": "بِمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "С тем, что",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 31,
+          "text": "تَعْمَلُونَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "совершаете",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 32,
+          "text": "عَلِيمٌۭ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "prayer_prostration",
+          "gloss": "Знающий — от Него ничто не сокрыто",
+          "simple": "Из прекрасных имён Аллаха — Объемлющий знанием все деяния рабов.",
+          "deep": "Завершение аята именем Знающего — подтверждение награды исполнившему доверие и наказания скрывшему свидетельство.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "المحيط علمه بكل أموركم",
+              "excerpt_translation": {
+                "text": "283) Если же вы окажетесь в пути и не найдете того, кто сможет записать договор займа, то берущий в долг может дать залог тому, у кого он берет в долг, пусть это будет гарантией для последнего до тех пор, пока взявший в долг не сможет вернуть его. Но если берущий в долг и дающий в долг доверяют друг другу, то нет необходимости записывать договор, призывать свидетелей и давать залог, в таком случае, берущий в долг обязан оправдать доверие того, кто дал ему в долг и вернуть его в установленные сроки, он должен бояться Аллаха и не отрицать того, что он взял в долг. Если же взявший взаймы отрицает, что он брал в долг, то любой из тех, кто был свидетелем этого, обязан сказать об этом и не скрывать это. У тех же, кто скрывает обстоятельства взятия займа, сердце поражено грехом.  Аллаху известно о том, что вы совершаете, ничего не скрыто от Него и Он воздаст каждому за его дела. ",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/283",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 284,
+      "words": [
+        {
+          "i": 1,
+          "text": "لِّلَّهِ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "Одному Аллаху",
+          "simple": "Аллаху принадлежит полное владычество и абсолютное распоряжение на небесах и на земле.",
+          "deep": "Вынесение предложного оборота вперёд указывает на исключительность и ограничение: все творения — Его рабы и Его владение.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "لله ملك السماوات والأرض وما فيهما ملكًا وتدبيرًا وإحاطة",
+              "excerpt_translation": {
+                "text": "284) Аллаху Одному принадлежит то, что на небесах и на земле: власть, управление и сотворение. Будете вы показывать то, что в ваших сердцах или утаите, Аллаху известно об этом и Он предъявит вам за это счет, затем Он простит того, кого пожелает по Своей Милости, и накажет того, кого пожелает по Своей Справедливости и Мудрости, воистину, Аллах над каждой вещью Мощен.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/284",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "всё, что",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "فِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "В",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "небесах",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "وَمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "И едва не",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "فِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "В",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلْأَرْضِ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "земле во владении и управлении",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "وَإِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "условная частица «а если»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "تُبْدُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "вы открыто подаёте и объявляете",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Тот, который",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "فِىٓ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "В",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 12,
+          "text": "أَنفُسِكُمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ваших душах из намерений",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "أَوْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "союз «или» для перечисления",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "تُخْفُوهُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "скрываете и утаиваете его",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "يُحَاسِبْكُم",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "heart_seal_veil",
+          "gloss": "спросит с вас за него",
+          "simple": "Расчёт Аллаха с творениями за то, что они проявляли и что скрывали в груди.",
+          "deep": "Всеохватность Божественного расчёта для внутренних помыслов; затем Аллах облегчил умме и простил наущения души.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "فإن الله يعلمه، وسيحاسبكم به",
+              "excerpt_translation": {
+                "text": "284) Аллаху Одному принадлежит то, что на небесах и на земле: власть, управление и сотворение. Будете вы показывать то, что в ваших сердцах или утаите, Аллаху известно об этом и Он предъявит вам за это счет, затем Он простит того, кого пожелает по Своей Милости, и накажет того, кого пожелает по Своей Справедливости и Мудрости, воистину, Аллах над каждой вещью Мощен.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/284",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "بِهِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "В него",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 17,
+          "text": "ٱللَّهُ ۖ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "Аллах Знающий",
+          "simple": "Имя Величия — Справедливого Судьи, Который рассчитывает Своих рабов по Своему совершенному знанию.",
+          "deep": "Единоличность Аллаха в суде и расчёте: никто не отменит Его решение и не отвратит Его предопределение.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "فإن الله يعلمه",
+              "excerpt_translation": {
+                "text": "284) Аллаху Одному принадлежит то, что на небесах и на земле: власть, управление и сотворение. Будете вы показывать то, что в ваших сердцах или утаите, Аллаху известно об этом и Он предъявит вам за это счет, затем Он простит того, кого пожелает по Своей Милости, и накажет того, кого пожелает по Своей Справедливости и Мудрости, воистину, Аллах над каждой вещью Мощен.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/284",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 18,
+          "text": "فَيَغْفِرُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и простит по Своей милости",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "لِمَن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Непременно из числа",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 20,
+          "text": "يَشَآءُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "пожелает простить",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَيُعَذِّبُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и накажет по Своей справедливости",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "مَن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "С",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 23,
+          "text": "يَشَآءُ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "пожелает наказать",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 24,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "а Аллах",
+          "simple": "Имя Величия — Обладателя всеобъемлющего могущества над всяким возможным.",
+          "deep": "Связь могущества Аллаха с прощением, наказанием, воскресением и воздаянием.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "والله قادر على كل شيء",
+              "excerpt_translation": {
+                "text": "284) Аллаху Одному принадлежит то, что на небесах и на земле: власть, управление и сотворение. Будете вы показывать то, что в ваших сердцах или утаите, Аллаху известно об этом и Он предъявит вам за это счет, затем Он простит того, кого пожелает по Своей Милости, и накажет того, кого пожелает по Своей Справедливости и Мудрости, воистину, Аллах над каждой вещью Мощен.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/284",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Над",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 26,
+          "text": "كُلِّ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Над всякой",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "شَىْءٍۢ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Вещью",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 28,
+          "text": "قَدِيرٌ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "ascension_light",
+          "gloss": "Могущественный, обладающий совершенным могуществом",
+          "simple": "Из прекрасных имён Аллаха — Обладающий совершенным могуществом, перед Которым ничто не бессильно ни на земле, ни на небесах.",
+          "deep": "Совершенство Божественного могущества обязывает страшиться Его наказания и надеяться на Его прощение и милость.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "قادر على كل شيء",
+              "excerpt_translation": {
+                "text": "284) Аллаху Одному принадлежит то, что на небесах и на земле: власть, управление и сотворение. Будете вы показывать то, что в ваших сердцах или утаите, Аллаху известно об этом и Он предъявит вам за это счет, затем Он простит того, кого пожелает по Своей Милости, и накажет того, кого пожелает по Своей Справедливости и Мудрости, воистину, Аллах над каждой вещью Мощен.",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/284",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 285,
+      "words": [
+        {
+          "i": 1,
+          "text": "ءَامَنَ",
+          "focus": true,
+          "role": "Усиление / подтверждение",
+          "motif": "time_oath",
+          "gloss": "уверовал и твёрдо убедился",
+          "simple": "Твёрдое подтверждение и полная убеждённость Пророка ﷺ в том, что ниспослано ему.",
+          "deep": "Начало аята с веры Посланника возвеличивает его положение и представляет его образцом для уммы.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "صدَّق وأيقن رسول الله محمد صلى الله عليه وسلم بما أوحي إليه من ربه",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "ٱلرَّسُولُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Посланник Мухаммад ﷺ",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "بِمَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "На то, что",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "أُنزِلَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ниспослано из откровения",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "إِلَيْهِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Ему",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "مِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "С",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "رَّبِّهِۦ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "своего Господа и Творца",
+          "simple": "Господь, Творец, взращивающий Своего Посланника откровением, защитой от ошибок и поддержкой.",
+          "deep": "Отнесение господства к местоимению Посланника — особое почтение и разъяснение заботы Аллаха о нём.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "من ربه وحُقَّ له أن يُوقن",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَٱلْمُؤْمِنُونَ ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и верующие также",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "كُلٌّ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "каждый из них",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "ءَامَنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "уверовал и подтвердил истину",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "بِٱللَّهِ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "в Аллаха как Господа и Божество",
+          "simple": "Имя Величия — Истинно Поклоняемый, основа веры и глава вероубеждения.",
+          "deep": "Вера в Аллаха как Господа и Божество, обладающего качествами величия и совершенства, — основа спасения.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "صدَّق بالله رباً وإلهًا متصفًا بصفات الجلال والكمال",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَمَلَـٰٓئِكَتِهِۦ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и в Его благородных ангелов",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "وَكُتُبِهِۦ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и Его ниспосланные Писания",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "وَرُسُلِهِۦ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и всех Его посланников",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Отрицательная частица «لا»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 16,
+          "text": "نُفَرِّقُ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "victory_crown",
+          "gloss": "делаем различия, веруя в одних и отвергая других",
+          "simple": "Отрицание разделения между посланниками Аллаха: мы веруем во всех них без исключения.",
+          "deep": "Верующие подтверждают истинность всех пророков в отличие от людей Писания, которые уверовали в одних и отвергли других.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "لا نؤمن -نحن المؤمنين- ببعضهم وننكر بعضهم",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Перед",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "أَحَدٍۢ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ни одним",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "مِّن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "С",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 20,
+          "text": "رُّسُلِهِۦ ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Его посланников",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَقَالُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и они сказали",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "سَمِعْنَا",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "praise_gratitude",
+          "gloss": "мы услышали Твоё слово и Твоё откровение",
+          "simple": "Слушание принятия и покорности ниспосланным Аллахом знамениям и постановлениям.",
+          "deep": "Девиз верующих — послушание и повиновение, в отличие от тех, кто сказал: «Мы услышали и ослушались».",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "سمعنا يا ربنا ما أوحيت به",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "وَأَطَعْنَا ۖ",
+          "focus": true,
+          "role": "Соединение (союз)",
+          "motif": "guidance_beacon",
+          "gloss": "и мы повиновались Твоему повелению",
+          "simple": "Полная покорность на деле и соблюдение всего, что повелел Аллах и от чего Он предостерёг.",
+          "deep": "Сочетание повиновения со слушанием указывает на то, что вера — это слова, дела и безусловная покорность.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "وأطعنا في كل ذلك",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 24,
+          "text": "غُفْرَانَكَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Мы просим Твоего прощения и снисхождения",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 25,
+          "text": "رَبَّنَا",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "О Господь наш",
+          "simple": "Смиренное обращение к Милостивому Господу с мольбой о снисхождении и прощении.",
+          "deep": "Обращение к господству Аллаха после утверждения покорности — это этикет пророков и праведников в мольбе.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "فأنت الذي ربَّيتنا بما أنعمت به علينا",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "وَإِلَيْكَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и к Тебе Одному",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "ٱلْمَصِيرُ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "hereafter_horizon",
+          "gloss": "возвращение и исход для расчёта",
+          "simple": "Неизбежное возвращение и исход к Одному Аллаху для расчёта и воздаяния.",
+          "deep": "Признание того, что возвращение творений — к Аллаху, побуждает к стойкости и оставлению упорства в грехах.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "وإليك -وحدك- مرجعنا ومصيرنا",
+              "excerpt_translation": {
+                "text": "285)  Посланник Аллаха Мухаммад ﷺ и верующие, уверовали в то, что было ниспослано им от их Господа, они уверовали в Аллаха, во всех Его ангелов, во все Его Писания, которые Он ниспосылал, и во всех посланников, которых Он отправлял, они уверовали в них и сказали: «Мы не делаем различий между посланниками Аллаха». Они говорят: «Слушаем Твои повеления и повинуемся Тебе, выполняя обязанности и остерегаясь запретного. О Господь, мы просим Твоего прощения, ведь к Тебе Одному предстоит наше возвращение!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/285",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 286,
+      "words": [
+        {
+          "i": 1,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Отрицательная частица «لا»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 2,
+          "text": "يُكَلِّفُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "возлагает и требует",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "Милосердный Аллах",
+          "simple": "Имя Величия; Милосердный и Добрый к Своим рабам, узаконивший для них религию облегчения.",
+          "deep": "Милость Аллаха к творениям требует устранения затруднений и невозложения на них того, что им не под силу.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "دين الله يسر لا مشقة فيه، فلا يطلب الله مِن عباده ما لا يطيقونه",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "نَفْسًا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "на душу, несущую ответственность",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "إِلَّا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "частица исключения «кроме как»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "وُسْعَهَا ۚ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "seven_ears",
+          "gloss": "то, что ей по силам и возможностям",
+          "simple": "То, что душа способна вынести и совершить без затруднения и тяготы.",
+          "deep": "Всеобъемлющее законодательное правило, утверждающее, что постановления ислама основаны на облегчении и возможностях обязанного.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "فلا يطلب الله مِن عباده ما لا يطيقونه",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "لَهَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ей — награда",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Каков",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "كَسَبَتْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "что она совершила из добра",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "وَعَلَيْهَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и на ней — бремя греха",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Каков",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 12,
+          "text": "ٱكْتَسَبَتْ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "что она навлекла из зла и греха",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "رَبَّنَا",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "divine_name_glow",
+          "gloss": "О Господь наш",
+          "simple": "Смиренное обращение к Милосердному Творцу, отвечающему на мольбы Своих рабов.",
+          "deep": "Начало заключительных мольб суры аль-Бакара с имени Господа ради снискания Его милости и сострадания к верующим.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "ربنا لا تعاقبنا إن نسينا شيئًا مما افترضته علينا",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "частица «ля» в значении мольбы",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "تُؤَاخِذْنَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "взыскивай с нас за наши грехи",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 16,
+          "text": "إِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Условная частица «إن»",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 17,
+          "text": "نَّسِينَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "мы позабыли и упустили повеление",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "أَوْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "союз «или» для перечисления",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "أَخْطَأْنَا ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "мы совершили грех по ошибке, без умысла",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 20,
+          "text": "رَبَّنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "О Господь наш",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и частица «ля» в значении мольбы",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "تَحْمِلْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "возлагай и обременяй нас",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 23,
+          "text": "عَلَيْنَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Нас",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 24,
+          "text": "إِصْرًۭا",
+          "focus": true,
+          "role": "Неопределённость для устрашения / значимости",
+          "motif": "lock",
+          "gloss": "тяжким бременем и трудным предписанием",
+          "simple": "Тяжёлое предписание и суровый завет, которые были возложены на прежние общины.",
+          "deep": "Мольба о том, чтобы Аллах сохранил для общины ислама милость облегчения и снятия тяжких оков.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "ربَّنا ولا تكلفنا من الأعمال الشاقة ما كلفته مَن قبلنا",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "كَمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Подобно тому, как",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 26,
+          "text": "حَمَلْتَهُۥ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Ты возложил в наказание",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "عَلَى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Над",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 28,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Прежние народы",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 29,
+          "text": "مِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "С",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 30,
+          "text": "قَبْلِنَا ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "до нас",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 31,
+          "text": "رَبَّنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "О Господь наш",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 32,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "и частица «ля» в значении мольбы",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 33,
+          "text": "تُحَمِّلْنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "возлагай на нас из бедствий и предписаний",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 34,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Тот, который",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 35,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Нет",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 36,
+          "text": "طَاقَةَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "сил и способности",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 37,
+          "text": "لَنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Нам",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 38,
+          "text": "بِهِۦ ۖ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "к этому из-за нашей слабости",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 39,
+          "text": "وَٱعْفُ",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "blessing_rain",
+          "gloss": "и сотри наши грехи",
+          "simple": "Просьба о стирании грехов и снисхождении к упущениям в правах Аллаха.",
+          "deep": "Снисхождение (аль-афв) — это снятие наказания и стирание следа греха из свитков деяний.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "وامح ذنوبنا",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 40,
+          "text": "عَنَّا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "нас Своим снисхождением",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 41,
+          "text": "وَٱغْفِرْ",
+          "focus": true,
+          "role": "Соединение (союз)",
+          "motif": "praise_gratitude",
+          "gloss": "и скрой наши недостатки Своим прощением",
+          "simple": "Просьба о сокрытии недостатков и грехов, чтобы Аллах не опозорил их совершившего перед творениями.",
+          "deep": "Прощение (аль-магфира) — это защита от зла грехов и их сокрытие в этом мире и в Последней жизни.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "واستر عيوبنا",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 42,
+          "text": "لَنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Нам",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 43,
+          "text": "وَٱرْحَمْنَآ ۚ",
+          "focus": true,
+          "role": "Соединение (союз)",
+          "motif": "seven_ears",
+          "gloss": "и окажи нам благодеяние Своей милостью",
+          "simple": "Просьба о милости и благодеянии через содействие в покорности и обретение Райских садов.",
+          "deep": "Восхождение в мольбе: стирание греха снисхождением, затем его сокрытие прощением, затем ниспослание щедрости милостью.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "وأحسن إلينا",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 44,
+          "text": "أَنتَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Ты Один",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 45,
+          "text": "مَوْلَىٰنَا",
+          "focus": true,
+          "role": "Имя Аллаха",
+          "motif": "justice_scale",
+          "gloss": "наш Покровитель, Владыка нашего дела и наш Помощник",
+          "simple": "Владыка и Управитель нашего дела, наш Покровитель, которому мы предаёмся и на которого уповаем.",
+          "deep": "Особое покровительство Аллаха верующим влечёт за собой помощь и поддержку против врагов.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "أنت مالك أمرنا ومدبره",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 46,
+          "text": "فَٱنصُرْنَا",
+          "focus": true,
+          "role": "Разъяснение",
+          "motif": "patience_mountain",
+          "gloss": "так помоги нам и укрепи наши стопы",
+          "simple": "Мольба о помощи и победе над неверующими врагами религии.",
+          "deep": "Завершение суры аль-Бакара мольбой о победе связывает утверждение веры и покорности с обретением могущества на земле.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "فانصرنا على مَن جحدوا دينك",
+              "excerpt_translation": {
+                "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        },
+        {
+          "i": 47,
+          "text": "عَلَى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "Над",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 48,
+          "text": "ٱلْقَوْمِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "народом",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 49,
+          "text": "ٱلْكَـٰفِرِينَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "отрицающих Твою религию и Твоё единство",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Чем завершилась сура аль-Бакара в своих последних аятах, о которых передано, что прочитавшему их ночью их будет достаточно?",
+    "options": [
+      "Утверждением столпов веры, послушания и повиновения, снятием затруднения и величайшей всеобъемлющей мольбой о снисхождении, прощении и победе",
+      "Разъяснением постановлений о наследстве и разделе имущества",
+      "Упоминанием историй прежних народов с их пророками",
+      "Постановлениями о посте, итикафе и Ночи предопределения"
+    ],
+    "correct_option_index": 0,
+    "glasses_line": "Завершение суры аль-Бакара: удостоверение сделок залогом, власть и расчёт Аллаха, и спасительные заключительные аяты суры аль-Бакара.",
+    "inspect": [
+      {
+        "ayah": "2:283",
+        "title": "Узаконение залога и возвращение вверенного",
+        "text": "Дозволенность удостоверения сделки взятым в руки залогом при невозможности записи, наряду с запретом сокрытия свидетельства.",
+        "motif": "book_guidance"
+      },
+      {
+        "ayah": "2:284",
+        "title": "Власть Аллаха и всеобъемлющий характер Его знания",
+        "text": "Сообщение о том, что Аллаху принадлежит всё на небесах и на земле, и что Он взыскивает за сокрытое в душах, после чего простил непроизвольные мысли сердца.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": "2:285",
+        "title": "Вера Посланника и верующих, послушание и повиновение",
+        "text": "Утверждение столпов веры в Аллаха, Его ангелов, Его Писания и Его посланников без различия между ними, и провозглашение послушания и повиновения.",
+        "motif": "time_oath"
+      },
+      {
+        "ayah": "2:286",
+        "title": "Снятие затруднений и величайшая мольба в завершении суры",
+        "text": "Разъяснение лёгкости Шариата и того, что Аллах не возлагает на душу сверх её возможностей, со смиренной мольбой о снисхождении, прощении и победе.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "Постоянство в чтении последних аятов суры аль-Бакара каждую ночь, воплощение послушания и повиновения велениям Аллаха и постоянное произнесение их благословенных мольб.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:285",
+          "excerpt": "أن من قرأ هاتين الآيتين في ليلته كفتاه",
+          "excerpt_translation": {
+            "text": "(285-286) В достоверном хадисе Пророка, ﷺ,сообщается, что прочесть ночью эти два аята достаточно, чтобы уберечься от зла, а причина этого заключается в их славном смысле. В одном из предыдущих аятов этой суры Аллах призвал лю- дей уверовать во все основные положения мусульманской религии: «Скажи- те: “Мы уверовали в Аллаха, а также в то, что было ниспослано нам и что было ниспослано Ибрахиму (Аврааму) , Исмаилу (Измаилу) , Исхаку (Иса- аку) , Йакубу (Иакову) и коленам (двенадцати сыновьям Йакуба) , что было даровано Мусе (Моисею) и Исе (Иисусу) и что было даровано пророкам их Господом. Мы не делаем различий между ними, и Ему одному мы покоряем- ся” » (2:136) . А в этом откровении Он сообщил, что Посланник, ﷺ,и право- верные уверовали в эти положения религии, уверовали во всех посланников и во все писания. Они не уподобились тем, кто признает одну часть Писания, отвергая при этом другую, или признает одних посланников, но отвергает других. Поистине, именно так поступают заблудшие последователи иска- женных вероучений. Упоминание о правоверных наряду с упоминанием о посланнике Алла- ха, ﷺ,является великой честью для них. Это свидетельствует о том, что ре- лигиозные предписания, относящиеся к Посланнику, ﷺ,распространяются на его последователей. Он выполнил эти предписания самым совершенным об- разом и превзошел на этом поприще всех остальных правоверных и даже дру- гих Божьих посланников. Затем Аллах сообщил, что правоверные говорят: «Слушаем и повинуемся! Господи, прости нас, ведь к Тебе нам предстоит вернуться» . Они обязывают- ся придерживаться всего, что Пророк, ﷺ,принес в Коране и Сунне. Они при- слушиваются к религиозным законам, принимая их всей душой и покоряясь им всем телом, а их слова преисполнены смирения перед Аллахом и подразу- мевают просьбу оказать им помощь в выполнении религиозных обязанностей и простить им упущения, сделанные при выполнении обязательных предпи- саний, и совершенные ими грехи. Они смиренно обращаются к Аллаху с мо- литвой, которая приносит им пользу, и Всевышний Аллах уже ответил на нее, сказав устами Своего пророка, : «Я уже сделал это!» Аллах обязательно принимает эти молитвы от правоверных в целом и при- нимает их от отдельных верующих, если отсутствуют факторы, препятству- ющие принятию молитвы. Аллах не призывает мусульман к ответственности за дела, которые они совершают по ошибке или по забывчивости. Он сделал мусульманский шариат в высшей степени легким и не обременяет мусульман тяготами и обязательствами, которые были столь обременительны для преды- дущих религиозных общин. Аллах не предписал им выполнять обязанности, превышающие их возможности, простил им прегрешения, смилостивился над ними и одарил их победой над неверующими. Мы просим Всевышнего Аллаха посредством Его прекрасных имен и ка- честв и посредством милости, которую Он оказал нам, когда научил нас выпол- нять предписания Его религии, претворить для нас в жизнь эти молитвы, испол- нить обещание, данное устами Пророка Мухаммада, ﷺ,и привести в порядок де- ла всех правоверных мусульман. Из этого откровения вытекают важные правила. Согласно первому из них следует облегчать религиозные обязанности и избавлять мусульман от стесне- ния во всех вопросах религии. Другое правило учит тому, что человек заслужи- вает прощения, если при совершении обрядов поклонения он нарушил свои обя- занности перед Аллахом по ошибке или по забывчивости. Если же по этим при- чинам он нарушил свои обязанности перед творениями, то он не заслуживает унижения и порицания. Однако он несет ответственность, если его ошибка или забывчивость повлекли за собой гибель людей или имущества, ведь человек не имеет права посягать на жизнь или имущество людей ни преднамеренно, ни по ошибке, ни по забывчивости.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "Воплощение всеобъемлющей веры и покорности через послушание и повиновение",
+      "trigger_text": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ",
+      "explanation": "Тому, кто прочитает последние аяты суры аль-Бакара ночью, их будет достаточно от всякого зла, поскольку они содержат основы веры и покорности.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:285",
+          "excerpt": "أن من قرأ هاتين الآيتين في ليلته كفتاه",
+          "excerpt_translation": {
+            "text": "(285-286) В достоверном хадисе Пророка, ﷺ,сообщается, что прочесть ночью эти два аята достаточно, чтобы уберечься от зла, а причина этого заключается в их славном смысле. В одном из предыдущих аятов этой суры Аллах призвал лю- дей уверовать во все основные положения мусульманской религии: «Скажи- те: “Мы уверовали в Аллаха, а также в то, что было ниспослано нам и что было ниспослано Ибрахиму (Аврааму) , Исмаилу (Измаилу) , Исхаку (Иса- аку) , Йакубу (Иакову) и коленам (двенадцати сыновьям Йакуба) , что было даровано Мусе (Моисею) и Исе (Иисусу) и что было даровано пророкам их Господом. Мы не делаем различий между ними, и Ему одному мы покоряем- ся” » (2:136) . А в этом откровении Он сообщил, что Посланник, ﷺ,и право- верные уверовали в эти положения религии, уверовали во всех посланников и во все писания. Они не уподобились тем, кто признает одну часть Писания, отвергая при этом другую, или признает одних посланников, но отвергает других. Поистине, именно так поступают заблудшие последователи иска- женных вероучений. Упоминание о правоверных наряду с упоминанием о посланнике Алла- ха, ﷺ,является великой честью для них. Это свидетельствует о том, что ре- лигиозные предписания, относящиеся к Посланнику, ﷺ,распространяются на его последователей. Он выполнил эти предписания самым совершенным об- разом и превзошел на этом поприще всех остальных правоверных и даже дру- гих Божьих посланников. Затем Аллах сообщил, что правоверные говорят: «Слушаем и повинуемся! Господи, прости нас, ведь к Тебе нам предстоит вернуться» . Они обязывают- ся придерживаться всего, что Пророк, ﷺ,принес в Коране и Сунне. Они при- слушиваются к религиозным законам, принимая их всей душой и покоряясь им всем телом, а их слова преисполнены смирения перед Аллахом и подразу- мевают просьбу оказать им помощь в выполнении религиозных обязанностей и простить им упущения, сделанные при выполнении обязательных предпи- саний, и совершенные ими грехи. Они смиренно обращаются к Аллаху с мо- литвой, которая приносит им пользу, и Всевышний Аллах уже ответил на нее, сказав устами Своего пророка, : «Я уже сделал это!» Аллах обязательно принимает эти молитвы от правоверных в целом и при- нимает их от отдельных верующих, если отсутствуют факторы, препятству- ющие принятию молитвы. Аллах не призывает мусульман к ответственности за дела, которые они совершают по ошибке или по забывчивости. Он сделал мусульманский шариат в высшей степени легким и не обременяет мусульман тяготами и обязательствами, которые были столь обременительны для преды- дущих религиозных общин. Аллах не предписал им выполнять обязанности, превышающие их возможности, простил им прегрешения, смилостивился над ними и одарил их победой над неверующими. Мы просим Всевышнего Аллаха посредством Его прекрасных имен и ка- честв и посредством милости, которую Он оказал нам, когда научил нас выпол- нять предписания Его религии, претворить для нас в жизнь эти молитвы, испол- нить обещание, данное устами Пророка Мухаммада, ﷺ,и привести в порядок де- ла всех правоверных мусульман. Из этого откровения вытекают важные правила. Согласно первому из них следует облегчать религиозные обязанности и избавлять мусульман от стесне- ния во всех вопросах религии. Другое правило учит тому, что человек заслужи- вает прощения, если при совершении обрядов поклонения он нарушил свои обя- занности перед Аллахом по ошибке или по забывчивости. Если же по этим при- чинам он нарушил свои обязанности перед творениями, то он не заслуживает унижения и порицания. Однако он несет ответственность, если его ошибка или забывчивость повлекли за собой гибель людей или имущества, ведь человек не имеет права посягать на жизнь или имущество людей ни преднамеренно, ни по ошибке, ни по забывчивости.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/2",
+            "level": "same_book"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Утверждение лёгкости Шариата и обращение со всеобъемлющей мольбой",
+      "trigger_text": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ",
+      "explanation": "Религия Аллаха — лёгкость без тяготы: по Своей милости и щедрости Аллах возлагает на душу лишь то, что ей по силам.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:286",
+          "excerpt": "دين الله يسر لا مشقة فيه",
+          "excerpt_translation": {
+            "text": "286) Аллах не возлагает на человека сверх его возможностей, поскольку религия Аллаха основана на легкости, и нет в ней затруднений. Тот, кто приобретал благое, будет вознагражден за свои деяния и ничего из этого не будет уменьшено, а тот, кто приобретал зло, получит возмездие за свои грехи, и никто не понесет на себе его бремя. Посланник и верующие сказали: «Господь наш! Не наказывай нас за наши слова или дела, если мы позабыли или ошиблись не умышленно. Господь наш! Не возлагай на нас тяжелое бремя, которое Ты возложил на наших предшественников [иудеев], и наказал их за их несправедливость. Не обременяй нас повелениями и запретами, которые нам не под силу, прости нам наши грехи и помилуй нас! Ты - наш Покровитель и Помощник, так помоги же нам одержать верх над неверующими людьми!»",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/2/286",
+            "level": "mukhtasar"
+          }
+        }
+      ]
+    }
+  ]
+}

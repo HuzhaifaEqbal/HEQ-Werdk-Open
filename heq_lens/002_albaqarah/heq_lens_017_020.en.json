@@ -1,0 +1,2266 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:17",
+      "status": "ok",
+      "chars": 3823
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:17",
+      "status": "ok",
+      "chars": 26577
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:17",
+      "status": "ok",
+      "chars": 1266
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:17",
+      "status": "ok",
+      "chars": 556
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:17",
+      "status": "ok",
+      "chars": 3484
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:18",
+      "status": "ok",
+      "chars": 5931
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:18",
+      "status": "ok",
+      "chars": 10626
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:18",
+      "status": "ok",
+      "chars": 667
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:18",
+      "status": "ok",
+      "chars": 358
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:18",
+      "status": "ok",
+      "chars": 2075
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:19",
+      "status": "ok",
+      "chars": 2391
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:19",
+      "status": "ok",
+      "chars": 32457
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:19",
+      "status": "ok",
+      "chars": 812
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:19",
+      "status": "ok",
+      "chars": 528
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:19",
+      "status": "ok",
+      "chars": 8577
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:20",
+      "status": "ok",
+      "chars": 11038
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:20",
+      "status": "ok",
+      "chars": 14353
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:20",
+      "status": "ok",
+      "chars": 1587
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:20",
+      "status": "ok",
+      "chars": 431
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:20",
+      "status": "ok",
+      "chars": 5475
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "Al-Baqarah",
+      "journey": {
+        "opening_question": "When the Quran strikes two parables for the hypocrites—a fire parable whose flame is extinguished, and a water parable that makes limbs tremble—how do the parables of the Quran expose the hidden nature and fluctuations of the soul?",
+        "options": [
+          "I reflect on the misfortune of the light of faith being extinguished after knowing it and being illuminated by it",
+          "I beware of opportunism: walking with the truth in ease and retreating in hardship",
+          "I am certain that trying to flee Allah's commands is like a traveler fleeing thunderbolts from the sky",
+          "I know that Allah encompasses the disbelievers and that His respite is not neglect but gradual entrapment",
+          "I ask Allah for steadfastness upon guidance so that insight does not vanish and light is not cut off"
+        ],
+        "glasses_line": "The parable of the hypocrites is compounded bewilderment: they sought light from fire, and when stripped of its light they remained in darkness; they walked in a rainstorm, panicked at its thunderbolts, and froze at its hardships.",
+        "inspect": [
+          "The fire parable exposes the state of one who was illuminated by outward Islam, then his light was extinguished by persisting in hypocrisy so he remained in darkness unable to see",
+          "Deafness, dumbness, and blindness are permanent traits of whoever abandons the truth after knowing it, so his return is not hoped for",
+          "The water parable portrays the hypocrites' turmoil and panic at the Quran's warnings and obligations, like the panic of one walking through rain and thunderbolts",
+          "The hypocrites' wavering—walking during flashes of ease and halting when hardships darken—proves their hearts are empty of true reliance on Allah"
+        ],
+        "salvation": {
+          "action": "Holding fast to the steady light of faith, being truthful in facing the obligations of religion in ease and hardship, and having certainty that Allah's power encompasses every schemer.",
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:17",
+              "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+              "excerpt_translation": {
+                "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:17",
+              "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+              "excerpt_translation": {
+                "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:20",
+              "excerpt": "وأما المنافقون فأنى لهم السلامة, وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا",
+              "excerpt_translation": {
+                "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 17,
+          "words": [
+            {
+              "i": 1,
+              "text": "مَثَلُهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "four_pillars",
+              "simple": "Their remarkable affair and description matching their state of hesitation and hypocrisy.",
+              "deep": "A parable (mathal) is a remarkable story and state; Allah struck a fire parable for them illustrating the reality of their ending up in bewilderment after guidance.",
+              "gloss": null,
+              "analogy": "Like a masterful painting revealing what an actor hides behind his bright costumes.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "أي: مثلهم المطابق لما كانوا عليه كمثل الذي استوقد نارا، أي: كان في ظلمة عظيمة,",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كَمَثَلِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Like the likeness, state, and story of",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun referring to either the singular or plural, as in 'those who kindled'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱسْتَوْقَدَ",
+              "focus": true,
+              "role": "other",
+              "motif": "fire_parable",
+              "simple": "He kindled a fire and sought its ignition on a dark, desolate night to obtain its light and warmth.",
+              "deep": "The prefix 'ista-' denotes seeking; he sought a fire to illuminate his way and ward off dangers—like a hypocrite who entered the fold of Islam, thus sparing his blood and securing his wealth.",
+              "gloss": null,
+              "analogy": "Like a traveler in a desolate wilderness striking two stones together to kindle a spark that saves him from the beasts of the dark.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "كان في ظلمة عظيمة, وحاجة إلى النار شديدة فاستوقدها من غيره, ولم تكن عنده معدة,",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "نَارًۭا",
+              "focus": true,
+              "role": "Indefiniteness for magnification",
+              "motif": "allah_rope",
+              "simple": "A great fire illuminating the path and dispelling darkness and desolation.",
+              "deep": "Making 'fire' indefinite magnifies its benefit and the size of its flame on that dark night, highlighting the intense need for its light.",
+              "gloss": null,
+              "analogy": "Like a blazing torch illuminating the entire camp and granting safety to all its travelers.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما أضاءت النار ما حوله, ونظر المحل الذي هو فيه, وما فيه من المخاوف وأمنها,",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَلَمَّآ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The temporal linking particle 'falamma' (and when)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "أَضَآءَتْ",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "It illuminated, shone brightly, and revealed what surrounded him of safety, dangers, and reassurance.",
+              "deep": "Illumination is the spreading and shining of light; once he was lit up, saw where his feet stood, and felt secure in his safety and benefit, the light suddenly vanished.",
+              "gloss": null,
+              "analogy": "Like a bright car headlight that illuminated a critical bend and then suddenly went out at the edge of a cliff.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما أضاءت النار ما حوله, ونظر المحل الذي هو فيه, وما فيه من المخاوف وأمنها,",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما سطعت النار وأنارت ما حوله، انطفأت وأعتمت، فصار أصحابها في ظلمات لا يرون",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun meaning the place around him",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "حَوْلَهُۥ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An adverb of place for what surrounds him",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ذَهَبَ",
+              "focus": true,
+              "role": "other",
+              "motif": "loss_state",
+              "simple": "Allah removed its light and suddenly extinguished it, stripping them of benefit while leaving the anguish of burning.",
+              "deep": "Taking away the light means removing it completely; Allah took away the radiance and illumination, leaving upon them what harms them of the fire's heat, smoke, and darkness.",
+              "gloss": null,
+              "analogy": "Like a lamp dropped into cold water—its light went out while its scorching filament remained, fouled with smoke.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وهو النور ، وأبقى لهم ما يضرهم ، وهو الإحراق والدخان ( وتركهم في ظلمات ) وهو ما",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, the Subduer, the Just, who took away their light as a fitting recompense for their hypocrisy and deception.",
+              "deep": "The Name of Majesty; removing the light is attributed to Him, Glorified is He, because He is the Just Judge who stripped them of guidance when they disbelieved deliberately and arrogantly.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "بِنُورِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "fire_parable",
+              "simple": "Their light, insight, and what they had temporarily been illuminated by of the landmarks of Islam.",
+              "deep": "He said 'their light' and not 'their fire', because fire has both light and burning—so He took away the beneficial light and left the harmful burning.",
+              "gloss": null,
+              "analogy": "Like a sun that set, hiding its warmth and light, replaced by a fierce, freezing gale.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وهو النور ، وأبقى لهم ما يضرهم ، وهو الإحراق والدخان ( وتركهم في ظلمات ) وهو ما",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "وَتَرَكَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "He left them and forsook them by His wisdom and justice",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "فِى",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition denoting figurative spatial containment",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "ظُلُمَـٰتٍۢ",
+              "focus": true,
+              "role": "Indefiniteness for variety",
+              "motif": "warning_flame",
+              "simple": "Layers of darkness: the darkness of night, disbelief, doubt, hypocrisy, and the punishment of the grave and the Fire.",
+              "deep": "Pluralizing 'darknesses' indicates their layering: the darkness of sealing, the darkness of suspicion, the darkness of disappointment, and the darkness of painful recompense.",
+              "gloss": null,
+              "analogy": "Like a diver in the depths of a vast ocean covered by wave upon wave, above which are clouds.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وتركهم في ظلمات ) وهو ما هم فيه من الشك والكفر والنفاق ، ( لا يبصرون ) لا",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها،",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "لَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of negation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "يُبْصِرُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "They find no path to salvation and see no way out of the terror of bewilderment and loss.",
+              "deep": "Negating vision and insight; they became bewildered and their hearts went blind, so they find no path to tread and have no hope of exiting their blindness.",
+              "gloss": null,
+              "analogy": "Like one lost at the bottom of a dark well whose rope and light were cut off, unable even to see his own hand.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها،",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فسلبهم الانتفاع بذلك النور, وحصل لهم كل هم وغم وعذاب, وحصل لهم ظلمة القبر,",
+                  "excerpt_translation": {
+                    "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 18,
+          "words": [
+            {
+              "i": 1,
+              "text": "صُمٌّۢ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Deaf to hearing truth and goodness with acceptance, reflection, and response.",
+              "deep": "Spiritual deafness; their ears were blocked from benefiting from revelation and admonition, becoming like the ears of the deaf that comprehend nothing.",
+              "gloss": null,
+              "analogy": "Like a deaf ear that hears neither the sweetest melodies nor the most terrifying warnings.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "{ صُمٌّ } أي: عن سماع الخير، { بُكْمٌ } [أي]: عن النطق به، { عُمْيٌ } عن رؤية",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية;",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "بُكْمٌ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Mute from speaking the truth and saying what is right, so they neither utter it nor acknowledge it.",
+              "deep": "Dumbness (al-bakam) is the muteness of the tongue from testifying to the truth and acknowledging faith, even though they speak falsehood and argue with lies.",
+              "gloss": null,
+              "analogy": "Like a mute person unable to cry out a warning to save his companions from danger.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "بُكْم عن النطق به، عُمْي عن إبصار نور الهداية; لذلك لا يستطيعون الرجوع إلى",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "بكم ) لا يتكلمون بما ينفعهم ( عمي ) في ضلالة وعماية البصيرة ، كما قال تعالى : (",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عُمْىٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Their inner sights are blinded from seeing truth, the light of guidance, and proofs of faith.",
+              "deep": "Blindness here is blindness of hearts; they do not see their own best interest nor distinguish truth from falsehood, like a blind person in pitch darkness.",
+              "gloss": null,
+              "analogy": "Like one deprived of sight on a pitch-black night, unable to tell the straight road from the abyss.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "{ عُمْيٌ } عن رؤية الحق، { فَهُمْ لَا يَرْجِعُونَ } لأنهم تركوا الحق بعد أن",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "عمي ) في ضلالة وعماية البصيرة ، كما قال تعالى : ( فإنها لا تعمى الأبصار ولكن",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "فَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The consequential 'fa' with the subject pronoun",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of negation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَرْجِعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "They will not return to guidance and faith after having abandoned it knowingly and obstinately.",
+              "deep": "Hope of their return is cut off because they abandoned the truth after knowing it and sold guidance for misguidance, so their wretchedness became entrenched.",
+              "gloss": null,
+              "analogy": "Like an arrow loosed from a bow at tremendous speed that passes its mark and never returns to its bowstring.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "لأنهم تركوا الحق بعد أن عرفوه, فلا يرجعون إليه، بخلاف من ترك الحق عن جهل وضلال,",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "فلهذا لا يرجعون إلى ما كانوا عليه من الهداية التي باعوها بالضلالة .ذكر أقوال",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه",
+                  "excerpt_translation": {
+                    "text": "Deaf, dumb, and blind, so they will not return [to the straight path].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 19,
+          "words": [
+            {
+              "i": 1,
+              "text": "أَوْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A coordinating conjunction for categorization and introducing another parable",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كَصَيِّبٍۢ",
+              "focus": true,
+              "role": "Indefiniteness for variety",
+              "motif": "rain_lightning",
+              "simple": "Like a heavy, torrential rainstorm pouring and descending abundantly and continuously from the sky.",
+              "deep": "Al-sayyib derives from saba-yasubu (to descend and pour down); the Quran is likened to heavy rain because of the life of hearts and sacred laws it contains.",
+              "gloss": null,
+              "analogy": "Like heavy tropical rains pouring down on a stormy night, bringing life yet terrifying travelers.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "وهو المطر الذي يصوب, أي: ينزل بكثرة، { فِيهِ ظُلُمَاتٌ } ظلمة الليل, وظلمة",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب : المطر ، قاله ابن مسعود ، وابن عباس ، وناس من الصحابة ، وأبو العالية ،",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب الفعيل , من قولك : صاب المطر يصوب صوبا : إذا انحدر ونزل , كما قال الشاعر",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "مِّنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition denoting the starting point",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The clouds high above",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "فِيهِ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Within this cloud and pouring rain",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "ظُلُمَـٰتٌۭ",
+              "focus": true,
+              "role": "Indefiniteness for variety",
+              "motif": "blessing_rain",
+              "simple": "Layered darknesses from the darkness of night, the blackness of clouds, and the density of pouring rain.",
+              "deep": "The doubts and uncertainties afflicting the hypocrites' hearts are likened to layered darknesses blocking vision in the rain.",
+              "gloss": null,
+              "analogy": "Like thick layers of black clouds completely blocking out the light of the moon and stars.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "ظلمة الليل, وظلمة السحاب, وظلمات المطر، { وَرَعْدٌ } وهو الصوت الذي يسمع من",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَرَعْدٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "The booming sound of the clouds, a likeness of the Quran's deterrents, warnings, and frightening passages.",
+              "deep": "Thunder is the terrifying sound; likened to it are the Quran's deterrents and striking verses that disturb the hypocrites and make their hearts tremble in panic.",
+              "gloss": null,
+              "analogy": "Like the boom of massive cannons that shake the earth and terrify fearful hearts.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "{ وَرَعْدٌ } وهو الصوت الذي يسمع من السحاب، { وَبَرْقٌ } وهو الضوء [اللامع]",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَبَرْقٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "The flashing, dazzling light in the clouds, a likeness of the gleaming, compelling proofs of the Quran.",
+              "deep": "Lightning is the flash of bright light; a likeness of what occasionally flashes in their minds of the validity of Islam's proofs and arguments that dazzle them.",
+              "gloss": null,
+              "analogy": "Like a sudden flash of lightning that lights up the vast horizon for a fraction of a second and then vanishes.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "{ وَبَرْقٌ } وهو الضوء [اللامع] المشاهد مع",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "يَجْعَلُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They place and thrust into their ears",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "أَصَـٰبِعَهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "Their fingertips, with which they plug their ears in panic and flight from hearing the warning.",
+              "deep": "He expressed it as 'their fingers' by way of hyperbole in plugging their ears due to extreme terror and panic; they flee from hearing the verses of the Quran fearing they will expose them or bind them to obligations.",
+              "gloss": null,
+              "analogy": "Like one clamping both hands over his ears with all his might to flee the roar of a terrifying explosion.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "تجعلهم من شدة الهول يضعون أصابعهم في آذانهم; خوفًا من الهلاك. والله تعالى محيط",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "جعلوا أصابعهم في آذانهم, وأعرضوا عن أمره ونهيه ووعده ووعيده, فيروعهم وعيده",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "فِىٓ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ءَاذَانِهِم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Their organs of hearing",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "مِّنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Causative 'min', meaning 'because of'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "ٱلصَّوَٰعِقِ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "The destructive bolts and blasts of fire from the sky, like the decisive verses that deter them.",
+              "deep": "Al-sawa'iq is the plural of sa'iqah—a burning bolt of fire from the sky; likened to it are the Quran's warnings, striking verses, and commands of jihad which they detest.",
+              "gloss": null,
+              "analogy": "Like burning meteors plunging from the sky upon aggressors and destroying them.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم; خوفًا من",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "كراهة صاحب الصيب الذي يسمع الرعد, ويجعل أصابعه في أذنيه خشية الموت, فهذا تمكن",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "حَذَرَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An object of purpose, meaning 'out of fear and dread'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱلْمَوْتِ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "loss_state",
+              "simple": "Fearing destruction and death from the severity of the thunderbolts, yet caution does not save them from Allah's decree.",
+              "deep": "The hypocrites' clinging to worldly life and fleeing from jihad and death in Allah's path, not knowing that their caution avails them nothing.",
+              "gloss": null,
+              "analogy": "Like one fleeing an earthquake who hides beneath a crumbling wall about to collapse.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "يضعون أصابعهم في آذانهم; خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ويجعل أصابعه في أذنيه خشية الموت, فهذا تمكن له السلامة. وأما المنافقون فأنى لهم",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "وَٱللَّهُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, the Great, the Able, encompasses them and their deeds, so they neither escape Him nor frustrate Him.",
+              "deep": "The Name of Majesty; a circumstantial clause affirming that their flight and plugging of ears is futile vanity, for Allah sees them and holds them firmly in His grasp.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وأما المنافقون فأنى لهم السلامة, وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "مُحِيطٌۢ",
+              "focus": true,
+              "role": "Attribute / Adjective",
+              "motif": "loss_state",
+              "simple": "Knowing them, gathering them, and able to destroy them by His all-encompassing sovereignty.",
+              "deep": "Encompassment in power, knowledge, and subjugation; they cannot step outside His will nor can their scheming save them—rather they are in His grasp and He will requite them with His justice.",
+              "gloss": null,
+              "analogy": "Like tightly drawn fishing nets surrounding fish at the bottom of a river, leaving no outlet for escape.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا يعجزونه, بل يحفظ عليهم أعمالهم,",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "بِٱلْكَـٰفِرِينَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "blessing_rain",
+              "simple": "The obstinate deniers who reject the message of truth.",
+              "deep": "Placing the explicit noun ('the disbelievers') in place of a pronoun registers disbelief against them and signals that their hypocrisy is blatant disbelief deserving the lowest depths of the Fire.",
+              "gloss": null,
+              "analogy": "Like stamping a criminal record with the full verdict of conviction instead of a bare name.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب : المطر ، قاله ابن مسعود ، وابن عباس ، وناس من الصحابة ، وأبو العالية ،",
+                  "excerpt_translation": {
+                    "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 20,
+          "words": [
+            {
+              "i": 1,
+              "text": "يَكَادُ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A verb of proximity indicating the nearness of the action occurring",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلْبَرْقُ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "book_guidance",
+              "simple": "The light of the Quran's dazzling proofs, due to the intensity of its radiance and strength of its clarity.",
+              "deep": "Lightning is a metaphor for the strength of the Quran's proofs and signs of the Messenger's truthfulness, which dazzle the hypocrites and expose the flaws of their falsehood.",
+              "gloss": null,
+              "analogy": "Like a blinding light shining in the face of one accustomed to living in dark caves.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:20",
+                  "excerpt": "أي : لشدته وقوته في نفسه ، وضعف بصائرهم ، وعدم ثباتها للإيمان .وقال علي بن أبي",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "يَخْطَفُ",
+              "focus": true,
+              "role": "other",
+              "motif": "seven_ears",
+              "simple": "It swiftly snatches and strips away their sight due to the intensity of its flash and the weakness of their eyes.",
+              "deep": "Snatching (al-khatf) is taking away swiftly; the verses of the Quran nearly expose their hypocrisy and strip away the insight they pretended to have, due to their inability to stand firm.",
+              "gloss": null,
+              "analogy": "Like a bird of prey swooping down with lightning speed to snatch its quarry from the ground.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:20",
+                  "excerpt": "أي : لشدته وقوته في نفسه ، وضعف بصائرهم ، وعدم ثباتها للإيمان .وقال علي بن أبي",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "أَبْصَـٰرَهُمْ ۖ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Their weak, bewildered eyes and inner sights",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "كُلَّمَآ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A conditional particle indicating repetition whenever the condition recurs",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "أَضَآءَ",
+              "focus": true,
+              "role": "other",
+              "motif": "dawn_split",
+              "simple": "Light flashed for them and the road cleared through victory, ease, spoils, and well-being.",
+              "deep": "The lightning's illumination represents periods of ease, well-being, and spoils; whenever Islam aligns with their desires and worldly interests, they come forward and rejoice.",
+              "gloss": null,
+              "analogy": "Like a passing flash lighting the path for a few steps amidst a pitch-black night.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "لَهُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "For them",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَّشَوْا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "repentance_dawn",
+              "simple": "They walked in its light, felt reassured, and continued moving as long as the light lasted.",
+              "deep": "The hypocrites' walking with Islam is an opportunistic, self-serving course; they stay firm in ease and share in the spoils seeking worldly gain.",
+              "gloss": null,
+              "analogy": "Like an opportunistic traveler who only moves when complete comfort is guaranteed along his route.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "فِيهِ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In the light of the lightning and ease",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "وَإِذَآ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "And the temporal conditional 'idha' (when)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "أَظْلَمَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "The light cut off and darkness settled with the arrival of hardship or an onerous obligation.",
+              "deep": "The darkening of the road represents the arrival of trials, afflictions, and commands of jihad and spending; these weigh heavily upon them and the paths grow dark before their faces.",
+              "gloss": null,
+              "analogy": "Like a sudden power outage leaving a walker bewildered amid rubble and obstacles.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "عَلَيْهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Upon them",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "قَامُوا۟ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "patience_mountain",
+              "simple": "They stopped and froze, bewildered and dumbfounded, neither advancing nor retreating a single step.",
+              "deep": "Standing here means halting and freezing; they hesitate and hold back from supporting the religion during hardships because faith is not rooted in their hearts.",
+              "gloss": null,
+              "analogy": "Like a cowardly soldier frozen in place in terror at the first cannon shot.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "وَلَوْ",
+              "focus": false,
+              "role": "Condition",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A counterfactual conditional particle ('if')",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "شَآءَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "He willed and decreed by His consummate wisdom",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, Possessor of Majesty and Honor, who is able to hasten punishment and strip away their hearing and sight.",
+              "deep": "The Name of Majesty; a display of His might and power to strip away their physical senses just as they were stripped of the insight of faith, yet He grants them respite by His wisdom.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "قال تعالى: { وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ } أي:",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "لَذَهَبَ",
+              "focus": true,
+              "role": "other",
+              "motif": "rain_lightning",
+              "simple": "He would surely have stripped away, destroyed, and removed their hearing with thunderbolts and their sight with dazzling lightning.",
+              "deep": "The 'lam' introduces the apodosis of 'law'; a decisive threat to destroy their outward faculties in recompense for their mockery and hypocrisy.",
+              "gloss": null,
+              "analogy": "Like a lightning bolt severing cables and destroying receivers in the blink of an eye.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "قال تعالى: { وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ } أي:",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "بِسَمْعِهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Their outward hearing through the force of crashing thunder",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "وَأَبْصَـٰرِهِمْ ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "And their outward sight through the intensity of flashing lightning",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "إِنَّ",
+              "focus": false,
+              "role": "Emphasis",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An emphatic particle resembling a verb",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, the Great, the Able, whom nothing sought can frustrate and whom no fugitive can escape in His universe.",
+              "deep": "The Name of Majesty; affirming the perfection of His divinity and His absolute disposal over all beings by His power and wisdom.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ } فلا يعجزه شيء، ومن قدرته أنه إذا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "إنه على كل شيء قدير.",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "عَلَىٰ",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Over",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "كُلِّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A word of generality encompassing all possibilities",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "شَىْءٍۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Anything of created beings and decreed matters",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "قَدِيرٌۭ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "people_many",
+              "simple": "One of Allah's Most Beautiful Names: Possessor of complete, absolute power that nothing can ever frustrate.",
+              "deep": "Al-Qadir is an intensive form meaning complete in power from which nothing He wills is withheld; part of His power is granting respite to the hypocrites and requiting them with His justice.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ } فلا يعجزه شيء، ومن قدرته أنه إذا",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "إنه على كل شيء قدير.",
+                  "excerpt_translation": {
+                    "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "campfire_or_extinguished_torch",
+      "label_ar": "A kindled fire or an extinguished flame",
+      "opens": {
+        "surah": 2,
+        "ayah": 17
+      },
+      "why": "The fire parable of the hypocrite who kindled a fire, was illuminated by it for a while, and then Allah took away his light and left him in darkness.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:17",
+          "excerpt": "كان في ظلمة عظيمة, وحاجة إلى النار شديدة فاستوقدها من غيره, ولم تكن عنده معدة,",
+          "excerpt_translation": {
+            "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:17",
+          "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+          "excerpt_translation": {
+            "text": "Their likeness is that of someone who kindles a fire. When it illuminates all around him, Allah takes away their light, leaving them in utter darkness, unable to see[1].",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/17",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "thunderstorm_rain_cloud",
+      "label_ar": "Rain-laden clouds or a sky of thunder and lightning",
+      "opens": {
+        "surah": 2,
+        "ayah": 19
+      },
+      "why": "The water parable of the one caught in a rainstorm surrounded by darkness, thunder, lightning, and terrifying thunderbolts.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:19",
+          "excerpt": "وهو المطر الذي يصوب, أي: ينزل بكثرة، { فِيهِ ظُلُمَاتٌ } ظلمة الليل, وظلمة",
+          "excerpt_translation": {
+            "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:19",
+          "excerpt": "فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق،",
+          "excerpt_translation": {
+            "text": "Or like a downpour from the sky accompanied by darkness, thunder, and lightning. They thrust their fingers into their ears against the thunderclaps, for fear of death. But Allah encompasses the disbelievers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/19",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "flashing_lightning_or_strobe",
+      "label_ar": "Flashing lightning or a sudden dazzling gleam",
+      "opens": {
+        "surah": 2,
+        "ayah": 20
+      },
+      "why": "The lightning almost snatches away their sight; they walk in its passing light, and when it darkens upon them they halt and freeze in bewilderment.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:20",
+          "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في",
+          "excerpt_translation": {
+            "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:20",
+          "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+          "excerpt_translation": {
+            "text": "The lightning almost snatches away their eyesight. Every time lightning[1] strikes, they walk in its light, but when it becomes dark, they stand still. If Allah had willed, He would have taken away their hearing and their sight; for Allah is Most Capable of all things.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/20",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In verses 2:17 and 2:19, Allah struck two parables for the hypocrites: a fire parable for one who was illuminated then Allah took away his light, and a water parable for those wavering between flashes of proofs and thunderbolts of warning.",
+    "In verse 2:20, Allah's complete power to strip away their senses was documented, along with the fact that His respite for them is for wisdom and gradual entrapment."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

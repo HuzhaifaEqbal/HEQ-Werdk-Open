@@ -1,0 +1,1326 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "al-Baqara",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "135-138"
+  },
+  "verses": [
+    {
+      "ayah": 135,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَقَالُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und die Juden und Christen sagten zu den Muslimen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "كُونُوا۟",
+          "role": "Befehl (Imperativ)",
+          "focus": false,
+          "gloss": "Werdet",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "هُودًا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Anhänger der jüdischen Religion",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أَوْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Oder",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "نَصَـٰرَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Anhänger der christlichen Religion",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "تَهْتَدُوا۟ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Dann werdet ihr nach ihrer Behauptung die Rechtleitung finden",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "قُلْ",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein Befehl, ihnen mit der Wahrheit entgegenzutreten und ihre falsche Behauptung zu widerlegen.",
+          "deep": "Ein göttlicher Befehl, die schlagende Antwort zu verkünden: Rechtleitung liegt nicht im sektiererischen Fanatismus, sondern in der Befolgung der umfassenden Religion Ibrahims.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Wie die Verkündung eines festen Grundsatzes angesichts enger Parteipropaganda.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:135",
+              "excerpt": "احتج الله لنبيه محمد صلى الله عليه وسلم أبلغ حجة وأوجزها وأكملها, وعلمها محمدا نبيه صلى الله عليه وسلم",
+              "excerpt_translation": {
+                "text": "Und sie sagten: „Seid Juden oder Christen, so werdet ihr rechtgeleitet sein.“ Sag: „Nein! Vielmehr die Glaubensrichtung Ibrahims, (des) Anhängers des rechten Glaubens, und er gehörte nicht zu den Götzendienern.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/135",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "بَلْ",
+          "role": "other",
+          "focus": true,
+          "simple": "Korrektur und Widerlegung ihrer Falschheit: Vielmehr folgen wir der Religion des Tauhid.",
+          "deep": "Eine Partikel der Korrektur und Widerlegung ihres Exklusivitätsanspruchs: Vollkommene Rechtleitung liegt in der Befolgung der reinen monotheistischen Religion Ibrahims (Hanifiyya), über deren Vorzug sich alle einig sind.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Wie das Verlassen des Irrwegs, um auf den ursprünglichen geraden Pfad zurückzukehren.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:135",
+              "excerpt": "أي: مقبلا على الله, معرضا عما سواه, قائما بالتوحيد, تاركا للشرك والتنديد",
+              "excerpt_translation": {
+                "text": "Und sie sagten: „Seid Juden oder Christen, so werdet ihr rechtgeleitet sein.“ Sag: „Nein! Vielmehr die Glaubensrichtung Ibrahims, (des) Anhängers des rechten Glaubens, und er gehörte nicht zu den Götzendienern.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/135",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مِلَّةَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Religion und Gesetz",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "Erläuterung",
+          "focus": false,
+          "gloss": "Des Freundes Allahs – Friede sei mit ihm",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "حَنِيفًۭا ۖ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Abgewandt von jeder Falschheit und Beigesellung und hingewandt zum Tauhid.",
+          "deep": "Ein 'Hanif' ist jemand, der sich von allen falschen Religionen abwendet zur wahren Religion und auf dem reinen Tauhid allein für Allah steht.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Wie ein Reisender, der alle krummen Wege hinter sich lässt, um dem geradesten Weg zu folgen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:135",
+              "excerpt": "الذي مال عن كل دين باطل إلى دين الحق، وما كان من المشركين بالله تعالى",
+              "excerpt_translation": {
+                "text": "Und sie sagten: „Seid Juden oder Christen, so werdet ihr rechtgeleitet sein.“ Sag: „Nein! Vielmehr die Glaubensrichtung Ibrahims, (des) Anhängers des rechten Glaubens, und er gehörte nicht zu den Götzendienern.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/135",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَمَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "كَانَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ibrahim war niemals",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Aus der Zahl",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْمُشْرِكِينَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Freispruch Ibrahims von der Beigesellung der Polytheisten und den Behauptungen der Verfälscher.",
+          "deep": "Entschiedene Verneinung der Beigesellung bei dem Freund Allahs – als Widerlegung der Beigeseller, Juden und Christen, die ihre Religion mit Beigesellung und Gleichsetzung vermischten.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "Wie die Freisprechung einer klaren Quelle von allen Verunreinigungen, die Spätere hineingebracht haben.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:135",
+              "excerpt": "أي: مقبلا على الله, معرضا عما سواه, قائما بالتوحيد, تاركا للشرك والتنديد",
+              "excerpt_translation": {
+                "text": "Und sie sagten: „Seid Juden oder Christen, so werdet ihr rechtgeleitet sein.“ Sag: „Nein! Vielmehr die Glaubensrichtung Ibrahims, (des) Anhängers des rechten Glaubens, und er gehörte nicht zu den Götzendienern.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/135",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 136,
+      "words": [
+        {
+          "i": 1,
+          "text": "قُولُوٓا۟",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein Befehl an die Gläubigen, das umfassende Tauhid-Bekenntnis zu allen Gesandten zu verkünden.",
+          "deep": "Eine umfassende Ansprache an die Umma, den vollständigen Glauben an alles zu verkünden, was Allah auf alle Propheten herabgesandt hat, ohne Unterscheidung und ohne Fanatismus.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": "Wie die Verkündung einer weltweiten Glaubensverfassung, die alle himmlischen Bücher und Gesandten einschließt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:136",
+              "excerpt": "هذه الآية الكريمة, قد اشتملت على جميع ما يجب الإيمان به",
+              "excerpt_translation": {
+                "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "ءَامَنَّا",
+          "role": "other",
+          "focus": true,
+          "simple": "Wir haben mit Herz, Zunge und Gliedern geglaubt und bekannt.",
+          "deep": "Ein entschiedenes Glaubensbekenntnis, das die vollkommene Überzeugung des Herzens mit der praktischen Befolgung der Gebote und des Gesetzes Allahs verbindet.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Wie die amtliche Unterschrift unter einen Bund der Treue und reinen Zugehörigkeit.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "قولوا -أيها المؤمنون- لهؤلاء اليهود والنَّصارى: صدَّقنا بالله الواحد المعبود بحق، وبما أنزل إلينا من القرآن",
+              "excerpt_translation": {
+                "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "بِٱللَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der einzige wahre Angebetete.",
+          "deep": "Der Ursprung des Glaubens und das Fundament, aus dem alle Gesetze, Bücher und Prophetenschaften hervorgehen.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "قولوا -أيها المؤمنون- لهؤلاء اليهود والنَّصارى: صدَّقنا بالله الواحد المعبود بحق، وبما أنزل إلينا من القرآن",
+              "excerpt_translation": {
+                "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "وَمَآ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und an das, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "أُنزِلَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "An Offenbarung eingegeben und herabgesandt wurde",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِلَيْنَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu uns, nämlich der gewaltige Koran",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "وَمَآ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und an das, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "أُنزِلَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "An Schriften und Offenbarung herabgesandt wurde",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "إِلَىٰٓ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ibrahim, der Freund Allahs",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَإِسْمَـٰعِيلَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Isma'il",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "وَإِسْحَـٰقَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Ishaq",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "وَيَعْقُوبَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Ya'qub",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "وَٱلْأَسْبَاطِ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Die Propheten aus der Nachkommenschaft Ya'qubs in den Stämmen der Kinder Israels.",
+          "deep": "'Al-asbat' sind die Propheten, die Allah in den zwölf Stämmen der Kinder Israels aus den Nachkommen Ya'qubs entsandte.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "Wie die Zweige eines gesegneten Baumes, die ihren Völkern Rechtleitung und Licht als Frucht brachten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "وهم الأنبياء مِن ولد يعقوب الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة",
+              "excerpt_translation": {
+                "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 15,
+          "text": "وَمَآ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und an das, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "أُوتِىَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "An Zeichen und Büchern gegeben wurde",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "مُوسَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Musa, nämlich die Tora",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "وَعِيسَىٰ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Isa, nämlich das Evangelium",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "وَمَآ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und an das, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "أُوتِىَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Gegeben wurde",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "ٱلنَّبِيُّونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Alle übrigen Propheten – Friede sei mit ihnen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "مِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "رَّبِّهِمْ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Ihr Schöpfer und Erzieher durch die Offenbarung",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "لَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Kein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "نُفَرِّقُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Wir glauben nicht an manche Gesandte und leugnen andere, wie es die Leute der Schrift taten.",
+          "deep": "Ein entscheidendes Glaubensprinzip: Wir glauben an alle Propheten, Gesandten und Bücher Allahs und machen im Grundsatz des Glaubens keinen Unterschied zwischen irgendeinem von ihnen.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Wie jemand, der alle Gerichtsurkunden derselben obersten Instanz ohne willkürliche Auswahl anerkennt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "لا نفرق بين أحد منهم في الإيمان، ونحن خاضعون لله بالطاعة والعبادة",
+              "excerpt_translation": {
+                "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "بَيْنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zwischen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "أَحَدٍۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Irgendeinem einzelnen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von ihnen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und wir",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Allah allein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "مُسْلِمُونَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Ergeben und unterworfen in Gehorsam, Anbetung und Tauhid.",
+          "deep": "Ein zusammenfassender Schluss, der bestätigt, dass der Islam die Religion aller Propheten ist: die Hingabe an Allah und die Unterwerfung unter Seinen Befehl ohne Widerspenstigkeit.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "Wie das weiße Banner, das die vollkommene Hingabe an den Willen des wahren Einen symbolisiert.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "لا نفرق بين أحد منهم في الإيمان، ونحن خاضعون لله بالطاعة والعبادة",
+              "excerpt_translation": {
+                "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 137,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَإِنْ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Denn wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَامَنُوا۟",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Wenn die Leute der Schrift und die Beigeseller glauben",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "بِمِثْلِ",
+          "role": "other",
+          "focus": true,
+          "simple": "An das Gleiche wie euer umfassender Glaube an alle Gesandten und Bücher.",
+          "deep": "Der göttliche Maßstab für die Rechtleitung: der Glaube an das, woran die Muslime glauben – an den Tauhid und die Bestätigung aller Propheten ohne Verfälschung.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Wie eine dem Original genau entsprechende Abschrift, die keinerlei Verfälschung der Bestimmungen zulässt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فإنْ آمن الكفار من اليهود والنصارى وغيرهم بمثل الذي آمنتم به، مما جاء به الرسول، فقد اهتدوا إلى الحق",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "مَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Welche",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ءَامَنتُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihr habt geglaubt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "بِهِۦ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Daran",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "فَقَدِ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Dann haben sie wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱهْتَدَوا۟ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "Die vollkommene Rechtleitung erlangt und den geraden Pfad beschritten.",
+          "deep": "Nachsatz des Bedingungssatzes: Die Rechtleitung steht für sie fest, wenn sie diesen umfassenden Glauben annehmen, und ihre Behauptung, ohne ihn rechtgeleitet zu sein, ist nichtig.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Wie das Gelangen zum wahren Licht nach dem Umherirren in den Finsternissen des Fanatismus.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فإنْ آمن الكفار من اليهود والنصارى وغيرهم بمثل الذي آمنتم به، مما جاء به الرسول، فقد اهتدوا إلى الحق",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "وَّإِن",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Und wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "تَوَلَّوْا۟",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Sie wandten sich ab und verhielten sich hochmütig gegenüber der Wahrheit",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "فَإِنَّمَا",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "So befinden sie sich gewiss nur",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "هُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "شِقَاقٍۢ ۖ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": true,
+          "simple": "In schroffem Widerspruch, Feindschaft und äußerster Auflehnung gegen Allah und Seinen Gesandten.",
+          "deep": "Ein 'Muschaqq' ist jemand, der auf der einen Seite steht, während Allah und Sein Gesandter auf der anderen Seite stehen – eine Feindschaft aus Starrsinn und Fanatismus, nicht aus Wahrheitssuche.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "Wie jemand, der absichtlich im feindlichen Schützengraben steht und das Lager des Friedens bekämpft.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:137",
+              "excerpt": "فالمشاق: هو الذي يكون في شق والله ورسوله في شق، ويلزم من المشاقة المحادة, والعداوة",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 15,
+          "text": "فَسَيَكْفِيكَهُمُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Allah wird dir gegen ihr Übel und ihre List genügen und dir den Sieg über sie verleihen.",
+          "deep": "Eine entschiedene göttliche Verheißung von Sieg und Schutz: Allah bewahrte Seinen Propheten vor ihrem Übel durch ihre Vertreibung, Niederlage und die Erhöhung Seiner Religion.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Wie ein fester Schild, der alle Pfeile der List und Feindseligkeit abwehrt, bevor sie dich treffen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "ٱللَّهُ ۚ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Helfer, Beistand und Genügende für Seine Diener.",
+          "deep": "Eine Beruhigung für den Propheten, dass Allah, der Allmächtige, selbst seinen Schutz und die Abwehr der List seiner Feinde übernimmt.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "وَهُوَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Er – gepriesen sei Er – ist",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "ٱلسَّمِيعُ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Allhörende für ihre Worte und die Bittgebete Seiner Diener.",
+          "deep": "Einer der schönsten Namen Allahs: Er hört, was die Widerspenstigen sagen und was der Prophet an Flehen vorbringt.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 19,
+          "text": "ٱلْعَلِيمُ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Allwissende über ihre Absichten, Taten und ihr Ende.",
+          "deep": "Einer der schönsten Namen Allahs: Er kennt, was ihre Brüste an Neid und List verbergen, und vergilt es ihnen.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم",
+              "excerpt_translation": {
+                "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 138,
+      "words": [
+        {
+          "i": 1,
+          "text": "صِبْغَةَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Haltet fest an der Religion Allahs und Seiner reinen Fitra, mit der Er euch gefärbt hat.",
+          "deep": "Akkusativ der Ermunterung ('Haltet fest an der Färbung Allahs'): Seine aufrichtige Religion und Fitra, die den Gläubigen mit der Zierde des Glaubens und des Tauhid durchdringt.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Wie eine echte, beständige Farbe, mit der sich das Gewebe vollsaugt, sodass sie niemals weicht oder verblasst.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:138",
+              "excerpt": "وانتصاب ( صبغة الله ) إما على الإغراء كقوله ( فطرة الله ) [ الروم : 30 ] أي : الزموا ذلك عليكموه",
+              "excerpt_translation": {
+                "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "ٱللَّهِ ۖ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Schöpfer der Himmel und der Erde und Gesetzgeber der Religion.",
+          "deep": "Die Zuordnung der Färbung zu Allah ehrt sie und betont, dass sie die wahre Reinigung der Seele ist, im Gegensatz zur Taufe der Menschen.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا صبغة الله, وهو دينه, وقوموا به قياما تاما, بجميع أعماله الظاهرة والباطنة",
+              "excerpt_translation": {
+                "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "وَمَنْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und niemand",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أَحْسَنُ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Niemand ist besser oder vollkommener als die Religion und Fitra Allahs.",
+          "deep": "Eine missbilligende rhetorische Frage, die verneint, dass es eine Religion oder einen Weg gibt, der besser wäre als die Religion Allahs, die edle Sitten und Tauhid umfasst.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "Wie die Schönheit der unberührten Schöpfung der Natur, die jede menschliche Künstlichkeit übertrifft.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها",
+              "excerpt_translation": {
+                "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der beste Schöpfer und die Quelle aller Vollkommenheit.",
+          "deep": "Die Vollkommenheit der Färbung entspringt der Vollkommenheit Allahs – erhaben sei Seine Majestät – in Seiner Weisheit, Barmherzigkeit und Gesetzgebung.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها",
+              "excerpt_translation": {
+                "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "صِبْغَةًۭ ۖ",
+          "role": "Erläuterung",
+          "focus": true,
+          "simple": "An Religion, Reinigung und Verschönerung der Seelen.",
+          "deep": "Eine Spezifizierung (Tamyiz), die den Grund der Schönheit erläutert: Keine Färbung und keine Reinheit ist reiner als die Läuterung des Herzens durch Tauhid und rechtschaffene Taten.",
+          "interpretations": [],
+          "motif": "allah_rope",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها",
+              "excerpt_translation": {
+                "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und wir Gläubigen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihm – gepriesen sei Er – allein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "عَـٰبِدُونَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Aufrichtig, ergeben und gehorsam gegenüber unserem Herrn in der Befolgung der Religion Ibrahims.",
+          "deep": "Verkündung der reinen Dienerschaft gegenüber Allah: Denn die Färbung bringt beständige Anbetung und vollkommene Hingabe an Sein Gesetz ohne Teilhaber hervor.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "Wie die uneingeschränkte Treue und hingebungsvolle Dienstbarkeit des Dieners gegenüber seinem edlen Herrn.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها",
+              "excerpt_translation": {
+                "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Was ist der Maßstab wahrer Rechtleitung angesichts der religiösen Monopolansprüche der Juden und Christen?",
+    "options": [
+      {
+        "text": "Rechtleitung ist unabhängig vom Tauhid auf die ethnische Zugehörigkeit zu Juden oder Christen beschränkt.",
+        "correct": false
+      },
+      {
+        "text": "Der Maßstab der Rechtleitung ist das Befolgen der Religion Ibrahims als Hanif, der umfassende Glaube an alle Gesandten Allahs und das Festhalten an der natürlichen Färbung Allahs.",
+        "correct": true
+      },
+      {
+        "text": "Der Glaube erfordert es, zwischen den Gesandten zu unterscheiden und einige den anderen im Grundsatz des Glaubens und der Befolgung vorzuziehen.",
+        "correct": false
+      },
+      {
+        "text": "Die Färbung Allahs bezeichnet ein materielles Ritual, bei dem Körper mit gefärbtem Wasser benetzt werden.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Betrachte die Verse, um die Verkündung des weltweiten Glaubensbundes, die Widerlegung des Parteienfanatismus und die Schönheit der göttlichen Fitra-Färbung zu sehen.",
+    "inspect": [
+      {
+        "position": 7,
+        "ayah": 135,
+        "word": "قُلْ بَلْ مِلَّةَ إِبْرَٰهِـۧمَ حَنِيفًۭا",
+        "label": "Zurückweisung des sektiererischen Exklusivitätsanspruchs durch die Verkündung der reinen, von allem Falschen abgewandten Hanifiyya.",
+        "motif": "prayer_prostration"
+      },
+      {
+        "position": 1,
+        "ayah": 136,
+        "word": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا",
+        "label": "Das umfassende Glaubensbekenntnis zu allen himmlischen Büchern und Gesandten ohne Unterschied.",
+        "motif": "heart_faith"
+      },
+      {
+        "position": 3,
+        "ayah": 137,
+        "word": "فَإِنْ ءَامَنُوا۟ بِمِثْلِ مَآ ءَامَنتُم بِهِۦ فَقَدِ ٱهْتَدَوا۟",
+        "label": "Der göttliche Maßstab der Wahrheit: Der vollständige, umfassende Glaube wie der Glaube der Gefährten ist die Bedingung für die Rechtleitung.",
+        "motif": "ascension_light"
+      },
+      {
+        "position": 1,
+        "ayah": 138,
+        "word": "صِبْغَةَ ٱللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ ٱللَّهِ صِبْغَةًۭ",
+        "label": "Die Färbung des Tauhid und der reinen Fitra, die das Wesen des Gläubigen mit Reinheit und Aufrichtigkeit durchdringt.",
+        "motif": "guidance_beacon"
+      }
+    ],
+    "salvation": {
+      "action": "Festhalten am reinen Tauhid der Religion Ibrahims, Glaube an alle Propheten und Ausprägung der Färbung Allahs in Glauben und Handeln.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:136",
+          "excerpt": "هذه الآية الكريمة, قد اشتملت على جميع ما يجب الإيمان به",
+          "excerpt_translation": {
+            "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:138",
+          "excerpt": "الزموا صبغة الله, وهو دينه, وقوموا به قياما تاما, بجميع أعماله الظاهرة والباطنة",
+          "excerpt_translation": {
+            "text": "(Dies ist) Allahs (religiöse) Farbgebung - und wessen (religiöse) Farbgebung ist besser als diejenige Allahs! Und Ihm (alleine) dienen wir.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/138",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "universal_faith",
+      "trigger": "لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+      "explanation": "Bewusstsein für die Umfassendheit und Erhabenheit der islamischen Glaubenslehre, die alle himmlischen Prophetenschaften einschließt.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:136",
+          "excerpt": "لا نفرق بين أحد منهم في الإيمان، ونحن خاضعون لله بالطاعة والعبادة",
+          "excerpt_translation": {
+            "text": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/136",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "divine_protection",
+      "trigger": "فَسَيَكْفِيكَهُمُ ٱللَّهُ ۚ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "explanation": "Gewissheit über das Genügen und den Schutz Allahs für die Träger Seiner Botschaft angesichts jedes Zwists und jeder Feindschaft.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:137",
+          "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم",
+          "excerpt_translation": {
+            "text": "Wenn sie nun an das gleiche glauben, woran ihr glaubt, dann sind sie somit rechtgeleitet. Und wenn sie sich jedoch abkehren, dann befinden sie sich in Widerstreit. Sodann wird Allah dir gegen sie genüge sein, und Er ist der (All)hörende, der (All)wissende.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/137",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

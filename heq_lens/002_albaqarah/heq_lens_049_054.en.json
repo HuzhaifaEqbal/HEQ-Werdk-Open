@@ -1,0 +1,2400 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Al-Baqarah",
+  "ayah_range": "49-54",
+  "verses": [
+    {
+      "ayah": 49,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "نَجَّيْنَـٰكُم",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "We rescued and delivered you by Our mercy from the enslavement and oppression of Pharaoh and his people.",
+          "deep": "The blessing of liberation and deliverance: Allah delivered them in the company of His prophet Musa from the hands of tyrants after decades of humiliation, enslavement, and injustice.",
+          "gloss": null,
+          "analogy": "Like shattering the chains of an oppressed prisoner and throwing open the doors of his dark dungeon to the sun of freedom.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:49",
+              "excerpt": "كم من آل فرعون أي :خلصتكم منهم وأنقذتكم من أيديهم صحبة موسى ، عليه السلام ، وقد كانوا يسومونكم ، أي : يوردونكم ويذيقونكم ويولونكم سوء العذاب . وذلك أن فرعو",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويست",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِّنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From the grip of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ءَالِ",
+          "focus": true,
+          "role": "Genitive construct (Idafah)",
+          "motif": "sirat_path",
+          "simple": "Pharaoh's followers, chiefs, soldiers, and unjust retinue.",
+          "deep": "Comprehensiveness of Pharaonic tyranny: the torment was attributed to the people of Pharaoh because they were the instruments executing his unjust laws and brazen oppression.",
+          "gloss": null,
+          "analogy": "Like the repressive apparatuses of a tyrannical regime taking turns crushing the weak and stripping them of their rights.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "التفصيل فقال: { وَإِذْ نَجَّيْنَاكُمْ مِنْ آلِ فِرْعَوْنَ } أي: من فرعون وملئه وجنوده وكانوا قبل ذلك { يَسُومُونَكُمْ }",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكث",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فِرْعَوْنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The arrogant tyrant of Egypt who claimed lordship",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "يَسُومُونَكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "Inflicting upon you and forcing you into the most grueling labor with humiliation.",
+          "deep": "Perpetual humiliation: 'yasumunakum' means they continually subjected you to and made you taste relentless torment in arduous trades and degrading tasks.",
+          "gloss": null,
+          "analogy": "Like brutal forced labor compelling workers to haul boulders under scorching whips without rest.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:49",
+              "excerpt": "عليه السلام ، وقد كانوا يسومونكم ، أي : يوردونكم ويذيقونكم ويولونكم سوء العذاب . وذلك أن فرعون - لعنه",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ن وملئه وجنوده وكانوا قبل ذلك { يَسُومُونَكُمْ } أي: يولونهم ويستعملونهم، { سُوءَ الْعَذَابِ } أي: أشده بأن",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "سُوٓءَ",
+          "focus": true,
+          "role": "Genitive construct (Idafah)",
+          "motif": "warning_flame",
+          "simple": "The severest, ugliest, and most horrific torment in its impact.",
+          "deep": "Intensification of torment: the worst of torment is the most atrocious and exemplary punishment, combining the slaughtering of sons, the humiliation of women, and the subjugation of men.",
+          "gloss": null,
+          "analogy": "Like a devastating storm combining scorching fires on the ground with roofs collapsing over their inhabitants' heads.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "م ويستعملونهم، { سُوءَ الْعَذَابِ } أي: أشده بأن كانوا { يُذَبِّحُونَ أَبْنَاءَكُمْ } خشية نموكم، { وَيَسْتَحْيُونَ نِسَ",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان.",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْعَذَابِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Exemplary punishment, subjugation, and killing",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "يُذَبِّحُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Brutally slaughtering newborn boys out of fear that Pharaoh's kingdom would fall.",
+          "deep": "Systematic, organized killing: continuous slaughter of newborn males due to Pharaoh's fear of a prophecy that his reign would end at the hands of a man from the Children of Israel.",
+          "gloss": null,
+          "analogy": "Like severing tender shoots the moment they sprout out of fear they will grow into a mighty tree.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "أشده بأن كانوا { يُذَبِّحُونَ أَبْنَاءَكُمْ } خشية نموكم، { وَيَسْتَحْيُونَ نِسَاءَكُمْ } أ",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إن",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَبْنَآءَكُمْ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your infant male children",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَيَسْتَحْيُونَ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "hereafter_horizon",
+          "simple": "Keeping the girls alive for servitude, degradation, and humiliation.",
+          "deep": "Here, 'istihya'' means sparing alive for humiliation: leaving the females alive to be degraded in servitude and bondage—another facet of psychological and social torment.",
+          "gloss": null,
+          "analogy": "Like capturing a beautiful bird and confining it in a cramped cage to force it into the service of its captor.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "} خشية نموكم، { وَيَسْتَحْيُونَ نِسَاءَكُمْ } أي: فلا يقتلونهن، فأنتم بين قتيل ومذلل بالأعمال الشاقة، مستحيًى على وجه المنة عليه والاست",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إن",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "نِسَآءَكُمْ ۚ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your daughters and women for servitude",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَفِى",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And in",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "ذَٰلِكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In that torment or in that deliverance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "بَلَآءٌۭ",
+          "focus": true,
+          "role": "Indefiniteness for variety",
+          "motif": "warning_flame",
+          "simple": "A severe test and ordeal in the torment, or a great favor and kindness in the deliverance.",
+          "deep": "Both meanings are possible: 'bala'' refers to a severe trial through torment, and also to a great blessing through deliverance—both being tests of gratitude and patience.",
+          "gloss": null,
+          "analogy": "Like gold smelted in fire to distinguish its purity, then fashioned into a dazzling crown.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ية الإهانة.... { وَفِي ذَلِكم } أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "دمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوج",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "meaning": "Great kindness and blessing in deliverance",
+              "excerpt": "{ وَفِي ذَلِكم } أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "source": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "meaning": "A test and ordeal in severe torment",
+              "excerpt": "وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "رَّبِّكُمْ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "Your Lord, Who nurtures you with His blessings and tests you with His wisdom.",
+          "deep": "Lordship of trial and mercy: He manages the affairs of His servants at times with hardship and at times with ease, to refine their faith and lead them to supplication and gratitude.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام بأوامره.",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "دمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوج",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "عَظِيمٌۭ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "blessing_rain",
+          "simple": "Reaching the utmost degree in the magnitude of both ordeal and blessing alike.",
+          "deep": "Enormity of the event: a massive trial whose distress none could lift except Allah, and a tremendous blessing obligating continuous gratitude across generations.",
+          "gloss": null,
+          "analogy": "Like a colossal earthquake followed by complete calm and the building of a new, secure city.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "} أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام بأوامره.",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "ر لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+              "excerpt_translation": {
+                "text": "And [remember] when We saved you from the people of Pharaoh, who were inflicting dreadful torment upon you: slaughtering your sons and sparing your women. That was a great trial from your Lord.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 50,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "فَرَقْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "We split and parted the sea for your sake, creating safe dry paths through it.",
+          "deep": "The extraordinary miracle: Musa struck the sea with his staff and it parted, each division becoming like a towering mountain, turning the seabed into a dry road where they feared neither being overtaken nor drowning.",
+          "gloss": null,
+          "analogy": "Like a towering wall of water opening as if it were solid rock to form a dry corridor through the abyss.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرع",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "عليه السلام ، خرج فرعون في طلبكم ، ففرقنا بكم البحر ، كما أخبر تعالى عن ذلك مفصلا كما",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "بِكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For your sake and for your deliverance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْبَحْرَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "sea_split",
+          "simple": "The Sea of Qulzum (the Red Sea), the site of the great miracle.",
+          "deep": "Subjugation of inanimate creation: Allah subjugated the crashing waves of the sea, making them protective walls for the believers, then closed them over the heads of the disbelievers in a single instant.",
+          "gloss": null,
+          "analogy": "Like a giant curtain of water parted for the passage of a royal procession, then slammed shut to destroy the pursuers.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "عليه السلام ، خرج فرعون في طلبكم ، ففرقنا بكم البحر ، كما أخبر تعالى عن ذلك مفصلا كما سيأتي في مواضعه ومن أبسطها في",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن ال",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَأَنجَيْنَـٰكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "We brought you out safely to the opposite shore without any harm touching you.",
+          "deep": "The conjunction 'fa' denotes immediate sequence: Allah completed their rescue across the dry path right before the waves swallowed Pharaoh's pursuing army closing in behind them.",
+          "gloss": null,
+          "analogy": "Like travelers stepping onto safe ground the very instant the bridge collapses behind the last person crossing.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "ابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكنا",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَأَغْرَقْنَآ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "sea_split",
+          "simple": "We closed the sea upon Pharaoh and his troops, so they all perished down to the very last one.",
+          "deep": "Divine justice: the very same water that was salvation for the believers turned into an instrument of total destruction that annihilated the tyrants and made them a lesson for the worlds.",
+          "gloss": null,
+          "analogy": "Like the collapse of a massive dam swallowing an invading army of aggressors in the blink of an eye.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "هلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكناهم في الماء أمام أعينكم.",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ءَالَ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Pharaoh, his troops, and his followers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فِرْعَوْنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Pharaoh the tyrant",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "While you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "تَنظُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "loss_state",
+          "simple": "Watching the destruction of your enemy with your own eyes, so your souls would be comforted and your fears dispelled.",
+          "deep": "Healing eyewitness sight: Allah showed them the destruction of their enemy firsthand to soothe their eyes, eliminate any doubt of Pharaoh's death, and perfect their certainty in Allah's victory.",
+          "gloss": null,
+          "analogy": "Like besieged people watching the aggressor's fortress crumble before their eyes, turning their fear into the joy of decisive victory.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "أغرقناهم وأنتم تنظرون ؛ ليكون ذلك أشفى لصدوركم ، وأبلغ في إهانة عدوكم .قال عبد الرزاق : أنبأنا معمر ، عن أ",
+              "excerpt_translation": {
+                "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 51,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "وَٰعَدْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "We appointed for Musa, the one spoken to directly by Allah, a set time to commune with his Lord and receive the Torah.",
+          "deep": "The blessed appointment: Allah appointed thirty nights for Musa and completed them with ten more, so his Lord's appointed term became forty nights to receive the tablets of the Torah as guidance for his people.",
+          "gloss": null,
+          "analogy": "Like an appointment to receive the supreme constitution of a nation from the summit of the mountain of truth and justice.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "ثم ذكر منته عليهم بوعده لموسى أربعين ليلة لينزل عليهم التوراة المتضمنة للنعم العظيمة والمصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الم",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "نعمتنا عليكم: حين واعدنا موسى أربعين ليلة لإنزال التوراة هدايةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه ا",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The one spoken to by the Most Merciful, their prophet and leader",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "أَرْبَعِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "divine_name_glow",
+          "simple": "A fixed duration of forty nights for communing with Allah and receiving the Sacred Law.",
+          "deep": "The appointed term: a brief period they could not endure patiently; al-Samiri exploited Musa's absence to fabricate the trial, exposing the speed of their relapse and the weakness of their certainty.",
+          "gloss": null,
+          "analogy": "Like a short test period announced by a teacher who leaves the room, only for the students to abandon every rule of discipline.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "ةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَيْلَةًۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nights along with their days",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Then' (thumma), indicating sequence and highlighting the enormity of this heinous act",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱتَّخَذْتُمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "You took the calf as a worshipped deity, directing worship to it besides Allah.",
+          "deep": "The most heinous apostasy: from gold ornaments they fashioned a calf—a lifeless body that made a lowing sound—and worshipped it, in a devastating creedal relapse after seeing the sea split with their own eyes.",
+          "gloss": null,
+          "analogy": "Like one who casts aside a living, priceless jewel to prostrate before a clay idol he molded with his own hands.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْعِجْلَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "book_guidance",
+          "simple": "A statue of a calf cast from gold, made by al-Samiri to lead them into temptation.",
+          "deep": "A symbol of idolatry: a statue that neither speaks nor benefits nor harms; they were deceived by its lowing and worshipped it, displaying shallow thinking and a deep deviation from monotheism.",
+          "gloss": null,
+          "analogy": "Like a silent doll that the deluded person drapes in robes of veneration and begs for intercession.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بَعْدِهِۦ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "After his departure for his Lord's appointed time",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "While you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ظَـٰلِمُونَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "justice_scale",
+          "simple": "Wrongdoers and transgressors, by directing worship to a lowly inanimate object instead of the Creator.",
+          "deep": "Polytheism is the gravest injustice: placing something in other than its rightful place by worshipping a fabricated creature while you know there is no deity worthy of worship except Allah—a colossal wrong against yourselves.",
+          "gloss": null,
+          "analogy": "Like one who places the royal crown upon the head of a beast and casts off obedience to the rightful sovereign.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "كم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالمون باتخاذكم العجل إلهًا.",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "ده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون بظلمكم, قد قامت عليكم الحجة, فهو أعظم جرما وأكبر إثما.",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 52,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Then' (thumma), indicating sequence and signaling the greatness of grace after the crime",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "عَفَوْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "We overlooked your apostasy and accepted your repentance after Musa's return, out of Our forbearance and grace.",
+          "deep": "Vastness of divine forgiveness: despite the enormity of worshipping the calf, Allah opened the door of repentance and pardoned them by His grace and mercy so they would not despair of His forgiveness.",
+          "gloss": null,
+          "analogy": "Like a magnanimous ruler pardoning a grave rebellion and erasing the penalty records the moment submission is declared.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:52",
+              "excerpt": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى; رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+              "excerpt_translation": {
+                "text": "Yet We pardoned you after that, so that you may be grateful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/52",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:51",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في عفوي عنكم ، لما عبدتم العجل بعد ذهاب موسى لميقات ربه ، عند انقضاء أمد المواعدة ، وكانت",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "عَنكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Pardoned you, O Children of Israel",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "After committing",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "That horrific crime",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So that perhaps",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تَشْكُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "You might thank Allah for the blessing of pardon and forgiveness through uprightness and obedience.",
+          "deep": "The purpose of pardon: showing gratitude for the blessing by standing firm upon monotheism, adhering to Allah's commands, and not persisting in ingratitude and deviation after being pardoned.",
+          "gloss": null,
+          "analogy": "Like one saved from the gallows by an extraordinary pardon who spends his life loyal to the one who freed him.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:52",
+              "excerpt": "بعد عودة موسى; رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+              "excerpt_translation": {
+                "text": "Yet We pardoned you after that, so that you may be grateful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/52",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:51",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في عفوي عنكم ، لما عبدتم العجل بعد ذهاب موسى لميقات ربه ، عند انقضاء أمد المواعدة ، وكانت",
+              "excerpt_translation": {
+                "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 53,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "We sent down and granted Our spoken-to prophet Musa the great Torah for your guidance.",
+          "deep": "Sending down the Sacred Law: bestowing the Torah, which contained light, criterion, and guiding landmarks for the Children of Israel after their crossing of the sea.",
+          "gloss": null,
+          "analogy": "Like handing over a clearly written constitution to organize the affairs of a people after their liberation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "واذكروا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Musa, peace be upon him",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْكِتَـٰبَ",
+          "focus": true,
+          "role": "Definiteness",
+          "motif": "book_guidance",
+          "simple": "The Torah revealed on the tablets, containing Allah's rulings and guidance.",
+          "deep": "The comprehensive scripture: a heavenly book encompassing the lawful and unlawful, admonitions, and detailed rulings to establish a believing society upon monotheism.",
+          "gloss": null,
+          "analogy": "Like a complete legal code that illuminates the paths of justice and regulates the livelihood of the citizens.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "ا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "وَٱلْفُرْقَانَ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "diverging_paths",
+          "simple": "The Criterion distinguishing between truth and falsehood, guidance and misguidance, lawful and unlawful.",
+          "deep": "Coupling an attribute to the noun it describes to show its perfection: the Book is a Criterion that separates paths of guidance from error and distinguishes false arguments from clear truth.",
+          "gloss": null,
+          "analogy": "Like a fine sieve that separates pure grains from impurities and pebbles.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "ين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So that",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "تَهْتَدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "You may be guided by it and saved from the darkness of confusion and misguidance.",
+          "deep": "The goal of sending down revelation: guidance to Allah's straight path and acting upon its rulings, so that salvation and felicity are attained in both abodes.",
+          "gloss": null,
+          "analogy": "Like an accurate compass guiding a ship's passengers through a dark, surging sea toward the safe harbor.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "-وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "And [remember] when We gave Moses the Scripture and the criterion[1], so that you may be guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 54,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Musa said, calling out and rebuking",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Musa, peace be upon him",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِقَوْمِهِۦ",
+          "focus": false,
+          "role": "Genitive construct (Idafah)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To his people, the Children of Israel who worshipped the calf",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يَـٰقَوْمِ",
+          "focus": true,
+          "role": "Vocative (Direct address)",
+          "motif": "repentance_dawn",
+          "simple": "A gentle call reminding them of kinship and shared bond to awaken their consciences to repentance.",
+          "deep": "A compassionate yet warning call: he addressed them with 'O my people' to stir their zeal and remind them of their brotherhood in faith and lineage, urging them to abandon their apostasy and repent to their Creator.",
+          "gloss": null,
+          "analogy": "Like a devoted physician calling out to his family and relatives, warning them against drinking lethal poison.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "واذكروا نعمتنا عليكم حين قال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعض",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "إِنَّكُمْ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Indeed you', emphasizing the crime",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ظَلَمْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "You have committed the greatest crime against yourselves by worshipping a cast calf that owns neither harm nor benefit.",
+          "deep": "Wronging oneself: polytheism is the gravest injustice because the polytheist leads himself to ruin and the wrath of the Compeller by worshipping one unworthy of divinity.",
+          "gloss": null,
+          "analogy": "Like one who pours boiling oil over his own body imagining it will cool him in the midday heat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعض",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَنفُسَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Yourselves, by exposing yourselves to Allah's wrath",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "بِٱتِّخَاذِكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "By your taking and adopting",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْعِجْلَ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The golden calf as an object of worship",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "فَتُوبُوٓا۟",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "say_command",
+          "simple": "Return to your Creator with remorse, desistance, and complete submission to His command.",
+          "deep": "The conjunction 'fa' denotes immediacy and urgency: hasten to turn back in repentance to your Lord Who brought you forth from nothingness, expiating this heinous fall.",
+          "gloss": null,
+          "analogy": "Like a rebel who immediately lays down his weapon and kneels, begging pardon and clemency from his rightful sovereign.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَارِئِكُمْ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "justice_scale",
+          "simple": "Your Creator, Who originated you and fashioned you in the best form.",
+          "deep": "Al-Bari' (the Maker/Originator): singling out this name reminds them that the One Who fashioned their forms is able to annihilate and restore them, and returning to Him alone is an obligation.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلت",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "فَٱقْتُلُوٓا۟",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "repentance_dawn",
+          "simple": "Let the innocent among you slay those who worshipped the calf as a prescribed penalty, purification, and repentance.",
+          "deep": "An arduous repentance and exceptional expiation: those who did not worship the calf were commanded to slay those who did as a prescribed penalty; they complied patiently in response to their Maker's command until Allah lifted the sword from them and pardoned them.",
+          "gloss": null,
+          "analogy": "Like surgery to excise a gangrenous, poisoned limb in order to save the life of the entire body from total destruction.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "وا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "أَنفُسَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Let some of you slay others, since you are one nation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ذَٰلِكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "That arduous compliance in repentance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "خَيْرٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "Is better for you than eternal torment in the Fire and the wrath of the Compeller.",
+          "deep": "Weighing the penalty: the immediate hardship of being slain in this world is thousands of times lighter than the enduring torment of Hellfire, so this command was a mercy for their ultimate fate in the Hereafter.",
+          "gloss": null,
+          "analogy": "Like swallowing a bitter, painful medicine to save a patient from certain death.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "لَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For you, in the final outcome of your affair",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "عِندَ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In the judgment and scale of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بَارِئِكُمْ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "book_guidance",
+          "simple": "Your Creator, Who owns your souls, your life, and your death.",
+          "deep": "Repetition of the name Al-Bari' (the Maker): repeating this attribute affirms that souls belong to their Maker; when He commands giving them up in obedience and expiation, that is pure justice and the key to salvation.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَتَابَ",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "He accepted your repentance, pardoned you, and lifted the sword from you by His grace and mercy.",
+          "deep": "The fruit of compliance: when Allah saw their sincerity in submitting to His command and their resolve to carry out the slaying, He forgave them, overlooked their sin, and received them with His pleasure.",
+          "gloss": null,
+          "analogy": "Like a mighty king pardoning and issuing a decree of general amnesty the moment he sees the sincere submission of the penitent.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "تل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "أبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عب",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "عَلَيْكُمْ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Toward you, with His mercy and pardon",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "'Inna' with the third-person pronoun of Allah, Glorified is He",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "هُوَ",
+          "focus": false,
+          "role": "Restriction / Exclusivity",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A separating pronoun denoting restriction and perfection",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلتَّوَّابُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "repentance_dawn",
+          "simple": "The Oft-Returning in forgiveness, who repeatedly accepts the repentance of those among His servants who turn back to Him.",
+          "deep": "Al-Tawwab (the Acceptor of Repentance) in the absolute sense: He accepts the repentance of the penitent no matter how great their sins—even if they reached polytheism and calf-worship—when they are sincere in turning back.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "ٱلرَّحِيمُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Vast in Mercy, Who overlooks stumbles and replaces bad deeds with good ones.",
+          "deep": "All-encompassing mercy: out of His mercy toward them, He legislated an expiation to purify them from the filth of polytheism, pardoned the rest of them, and restored them to the fold of monotheism and honor.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "تل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "How did the miracle of the parting of the sea turn into a supreme blessing, and what harsh lesson did the Children of Israel receive after the trial of the calf?",
+    "options": [
+      "The Children of Israel escaped in ships, and Allah accepted their worship of the calf without repentance",
+      "Allah parted the sea into a dry path for their rescue and drowned Pharaoh while they watched, then obligated an arduous repentance of submitting to slaying to purify them from the apostasy of the calf",
+      "The Children of Israel rejected the Torah, so Allah drowned them along with Pharaoh in the sea",
+      "Musa made the calf for his people to teach them patience during his forty-night absence"
+    ],
+    "glasses_line": "Examine the great epics of the Children of Israel: from the humiliation of Pharaoh's tyranny to the towering parting of the sea, then the trial of the calf that could only be cleansed by sincere repentance before Al-Bari' (the Maker), glory be to Him.",
+    "inspect": [
+      {
+        "ayah": 49,
+        "title": "The Shackles of Pharaoh and the Brutality of Tyrants",
+        "text": "Allah rescued the Children of Israel from the enslavement of Pharaoh and his people, who slaughtered their sons and spared their women for servitude in an ordeal of extreme severity.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 50,
+        "title": "The Miracle of Parting the Sea and the Enemy's Demise",
+        "text": "Allah split the sea into towering mountains so they crossed safely, and drowned Pharaoh and his soldiers right before their eyes so their hearts would find peace.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 51,
+        "title": "The Apostasy of the Calf and the Exposure of Relapse",
+        "text": "During Musa's absence for the forty-night appointment, they hastened to worship a cast statue of a calf—a shameful relapse after all those dazzling signs.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 54,
+        "title": "Strict Purification and the Repentance of the Maker",
+        "text": "Al-Bari' commanded them to an arduous repentance by submitting to slaying those who fell into the trial; when they submitted patiently, Allah accepted their repentance, for He is the Acceptor of Repentance, the Most Merciful.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "Thank Allah for His blessings through pure monotheism, do not fall into modern 'calves' of desires and materialism after clear proofs have come, and rush to sincere repentance to your Maker after every stumble.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:54",
+          "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+          "excerpt_translation": {
+            "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:50",
+          "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+          "excerpt_translation": {
+            "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "sea",
+      "title": "The Sea and Miraculous Paths of Deliverance",
+      "ayah_ref": "2:50",
+      "explanation": "When you stand before crashing ocean waves, remember the miracle 'And when We parted the sea for you' and feel Allah's power to carve a path of safety through the fiercest adversities.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:50",
+          "excerpt": "نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرع",
+          "excerpt_translation": {
+            "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:50",
+          "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+          "excerpt_translation": {
+            "text": "And [remember] when We parted the sea for you and saved you, and drowned the people of Pharaoh while you were looking on.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/50",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "gold",
+      "title": "Gold and the Trial of the Worshipped Calf",
+      "ayah_ref": "2:51",
+      "explanation": "When you see the glitter of gold and worldly adornments, beware of being seduced by false materialism, and remember how the golden calf plunged its worshippers into the darkness of polytheism.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:51",
+          "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم",
+          "excerpt_translation": {
+            "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:51",
+          "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+          "excerpt_translation": {
+            "text": "And [remember] when We appointed for Moses forty nights. Then you took the calf [for worship] in his absence, while you were wrongdoers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/51",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "sword",
+      "title": "The Sword and Purifying the Soul Through Repentance",
+      "ayah_ref": "2:54",
+      "explanation": "When you think of strict judgment, reflect on the arduous command of repentance 'So slay yourselves' and know that weaning the soul from its whims is better than eternal loss.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:54",
+          "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+          "excerpt_translation": {
+            "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:54",
+          "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+          "excerpt_translation": {
+            "text": "And [remember] when Moses said to his people, “O my people, you have wronged yourselves by taking the calf [for worship]. So repent to your Creator and kill yourselves [i.e., the guilty among you]; that is best for you with your Creator.” Then He accepted your repentance, for He is the Accepter of Repentance, the Most Merciful.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/54",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

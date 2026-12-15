@@ -1,0 +1,1770 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1",
+      "status": "ok",
+      "chars": 34474
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:1",
+      "status": "ok",
+      "chars": 33473
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:1",
+      "status": "ok",
+      "chars": 367
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:1",
+      "status": "ok",
+      "chars": 466
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:1",
+      "status": "ok",
+      "chars": 8335
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:2",
+      "status": "ok",
+      "chars": 7860
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:2",
+      "status": "ok",
+      "chars": 25679
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:2",
+      "status": "ok",
+      "chars": 2317
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:2",
+      "status": "ok",
+      "chars": 381
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:2",
+      "status": "ok",
+      "chars": 8386
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:3",
+      "status": "ok",
+      "chars": 12970
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:3",
+      "status": "ok",
+      "chars": 24416
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:3",
+      "status": "ok",
+      "chars": 3046
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:3",
+      "status": "ok",
+      "chars": 784
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:3",
+      "status": "ok",
+      "chars": 27548
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:4",
+      "status": "ok",
+      "chars": 5795
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:4",
+      "status": "ok",
+      "chars": 5507
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:4",
+      "status": "ok",
+      "chars": 1566
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:4",
+      "status": "ok",
+      "chars": 574
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:4",
+      "status": "ok",
+      "chars": 2453
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:5",
+      "status": "ok",
+      "chars": 3965
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:5",
+      "status": "ok",
+      "chars": 8791
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:5",
+      "status": "ok",
+      "chars": 1346
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:5",
+      "status": "ok",
+      "chars": 333
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:5",
+      "status": "ok",
+      "chars": 2694
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "al-Baqara",
+      "journey": {
+        "opening_question": "Wenn du den Mushaf öffnest, um Allahs Wort zu lesen: Wie empfängst du Seine Verse, damit sie dir Licht und Rechtleitung in deinem Leben werden?",
+        "options": [
+          "Ich suche Gewissheit, innere Ruhe und die Beseitigung von Zweifeln",
+          "Ich hoffe, die Eigenschaften der Rechtschaffenen (Muttaqun) kennenzulernen, um zu ihnen zu gehören",
+          "Ich suche eine praktische Anleitung und einen klaren Weg für mein Handeln",
+          "Ich möchte Allahs Wohlgefallen erlangen und vor Seiner Strafe errettet werden",
+          "Ich lerne, wie ich Glauben und rechtschaffenes Handeln miteinander verbinde"
+        ],
+        "glasses_line": "Am Koran gibt es keinen Zweifel, doch sein Licht und seine Rechtleitung werden nur durch ein Herz erlangt, das fest vom Verborgenen überzeugt ist, das Gebet verrichtet und von dem spendet, was Allah ihm gegeben hat.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 1,
+            "motif": "miracle_letters"
+          },
+          {
+            "ayah": 2,
+            "word_i": 4,
+            "motif": "justice_scale"
+          },
+          {
+            "ayah": 2,
+            "word_i": 7,
+            "motif": "guidance_beacon"
+          },
+          {
+            "ayah": 3,
+            "word_i": 3,
+            "motif": "seen_unseen"
+          },
+          {
+            "ayah": 4,
+            "word_i": 12,
+            "motif": "hereafter_horizon"
+          },
+          {
+            "ayah": 5,
+            "word_i": 8,
+            "motif": "victory_crown"
+          }
+        ],
+        "salvation": {
+          "text": "Die Verwirklichung der Ehrfurcht vor Allah (Taqwa) durch vollkommenen Glauben an das Verborgene, das Verrichten des Gebets, das Spenden für gute Zwecke und die feste Gewissheit über das Jenseits; dadurch erlangt der Diener vollkommene Rechtleitung und Erfolg.",
+          "action": "Erneuere deine Gewissheit über den Jüngsten Tag, verrichte das Gebet pünktlich und voller Demut und bestimme dir einen täglichen Anteil an Spenden im Streben nach Allahs Angesicht.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:5",
+              "excerpt": "الفلاح [هو] الفوز بالمطلوب والنجاة من المرهوب، حصر الفلاح فيهم؛ لأنه لا سبيل",
+              "excerpt_translation": {
+                "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:5",
+              "excerpt": "وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه",
+              "excerpt_translation": {
+                "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "Die Eröffnung der Sure mit getrennten Buchstaben, um auf die Unnachahmlichkeit des Korans und die Unfähigkeit der Geschöpfe hinzuweisen, etwas Gleichwertiges hervorzubringen.",
+          "words": [
+            {
+              "i": 1,
+              "text": "الٓمٓ",
+              "focus": true,
+              "gloss": "Getrennte Buchstaben zur Aufmerksamkeit und als Zeichen der Unnachahmlichkeit",
+              "role": "Bekräftigung",
+              "simple": "Getrennte Buchstaben, mit denen die Sure eröffnet wird, um auf die Unnachahmlichkeit des Korans und seine Herausforderung hinzuweisen.",
+              "deep": "Getrennte Buchstaben, die auf die Unnachahmlichkeit des Korans aufmerksam machen: Obwohl er aus eben diesen Buchstaben besteht, die die Araber sprechen, waren sie unfähig, etwas Gleichwertiges hervorzubringen. Und es wurde gesagt: Das Sicherste ist es, über ihre Bedeutung zu schweigen und zugleich fest davon überzeugt zu sein, dass Allah sie nicht sinnlos herabgesandt hat.",
+              "interpretations": [
+                {
+                  "meaning": "Hinweis auf die Unnachahmlichkeit des Korans und Herausforderung an die Araber, da dieses Buch aus der Art ihrer eigenen Sprache besteht und sie ihm dennoch nichts entgegensetzen konnten",
+                  "by": [
+                    "Az-Zamakhshari, Ibn Kathir und die Mehrheit",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطَّعة في أوائل السور فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي",
+                      "excerpt_translation": {
+                        "text": "Alif-Lam-Mim. [1]",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطعة التي في أوائل السور ، فمنهم من قال : هي مما استأثر الله بعلمه ،",
+                      "excerpt_translation": {
+                        "text": "Alif-Lam-Mim. [1]",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Ein Geheimnis von den Geheimnissen Allahs, bei dem es am sichersten ist, über das zu schweigen, wozu keine Erklärung überliefert ist",
+                  "by": [
+                    "Die vier rechtgeleiteten Kalifen, Ash-Sha'bi und Sufyan ath-Thawri",
+                    "As-Sa'di"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير",
+                      "excerpt_translation": {
+                        "text": "Alif-Lam-Mim. [1]",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:1",
+                      "excerpt": "استأثر الله بعلمه ، فردوا علمها إلى الله ، ولم يفسروها [ حكاه القرطبي في تفسيره",
+                      "excerpt_translation": {
+                        "text": "Alif-Lam-Mim. [1]",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Wie die bekannten Buchstaben des Alphabets, aus denen die beredtste Rede geformt wird, und dennoch sind die gewandtesten Redner außerstande, etwas Gleichwertiges hervorzubringen.",
+              "analogy_editorial": true,
+              "motif": "miracle_letters",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:1",
+                  "excerpt": "الحروف المقطَّعة في أوائل السور فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي",
+                  "excerpt_translation": {
+                    "text": "Alif-Lam-Mim. [1]",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:1",
+                  "excerpt": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير",
+                  "excerpt_translation": {
+                    "text": "Alif-Lam-Mim. [1]",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "Die Verneinung jeden Zweifels und jeder Ungewissheit am gewaltigen Koran sowie die Bestätigung, dass er insbesondere für die Rechtschaffenen (Muttaqun) Rechtleitung und Licht ist.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ذَٰلِكَ",
+              "focus": true,
+              "gloss": "Dieses gewaltige Buch",
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "simple": "Hinweis auf den Koran mit (ذلك) zur Ehrung und zum Ausdruck seines hohen Ranges und seiner Bedeutung.",
+              "deep": "Er verwies darauf mit (ذلك), einem Demonstrativpronomen der Ferne, um den hohen Rang und die Erhabenheit dieses Korans anzudeuten – also dieses gewaltige Buch, dem kein anderes Buch an Größe und Wahrhaftigkeit gleichkommt, das Buch im eigentlichen Sinne.",
+              "interpretations": [],
+              "analogy": "Wie jemand, der auf einen mächtigen Berggipfel am Horizont zeigt, um dessen Erhabenheit und hohen Rang zu verdeutlichen.",
+              "analogy_editorial": true,
+              "motif": "book_guidance",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة, المشتمل على ما لم تشتمل عليه",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلْكِتَـٰبُ",
+              "focus": false,
+              "gloss": "Der Koran, der die Wahrheit in sich vereint",
+              "role": "Bestimmtheit",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "لَا",
+              "focus": false,
+              "gloss": "Eine entschiedene Verneinung jeden Zweifels",
+              "role": "Einschränkung / Ausschließlichkeit",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "رَيْبَ ۛ",
+              "focus": true,
+              "gloss": "Zweifel in irgendeiner Hinsicht",
+              "role": "Bekräftigung",
+              "simple": "Es besteht in keiner Weise ein Zweifel daran, dass es Wahrheit ist, herabgesandt von Allah.",
+              "deep": "Die Verneinung des Zweifels daran schließt sein Gegenteil ein, nämlich vollkommene Gewissheit; denn dieses Buch enthält das Wissen der Gewissheit, das Zweifel beseitigt, sodass es keinem Aufrichtigen zusteht, an seiner Wahrheit zu zweifeln, angesichts der Klarheit seiner Beweise.",
+              "interpretations": [],
+              "analogy": "Wie das Licht der hellen Sonne am lichten Tag, deren Erscheinung kein Vernünftiger bestreiten kann.",
+              "analogy_editorial": true,
+              "motif": "justice_scale",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ولا شك بوجه من الوجوه، ونفي الريب عنه, يستلزم ضده, إذ ضد الريب والشك اليقين،",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "فِيهِ ۛ",
+              "focus": false,
+              "gloss": "In seinem Wesen und seiner Herabsendung",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "هُدًۭى",
+              "focus": true,
+              "gloss": "Wegweisung, Leitung und Licht",
+              "role": "Erläuterung",
+              "simple": "Rechtleitung und Wegweisung zur Wahrheit und zum Guten sowie ein Licht, das die Menschen aus den Finsternissen herausführt.",
+              "deep": "Al-Huda ist die Wegweisung zu dem, was zum Ziel führt; es steht unbestimmt zur Ehrung, denn der Koran leitet zu allem Nutzen im Diesseits und im Jenseits und führt den, der sich an ihn hält, zum Erfolg und zur Glückseligkeit beider Welten.",
+              "interpretations": [],
+              "analogy": "Wie ein strahlender Vollmond in dunkler Nacht, der jede Verwirrung vertreibt und dem Wanderer den Weg weist.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الهدى: ما تحصل به الهداية من الضلالة والشبه، وما به الهداية إلى سلوك الطرق",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:2",
+                  "excerpt": "والريب : الشك ، قال السدي عن أبي مالك ، وعن أبي صالح عن ابن عباس ، وعن مرة",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "لِّلْمُتَّقِينَ",
+              "focus": true,
+              "gloss": "Diejenigen, die zwischen sich und Allahs Strafe einen Schutz errichtet haben",
+              "role": "Eigenschaft / Attribut",
+              "simple": "Die Rechtschaffenen (Muttaqun) sind jene, die durch das Befolgen der Gebote und das Meiden der Verbote einen Schutz zwischen sich und Allahs Zorn errichtet haben.",
+              "deep": "Die Rechtleitung wurde eigens den Rechtschaffenen zugeordnet, obwohl der Koran eine Rechtleitung für alle Menschen ist, weil sie es sind, die Nutzen aus ihm ziehen und nach seinem Inhalt handeln, sodass er für sie zu wirklicher Rechtleitung wird. Taqwa bedeutet, das zu meiden, was Allah erzürnt, indem man Ihm gehorcht und Ungehorsam unterlässt.",
+              "interpretations": [],
+              "analogy": "Wie ein fester Schild, der dich vor Pfeilen schützt – so ist die Ehrfurcht vor Allah (Taqwa) ein Schutz, der den Diener vor dem Zorn seines Herrn bewahrt.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "التقوى التي حقيقتها: اتخاذ ما يقي سخط الله وعذابه, بامتثال أوامره, واجتناب",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون",
+                  "excerpt_translation": {
+                    "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "Die Darlegung der ersten Eigenschaften der Rechtschaffenen: der Glaube an das Verborgene, das Verrichten des Gebets und das Spenden von dem, womit Allah sie versorgt hat.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "gloss": "Die beschriebenen Rechtschaffenen",
+              "role": "Eigenschaft / Attribut",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "ثم وصف المتقين بالعقائد والأعمال الباطنة, والأعمال الظاهرة, لتضمن التقوى لذلك",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُؤْمِنُونَ",
+              "focus": true,
+              "gloss": "Sie glauben mit vollkommener Überzeugung, und ihre Glieder fügen sich im Gehorsam",
+              "role": "Erläuterung",
+              "simple": "Das vollkommene, feste Fürwahrhalten dessen, was die Gesandten verkündet haben, einschließlich der Unterwerfung der Glieder und der Taten.",
+              "deep": "Der Glaube (Iman) ist ein umfassender Begriff für das Bekenntnis zu Allah, Seinen Engeln, Seinen Büchern, Seinen Gesandten, dem Jüngsten Tag und der Vorherbestimmung; er ist feste Überzeugung im Herzen, Bekenntnis mit der Zunge und Handeln mit den Gliedern, dessen Wirkung im Gehorsam des Dieners gegenüber seinem Herrn sichtbar wird.",
+              "interpretations": [],
+              "analogy": "Wie die tief im Erdreich verankerte Wurzel eines Baumes, die alle Äste und Früchte nährt.",
+              "analogy_editorial": true,
+              "motif": "heart_faith",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "حقيقة الإيمان: هو التصديق التام بما أخبرت به الرسل, المتضمن لانقياد الجوارح،",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "والإيمان: كلمة جامعة للإقرار بالله وملائكته وكتبه ورسله واليوم الآخر والقدر",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِٱلْغَيْبِ",
+              "focus": true,
+              "gloss": "An das, was den Sinnen verborgen ist und durch die Offenbarung kundgetan wurde",
+              "role": "Eigenschaft / Attribut",
+              "simple": "Der Glaube an das, was den Augen und Sinnen verborgen ist, von dem die Gesandten berichtet haben, wie die Engel und der Jüngste Tag.",
+              "deep": "Das Verborgene (Al-Ghaib) ist das, was den Sinnen entzogen und nicht sichtbar ist, sondern durch Allahs Offenbarung bekannt wurde. Das Lob gilt dem Glauben an das Verborgene, weil der Glaube an das Sichtbare keine besondere Auszeichnung darstellt; der Aufrichtige glaubt fest an das, was Allah mitgeteilt hat, ohne es zu sehen.",
+              "interpretations": [],
+              "analogy": "Wie jemand, der noch in der Dunkelheit der Nacht fest auf das kommende Licht und die Wärme der Morgendämmerung vertraut, gestützt auf die Nachricht des Wahrhaftigen.",
+              "analogy_editorial": true,
+              "motif": "seen_unseen",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "بالغيب, الذي لم نره ولم نشاهده, وإنما نؤمن به, لخبر الله وخبر رسوله. فهذا",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "يُصَدِّقون بالغيب الذي لا تدركه حواسُّهم ولا عقولهم وحدها; لأنه لا يُعْرف إلا",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "وَيُقِيمُونَ",
+              "focus": true,
+              "gloss": "Sie verrichten es vollständig mit seinen Säulen und Bedingungen",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": "Das Verrichten des Gebets äußerlich mit seinen Säulen und Bedingungen und innerlich mit Präsenz des Herzens und Demut.",
+              "deep": "Er sagte nicht „sie tun das Gebet“, sondern „sie verrichten/richten es auf“; das Aufrichten geschieht durch das vollständige Ausführen der Verbeugung, der Niederwerfung und der Demut sowie das pünktliche Einhalten mit all seinen Rechten, damit es Frucht trägt, indem es von Schändlichem und Verwerflichem abhält.",
+              "interpretations": [],
+              "analogy": "Wie ein festes Bauwerk, das auf starken, geraden Säulen ohne Neigung und Risse errichtet wird.",
+              "analogy_editorial": true,
+              "motif": "prayer_prostration",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "فإقامة الصلاة, إقامتها ظاهرا, بإتمام أركانها, وواجباتها, وشروطها. وإقامتها",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "ٱلصَّلَوٰةَ",
+              "focus": false,
+              "gloss": "Die Pflichtgebete und die freiwilligen Gebete",
+              "role": "Erläuterung",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَمِمَّا",
+              "focus": false,
+              "gloss": "Und von einem Teil dessen, was",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "التبعيض, لينبههم أنه لم يرد منهم إلا جزءا يسيرا من أموالهم, غير ضار لهم ولا",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "رَزَقْنَـٰهُمْ",
+              "focus": true,
+              "gloss": "Wir ihnen gegeben und aus Huld geschenkt haben",
+              "role": "Eigenschaft / Attribut",
+              "simple": "Mit (رزقناهم) machte Er darauf aufmerksam, dass der Besitz Allah gehört und Er derjenige ist, der ihn Seinen Dienern aus Huld schenkt.",
+              "deep": "Er fügte das partitive (مِن) ein, um zu zeigen, dass Er ihnen nur einen geringen Teil ihres Vermögens auferlegt hat, der ihnen nicht schadet, und schrieb die Versorgung sich selbst zu, als Erinnerung daran, dass sie Treuhänder der Huld Allahs sind, um damit den Bedürftigen beizustehen.",
+              "interpretations": [],
+              "analogy": "Wie jemand, der dir einen Garten voller Güter anvertraut und dich bittet, einem bedürftigen Armen eine kleine Handvoll davon zu schenken.",
+              "analogy_editorial": true,
+              "motif": "pure_olive_branch",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "التبعيض, لينبههم أنه لم يرد منهم إلا جزءا يسيرا من أموالهم, غير ضار لهم ولا",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "الزكاة .وقال جويبر ، عن الضحاك : كانت النفقات قربات ، يتقربون بها إلى الله على",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "يُنفِقُونَ",
+              "focus": true,
+              "gloss": "Sie geben es für Wege des Gehorsams und der Wohltätigkeit aus",
+              "role": "Erläuterung",
+              "simple": "Sie geben ihr Vermögen für Pflichtabgaben wie die Zakat und den Unterhalt der Familie sowie für empfohlene Gaben der Güte aus.",
+              "deep": "Das Spenden (Infaq) umfasst Pflichtabgaben wie die Zakat und den vorgeschriebenen Unterhalt für die Familie und Berechtigte sowie freiwillige Gaben in allen Bereichen des Guten. Allah verband das Gebet und das Spenden, weil sie das Fundament des Rechts Allahs und des Rechts der Diener bilden.",
+              "interpretations": [],
+              "analogy": "Wie ein fließender Fluss, der jedes Land tränkt, das er durchströmt, es belebt und Wachstum darin verbreitet.",
+              "analogy_editorial": true,
+              "motif": "seven_ears",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "النفقة على الزوجات والأقارب, والمماليك ونحو ذلك. والنفقات المستحبة بجميع طرق",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "صدقة أموالهم الواجبة والمستحبة.",
+                  "excerpt_translation": {
+                    "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "Die Darlegung des Glaubens der Rechtschaffenen an alle Bücher und Gesandten sowie ihrer festen Gewissheit über das Jenseits und die Vergeltung.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَٱلَّذِينَ",
+              "focus": false,
+              "gloss": "Die Rechtschaffenen, die an die Botschaften glauben",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه,",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُؤْمِنُونَ",
+              "focus": false,
+              "gloss": "Sie glauben mit ihren Herzen und ihren Taten",
+              "role": "Erläuterung",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه,",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِمَآ",
+              "focus": false,
+              "gloss": "An das, was Allah herabgesandt hat",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وهو القرآن والسنة، قال تعالى: { وَأَنْزَلَ اللَّهُ عَلَيْكَ الْكِتَابَ",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "أُنزِلَ",
+              "focus": false,
+              "gloss": "Was Er an Offenbarung eingegeben hat",
+              "role": "Eigenschaft / Attribut",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وهو القرآن والسنة، قال تعالى: { وَأَنْزَلَ اللَّهُ عَلَيْكَ الْكِتَابَ",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "إِلَيْكَ",
+              "focus": false,
+              "gloss": "An den Propheten Muhammad ﷺ",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "بما أُنزل إليك أيها الرسول من القرآن، وبما أنزل إليك من الحكمة، وهي السنة، وبكل",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَمَآ",
+              "focus": false,
+              "gloss": "Und an das, was herabgesandt wurde",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وبكل ما أُنزل مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "أُنزِلَ",
+              "focus": false,
+              "gloss": "Was Allah offenbart hat",
+              "role": "Eigenschaft / Attribut",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وبكل ما أُنزل مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "مِن",
+              "focus": false,
+              "gloss": "In der früheren Zeit",
+              "role": "Erläuterung",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون بدار الحياة",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 9,
+              "text": "قَبْلِكَ",
+              "focus": false,
+              "gloss": "Vor deiner Entsendung",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون بدار الحياة",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 10,
+              "text": "وَبِٱلْـَٔاخِرَةِ",
+              "focus": true,
+              "gloss": "Und an das Jenseits und was darin an Auferstehung und Vergeltung ist",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": "Der Glaube an den Jüngsten Tag und das, was er an Abrechnung, Paradies, Höllenfeuer und Lohn für die Taten enthält.",
+              "deep": "Das Jenseits wurde nach dem allgemeinen Glauben an das Verborgene eigens hervorgehoben aufgrund seiner gewaltigen Bedeutung und weil der feste Glaube an Vergeltung und Abrechnung der größte Antrieb zu rechtschaffenem Handeln, zur Furcht vor der Sünde und zum Meiden der Gelüste ist.",
+              "interpretations": [],
+              "analogy": "Wie jemand, der sein endgültiges Reiseziel stets vor Augen hat und jeden Schritt und Vorrat so ordnet, dass er sicher und wohlbehalten ankommt.",
+              "analogy_editorial": true,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "ويُصَدِّقون بدار الحياة بعد الموت وما فيها من الحساب والجزاء، تصديقا بقلوبهم",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليوم الآخر, أحد أركان الإيمان؛ ولأنه أعظم باعث على الرغبة والرهبة والعمل، و\"",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 11,
+              "text": "هُمْ",
+              "focus": false,
+              "gloss": "Sie allein und nicht die Zweifelnden",
+              "role": "Bekräftigung",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليقين \" هو العلم التام الذي ليس فيه أدنى شك, الموجب",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 12,
+              "text": "يُوقِنُونَ",
+              "focus": true,
+              "gloss": "Sie besitzen vollkommene Gewissheit, der kein Zweifel beigemischt ist",
+              "role": "Erläuterung",
+              "simple": "Gewissheit (Yaqin) ist das vollkommene, fest verwurzelte Wissen, dem nicht der geringste Zweifel und kein Zögern anhaftet.",
+              "deep": "Die Gewissheit ist die höchste Stufe des Wissens: das im Herzen fest verankerte Wissen, das Ehrfurcht, beharrliches Handeln und die Vorbereitung auf die Begegnung mit Allah hervorbringt – im Gegensatz zu bloßer Vermutung oder flüchtigem Zweifel.",
+              "interpretations": [],
+              "analogy": "Wie das Sehen eines festen Felsens mit bloßem Auge, den weder stürmische Winde erschüttern noch Wellen ins Wanken bringen.",
+              "analogy_editorial": true,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليقين \" هو العلم التام الذي ليس فيه أدنى شك, الموجب",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "تصديقا بقلوبهم يظهر على ألسنتهم وجوارحهم وخص يوم الآخرة بالذكر; لأن الإيمان به",
+                  "excerpt_translation": {
+                    "text": "und die an das glauben, was zu dir (an Offenbarung) hinabgesandt worden ist, und was vor dir hinabgesandt wurde, und die vom Jenseits überzeugt sind.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "Das gute Ende der Rechtschaffenen: fester Stand auf Rechtleitung und Licht durch den Beistand ihres Herrn sowie die ausschließliche Zuerkennung vollkommenen Erfolgs an sie.",
+          "words": [
+            {
+              "i": 1,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "gloss": "Diejenigen, die sich durch jene gewaltigen Eigenschaften auszeichnen",
+              "role": "Apposition (Badal)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الموصوفون بتلك الصفات الحميدة { عَلَى هُدًى مِنْ رَبِّهِمْ } أي: على هدى عظيم,",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "عَلَىٰ",
+              "focus": true,
+              "gloss": "Hochstehend und fest verankert in der Rechtleitung",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": "Er verwendete die Präposition des Daraufstehens (على), um ihre starke Verankerung in der Rechtleitung und ihre Standhaftigkeit darauf auszudrücken.",
+              "deep": "Die Verwendung von (على) vermittelt festen Stand und Erhabenheit durch die Wahrheit, wie jemand, der ein sicheres Reittier besteigt, das ihn zu seinem Ziel trägt; so steht der Rechtgeleitete hoch und festen Fußes auf der Rechtleitung seines Herrn, im Gegensatz zu den Irregehenden, die im Irrtum versunken sind.",
+              "interpretations": [],
+              "analogy": "Wie jemand, der auf dem Rücken eines edlen Pferdes reitet, das ihn sicher und selbstbewusst über einen geebneten Weg trägt.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الاستعلاء, وفي الضلالة يأتي بـ \\\" في \\\" كما في قوله: { وَإِنَّا أَوْ إِيَّاكُمْ",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:5",
+                  "excerpt": "هدى من ربهم ) أي : على نور من ربهم ، واستقامة على ما جاءهم ، ( وأولئك هم",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "هُدًۭى",
+              "focus": true,
+              "gloss": "Eine gewaltige Rechtleitung und ein klares Licht",
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "simple": "„Huda“ (Rechtleitung) steht unbestimmt zur Verherrlichung ihres Ranges; denn sie ist die vollkommenste Rechtleitung und der vollkommenste Beistand Allahs für Seine Freunde.",
+              "deep": "Die Unbestimmtheit dient hier der höchsten Ehrung: Welche Rechtleitung könnte größer sein als die dessen, der den Glauben an das Verborgene und die Offenbarung, die Gewissheit über das Jenseits sowie das Handeln im Gebet und im Spenden vereint, sodass er auf einer gewaltigen Rechtleitung steht, der keine andere gleichkommt.",
+              "interpretations": [],
+              "analogy": "Wie das Licht der Morgendämmerung, wenn es aufstrahlt und den gesamten Horizont mit Helligkeit und Ruhe erfüllt.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "على هدى عظيم, لأن التنكير للتعظيم، وأي هداية أعظم من تلك الصفات المذكورة",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "أصحاب هذه الصفات على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "مِّن",
+              "focus": false,
+              "gloss": "Ausgehend durch Beistand und Huld",
+              "role": "Erläuterung",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "رَّبِّهِمْ ۖ",
+              "focus": true,
+              "gloss": "Ihrem Schöpfer und Erzieher durch Rechtleitung",
+              "role": "Name Allahs",
+              "simple": "Von ihrem Herrn, Der sie mit Seinen Gaben erzogen und ihnen den Beistand zur Erlangung des Glaubens und rechtschaffener Taten reichlich geschenkt hat.",
+              "deep": "Die Verbindung der Herrschaft mit ihrem Pronomen (ربهم) bezeichnet eine besondere Herrschaft: die liebevolle Erziehung der Freunde Allahs durch Seine Güte, ihr Gelingen zu dem, was Er liebt und woran Er Wohlgefallen hat, und ihre Bewahrung vor dem Irrtum; so kommt alle Huld von Anfang bis Ende allein von Ihm.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا،",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وهل الهداية [الحقيقية] إلا هدايتهم، وما سواها [مما خالفها]، فهو ضلالة. وأتى بـ",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَأُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "gloss": "Und insbesondere diese Beschriebenen",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "حصر الفلاح فيهم؛ لأنه لا سبيل إلى الفلاح إلا بسلوك سبيلهم, وما عدا تلك السبيل,",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "هُمُ",
+              "focus": false,
+              "gloss": "Sie sind die Erfolgreichen, niemand sonst",
+              "role": "Einschränkung / Ausschließlichkeit",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "حصر الفلاح فيهم؛ لأنه لا سبيل إلى الفلاح إلا بسلوك سبيلهم, وما عدا تلك السبيل,",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "ٱلْمُفْلِحُونَ",
+              "focus": true,
+              "gloss": "Die das Ersehnte erlangen und vor dem Gefürchteten gerettet sind",
+              "role": "Eigenschaft / Attribut",
+              "simple": "Erfolg (Falah) ist das Erlangen alles erwünschten Guten und die Rettung vor allem gefürchteten Bösen und Unheil.",
+              "deep": "Die Erfolgreichen (Al-Muflihun) sind die Siegreichen, die im Diesseits und Jenseits erreicht haben, wonach sie strebten, und vor dem Übel gerettet wurden, vor dem sie flohen; der Erfolg wurde auf sie beschränkt, weil jeder, der einen anderen Weg als den ihren beschreitet, einen offenkundigen Verlust erleidet.",
+              "interpretations": [],
+              "analogy": "Wie ein Wettläufer, der die Ziellinie überquert, gekrönt mit Siegeskranz und Ehre und unversehrt von jedem Schaden.",
+              "analogy_editorial": true,
+              "motif": "victory_crown",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الفلاح [هو] الفوز بالمطلوب والنجاة من المرهوب، حصر الفلاح فيهم؛ لأنه لا سبيل",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه",
+                  "excerpt_translation": {
+                    "text": "Jene befinden sich auf einer Rechtleitung von ihrem Herrn, und das sind jene, denen es wohl ergeht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "mushaf_or_quran_book",
+      "label_ar": "Der edle Mushaf oder das Buch des Korans",
+      "opens": {
+        "surah": 2,
+        "ayah": 2
+      },
+      "why": "Das Buch im Wort (ذلك الكتاب) ist dieser gewaltige Koran, an dem kein Zweifel ist – eine Rechtleitung für die Rechtschaffenen; der Anblick des Mushaf erinnert an seine Wahrhaftigkeit und seinen hohen Rang.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:2",
+          "excerpt": "أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة, المشتمل على ما لم تشتمل عليه",
+          "excerpt_translation": {
+            "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:2",
+          "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه",
+          "excerpt_translation": {
+            "text": "Dieses Buch, (und) an ihm gibt es keinen Zweifel, ist eine Rechtleitung für die (Allah-)Fürchtenden,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/2",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "standing_in_prayer_mihrab",
+      "label_ar": "Die Gebetsnische (Mihrab) oder das demütige Verrichten des Gebets",
+      "opens": {
+        "surah": 2,
+        "ayah": 3
+      },
+      "why": "Das Verrichten des Gebets mit der Vollständigkeit seiner Säulen, Pflichten und seines Geistes – nämlich der Demut – gehört zu den ersten Eigenschaften der Rechtschaffenen zu Beginn von Sure Al-Baqara.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:3",
+          "excerpt": "فإقامة الصلاة, إقامتها ظاهرا, بإتمام أركانها, وواجباتها, وشروطها. وإقامتها",
+          "excerpt_translation": {
+            "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:3",
+          "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال",
+          "excerpt_translation": {
+            "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "giving_charity_or_coins",
+      "label_ar": "Die Spende (Sadaqa) oder das Geben von Vermögen an Bedürftige",
+      "opens": {
+        "surah": 2,
+        "ayah": 3
+      },
+      "why": "Das Spenden von dem, womit Allah versorgt hat, gehört zu den grundlegenden Eigenschaften der Rechtschaffenen, verbunden mit dem Verrichten des Gebets – im Pflicht- wie im freiwilligen Bereich.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:3",
+          "excerpt": "النفقة على الزوجات والأقارب, والمماليك ونحو ذلك. والنفقات المستحبة بجميع طرق",
+          "excerpt_translation": {
+            "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:3",
+          "excerpt": "صدقة أموالهم الواجبة والمستحبة.",
+          "excerpt_translation": {
+            "text": "die an das Verborgene glauben, (und) das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In Vers 2:1 (الم) gab es verschiedene Aussagen der Exegeten über die getrennten Buchstaben: Maßgebliche Gelehrte wie Ibn Kathir, Al-Qurtubi und Az-Zamakhshari bevorzugten, dass sie auf die Unnachahmlichkeit des Korans hinweisen, während As-Sa'di und eine Gruppe der Altvorderen (Salaf) das Schweigen über eine endgültige Deutung bevorzugten; wir haben beide Ansichten im Feld interpretations dokumentiert.",
+    "In Vers 2:2 wurde der Wechselpause-Haltepunkt (لا ريب / لا ريب فيه) beachtet und erläutert, dass die Verneinung des Zweifels vollkommene Gewissheit und Wahrhaftigkeit einschließt."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

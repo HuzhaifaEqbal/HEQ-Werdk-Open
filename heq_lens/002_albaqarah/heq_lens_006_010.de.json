@@ -1,0 +1,2380 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:6",
+      "status": "ok",
+      "chars": 4129
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:6",
+      "status": "ok",
+      "chars": 16608
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:6",
+      "status": "ok",
+      "chars": 676
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:6",
+      "status": "ok",
+      "chars": 368
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:6",
+      "status": "ok",
+      "chars": 3926
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:7",
+      "status": "ok",
+      "chars": 7452
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:7",
+      "status": "ok",
+      "chars": 28705
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:7",
+      "status": "ok",
+      "chars": 1152
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:7",
+      "status": "ok",
+      "chars": 358
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:7",
+      "status": "ok",
+      "chars": 10550
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:8",
+      "status": "ok",
+      "chars": 3522
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:8",
+      "status": "ok",
+      "chars": 11554
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:8",
+      "status": "ok",
+      "chars": 1973
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:8",
+      "status": "ok",
+      "chars": 389
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:8",
+      "status": "ok",
+      "chars": 5477
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:9",
+      "status": "ok",
+      "chars": 3060
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:9",
+      "status": "ok",
+      "chars": 14342
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:9",
+      "status": "ok",
+      "chars": 1061
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:9",
+      "status": "ok",
+      "chars": 385
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:9",
+      "status": "ok",
+      "chars": 2519
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:10",
+      "status": "ok",
+      "chars": 6680
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:10",
+      "status": "ok",
+      "chars": 21218
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:10",
+      "status": "ok",
+      "chars": 1790
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:10",
+      "status": "ok",
+      "chars": 320
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:10",
+      "status": "ok",
+      "chars": 5562
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "al-Baqara",
+      "journey": {
+        "opening_question": "Wenn der Koran den Menschen vorgetragen wird und manche ihm folgen, andere sich hochmütig abwenden und wieder andere ausweichen: Wie schützt du dein Herz vor der Krankheit der Heuchelei und der Blindheit der Einsicht?",
+        "options": [
+          "Ich prüfe mein Herz und suche bei Allah Zuflucht vor Zweifel und Heuchelei",
+          "Ich hüte mich davor, mich mit einem bloßen Lippenbekenntnis zum Glauben ohne Taten zu begnügen",
+          "Ich bedenke, wie die List des Betrügers mit Verlust auf ihn selbst zurückfällt",
+          "Ich weiß, dass das Beharren auf Sünden zur Versiegelung und Verhärtung des Herzens führt",
+          "Ich achte darauf, dass mein Verborgenes mit meinem Äußeren übereinstimmt, und strebe nach aufrichtiger Hingabe an Allah"
+        ],
+        "glasses_line": "Warnung nützt keinem Herzen, das sich so lange hochmütig erhob, bis es versiegelt wurde; die Rettung liegt im aufrichtigen Glauben im Inneren wie im Äußeren und in der Gewissheit, dass Allah das Geheime und noch Verborgenere kennt.",
+        "inspect": [
+          "Die Versiegelung des Herzens, der Verschluss des Gehörs und die Hülle über dem Blick sind Strafe für den, der im Unglauben verharrt und sich hochmütig weigert, die Wahrheit anzunehmen",
+          "Der Heuchler vereint ein verdorbenes Inneres, leere Behauptungen der Zunge und den Versuch, Allah und die Gläubigen zu täuschen",
+          "Die Folge der Täuschung fällt allein auf ihren Urheber mit Verderben und Verlust zurück, ohne dass er die Verdorbenheit seines Herzens bemerkt",
+          "Die Krankheiten der Herzen – Zweifel und Begierden – nehmen durch Beharren zu, und ihre Heilung liegt in Aufrichtigkeit und Gewissheit"
+        ],
+        "salvation": {
+          "action": "Die Reinigung des Herzens von Zweifel und Heuchelei, die Übereinstimmung von Äußerem und Innerem im Gehorsam gegenüber Allah und die Wachsamkeit vor dem Beharren auf Sünden, die zur Versiegelung führen.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:10",
+              "excerpt": "والمراد بالمرض هنا: مرض الشك والشبهات والنفاق، لأن القلب يعرض له مرضان يخرجانه",
+              "excerpt_translation": {
+                "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:8",
+              "excerpt": "النفاق : هو إظهار الخير وإسرار الشر ، وهو أنواع : اعتقادي ، وهو الذي يخلد صاحبه",
+              "excerpt_translation": {
+                "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:9",
+              "excerpt": "وخداعُ المنافق ربَّه والمؤمنينَ، إظهارُه بلسانه من القول والتصديق، خلافَ الذي",
+              "excerpt_translation": {
+                "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 6,
+          "words": [
+            {
+              "i": 1,
+              "text": "إِنَّ",
+              "focus": true,
+              "role": "Bekräftigung",
+              "motif": "lock",
+              "simple": "Eine Bekräftigungspartikel, die das endgültige Urteil über das Leugnen dieser Widerspenstigen und ihr Beharren auf dem Unglauben ausdrückt.",
+              "deep": "Bekräftigung und Bestätigung der Nachricht, dass sie nicht glauben werden, da Allah um ihr vorherbestimmtes Unglück und ihren Hochmut gegenüber der Wahrheit nach ihrem Offenkundigwerden weiß.",
+              "gloss": null,
+              "analogy": "Wie die Verkündung eines rechtskräftigen Gerichtsurteils, gegen das es keinen Widerspruch und keinen Zweifel gibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:6",
+                  "excerpt": "غطوا الحق وستروه ، وقد كتب الله تعالى عليهم ذلك ، سواء عليهم إنذارك وعدمه ،",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:6",
+                  "excerpt": "إن الذين جحدوا ما أُنزل إليك من ربك استكبارًا وطغيانًا، لن يقع منهم الإيمان،",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Bestimmtheit",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Relativpronomen, das bestimmte Menschen bezeichnet, deren Unglück Allah kannte",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "كَفَرُوا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "Sie leugneten die Wahrheit, verhüllten sie und verharrten in ihrem Trotz und Hochmut, sodass keine Ermahnung bei ihnen wirkt.",
+              "deep": "Kufr bedeutet sprachlich das Verdecken und Verhüllen; hier bezeichnet es ihre beständige Leugnung dessen, womit der Gesandte kam, aus Hochmut und Überheblichkeit nach dessen Klarheit.",
+              "gloss": null,
+              "analogy": "Wie jemand, der das helle Morgenlicht sieht, aber die Augen schließt und die Vorhänge zuzieht, um auf der Dunkelheit zu beharren.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:6",
+                  "excerpt": "اتصفوا بالكفر, وانصبغوا به, وصار وصفا لهم لازما, لا يردعهم عنه رادع, ولا ينجع",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:6",
+                  "excerpt": "والكفر ضد الإيمان ، وهو المراد في الآية . وقد يكون بمعنى جحود النعمة والإحسان ،",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Gemeint sind im Allgemeinen alle, deren Herzen Allah im Unglauben versiegelt hat, über die Er Unglück bestimmt hat und die als Ungläubige starben, wie Abu Dschahl und Abu Lahab.",
+                  "who": "Die Mehrheit der Exegeten und Ibn Abbas; bevorzugt von Ibn Kathir und At-Tabari",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:6",
+                      "excerpt": "غطوا الحق وستروه ، وقد كتب الله تعالى عليهم ذلك ، سواء عليهم إنذارك وعدمه ،",
+                      "excerpt_translation": {
+                        "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "2:6",
+                      "excerpt": "فكذلك قوله \" سَواءٌ عليهم \": معتدلٌ عندهم أيّ الأمرين كان منك إليهم، الإنذار أم",
+                      "excerpt_translation": {
+                        "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Er wurde über die widerspenstigen jüdischen Schriftgelehrten herabgesandt, die die Beschreibung des Propheten verbargen und sein Prophetentum aus Neid und Missgunst leugneten.",
+                  "who": "Ibn Abbas und Ar-Rabi' ibn Anas",
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "2:6",
+                      "excerpt": "توبيخًا لهم في جُحودهم نبوَّةَ محمد صلى الله عليه وسلم وتكذيبِهم به, مع علمهم",
+                      "excerpt_translation": {
+                        "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 4,
+              "text": "سَوَآءٌ",
+              "focus": true,
+              "role": "other",
+              "motif": "time_oath",
+              "simple": "Gleichgültig und einerlei ist es für sie, ob du sie warnst und ihnen Furcht einflößt oder nicht, da sie auf ihrer Falschheit beharren.",
+              "deep": "Beides ist für sie gleich: Weder erweicht die Warnung ihre Härte, noch verändert ihr Unterlassen ihren Zustand aufgrund der Verdorbenheit ihrer Herzen.",
+              "gloss": null,
+              "analogy": "Wie der Ruf an einen tauben Reisenden, der den Rücken gekehrt hat und in den Sturm hineingeht – Ruf und Schweigen sind für ihn gleich.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:6",
+                  "excerpt": "فسواء عليهم أأنذرتهم, أم لم تنذرهم لا يؤمنون، وحقيقة الكفر: هو الجحود لما جاء",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:6",
+                  "excerpt": "فكذلك قوله \" سَواءٌ عليهم \": معتدلٌ عندهم أيّ الأمرين كان منك إليهم، الإنذار أم",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "عَلَيْهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Für diese auf dem Unglauben Beharrenden",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "ءَأَنذَرْتَهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "warning_flame",
+              "simple": "Ob du sie – o Gesandter – vor Allahs Strafe und dem Ausgang ihres Unglaubens gewarnt und ihnen Furcht gemacht hast.",
+              "deep": "Warnung (Indhar) ist eine Mitteilung und Einschüchterung verbunden mit einer Mahnung vor dem Verderben; doch trotz des erbrachten Beweises mehrte sie nur ihre Abneigung.",
+              "gloss": null,
+              "analogy": "Wie eine Alarmsirene, die vor drohender Gefahr warnt – doch wer sich absichtlich die Ohren zuhält, reagiert nicht.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:6",
+                  "excerpt": "سواء أخوَّفتهم وحذرتهم -أيها الرسول- من عذاب الله، أم تركت ذلك؛ لإصرارهم على",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:6",
+                  "excerpt": "سواء عليهم إنذارك وعدمه ، فإنهم لا يؤمنون بما جئتهم به ، كما قال تعالى : ( إن",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "أَمْ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion zur Gegenüberstellung in der Frage",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "لَمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel mit Jussiv-Wirkung und Zeitumkehr in die Vergangenheit",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "تُنذِرْهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Du hast sie nicht vor der Strafe gewarnt und ihnen keine Furcht gemacht",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel ohne syntaktische Rektion hier",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "يُؤْمِنُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Von ihnen wird weder Glaube noch Anerkennung dessen ausgehen, womit du zu ihnen gekommen bist, wegen ihres Beharrens auf der Falschheit.",
+              "deep": "Eine entschiedene Mitteilung, dass sie weder glauben noch gehorchen werden, weil Allah ihre fortwährende Wahl des Irrtums kannte und ihre Herzen versiegelte.",
+              "gloss": null,
+              "analogy": "Wie harter, glatter Boden, der keinen Samen aufnimmt und auf dem kein Baum wächst, wie viel Regen auch darauf fällt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:6",
+                  "excerpt": "سواء عليهم إنذارك وعدمه ، فإنهم لا يؤمنون بما جئتهم به ، كما قال تعالى : ( إن",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:6",
+                  "excerpt": "لن يقع منهم الإيمان، سواء أخوَّفتهم وحذرتهم -أيها الرسول- من عذاب الله، أم تركت",
+                  "excerpt_translation": {
+                    "text": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 7,
+          "words": [
+            {
+              "i": 1,
+              "text": "خَتَمَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "Er versiegelte sie mit einem Siegel, sodass weder Glaube eindringt noch Rechtleitung sie durchdringt.",
+              "deep": "Das Versiegeln (Khatm) ist das Stempeln und feste Verschließen einer Sache; Allah legte ein Siegel auf ihre Herzen, sodass sie keine Wahrheit erfassen und sich dem Glauben nicht öffnen.",
+              "gloss": null,
+              "analogy": "Wie ein kostbares Gefäß, das geleert und dann fest mit rotem Wachs versiegelt wurde, sodass danach nichts mehr hineingelangt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "طبع عليها بطابع لا يدخلها الإيمان, ولا ينفذ فيها، فلا يعون ما ينفعهم, ولا",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:7",
+                  "excerpt": "قال السدي : ( ختم الله ) أي : طبع الله ، وقال قتادة في هذه الآية : استحوذ عليهم",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:7",
+                  "excerpt": "وأصلُ الختم: الطَّبْع. والخاتَم هو الطَّابع. يقال منه: ختمتُ الكتابَ, إذا",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:7",
+                  "excerpt": "والختم مصدر ختمت الشيء ختما فهو مختوم ومختم ، شدد للمبالغة ، ومعناه التغطية على",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Das Versiegeln und Prägen ist Allahs Tat und Schöpfung in ihren Herzen als Strafe und Vergeltung für ihren Unglauben und ihr Beharren.",
+                  "who": "Ahl as-Sunna, die Mehrheit, As-Suddi und Qatada",
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "2:7",
+                      "excerpt": "وأصلُ الختم: الطَّبْع. والخاتَم هو الطَّابع. يقال منه: ختمتُ الكتابَ, إذا",
+                      "excerpt_translation": {
+                        "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:7",
+                      "excerpt": "قال السدي : ( ختم الله ) أي : طبع الله ، وقال قتادة في هذه الآية : استحوذ عليهم",
+                      "excerpt_translation": {
+                        "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Das Versiegeln ist das Anhäufen der Sünden, bis sie das Herz von allen Seiten umschließen – der Rost (Rain), der zu einem festen Siegel geworden ist.",
+                  "who": "Mujahid ibn Jabr",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:7",
+                      "excerpt": "قال مجاهد : ( ختم الله على قلوبهم ) قال : نبئت أن الذنوب على القلب تحف به من كل",
+                      "excerpt_translation": {
+                        "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 2,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, erhaben sei Seine Majestät, der gerechte Schöpfer und Richter, vergilt dem Widerspenstigen, indem Er sein Herz vor der Rechtleitung versiegelt.",
+              "deep": "Der Name der Majestät (Allah); in Seiner Weisheit und Gerechtigkeit versiegelte Er die Herzen der auf der Leugnung Beharrenden als Strafe für ihr Verharren in der Falschheit und ihren Hochmut.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:7",
+                  "excerpt": "طبع الله على قلوب هؤلاء وعلى سمعهم، وجعل على أبصارهم غطاء; بسبب كفرهم وعنادهم",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "طبع عليها بطابع لا يدخلها الإيمان, ولا ينفذ فيها، فلا يعون ما ينفعهم, ولا",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عَلَىٰ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Präposition, die Überlagerung und Umschließung ausdrückt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "قُلُوبِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Die Gefäße des Verstandes und der Einsicht wurden durch die Versiegelung verschlossen, sodass sie keine Ermahnung begreifen und sich der Wahrheit nicht öffnen.",
+              "deep": "Das Herz ist der Ursprung des Verstehens und Nachsinnens; als Allah es versiegelte, wurde es unfähig, Rechtleitung zu erfassen und die Wahrheit anzunehmen.",
+              "gloss": null,
+              "analogy": "Wie die Kommandobrücke eines Schiffes, zu der alle Verbindungen und Navigationssignale abgebrochen sind.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فلا يعون ما ينفعهم, ولا يسمعون ما يفيدهم. { وَعَلَى أَبْصَارِهِمْ غِشَاوَةٌ }",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فإن الطبع يكون على القلب وعلى السمع ، والغشاوة - وهي الغطاء - تكون على البصر ،",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "وَعَلَىٰ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion mit Präposition",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "سَمْعِهِمْ ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "Ihre Hörorgane wurden davor verschlossen, Allahs Verse mit Annahme und Nachsinnen zu hören.",
+              "deep": "Ihr Gehör wurde versiegelt, sodass sie Allahs Wort nicht auf nutzbringende, ansprechende Weise hören, auch wenn sie die bloßen Laute vernehmen.",
+              "gloss": null,
+              "analogy": "Wie jemand, der sich inmitten einer Versammlung des guten Rates und der Warnung schalldichte Stöpsel in die Ohren steckt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فلا يعون ما ينفعهم, ولا يسمعون ما يفيدهم. { وَعَلَى أَبْصَارِهِمْ غِشَاوَةٌ }",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فهم لا يبصرون هدى ولا يسمعون ولا يفقهون ولا يعقلون .وقال ابن جريج : قال مجاهد :",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَعَلَىٰٓ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion zur Wiederaufnahme eines neuen Satzes",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "أَبْصَـٰرِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "Ihre Augen und Sehsinne wurden davor verhüllt, die Zeichen und Beweise der Rechtleitung mit lehrender Einsicht zu sehen.",
+              "deep": "Er legte eine Hülle über ihre Blicke, die sie daran hindert, die kosmischen Zeichen und die Beweise für die Wahrhaftigkeit des Gesandten mit Nachsinnen und Gewissheit zu sehen.",
+              "gloss": null,
+              "analogy": "Wie jemand, der Straßen und Gebäude durch trübes, mit schwarzem Teer bestrichenes Glas betrachtet.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "غشاء وغطاء وأكنة تمنعها عن النظر الذي ينفعهم, وهذه طرق العلم والخير, قد سدت",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فإن الطبع يكون على القلب وعلى السمع ، والغشاوة - وهي الغطاء - تكون على البصر ،",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "غِشَـٰوَةٌۭ ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "seven_ears",
+              "simple": "Eine hindernde Decke und Hülle, die zwischen den Blicken und dem Erkennen der Wahrheit und dem Lehrenziehen steht.",
+              "deep": "Ghischawa bedeutet sprachlich eine dichte Decke und Hülle; Allah bestrafte sie mit einer geistigen Hülle über ihren Augen, sodass sie Seine Zeichen nicht als Rechtleitung und Licht erblicken.",
+              "gloss": null,
+              "analogy": "Wie ein dichter Schleier, der über das Auge gezogen wird und die helle Sonne am lichten Tag verbirgt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "غشاء وغطاء وأكنة تمنعها عن النظر الذي ينفعهم, وهذه طرق العلم والخير, قد سدت",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:7",
+                  "excerpt": "والغشاوة في كلام العرب: الغطاءُ، ومنه قول الحارث بن خالد بن العاص:تَبِعْتُــكَ",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فإن الطبع يكون على القلب وعلى السمع ، والغشاوة - وهي الغطاء - تكون على البصر ،",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Der Haltepunkt liegt bei (وعلى سمعهم) und der Neubeginn bei (وعلى أبصارهم غشاوة), denn die Versiegelung gilt dem Herzen und dem Gehör, während die Hülle dem Blick gilt.",
+                  "who": "Die Mehrheit der Koranleser und Exegeten, wie Ibn Dscharir, Ibn Kathir und Al-Qurtubi",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:7",
+                      "excerpt": "وقوله ( وعلى أبصارهم غشاوة ) جملة تامة ، فإن الطبع يكون على القلب وعلى السمع ،",
+                      "excerpt_translation": {
+                        "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "2:7",
+                      "excerpt": "الختمُ على القلب والسمع, والغشاوة على البَصَر, قال الله تعالى ذكره: فَإِنْ",
+                      "excerpt_translation": {
+                        "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 10,
+              "text": "وَلَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Und für sie besonders im Jenseits",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "عَذَابٌ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "motif": "warning_flame",
+              "simple": "Eine gewaltige, schmerzhafte, fortwährende Strafe, die Allah für sie in der Hölle bereitet hat.",
+              "deep": "Die Unbestimmtheit von „Strafe“ dient der Darstellung ihres Schreckens und ihrer Größe – eine gerechte Vergeltung für ihr Beharren, ihren Unglauben und ihre Abwendung.",
+              "gloss": null,
+              "analogy": "Wie ein unauslöschlicher Brand, der den Widerspenstigen von allen Seiten als Strafe für seine Überheblichkeit umgibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:7",
+                  "excerpt": "ولهم عذاب شديد في نار جهنم.",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فقال: { وَلَهُمْ عَذَابٌ عَظِيمٌ } وهو عذاب النار, وسخط الجبار المستمر",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "عَظِيمٌۭ",
+              "focus": true,
+              "role": "Eigenschaft / Attribut",
+              "motif": "repetition_steps",
+              "simple": "Der höchste Grad an Heftigkeit, Furchtbarkeit und Dauer im Zorn Allahs.",
+              "deep": "Die Strafe wurde als gewaltig beschrieben, um zu zeigen, dass ihr Ausmaß unermesslich ist und ihr Schmerz nicht abreißt – entsprechend ihrem gewaltigen Unglauben an ihren Herrn.",
+              "gloss": null,
+              "analogy": "Wie ein feststehender Berg in seiner Schwere und Dauer, die ihren Bewohnern keinen Augenblick erleichtert wird.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:7",
+                  "excerpt": "فقال: { وَلَهُمْ عَذَابٌ عَظِيمٌ } وهو عذاب النار, وسخط الجبار المستمر",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:7",
+                  "excerpt": "ولهم عذاب شديد في نار جهنم.",
+                  "excerpt_translation": {
+                    "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 8,
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Partitive Präposition zur Einleitung der Erwähnung der dritten Gruppe",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلنَّاسِ",
+              "focus": true,
+              "role": "Bestimmtheit",
+              "motif": "hypocrisy_mask",
+              "simple": "Eine Gruppe von Menschen, nämlich die Heuchler, die zwischen den Gläubigen und den Ungläubigen schwanken.",
+              "deep": "Einleitung zur Erwähnung der dritten Gruppe nach den aufrichtigen Gläubigen und den offenen Ungläubigen: die Heuchler, die nach außen anderes zeigen, als sie im Inneren verbergen.",
+              "gloss": null,
+              "analogy": "Wie eine Schar, die die Uniform der eigenen Armee trägt, deren Herzen und Loyalität aber dem lauernden Feind gehören.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:8",
+                  "excerpt": "ومن الناس فريق يتردد متحيِّرًا بين المؤمنين والكافرين، وهم المنافقون الذين",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:8",
+                  "excerpt": "ثم ذكر المنافقين بعدهم وألحقهم بالكافرين قبلهم ، لنفي الإيمان عنهم بقوله الحق :",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "مَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Relativpronomen im Sinne von „derjenige, der“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "يَقُولُ",
+              "focus": true,
+              "role": "other",
+              "motif": "say_command",
+              "simple": "Er behauptet es nur mit der Zunge – eine bloße Rede, die nicht über die Kehle hinausgeht und nicht mit dem Herzen übereinstimmt.",
+              "deep": "Sie beschränken sich auf das mündliche Bekenntnis, um weltliche Sicherheit zu erlangen und ihr Blut zu schützen, während ihr Inneres frei von wirklicher Überzeugung ist.",
+              "gloss": null,
+              "analogy": "Wie eine gefälschte Münze, die außen glänzt, innen aber aus brüchigem Ton besteht und vor dem Prüfer wertlos ist.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:8",
+                  "excerpt": "أي : يقولون ذلك قولا ليس وراءه شيء آخر ، كما قال تعالى : ( إذا جاءك المنافقون",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:8",
+                  "excerpt": "بقوله: { وَمَا هُمْ بِمُؤْمِنِينَ } لأن الإيمان الحقيقي, ما تواطأ عليه القلب",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "ءَامَنَّا",
+              "focus": true,
+              "role": "other",
+              "motif": "allah_rope",
+              "simple": "Sie behaupten lügnerisch und trügerisch, an den Monotheismus und das Prophetentum Muhammads ﷺ zu glauben und es anzuerkennen.",
+              "deep": "Eine falsche Glaubensbehauptung, um den Gesandten Allahs und die Gläubigen zu täuschen und den Unglauben und Zweifel in ihrem Inneren zu verbergen.",
+              "gloss": null,
+              "analogy": "Wie ein falscher Zeuge, der die Hand zum Wahrheitseid erhebt, während er Verrat und Lüge im Herzen trägt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:8",
+                  "excerpt": "الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:8",
+                  "excerpt": "قال تعالى في وصف المنافقين الذين ظاهرهم الإسلام وباطنهم الكفر: {وَمِنَ النَّاسِ",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "بِٱللَّهِ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "An Allah, den Einen, Einzigen, als Herrn, einzigen zu Recht Angebeteten ohne Teilhaber.",
+              "deep": "Der Glaube an Allah erfordert Aufrichtigkeit und Überzeugung des Herzens sowie Gehorsam der Glieder – genau das, was den Heuchlern in ihrer Behauptung fehlt.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:8",
+                  "excerpt": "بقوله: { وَمَا هُمْ بِمُؤْمِنِينَ } لأن الإيمان الحقيقي, ما تواطأ عليه القلب",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:8",
+                  "excerpt": "الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَبِٱلْيَوْمِ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Angereiht an den Namen der Majestät (Allah)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "ٱلْـَٔاخِرِ",
+              "focus": true,
+              "role": "Eigenschaft / Attribut",
+              "motif": "justice_scale",
+              "simple": "Der Tag der Auferstehung, Vergeltung, Abrechnung, Wiedererweckung und Ewigkeit.",
+              "deep": "Der Glaube an den Jüngsten Tag wurde mit dem Glauben an Allah verbunden, weil er der Antrieb zu guten Taten und zur Ehrfurcht ist – und die Heuchler zweifeln in ihrem Innersten daran.",
+              "gloss": null,
+              "analogy": "Wie der Tag der Abschlussprüfung, der den wahrhaftig Vorbereiteten vom trägen Blender scheidet.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:8",
+                  "excerpt": "الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:8",
+                  "excerpt": "قال تعالى في وصف المنافقين الذين ظاهرهم الإسلام وباطنهم الكفر: {وَمِنَ النَّاسِ",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel nach dem Hidschazi- oder Tamimi-Sprachgebrauch",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "هُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Trennungs- und Bekräftigungspronomen für das verneinte Subjekt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "بِمُؤْمِنِينَ",
+              "focus": true,
+              "role": "Bekräftigung",
+              "motif": "heart_faith",
+              "simple": "Eine entschiedene, endgültige Verneinung dessen, dass wahrer Glaube und Herzensüberzeugung in ihnen vorhanden sind.",
+              "deep": "Das verstärkende Ba (بـ) im Prädikat von „ma“ verneint jegliche Grundlage des Glaubens bei ihnen – eine ausdrückliche Widerlegung ihrer Behauptung durch Allah, Den Kenner ihres Geheimnisses.",
+              "gloss": null,
+              "analogy": "Wie ein amtlicher Ablehnungsstempel auf einem gefälschten Dokument, auf dem fälschlicherweise steht, es sei beglaubigt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:8",
+                  "excerpt": "أي : يقولون ذلك قولا ليس وراءه شيء آخر ، كما قال تعالى : ( إذا جاءك المنافقون",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:8",
+                  "excerpt": "بقوله: { وَمَا هُمْ بِمُؤْمِنِينَ } لأن الإيمان الحقيقي, ما تواطأ عليه القلب",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:8",
+                  "excerpt": "ثم ذكر المنافقين بعدهم وألحقهم بالكافرين قبلهم ، لنفي الإيمان عنهم بقوله الحق :",
+                  "excerpt_translation": {
+                    "text": "Und Unter den Menschen gibt es manche, die sagen: „Wir glauben an Allah und an den Jüngsten Tag“, doch sind sie nicht gläubig.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/8",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 9,
+          "words": [
+            {
+              "i": 1,
+              "text": "يُخَـٰدِعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Sie zeigen Glauben und verbergen Unglauben, weil sie in ihrer Unwissenheit meinen, ihre List gehe auf und nütze ihnen.",
+              "deep": "Täuschung (Mukhada'a) bedeutet, das Gegenteil dessen zu zeigen, was man verbirgt, um dem Getäuschten Schaden zuzufügen; sie behandeln Allah und die Gläubigen nach Art eines Betrügers in dem Wahn, ihre Heuchelei werde durchgehen.",
+              "gloss": null,
+              "analogy": "Wie ein Spion, der den Wachen freundlich zulächelt, um Gift in den Brunnen zu schütten.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:9",
+                  "excerpt": "والمخادعة: أن يظهر المخادع لمن يخادعه شيئا, ويبطن خلافه لكي يتمكن من مقصوده ممن",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:9",
+                  "excerpt": "يعتقدون بجهلهم أنهم يخدعون الله بذلك ، وأن ذلك نافعهم عنده ، وأنه يروج عليه كما",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:9",
+                  "excerpt": "وخداعُ المنافق ربَّه والمؤمنينَ، إظهارُه بلسانه من القول والتصديق، خلافَ الذي",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Kenner der Geheimnisse und des Innersten der Herzen, vor Dem nichts verborgen bleibt und bei Dem keine List verfängt.",
+              "deep": "Gemeint ist, dass sie gegenüber Allah wie ein Betrüger handeln, während Allah ihre Gedanken kennt, sie Schritt für Schritt ins Verderben führt und ihnen ihre Heuchelei mit dem vergilt, was sie betrübt.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:9",
+                  "excerpt": "يعتقدون بجهلهم أنهم يخدعون الله بذلك ، وأن ذلك نافعهم عنده ، وأنه يروج عليه كما",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:9",
+                  "excerpt": "وكأنهم يعملون ما يعملون من المكر لإهلاك أنفسهم وإضرارها وكيدها؛ لأن الله تعالى",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "وَٱلَّذِينَ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Angereiht an den Namen der Majestät (Allah)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ءَامَنُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die aufrichtigen Gläubigen unter den Gefährten des Propheten ﷺ",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "Einschränkung / Ausschließlichkeit",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel zur Vorbereitung der Einschränkung mit „illa“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَخْدَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "time_oath",
+              "simple": "Der Schaden, das Unheil und die Schande der Täuschung fallen in Wahrheit allein auf sie selbst zurück.",
+              "deep": "Die Wirklichkeit ihrer List fällt auf sie selbst zurück, denn Allah kann nichts schaden, die Gläubigen stehen unter Allahs Schutz, und das böse Ende des Verrats umschließt sie selbst.",
+              "gloss": null,
+              "analogy": "Wie jemand, der Pfeile ins offene Himmelsgewölbe schießt, sodass sie zurückfallen und seine eigene Brust treffen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:9",
+                  "excerpt": "فهؤلاء المنافقون, سلكوا مع الله وعباده هذا المسلك, فعاد خداعهم على أنفسهم، فإن",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:9",
+                  "excerpt": "يقول : وما يغرون بصنيعهم هذا ولا يخدعون إلا أنفسهم ، وما يشعرون بذلك من أنفسهم",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:9",
+                  "excerpt": "وما يخدعون إلا أنفسهم; لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "إِلَّآ",
+              "focus": true,
+              "role": "Ausnahme",
+              "motif": "loss_state",
+              "simple": "Eine Einschränkungspartikel, die Täuschung, Schaden und Verderben allein auf sie selbst beschränkt.",
+              "deep": "Ein Stilmittel der Einschränkung und offenen Ausnahme, das die Wirkung der Täuschung und bösen List allein auf sie selbst begrenzt, sodass ihr Schaden weder Allah noch Seinen Gesandten berührt.",
+              "gloss": null,
+              "analogy": "Wie eine fest verschlossene Tür, die alle anderen schützt und den Sturm allein im Zimmer des Verschwörers einschließt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:9",
+                  "excerpt": "وما يخدعون إلا أنفسهم; لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:9",
+                  "excerpt": "يقول : وما يغرون بصنيعهم هذا ولا يخدعون إلا أنفسهم ، وما يشعرون بذلك من أنفسهم",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "أَنفُسَهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "Sich selbst, die sie durch Schande im Diesseits und Strafe im Jenseits ins Verderben geführt haben.",
+              "deep": "Sich selbst haben sie getäuscht, als sie sich Sicherheit vorgaukelten und sich dadurch dem Zorn des Allmächtigen und der untersten Stufe des Höllenfeuers auslieferten.",
+              "gloss": null,
+              "analogy": "Wie jemand, der einem anderen eine tiefe Grube gräbt und selbst hineinfällt, während er glaubt zu siegen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:9",
+                  "excerpt": "وكأنهم يعملون ما يعملون من المكر لإهلاك أنفسهم وإضرارها وكيدها؛ لأن الله تعالى",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:9",
+                  "excerpt": "وما يخدعون إلا أنفسهم; لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Zustands-Waw mit der verneinenden Partikel „ma“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "يَشْعُرُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "sirat_path",
+              "simple": "Sie merken und begreifen vor lauter Unwissenheit und Achtlosigkeit nicht, dass sie sich selbst zugrunde richten.",
+              "deep": "Spüren (Schu'ur) bedeutet das Wahrnehmen feiner Dinge; es wird ihnen abgesprochen, um zu zeigen, wie sehr Unwissenheit und Verblendung sie beherrschen, bis sie blind für ihren eigenen Untergang sind.",
+              "gloss": null,
+              "analogy": "Wie ein Kranker, der tödliches Gift zu sich nimmt, weil er es für köstlichen Honig hält, und seine Wirkung erst im Untergang bemerkt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:9",
+                  "excerpt": "ومِن فرط جهلهم لا يُحِسُّون بذلك; لفساد",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:9",
+                  "excerpt": "والحال أنهم من جهلهم وحماقتهم لا يشعرون",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 10,
+          "words": [
+            {
+              "i": 1,
+              "text": "فِى",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Präposition für eine übertragene räumliche Verortung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "قُلُوبِهِم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ihr Inneres und der Sitz ihrer Überzeugungen und Absichten",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "مَّرَضٌۭ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Vielfalt",
+              "motif": "heart_seal_veil",
+              "simple": "Zweifel, Heuchelei und Verdorbenheit im Glauben, die das Herz aus seiner Gesundheit und Geradheit gebracht haben.",
+              "deep": "Krankheit ist eine Metapher für Verdorbenheit der Glaubensüberzeugung, Zweifel und Einflüsterungen, die das Herz befallen und es daran hindern, die Wahrheit anzunehmen und danach zu handeln.",
+              "gloss": null,
+              "analogy": "Wie ein unheilbares Leiden, das das Augenlicht befällt, sodass es Weiß für Schwarz und Süß für Bitter hält.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:10",
+                  "excerpt": "والمراد بالمرض هنا: مرض الشك والشبهات والنفاق، لأن القلب يعرض له مرضان يخرجانه",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:10",
+                  "excerpt": "في قلوبهم مرض ) قال : شك ، ( فزادهم الله مرضا ) قال : شكا .وقال [ محمد ] بن",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:10",
+                  "excerpt": "وأصل المرَض: السَّقم, ثم يقال ذلك في الأجساد والأديان. فأخبر الله جلّ ثناؤه أن",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:10",
+                  "excerpt": "والمرض عبارة مستعارة للفساد الذي في عقائدهم . وذلك إما أن يكون شكا ونفاقا ،",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Mit Krankheit sind hier Zweifel und Ungewissheit in der Religion gemeint.",
+                  "who": "Ibn Abbas, Ibn Mas'ud, Qatada, Mujahid und Al-Hasan",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:10",
+                      "excerpt": "في قلوبهم مرض ) قال : شك ، ( فزادهم الله مرضا ) قال : شكا .وقال [ محمد ] بن",
+                      "excerpt_translation": {
+                        "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Gemeint ist die Krankheit der Heuchelei, der Augendienerei und der Verdorbenheit von Absicht und Glauben.",
+                  "who": "Eine Gruppe von Exegeten; bevorzugt von Al-Qurtubi und As-Sa'di",
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "2:10",
+                      "excerpt": "والمراد بالمرض هنا: مرض الشك والشبهات والنفاق، لأن القلب يعرض له مرضان يخرجانه",
+                      "excerpt_translation": {
+                        "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "2:10",
+                      "excerpt": "والمرض عبارة مستعارة للفساد الذي في عقائدهم . وذلك إما أن يكون شكا ونفاقا ،",
+                      "excerpt_translation": {
+                        "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 4,
+              "text": "فَزَادَهُمُ",
+              "focus": false,
+              "role": "Verknüpfung (Konjunktion)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion der Ursache und unmittelbaren Folge mit dem Verb",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der gerechte Richter, vergilt Böses mit Bösem und mehrt ihre Verwirrung und Unreinheit zu ihrer Unreinheit hinzu.",
+              "deep": "Allahs gerechte Gesetzmäßigkeit: Die Strafe für eine Sünde ist eine weitere Sünde danach; so mehrte Er ihnen Zweifel und Heuchelei durch die Verse, die Er herabsandte, und die Gesetze, die Er auferlegte.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:10",
+                  "excerpt": "فعقوبة المعصية, المعصية بعدها, كما أن من ثواب الحسنة, الحسنة بعدها، قال تعالى:",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:10",
+                  "excerpt": "في قلوبهم شكٌّ وفساد فابْتُلوا بالمعاصي الموجبة لعقوبتهم، فزادهم الله شكًا،",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "مَرَضًۭا ۖ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "motif": "heart_seal_veil",
+              "simple": "Eine Mehrung an Zweifel, Irrtum und Gram, jedes Mal wenn Allah Seinem Gesandten zum Sieg verhilft und Seine Religion erscheinen lässt.",
+              "deep": "Die Anhäufung von Zweifeln und Groll in ihren Seelen als gerechte Vergeltung für ihren ersten Unglauben, sodass sie mit jedem weiteren Vers nur noch mehr Verlust erleiden.",
+              "gloss": null,
+              "analogy": "Wie eine vernachlässigte Wunde, die sich immer stärker entzündet und eitert, je mehr sie mit Gift in Berührung kommt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:10",
+                  "excerpt": "فزادهم الله مرضا ) قال : شكا .وقال [ محمد ] بن إسحاق ، عن محمد بن أبي محمد ، عن",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:10",
+                  "excerpt": "في قلوبهم شكٌّ وفساد فابْتُلوا بالمعاصي الموجبة لعقوبتهم، فزادهم الله شكًا،",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَلَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Und für sie besonders im endgültigen Ausgang",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "عَذَابٌ",
+              "focus": false,
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Eine schwere, gewaltige Strafe im Feuer der Hölle",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "أَلِيمٌۢ",
+              "focus": true,
+              "role": "Eigenschaft / Attribut",
+              "motif": "warning_flame",
+              "simple": "Schmerzhaft und qualvoll, das äußerste Maß an Pein in den Tiefen des Feuers erreichend.",
+              "deep": "Al-Alim bedeutet schmerzhaft, was den Betroffenen quält und peinigt; die Strafe wurde so beschrieben, um die Heftigkeit ihrer Wirkung auf ihre Körper und Seelen zu verdeutlichen.",
+              "gloss": null,
+              "analogy": "Wie das Ausbrennen von Wunden mit glühendem Feuer, dessen Schmerz nicht nachlässt und von dem der Betroffene nicht genest.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:10",
+                  "excerpt": "فزادهم الله شكًا، ولهم عقوبة موجعة بسبب كذبهم",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:9",
+                  "excerpt": "ثم في الآخرة لهم العذاب الأليم الموجع المفجع, بسبب كذبهم وكفرهم وفجورهم, والحال",
+                  "excerpt_translation": {
+                    "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "بِمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Kausales Ba (بـ) mit der Infinitivpartikel „ma“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "كَانُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Hilfsverb, das Fortdauer und Beständigkeit anzeigt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "يَكْذِبُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Wegen ihres fortwährenden Lügens in der Glaubensbehauptung und ihres Leugnens der Zeichen Allahs und Seiner Gesandten.",
+              "deep": "Sie wurden mit schmerzhafter Strafe belegt wegen ihres Lügens beim Zurschaustellen des Glaubens und wegen ihres Leugnens der Wahrheit und des Gesandten ﷺ.",
+              "gloss": null,
+              "analogy": "Wie jemand, der sein ganzes Haus auf ein Fundament aus Trug und Verleumdung gebaut hat, sodass das Dach über ihm einstürzt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:10",
+                  "excerpt": "وقوله ( بما كانوا يكذبون ) وقرئ : يكذبون ، وقد كانوا متصفين بهذا وهذا ، فإنهم",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:10",
+                  "excerpt": "قوله تعالى : بما كانوا يكذبون ما مصدرية ، أي بتكذيبهم الرسل وردهم على الله جل",
+                  "excerpt_translation": {
+                    "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Lesart (يكْذِبون) ohne Verdopplung: wegen ihres Lügens, als sie sagten „Wir glauben an Allah und an den Jüngsten Tag“, obwohl sie keine Gläubigen sind.",
+                  "who": "Asim, Hamza, Al-Kisa'i, Ibn Kathir und die Mehrheit",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:10",
+                      "excerpt": "وقوله ( بما كانوا يكذبون ) وقرئ : يكذبون ، وقد كانوا متصفين بهذا وهذا ، فإنهم",
+                      "excerpt_translation": {
+                        "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Lesart (يُكَذِّبون) mit Verdopplung: wegen ihres Leugnens der Gesandten und der Koranverse und ihrer Zurückweisung Allahs.",
+                  "who": "Nafi', Ibn Amir, Abu Amr und Abu Dscha'far",
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "2:10",
+                      "excerpt": "قوله تعالى : بما كانوا يكذبون ما مصدرية ، أي بتكذيبهم الرسل وردهم على الله جل",
+                      "excerpt_translation": {
+                        "text": "In ihren Herzen ist Krankheit, und da hat Allah ihnen an Krankheit gemehrt. Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/2/10",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "lock_or_padlock",
+      "label_ar": "Das Schloss oder die fest verschlossene Tür",
+      "opens": {
+        "surah": 2,
+        "ayah": 7
+      },
+      "why": "Die Versiegelung und Prägung der Herzen ist ein fester Verschluss, der das Eindringen des Glaubens und das Wirken der Rechtleitung verhindert – so wie ein Schloss ein Gefäß fest verschließt.",
+      "sources": [
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "2:7",
+          "excerpt": "وأصلُ الختم: الطَّبْع. والخاتَم هو الطَّابع. يقال منه: ختمتُ الكتابَ, إذا",
+          "excerpt_translation": {
+            "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:7",
+          "excerpt": "طبع عليها بطابع لا يدخلها الإيمان, ولا ينفذ فيها، فلا يعون ما ينفعهم, ولا",
+          "excerpt_translation": {
+            "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "eye_mask_or_veil",
+      "label_ar": "Die Decke, Maske oder Hülle, die den Blick verdeckt",
+      "opens": {
+        "surah": 2,
+        "ayah": 7
+      },
+      "why": "Die Hülle über den Blicken ist eine dichte Decke, die das Erkennen der Zeichen und des klaren Lichts sowie das Lehrenziehen verhindert.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:7",
+          "excerpt": "غشاء وغطاء وأكنة تمنعها عن النظر الذي ينفعهم, وهذه طرق العلم والخير, قد سدت",
+          "excerpt_translation": {
+            "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "2:7",
+          "excerpt": "والغشاوة في كلام العرب: الغطاءُ، ومنه قول الحارث بن خالد بن العاص:تَبِعْتُــكَ",
+          "excerpt_translation": {
+            "text": "Allah hat ihre Herzen versiegelt und (auch) ihr Gehör, und über ihrem Augenlicht befindet sich eine Hülle. Und für sie wird es eine gewaltige Strafe geben.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/7",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "two_faced_mask_or_mirror",
+      "label_ar": "Die doppelgesichtige Maske oder der reflektierende Spiegel",
+      "opens": {
+        "surah": 2,
+        "ayah": 9
+      },
+      "why": "Der Heuchler zeigt täuschend ein Gesicht des Glaubens und verbirgt ein Gesicht des Unglaubens, doch seine Täuschung fällt auf ihn selbst zurück.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:9",
+          "excerpt": "والمخادعة: أن يظهر المخادع لمن يخادعه شيئا, ويبطن خلافه لكي يتمكن من مقصوده ممن",
+          "excerpt_translation": {
+            "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:9",
+          "excerpt": "يعتقدون بجهلهم أنهم يخدعون الله بذلك ، وأن ذلك نافعهم عنده ، وأنه يروج عليه كما",
+          "excerpt_translation": {
+            "text": "Sie möchten Allah und diejenigen, die glauben, betrügen; aber sie betrügen nur sich selbst, und merken es nicht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/9",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In Vers 2:7 haben wir den Haltepunkt dokumentiert, wonach die Versiegelung Herz und Gehör und die Hülle den Blick betrifft, zusammen mit den Aussagen der Altvorderen zur Bedeutung von Versiegelung und Prägung.",
+    "In Vers 2:10 haben wir beide Lesarten – ohne Verdopplung (يكْذِبون) und mit Verdopplung (يُكَذِّبون) – sowie die Erklärung der Exegeten dokumentiert, dass beide Eigenschaften bei den Heuchlern zusammentreffen."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

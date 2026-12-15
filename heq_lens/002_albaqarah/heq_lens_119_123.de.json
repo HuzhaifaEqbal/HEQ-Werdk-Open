@@ -1,0 +1,1409 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "al-Baqara",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "119-123"
+  },
+  "verses": [
+    {
+      "ayah": 119,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِنَّآ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Eine Bekräftigungspartikel, die die Wahrhaftigkeit der Botschaft des Propheten und die Echtheit seiner Sendung mit der Wahrheit bestätigt.",
+          "deep": "Die Einleitung des Verses mit der Bekräftigungspartikel 'inna' und dem Majestäts-Nun zur Bestätigung der Entsendung des Propheten ﷺ mit der aufrichtigen Religion und zur Beseitigung jedes Zweifels.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie ein amtliches königliches Siegel, das den Ursprung der Botschaft und ihre endgültige Verkündung beglaubigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:119",
+              "excerpt": "وهي ترجع إلى ثلاثة أمور: الأول: في نفس إرساله, والثاني: في سيرته وهديه ودله، والثالث: في معرفة ما جاء به من القرآن والسنة",
+              "excerpt_translation": {
+                "text": "Wahrlich, Wir haben dich mit der Wahrheit gesandt als Überbringer froher Botschaft und als Warner. Und du wirst nicht nach den Insassen des Höllenbrandes gefragt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "أَرْسَلْنَـٰكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Wir haben dich als Gesandten mit der Rechtleitung entsandt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "بِٱلْحَقِّ",
+          "role": "Erläuterung",
+          "focus": false,
+          "gloss": "Mit der wahren Religion, gestützt durch Beweise",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "بَشِيرًۭا",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Als Überbringer froher Botschaft an die Gläubigen über reichlichen Lohn und das Paradies.",
+          "deep": "Die erste Aufgabe der Botschaft ist es, denen, die glauben und der Rechtleitung Allahs folgen, die ewige Glückseligkeit und das Wohlgefallen zu verkünden.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Wie ein Bote, der Reisenden auf Wegen der Angst die frohe Botschaft von Sieg und Sicherheit bringt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:119",
+              "excerpt": "بشيرا بالجنة ، ونذيرا من النار",
+              "excerpt_translation": {
+                "text": "Wahrlich, Wir haben dich mit der Wahrheit gesandt als Überbringer froher Botschaft und als Warner. Und du wirst nicht nach den Insassen des Höllenbrandes gefragt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "وَنَذِيرًۭا ۖ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Als Warner, der den Widerspenstigen vor der Strafe Allahs warnt.",
+          "deep": "Die Anfügung der Warnung an die frohe Botschaft sorgt für das Gleichgewicht der Verkündung zwischen Ermutigung für die Gehorsamen und Warnung für die Ungehorsamen.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "Wie eine Alarmglocke, die die Wanderer warnt, bevor sie in den Abgrund stürzen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:119",
+              "excerpt": "وتخويف المعاندين بما ينتظرهم من عذاب الله، ولست -بعد البلاغ- مسئولا عن كفر مَن كفر بك",
+              "excerpt_translation": {
+                "text": "Wahrlich, Wir haben dich mit der Wahrheit gesandt als Überbringer froher Botschaft und als Warner. Und du wirst nicht nach den Insassen des Höllenbrandes gefragt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und du bist nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "تُسْـَٔلُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Du wirst nicht für den Unglauben dessen zur Rechenschaft gezogen, der ungläubig bleibt, nachdem du die Botschaft übermittelt hast.",
+          "deep": "Verneinung der Haftung: Die Aufgabe des Gesandten ist die Übermittlung und Darlegung; es obliegt ihm nicht, die Seelen zu zwingen, und er wird nicht nach dem Schicksal der Verlorenen gefragt.",
+          "interpretations": [
+            {
+              "view": "Die Lesart der Mehrheit mit Damma auf dem Ta als Aussagesatz ('la tus'alu' – du wirst nicht befragt)",
+              "scholar": "At-Tabari",
+              "source_book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:119",
+              "excerpt": "بضم \" التاء \" من \" تسأل \"، ورفع \" اللام \" منها على الخبر",
+              "excerpt_translation": {
+                "text": "Wahrlich, Wir haben dich mit der Wahrheit gesandt als Überbringer froher Botschaft und als Warner. Und du wirst nicht nach den Insassen des Höllenbrandes gefragt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "four_pillars",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:119",
+              "excerpt": "بضم \" التاء \" من \" تسأل \"، ورفع \" اللام \" منها على الخبر",
+              "excerpt_translation": {
+                "text": "Wahrlich, Wir haben dich mit der Wahrheit gesandt als Überbringer froher Botschaft und als Warner. Und du wirst nicht nach den Insassen des Höllenbrandes gefragt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "عَنْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Nach dem Schicksal",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "أَصْحَـٰبِ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Die Bewohner und ständigen Insassen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "ٱلْجَحِيمِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Des lodernden Höllenfeuers",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 120,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَن",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Eine entschiedene, dauerhafte Verneinung ihres Wohlgefallens, es sei denn durch das Aufgeben der Wahrheit und das Folgen ihrer Falschheit.",
+          "deep": "Eine Verneinungspartikel, die das Verb in den Konjunktiv setzt und bekräftigt, dass Juden und Christen niemals zufrieden sein werden, bis der Prophet seine Religion aufgibt und ihrem Glaubensbekenntnis folgt.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Wie ein fest verschlossenes Tor, das sich weder durch Kompromisse noch durch den Verzicht auf Grundsätze öffnen lässt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ولن ترضى عنك -أيها الرسول- اليهود ولا النصارى إلا إذا تركت دينك واتبعتَ دينهم",
+              "excerpt_translation": {
+                "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "تَرْضَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie sind zufrieden und beruhigt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "عَنكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Mit dir, o Gesandter",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْيَهُودُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Leute der verfälschten Tora",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلنَّصَـٰرَىٰ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Die Leute des Evangeliums",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "حَتَّىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Bis zu einem Endpunkt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "تَتَّبِعَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Du gehst auf dem Weg",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مِلَّتَهُمْ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihrer Religion und ihrer Gelüste",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "قُلْ",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein entschiedener Befehl zur Verkündung der Wahrheit und zur Lossagung von ihren Gelüsten.",
+          "deep": "Ein göttlicher Befehl zur Verkündung des Tauhid und der klaren Abgrenzung: Die wahre Rechtleitung ist allein die Rechtleitung Allahs und Seine Botschaft.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Wie die klare Stellungnahme angesichts weltanschaulicher Kompromissforderungen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "قل لهم: إن دين الإسلام هو الدين الصحيح",
+              "excerpt_translation": {
+                "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "إِنَّ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "هُدَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Religion und Wegweisung",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱللَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der höchste Eigenname des wahren Einen, des Schöpfers der Rechtleitung.",
+          "deep": "Die Zuordnung der Rechtleitung zum erhabenen Namen 'Allah' zeigt, dass Er die einzige Quelle der Wahrheit und des geraden Pfades ist.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "قل لهم: إن دين الإسلام هو الدين الصحيح",
+              "excerpt_translation": {
+                "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "هُوَ",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "Er allein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْهُدَىٰ ۗ",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": true,
+          "simple": "Beschränkung der vollkommenen Rechtleitung auf die Religion des Islam; alles andere ist Irrtum.",
+          "deep": "Die Determinierung des Prädikats mit 'al' zusammen mit dem Trennungspronomen 'huwa' beschränkt die wahre Rechtleitung auf die Religion Allahs und zeigt, dass alles andere falsche Gelüste sind.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "Wie der einzige beleuchtete Weg inmitten der Dunkelheit verzweigter Pfade.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:120",
+              "excerpt": "فهذا فيه النهي العظيم, عن اتباع أهواء اليهود والنصارى",
+              "excerpt_translation": {
+                "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "وَلَئِنِ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Und wenn du doch",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "ٱتَّبَعْتَ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Du stimmtest zu und folgtest",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "أَهْوَآءَهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihren falschen Ansichten und Begierden",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "بَعْدَ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Nachdem",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "ٱلَّذِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Welche",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "جَآءَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu dir kam",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "ٱلْعِلْمِ ۙ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Offenbarung und die Gewissheit",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "لَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Für dich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "ٱللَّهِ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs, des allmächtigen Königs, vor dessen Gewalt es keinen Beschützer gibt.",
+          "deep": "Darlegung, dass niemand die Strafe Allahs abwehren kann, wenn der Diener Seinem Befehl zuwiderhandelt und der Laune folgt, nachdem der Beweis erbracht wurde.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ما لك عند الله مِن وليٍّ ينفعك، ولا نصير ينصرك",
+              "excerpt_translation": {
+                "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 28,
+          "text": "مِن",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Irgendeinen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "وَلِىٍّۢ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Keinen Nahestehenden, der deinen Schutz übernimmt oder dir Nutzen bringt.",
+          "deep": "Das umfassende 'min' bekräftigt die entschiedene Verneinung jedes Beschützers oder Helfers, der die Gewalt Allahs abwehren könnte.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Wie das Zerfallen aller Schilde und Festungen vor dem Ratschluss und der Bestimmung Allahs.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ما لك عند الله مِن وليٍّ ينفعك، ولا نصير ينصرك",
+              "excerpt_translation": {
+                "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 30,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "نَصِيرٍ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Einen Helfer, der die Strafe von dir abwehrt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 121,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Diejenigen, die",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَـٰهُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Denen Wir gaben",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Tora und das Evangelium",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يَتْلُونَهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "Sie folgen ihm und handeln nach dem, was darin steht, in wahrer Befolgung und Umsetzung.",
+          "deep": "'At-tilawa' (Verlesen/Befolgen) wurde hier als Befolgen, Handeln nach den eindeutigen Versen und Glauben an die mehrdeutigen erklärt, und es wurde auch gesagt: es ohne Verfälschung zu lesen.",
+          "interpretations": [
+            {
+              "view": "Sie folgen ihm, wie es ihm gebührt, und handeln danach",
+              "scholar": "At-Tabari",
+              "source_book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:121",
+              "excerpt": "والصواب من القول في تأويل ذلك أنه بمعنى: يتبعونه حق اتباعه ، من قول القائل: ما زلت أتلو أثره ، إذا اتبع أثره، (9) لإجماع الحجة من أهل التأويل على أن ذلك تأويله",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, verlesen sie auf wahrhafte Art und Weise. Sie sind jene, die an sie glauben. Und wer sie verleugnet, so sind diese die (wahren) Verlierer.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/121",
+                "level": "meanings"
+              }
+            },
+            {
+              "view": "Sie lesen es, wie es herabgesandt wurde, und verfälschen es nicht",
+              "scholar": "Ibn Mas'ud und eine Gruppe von Gelehrten",
+              "source_book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:121",
+              "excerpt": "يحلون حلاله ويحرمون حرامه ، ويقرءونه كما أنـزل",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, verlesen sie auf wahrhafte Art und Weise. Sie sind jene, die an sie glauben. Und wer sie verleugnet, so sind diese die (wahren) Verlierer.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "book_guidance",
+          "analogy": "Wie ein Reisender, der genau der Spur auf der Karte folgt, um sicher an sein Ziel zu gelangen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:121",
+              "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, verlesen sie auf wahrhafte Art und Weise. Sie sind jene, die an sie glauben. Und wer sie verleugnet, so sind diese die (wahren) Verlierer.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "حَقَّ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Höchste Sorgfalt und Wahrhaftigkeit in Befolgung und Gehorsam.",
+          "deep": "Ein bekräftigendes inneres Objekt (Maf'ul mutlaq), das den höchsten Grad der Einhaltung der Bestimmungen des Buches ohne Verfälschung oder Verheimlichung ausdrückt.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Wie die strenge Einhaltung aller Vorschriften ohne die geringste Verletzung irgendeines Artikels.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:121",
+              "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, verlesen sie auf wahrhafte Art und Weise. Sie sind jene, die an sie glauben. Und wer sie verleugnet, so sind diese die (wahren) Verlierer.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "تِلَاوَتِهِۦٓ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Seine Befolgung und seine Lesung",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Jene, die ihm wahrhaftig folgen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "يُؤْمِنُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie glauben daran und fügen sich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "بِهِۦ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "An das Buch und an Muhammad",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَمَن",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Und wer",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "يَكْفُرْ",
+          "role": "Bedingung",
+          "focus": false,
+          "gloss": "Leugnet und verfälscht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "بِهِۦ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Das Buch",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "فَأُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "So sind jene Leugner",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "هُمُ",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "Sie ganz besonders",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْخَـٰسِرُونَ",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": true,
+          "simple": "Beschränkung des vollständigen und dauerhaften Verlustes auf diejenigen, die leugnen und ungläubig sind.",
+          "deep": "Die Determinierung von 'die Verlierer' mit 'al' zusammen mit dem Trennungspronomen zeigt, dass ihr Verlust der vollkommene Verlust ist, nach dem es keinen Gewinn mehr gibt.",
+          "interpretations": [],
+          "motif": "balance_to_zero",
+          "analogy": "Wie ein Kaufmann, der seine kostbare Ware gegen wertlosen Schutt eintauschte und völlig bankrottging.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:121",
+              "excerpt": "ومن يكفر به فأولئك هم أشد الناس خسرانًا عند الله",
+              "excerpt_translation": {
+                "text": "Diejenigen, denen Wir die Schrift gegeben haben, verlesen sie auf wahrhafte Art und Weise. Sie sind jene, die an sie glauben. Und wer sie verleugnet, so sind diese die (wahren) Verlierer.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 122,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰبَنِىٓ",
+          "role": "Anrede (Vokativ)",
+          "focus": true,
+          "simple": "Ein Anruf zur Erinnerung an ihre edle Abstammung vom Propheten Allahs Ya'qub.",
+          "deep": "Wiederholung des Anrufs, um ihr Mitgefühl zu wecken und sie an den Vorzug ihrer rechtschaffenen Vorväter zu erinnern, damit sie ihnen im Glauben und in der Hingabe an die Wahrheit nachfolgen.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Wie jemand, der die Kinder an den edlen Ruhm ihres Vaters erinnert, damit sie ihrer Verantwortung gerecht werden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:122",
+              "excerpt": "وتذكير منه لهم ما سلف من أياديه إليهم في صنعه بأوائلهم ، استعطافا منه لهم على دينه وتصديق رسوله محمد صلى الله عليه وسلم",
+              "excerpt_translation": {
+                "text": "O Kinder Israils, gedenkt Meiner Gunst, die Ich euch erwiesen habe, und dass Ich euch vor den (anderen) Weltenbewohnern bevorzugte.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/122",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "إِسْرَٰٓءِيلَ",
+          "role": "Erläuterung",
+          "focus": false,
+          "gloss": "Jakob (Friede sei mit ihm)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱذْكُرُوا۟",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein Befehl, sich der Wohltaten im Herzen zu erinnern und für sie durch Taten und Glauben zu danken.",
+          "deep": "Ein wiederholter Befehl zur Bekräftigung und Ermunterung, für die Gnade Allahs zu danken, dem schriftunkundigen Propheten zu folgen und vor dem Verheimlichen seiner Beschreibung zu warnen.",
+          "interpretations": [],
+          "motif": "praise_gratitude",
+          "analogy": "Wie ein eindringlicher, wiederholter Ruf an den Achtlosen, damit er aufmerkt, bevor die Gelegenheit vorüber ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:122",
+              "excerpt": "قد تقدم نظير هذه الآية في صدر السورة ، وكررت هاهنا للتأكيد والحث على اتباع الرسول النبي الأمي",
+              "excerpt_translation": {
+                "text": "O Kinder Israils, gedenkt Meiner Gunst, die Ich euch erwiesen habe, und dass Ich euch vor den (anderen) Weltenbewohnern bevorzugte.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/122",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "نِعْمَتِىَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Meine Güte und Meine Fürsorge",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱلَّتِىٓ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Welche",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "أَنْعَمْتُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Ich euch aus Huld erwies",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "عَلَيْكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Euch und euren Vätern",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "وَأَنِّى",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und dass Ich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "فَضَّلْتُكُمْ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Ich habe euch durch Prophetentum und Bücher vor den Menschen eurer Zeit ausgezeichnet.",
+          "deep": "Erinnerung an die historische Bevorzugung vor den Völkern ihrer Zeit durch die Vielzahl an Gesandten und Büchern, damit dies ein Antrieb sei, dem abschließenden Gesandten zu folgen.",
+          "interpretations": [],
+          "motif": "pure_olive_branch",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:122",
+              "excerpt": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، وأني فَضَّلتكم على عالَمي زمانكم بكثرة أنبيائكم، وما أُنزل عليهم من الكتب",
+              "excerpt_translation": {
+                "text": "O Kinder Israils, gedenkt Meiner Gunst, die Ich euch erwiesen habe, und dass Ich euch vor den (anderen) Weltenbewohnern bevorzugte.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/122",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Über",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱلْعَـٰلَمِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Weltenbewohner eurer Zeit",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 123,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَٱتَّقُوا۟",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Hütet euch und errichtet zwischen euch und der Strafe jenes Tages einen Schutz.",
+          "deep": "Ein Befehl zur Taqwa und eine Warnung vor den Schrecken des Tages der Auferstehung – wiederholt, um das Abreißen aller Verwandtschaftsbande und Vermittlungen zu betonen.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Wie ein Schild, hinter dem man sich vor den harten Schlägen des Tages der Abrechnung schützt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:123",
+              "excerpt": "وهذه الآية ترهيب من الله جل ثناؤه للذين سلفت عظته إياهم بما وعظهم به في الآية قبلها",
+              "excerpt_translation": {
+                "text": "Und hütet euch vor einem Tag, an dem keine Seele etwas anstelle einer anderen übernehmen kann und von ihr keine Ersatzleistung angenommen wird, noch Fürsprache ihr nützt; und sie (auch) nicht unterstützt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/123",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "يَوْمًۭا",
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "focus": false,
+          "gloss": "Einen gewaltigen, überaus schrecklichen Tag",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "لَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Kein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "تَجْزِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie leistet Genugtuung oder nützt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "نَفْسٌ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": false,
+          "gloss": "Irgendeine gläubige oder nahestehende Seele",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Für",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "نَّفْسٍۢ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": false,
+          "gloss": "Einer sündigen Seele",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "شَيْـًۭٔا",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": false,
+          "gloss": "Etwas, selbst wenn es noch so gering wäre",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "يُقْبَلُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Es wird angenommen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مِنْهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von jener Seele",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "عَدْلٌۭ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": true,
+          "simple": "Ein Lösegeld und ein Gegenwert, mit dem sich die Seele vom Höllenfeuer freikauft.",
+          "deep": "'Al-'adl' ist hier das gleichwertige Lösegeld: An jenem Tag nimmt Allah kein Vermögen und keinen Ersatz an, um den Sünder vor der Strafe des Jenseits zu retten.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "Wie ein strenges Gericht, das finanzielle Kautionen völlig ablehnt und allein das persönliche Handeln berücksichtigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:123",
+              "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها",
+              "excerpt_translation": {
+                "text": "Und hütet euch vor einem Tag, an dem keine Seele etwas anstelle einer anderen übernehmen kann und von ihr keine Ersatzleistung angenommen wird, noch Fürsprache ihr nützt; und sie (auch) nicht unterstützt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/123",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "تَنفَعُهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Es nützt ihr",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "شَفَـٰعَةٌۭ",
+          "role": "Unbestimmtheit zur Vielfalt",
+          "focus": true,
+          "simple": "Keine Vermittlung wehrt die Strafe von ihr ab ohne die Erlaubnis Allahs.",
+          "deep": "Verneinung eigenmächtiger Fürsprache, auf die sich die Kinder Israels wegen ihrer Verwandtschaft zu den Propheten ohne Glauben und rechtschaffene Taten verließen.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "Wie das Wegfallen aller Vermittlungen, wenn der Angeklagte allein vor einem Richter steht, der das Geheime und noch Verborgenere kennt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:123",
+              "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها",
+              "excerpt_translation": {
+                "text": "Und hütet euch vor einem Tag, an dem keine Seele etwas anstelle einer anderen übernehmen kann und von ihr keine Ersatzleistung angenommen wird, noch Fürsprache ihr nützt; und sie (auch) nicht unterstützt werden.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/123",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "هُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "يُنصَرُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie werden gewaltsam vor der Strafe Allahs bewahrt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Genügt die bloße Zugehörigkeit zu den Propheten für die Rettung ohne Befolgung der Offenbarung und rechtschaffene Taten?",
+    "options": [
+      {
+        "text": "Ja, die bloße Abstammung von den Propheten und Rechtschaffenen garantiert Rettung und Fürsprache am Tag der Auferstehung.",
+        "correct": false
+      },
+      {
+        "text": "Die Rettung wird durch bloße formale Zustimmung und Nachgiebigkeit gegenüber den Leuten der Schrift erlangt, selbst auf Kosten der Grundsätze.",
+        "correct": false
+      },
+      {
+        "text": "Nein, die Rettung ist an die Befolgung der Rechtleitung Allahs und die wahrhaftige Befolgung Seines Buches ohne Verfälschung und ohne Verlass auf Vermittlung geknüpft.",
+        "correct": true
+      },
+      {
+        "text": "Die früheren Bücher wurden vollständig aufgehoben und unter ihren Anhängern gab es niemals einen aufrichtigen Gläubigen.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Betrachte die Verse, um zu sehen, wie der Koran entschied, dass die Rechtleitung allein die Rechtleitung Allahs ist und dass wahrhaftige Rezitation vollkommene Befolgung erfordert.",
+    "inspect": [
+      {
+        "position": 1,
+        "ayah": 119,
+        "word": "إِنَّآ أَرْسَلْنَـٰكَ بِٱلْحَقِّ",
+        "label": "Bekräftigung des Ursprungs der Botschaft und der Verkündung des abschließenden Propheten.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 10,
+        "ayah": 120,
+        "word": "قُلْ إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ",
+        "label": "Verkündung der klaren Abgrenzung und Beschränkung der wahren Rechtleitung auf die Rechtleitung Allahs.",
+        "motif": "book_guidance"
+      },
+      {
+        "position": 4,
+        "ayah": 121,
+        "word": "يَتْلُونَهُۥ حَقَّ تِلَاوَتِهِۦٓ",
+        "label": "Der Maßstab aufrichtigen Glaubens durch das Handeln nach den eindeutigen Versen und vollkommene Befolgung.",
+        "motif": "four_pillars"
+      },
+      {
+        "position": 3,
+        "ayah": 122,
+        "word": "ٱذْكُرُوا۟ نِعْمَتِىَ",
+        "label": "Wiederholung der Ermahnung und Warnung vor dem Schrecken eines Tages, an dem eigenmächtige Fürsprachen abreißen.",
+        "motif": "repentance_dawn"
+      }
+    ],
+    "salvation": {
+      "action": "Festhalten an der herabgesandten Offenbarung, ihre wahrhaftige Befolgung durch rechtschaffene Taten und kein Verlassen auf Wünsche oder Abstammung.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:121",
+          "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه",
+          "excerpt_translation": {
+            "text": "Diejenigen, denen Wir die Schrift gegeben haben, verlesen sie auf wahrhafte Art und Weise. Sie sind jene, die an sie glauben. Und wer sie verleugnet, so sind diese die (wahren) Verlierer.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/121",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:122",
+          "excerpt": "قد تقدم نظير هذه الآية في صدر السورة ، وكررت هاهنا للتأكيد والحث على اتباع الرسول النبي الأمي",
+          "excerpt_translation": {
+            "text": "O Kinder Israils, gedenkt Meiner Gunst, die Ich euch erwiesen habe, und dass Ich euch vor den (anderen) Weltenbewohnern bevorzugte.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/122",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "look_around",
+      "trigger": "إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ",
+      "explanation": "Bewusstsein für die klare Abgrenzung der Wahrheit und die Standhaftigkeit auf dem geraden Pfad angesichts der Gelüste und des Drucks der Irreführenden.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:120",
+          "excerpt": "فهذا فيه النهي العظيم, عن اتباع أهواء اليهود والنصارى",
+          "excerpt_translation": {
+            "text": "Und weder die Juden noch die Christen werden mit dir zufrieden sein, bis du ihrer Glaubensgemeinschaft folgst. Sag: „Wahrlich, die Rechtleitung Allahs ist die (wahre) Rechtleitung.“ Wenn du jedoch ihren Neigungen folgst nach dem, was dir an Wissen zugekommen ist, so wirst du vor Allah weder Schutzherrn noch Helfer haben.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/120",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "salvation_shield",
+      "trigger": "وَٱتَّقُوا۟ يَوْمًۭا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍۢ شَيْـًۭٔا",
+      "explanation": "Schutz durch Taqwa gegenüber Allah und rechtschaffene Taten vor dem Tag der Auferstehung, an dem weder Lösegeld noch Fürsprache nützen.",
+      "sources": [
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "2:123",
+          "excerpt": "وهذه الآية ترهيب من الله جل ثناؤه للذين سلفت عظته إياهم بما وعظهم به في الآية قبلها",
+          "excerpt_translation": {
+            "text": "Und hütet euch vor einem Tag, an dem keine Seele etwas anstelle einer anderen übernehmen kann und von ihr keine Ersatzleistung angenommen wird, noch Fürsprache ihr nützt; und sie (auch) nicht unterstützt werden.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/123",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

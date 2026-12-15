@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "motifs_version": 1,
+  "updated_at": "2026-11-09T17:00:00Z",
+  "cdn_base_url": "",
+  "notes": "Trage beim Hochladen der Dateien auf BunnyCDN den Ordner-Link in cdn_base_url oder in der Umgebungsvariable HEQ_LENS_CDN_URL auf Render ein und erhöhe die Zahl von version um 1, damit die App die Aktualisierungen automatisch herunterlädt."
+}

@@ -1,0 +1,1668 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "al-Baqara",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "129-134"
+  },
+  "verses": [
+    {
+      "ayah": 129,
+      "words": [
+        {
+          "i": 1,
+          "text": "رَبَّنَا",
+          "role": "Anrede (Vokativ)",
+          "focus": false,
+          "gloss": "O unser Herr",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "وَٱبْعَثْ",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ein Bittgebet, Er möge unter den Bewohnern Mekkas einen Propheten aus ihrer Mitte senden.",
+          "deep": "Das Bittgebet der beiden Freunde Allahs, Ibrahim und Isma'il, um die Entsendung des Propheten Muhammad ﷺ – und Allah erhörte ihr Bittgebet.",
+          "interpretations": [],
+          "motif": "dua_hands_ascend",
+          "analogy": "Wie die Bitte um Entsendung eines erfahrenen Lehrers aus derselben Umgebung, damit das Volk ihn versteht und ihm folgt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:129",
+              "excerpt": "وقد وافقت هذه الدعوة المستجابة قدر الله السابق في تعيين محمد صلوات الله وسلامه عليه رسولا",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "فِيهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Unter den Bewohnern dieses Landes und unserer Nachkommenschaft",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَسُولًۭا",
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "focus": true,
+          "simple": "Einen gewaltigen Gesandten, nämlich das Siegel der Propheten, Muhammad ﷺ.",
+          "deep": "Indeterminiertheit zur Ehrung: einen Gesandten in ihrer Sprache und aus ihrer Mitte, damit ihr Rang erhöht werde und es ihnen leichter falle, seinem Ruf zu folgen.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Aus ihrer eigenen Mitte und ihrem eigenen Volk",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَتْلُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Er verliest und übermittelt",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "عَلَيْهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Über sie",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ءَايَـٰتِكَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Die Verse des gewaltigen Korans",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَيُعَلِّمُهُمُ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Er erklärt und lehrt sie das tiefe Verständnis der Bedeutungen des Korans und des Gesetzes.",
+          "deep": "Die Anfügung des Lehrens an das Verlesen zeigt, dass das Ziel nicht das bloße Aufsagen des Wortlauts ist, sondern das Verständnis der Bedeutungen, das Nachsinnen über die Urteile und das Handeln danach.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Wie jemand, der dir den Text übergibt und dir zugleich seine Bedeutungen und die Geheimnisse seiner Anwendung darlegt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:129",
+              "excerpt": "لفظا, وحفظا, وتحفيظا { وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ } معنى",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Der herabgesandte Koran",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَٱلْحِكْمَةَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Die prophetische Sunna und das Verständnis der Ziele der Scharia.",
+          "deep": "Weisheit (Hikma) ist die Kenntnis der Geheimnisse der Gesetzgebung und das Setzen der Dinge an ihren rechten Platz; sie wurde als die prophetische Sunna erklärt, die den Koran erläutert.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Wie eine präzise Waage, die die Anwendung von Wissen in den Situationen des Lebens regelt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَيُزَكِّيهِمْ ۚ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": true,
+          "simple": "Er läutert ihre Seelen von Beigesellung und schlechten Charakterzügen.",
+          "deep": "Läuterung (Tazkiya) ist Reinigung und Wachstum durch Tauhid, rechtschaffene Taten und edle Charaktereigenschaften nach der Berichtigung des Glaubens.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "Wie das Reinigen eines weißen Gewandes von jedem Makel, damit es noch strahlender und frischer wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "إِنَّكَ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Gewiss, Du",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "أَنتَ",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "Du allein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْعَزِيزُ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der Starke, Überlegene, dem sich nichts widersetzen kann.",
+          "deep": "Einer der schönsten Namen Allahs: der Besitzer von Macht und Erhabenheit, der Seinen Befehl durchsetzt und jeden Widerspenstigen bezwingt.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "إنك أنت العزيز الذي لا يمتنع عليه شيء، الحكيم الذي يضع الأشياء في مواضعها",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "ٱلْحَكِيمُ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der die Dinge an ihren gebührenden Platz setzt.",
+          "deep": "Einer der schönsten Namen Allahs: der Weise in Seiner Lenkung, Seiner Gesetzgebung und der Entsendung der Gesandten zu ihren vorherbestimmten Zeiten.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "إنك أنت العزيز الذي لا يمتنع عليه شيء، الحكيم الذي يضع الأشياء في مواضعها",
+              "excerpt_translation": {
+                "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 130,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَمَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und niemand",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "يَرْغَبُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Er verschmäht und wendet sich ab von der Religion des Tauhid.",
+          "deep": "'Ar-raghba 'an asch-schai'' bedeutet das Abwenden und Verschmähen einer Sache; eine missbilligende rhetorische Frage, die verneint, dass ein Vernünftiger sich von der Religion Ibrahims abwenden würde.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Wie jemand, der eine klare, süße Quelle ablehnt, um stattdessen salziges, fauliges Wasser zu trinken.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولا أحد يُعرض عن دين إبراهيم -وهو الإسلام- إلا سفيه جاهل",
+              "excerpt_translation": {
+                "text": "Und wer verschmäht die Glaubensrichtung Ibrahims außer dem, der sich selbst zum Toren macht? Und Wir haben ihn (also Ibrahim) ja bereits im Diesseits auserwählt, und im Jenseits gehört er gewiss zu den Rechtschaffenen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/130",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Für",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مِّلَّةِ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Religion, Gesetz und Tauhid",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "Erläuterung",
+          "focus": false,
+          "gloss": "Ibrahim, der Freund Allahs",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِلَّا",
+          "role": "Ausnahme",
+          "focus": false,
+          "gloss": "Außer",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "سَفِهَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Er verkannte den Wert seiner Seele, erniedrigte sie und gab sich für sie mit dem Niedrigen zufrieden.",
+          "deep": "Torheit (Safah) ist Mangel an Verstand: Wer sich vom Tauhid abwendet, richtet seine Seele zugrunde und verkauft sie in einem verlustreichen, betrügerischen Geschäft.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Wie ein Kaufmann, der sein goldenes Vermögen verschleudert, um dafür wertlosen Staub zu kaufen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:130",
+              "excerpt": "أي: جهلها وامتهنها, ورضي لها بالدُّون, وباعها بصفقة المغبون",
+              "excerpt_translation": {
+                "text": "Und wer verschmäht die Glaubensrichtung Ibrahims außer dem, der sich selbst zum Toren macht? Und Wir haben ihn (also Ibrahim) ja bereits im Diesseits auserwählt, und im Jenseits gehört er gewiss zu den Rechtschaffenen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/130",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "نَفْسَهُۥ ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sein eigenes Wesen und seinen Verstand",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَلَقَدِ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Bei Allah, wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱصْطَفَيْنَـٰهُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Wir haben ihn im Diesseits als Propheten und Freund auserwählt und erkoren.",
+          "deep": "Erwählung (Istifa') ist die reinste Auswahl: Allah erwählte Ibrahim im Diesseits zum Imam für die Menschen und zum wahrhaftigen Gesandten.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Wie das Auswählen des einzigartigen Juwels unter allen anderen Steinen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولقد اخترنا إبراهيم في الدنيا نبيًّا ورسولا وإنه في الآخرة لمن الصالحين",
+              "excerpt_translation": {
+                "text": "Und wer verschmäht die Glaubensrichtung Ibrahims außer dem, der sich selbst zum Toren macht? Und Wir haben ihn (also Ibrahim) ja bereits im Diesseits auserwählt, und im Jenseits gehört er gewiss zu den Rechtschaffenen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/130",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱلدُّنْيَا ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Das diesseitige Leben",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "وَإِنَّهُۥ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Und gewiss, er",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلْـَٔاخِرَةِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die jenseitige Wohnstätte",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "لَمِنَ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Gehört wahrlich zu",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "ٱلصَّـٰلِحِينَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Zu den Bewohnern der höchsten Stufen in der Glückseligkeit des Paradieses.",
+          "deep": "Zu den Rechtschaffenen im Jenseits zu gehören bedeutet, das Wohlgefallen Allahs zu gewinnen und die höchsten Ränge des Paradieses mit den Propheten und Wahrhaftigen zu erreichen.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Wie die hohe Stellung, mit der die Treuen nach einer langen Reise der Geduld belohnt werden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولقد اخترنا إبراهيم في الدنيا نبيًّا ورسولا وإنه في الآخرة لمن الصالحين",
+              "excerpt_translation": {
+                "text": "Und wer verschmäht die Glaubensrichtung Ibrahims außer dem, der sich selbst zum Toren macht? Und Wir haben ihn (also Ibrahim) ja bereits im Diesseits auserwählt, und im Jenseits gehört er gewiss zu den Rechtschaffenen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/130",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 131,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِذْ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Als",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sagte",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Zu Ibrahim",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَبُّهُۥٓ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Sein Schöpfer und Erzieher",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "أَسْلِمْ ۖ",
+          "role": "Befehl (Imperativ)",
+          "focus": true,
+          "simple": "Ergib dich aufrichtig Allah und füge dich Seinem Befehl ohne Zögern.",
+          "deep": "Ein göttlicher Befehl zur vollkommenen Hingabe, Unterwerfung und Aufrichtigkeit in der Anbetung Allahs allein, ohne Teilhaber.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Wie der Befehl des Anführers zu bedingungslosem Gehorsam gegenüber dem Banner der Wahrheit ohne jedes Zögern.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:131",
+              "excerpt": "أي : أمره الله بالإخلاص له والاستسلام والانقياد ، فأجاب إلى ذلك شرعا وقدرا",
+              "excerpt_translation": {
+                "text": "Als sein Herr zu ihm sagte: „Sei (ein Mir) ergeben(er Muslim)!“, sagte er: „Ich habe mich dem Herrn der Weltenbewohner ergeben.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/131",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Da antwortete er unverzüglich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أَسْلَمْتُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Ich habe mich in Aufrichtigkeit, Tauhid und Liebe ergeben und unterworfen.",
+          "deep": "Rasche und unmittelbare Antwort: So waren reiner Tauhid und Hingabe an Allah die Wesensart und beständige Eigenschaft des Freundes Allahs.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Wie die Reaktion eines treuen Soldaten auf den Ruf der Pflicht im Bruchteil einer Sekunde.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:131",
+              "excerpt": "إخلاصا وتوحيدا, ومحبة, وإنابة فكان التوحيد لله نعته",
+              "excerpt_translation": {
+                "text": "Als sein Herr zu ihm sagte: „Sei (ein Mir) ergeben(er Muslim)!“, sagte er: „Ich habe mich dem Herrn der Weltenbewohner ergeben.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/131",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "لِرَبِّ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Dem Schöpfer und Herrn",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلْعَـٰلَمِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Aller Geschöpfe",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 132,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَوَصَّىٰ",
+          "role": "other",
+          "focus": true,
+          "simple": "Er legte seinen Söhnen vor seinem Tod den Tauhid und den Islam ans Herz.",
+          "deep": "Das Vermächtnis der Religion ist das größte Erbe, das Väter ihren Kindern hinterlassen: Ibrahim bewahrte es und vermachte es seinen Söhnen, damit es ein bleibendes Wort sei.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "Wie der kostbarste Schatz und das wichtigste Vermächtnis, das ein Vater seinen geliebten Kindern anvertraut, um sie vor dem Verlust zu bewahren.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:132",
+              "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم",
+              "excerpt_translation": {
+                "text": "Und Ibrahim befahl dies(e Worte auch) seinen Söhnen an - (er) und (ebenfalls) Ya'qub (sagten): „O meine Kinder, Allah hat euch die Religion auserwählt; so sterbt denn nicht, außer (Ihm ergebene) Muslime zu sein!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/132",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "بِهَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Dieses Glaubensbekenntnis und dieses Wort ('Ich habe mich dem Herrn der Welten ergeben')",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "إِبْرَٰهِـۧمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Des Freundes Allahs – Friede sei mit ihm",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "بَنِيهِ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Seinen Söhnen Isma'il, Ishaq und den anderen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَيَعْقُوبُ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und ebenso vermachte es Ya'qub seinen Söhnen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَـٰبَنِىَّ",
+          "role": "Anrede (Vokativ)",
+          "focus": false,
+          "gloss": "O meine Söhne",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهَ",
+          "role": "Name Allahs",
+          "focus": true,
+          "simple": "Der erhabene Name Allahs: der Gesetzgeber, der die Religion für Seine Diener auserwählte.",
+          "deep": "Eine Erinnerung an die Söhne, dass die Religion eine Gabe Allahs, des Allerhöchsten, Allmächtigen, ist, die man nicht vernachlässigen darf.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين",
+              "excerpt_translation": {
+                "text": "Und Ibrahim befahl dies(e Worte auch) seinen Söhnen an - (er) und (ebenfalls) Ya'qub (sagten): „O meine Kinder, Allah hat euch die Religion auserwählt; so sterbt denn nicht, außer (Ihm ergebene) Muslime zu sein!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/132",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "ٱصْطَفَىٰ",
+          "role": "other",
+          "focus": true,
+          "simple": "Er hat diese aufrichtige Religion für euch auserwählt und an ihr Wohlgefallen gefunden.",
+          "deep": "Die Erwählung der Religion ist eine gewaltige Gnade: Allah hat für euch die Religion des Islam erwählt, so sucht kein anderes Gesetz und keinen anderen Weg.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie eine königliche Krone, die nur den Edelsten der Auserwählten verliehen wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين",
+              "excerpt_translation": {
+                "text": "Und Ibrahim befahl dies(e Worte auch) seinen Söhnen an - (er) und (ebenfalls) Ya'qub (sagten): „O meine Kinder, Allah hat euch die Religion auserwählt; so sterbt denn nicht, außer (Ihm ergebene) Muslime zu sein!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/132",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "لَكُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Euch",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱلدِّينَ",
+          "role": "Bestimmtheit",
+          "focus": false,
+          "gloss": "Die wahre Religion des Islam",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "فَلَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "So hütet euch davor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "تَمُوتُنَّ",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Bleibt standhaft auf dem Islam, damit euch der Tod nicht überrascht, außer ihr befindet euch auf ihm.",
+          "deep": "Ein durch das schwere Bekräftigungs-Nun verstärktes Verbot, auf etwas anderem als dem Islam zu sterben; gemeint ist das beständige Festhalten am Glauben in jedem Augenblick, weil der Tod plötzlich kommt.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Wie das Festhalten am Rettungsseil während der gesamten Reise bis zur sicheren Ankunft an Land.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:132",
+              "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم",
+              "excerpt_translation": {
+                "text": "Und Ibrahim befahl dies(e Worte auch) seinen Söhnen an - (er) und (ebenfalls) Ya'qub (sagten): „O meine Kinder, Allah hat euch die Religion auserwählt; so sterbt denn nicht, außer (Ihm ergebene) Muslime zu sein!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/132",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "إِلَّا",
+          "role": "Einschränkung / Ausschließlichkeit",
+          "focus": false,
+          "gloss": "Außer in einem einzigen Zustand",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَأَنتُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Während ihr",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "مُّسْلِمُونَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Aufrichtige Monotheisten seid, die sich Allah und Seinem Gesetz ergeben haben.",
+          "deep": "Die monotheistischen Muslime sind die Erfolgreichen: Verlasst den Islam nicht in den Tagen eures Lebens, damit ihr auf ihm sterbt und in Sicherheit auferweckt werdet.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Wie ein Schutzschild, den der Kämpfer nicht ablegt, bis der Krieg zu Ende ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين",
+              "excerpt_translation": {
+                "text": "Und Ibrahim befahl dies(e Worte auch) seinen Söhnen an - (er) und (ebenfalls) Ya'qub (sagten): „O meine Kinder, Allah hat euch die Religion auserwählt; so sterbt denn nicht, außer (Ihm ergebene) Muslime zu sein!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/132",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 133,
+      "words": [
+        {
+          "i": 1,
+          "text": "أَمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Oder wart ihr etwa",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "كُنتُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihr seid",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "شُهَدَآءَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Anwesende Zeugen des Vermächtnisses Ya'qubs an seine Söhne bei seinem Tod?",
+          "deep": "Eine missbilligende rhetorische Frage, die die Behauptung der Juden und Christen widerlegt, Ya'qub und seine Söhne seien auf etwas anderem als dem Islam und dem reinen Tauhid gestorben.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Wie jemand, der behauptet, ein geheimes Testament zu kennen, bei dessen Niederschrift und Versammlung er gar nicht anwesend war.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:133",
+              "excerpt": "ولما كان اليهود يزعمون أنهم على ملة إبراهيم, ومن بعده يعقوب, قال تعالى منكرا عليهم: { أَمْ كُنْتُمْ شُهَدَاءَ } أي: حضورا",
+              "excerpt_translation": {
+                "text": "Oder wart ihr etwa (als) Zeugen (zugegen), als Ya'qub der Tod nahte? Als er zu seinen Söhnen sagte: „Wem werdet ihr nach mir dienen?“ Sie sagten: „Wir werden deinem Anbetungswürdigen und dem Anbetungswürdigen deiner Vorväter Ibrahim, lsma'il und Ishaq dienen, dem ein(zig)en Anbetungswürdigen, und Ihm sind wir (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/133",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "إِذْ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Als",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "حَضَرَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Er nahte und seine Zeichen traten ein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَعْقُوبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ya'qub (Israel) – Friede sei mit ihm",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ٱلْمَوْتُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Die Vorzeichen des Todes",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "إِذْ",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Als",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Er fragte prüfend und um Gewissheit zu erlangen",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "لِبَنِيهِ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Zu seinen Söhnen, den Stammvätern",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "تَعْبُدُونَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Eine Prüfungs- und Bestätigungsfrage nach der Standhaftigkeit im Tauhid nach seinem Tod.",
+          "deep": "Die Sorge der Propheten um die größte Angelegenheit beim Abschied vom Diesseits: die Unversehrtheit des Glaubens ihrer Kinder und die Vergewisserung, dass sie bei der Anbetung Allahs allein bleiben.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Wie ein sorgsamer Heerführer, der die Stellungen seines Heeres überprüft, bevor er vom Pferd steigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "Oder wart ihr etwa (als) Zeugen (zugegen), als Ya'qub der Tod nahte? Als er zu seinen Söhnen sagte: „Wem werdet ihr nach mir dienen?“ Sie sagten: „Wir werden deinem Anbetungswürdigen und dem Anbetungswürdigen deiner Vorväter Ibrahim, lsma'il und Ishaq dienen, dem ein(zig)en Anbetungswürdigen, und Ihm sind wir (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/133",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "مِنۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Von",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "بَعْدِى",
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "focus": false,
+          "gloss": "Nach meinem Tod",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "قَالُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Da antworteten sie einmütig",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "نَعْبُدُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Wir widmen Ihm allein Anbetung, Verehrung und Unterwerfung.",
+          "deep": "Ein offenes Bekenntnis zum Tauhid: Anbetung darf allein dem wahren Einen, dem Herrn der rechtschaffenen Väter, entgegengebracht werden.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Wie ein entschiedener Treueeid auf das rechte Banner ohne jede Abweichung.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "Oder wart ihr etwa (als) Zeugen (zugegen), als Ya'qub der Tod nahte? Als er zu seinen Söhnen sagte: „Wem werdet ihr nach mir dienen?“ Sie sagten: „Wir werden deinem Anbetungswürdigen und dem Anbetungswürdigen deiner Vorväter Ibrahim, lsma'il und Ishaq dienen, dem ein(zig)en Anbetungswürdigen, und Ihm sind wir (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/133",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "إِلَـٰهَكَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Dein wahrer Angebeteter",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "وَإِلَـٰهَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und der Angebetete",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "ءَابَآئِكَ",
+          "role": "Genitivverbindung (Idāfa)",
+          "focus": false,
+          "gloss": "Deiner reinen Vorväter",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "Apposition (Badal)",
+          "focus": false,
+          "gloss": "Ibrahim, der Großvater",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَإِسْمَـٰعِيلَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Isma'il, sein Onkel, der nach dem Prinzip der Vorherrschaft zu den Vätern gezählt wurde",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "وَإِسْحَـٰقَ",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und Ishaq, sein Vater",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "إِلَـٰهًۭا",
+          "role": "Apposition (Badal)",
+          "focus": false,
+          "gloss": "Als Angebeteten",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "وَٰحِدًۭا",
+          "role": "Bekräftigung",
+          "focus": true,
+          "simple": "Einen Einzigen, der keinen Teilhaber und keinen Ebenbürtigen hat.",
+          "deep": "Bekräftigung des reinen Tauhid und Verneinung jeder Beigesellung oder Mehrzahl im Angebeteten – und das ist die Religion aller Propheten.",
+          "interpretations": [],
+          "motif": "allah_rope",
+          "analogy": "Wie ein Herz, das nur in einer einzigen reinen Liebe schlägt, an der niemand sonst Anteil hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "Oder wart ihr etwa (als) Zeugen (zugegen), als Ya'qub der Tod nahte? Als er zu seinen Söhnen sagte: „Wem werdet ihr nach mir dienen?“ Sie sagten: „Wir werden deinem Anbetungswürdigen und dem Anbetungswürdigen deiner Vorväter Ibrahim, lsma'il und Ishaq dienen, dem ein(zig)en Anbetungswürdigen, und Ihm sind wir (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/133",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Und wir",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihm allein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "مُسْلِمُونَ",
+          "role": "Eigenschaft / Attribut",
+          "focus": true,
+          "simple": "Ergeben und unterworfen in Seinem Gehorsam durch den Tauhid.",
+          "deep": "Eine endgültige Bestätigung, dass die Religion Ya'qubs und seiner Söhne der Islam und die Hingabe an Allah war – weder Judentum noch Christentum.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "Wie die Verkündung der gemeinsamen Glaubensidentität aller Propheten und ihrer aufrichtigen Anhänger.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك",
+              "excerpt_translation": {
+                "text": "Oder wart ihr etwa (als) Zeugen (zugegen), als Ya'qub der Tod nahte? Als er zu seinen Söhnen sagte: „Wem werdet ihr nach mir dienen?“ Sie sagten: „Wir werden deinem Anbetungswürdigen und dem Anbetungswürdigen deiner Vorväter Ibrahim, lsma'il und Ishaq dienen, dem ein(zig)en Anbetungswürdigen, und Ihm sind wir (ergebene) Muslime.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/133",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 134,
+      "words": [
+        {
+          "i": 1,
+          "text": "تِلْكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Jene genannten Propheten",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "أُمَّةٌۭ",
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "focus": false,
+          "gloss": "Eine edle, bedeutende Gemeinschaft",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "قَدْ",
+          "role": "Bekräftigung",
+          "focus": false,
+          "gloss": "Wahrlich",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "خَلَتْ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "Sie ist dahingegangen und zu ihrem Herrn und ihrer Vergeltung gelangt.",
+          "deep": "Darlegung, dass die Lebenszeiten der früheren Propheten vergangen sind und dass die Berufung der Nachkommen auf sie ohne rechtschaffene Taten eine leere, haltlose Hoffnung ist.",
+          "interpretations": [],
+          "motif": "four_pillars",
+          "analogy": "Wie eine Karawane, die vorübergezogen ist und ihre Reise beendet hat, sodass die Nachkommenden ihren Reiseproviant selbst zubereiten müssen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:134",
+              "excerpt": "لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له",
+              "excerpt_translation": {
+                "text": "Dies ist eine Gemeinschaft, die schon vergangen ist; ihr kommt zu, was sie verdient hat, und euch, was ihr verdient habt. Und ihr werdet nicht danach befragt werden, was jene zu tun pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/134",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لَهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Ihr allein",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Der Lohn für das, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "كَسَبَتْ",
+          "role": "other",
+          "focus": true,
+          "simple": "Sie an guten Werken und Gehorsamstaten vollbracht hat.",
+          "deep": "Jeder Mensch ist an sein eigenes Werk gebunden: Die Propheten haben ihre rechtschaffenen Taten erworben und ihren Lohn erhalten, und ihr Vorzug wird keinem Nachlässigen und Pflichtvergessenen übertragen.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Wie ein persönliches Bankguthaben, von dem nur derjenige profitiert, der es angespart und dafür gearbeitet hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:134",
+              "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم",
+              "excerpt_translation": {
+                "text": "Dies ist eine Gemeinschaft, die schon vergangen ist; ihr kommt zu, was sie verdient hat, und euch, was ihr verdient habt. Und ihr werdet nicht danach befragt werden, was jene zu tun pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/134",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَلَكُم",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und euch, o Angesprochene",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "كَسَبْتُمْ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "Was ihr selbst an Glauben und Taten vorausgeschickt habt.",
+          "deep": "Die Abrechnung ist persönlich und individuell: Dem Menschen nützt nur, was seine eigenen Hände an Befolgung des Propheten und Meidung der Laune vorausgeschickt haben.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "Wie die Eigenverantwortung im Prüfungsraum, wo jeder Prüfling für sich allein geprüft wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:134",
+              "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم",
+              "excerpt_translation": {
+                "text": "Dies ist eine Gemeinschaft, die schon vergangen ist; ihr kommt zu, was sie verdient hat, und euch, was ihr verdient habt. Und ihr werdet nicht danach befragt werden, was jene zu tun pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/134",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَلَا",
+          "role": "Verknüpfung (Konjunktion)",
+          "focus": false,
+          "gloss": "Und nicht",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "تُسْـَٔلُونَ",
+          "role": "other",
+          "focus": true,
+          "simple": "Ihr werdet nicht für die Taten anderer haftbar gemacht oder zur Rechenschaft gezogen.",
+          "deep": "Die Regel göttlicher Gerechtigkeit: Keine lasttragende Seele trägt die Last einer anderen; niemand wird nach der Sünde eines anderen gefragt, noch nützt ihm die Rechtschaffenheit seiner Vorfahren außer durch sein eigenes Tun.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "Wie eine strenge Waage der Gerechtigkeit, die die Akten der Prozessparteien niemals vermischt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:134",
+              "excerpt": "تلك أُمَّة من أسلافكم قد مضَتْ، لهم أعمالهم، ولكم أعمَالكم، ولا تُسْألون عن أعمالهم",
+              "excerpt_translation": {
+                "text": "Dies ist eine Gemeinschaft, die schon vergangen ist; ihr kommt zu, was sie verdient hat, und euch, was ihr verdient habt. Und ihr werdet nicht danach befragt werden, was jene zu tun pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/134",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "عَمَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Gegenüber dem, was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "كَانُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Sie pflegten",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "يَعْمَلُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "In ihrem Diesseits zu tun",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Was ist der Kern des Vermächtnisses Ibrahims und Ya'qubs an ihre Söhne, und ersetzt die bloße Abstammung von rechtschaffenen Vätern das persönliche Handeln?",
+    "options": [
+      {
+        "text": "Die Abstammung von den Propheten verleiht den Kindern automatisch Rettung ohne die Notwendigkeit von Tauhid und rechtschaffenen Taten.",
+        "correct": false
+      },
+      {
+        "text": "Der Kern ihres Vermächtnisses ist der Tauhid, die Hingabe an Allah und das Sterben auf dem Islam; und niemand wird nach den Taten eines anderen gefragt.",
+        "correct": true
+      },
+      {
+        "text": "Das Vermächtnis Ya'qubs bestand darin, einer besonderen jüdischen Glaubensrichtung zu folgen, die sich von der Religion Ibrahims und Isma'ils unterschied.",
+        "correct": false
+      },
+      {
+        "text": "Die Aufgabe des unter den Bewohnern Mekkas entsandten Gesandten bestand allein im Verlesen des Wortlauts ohne das Lehren von Weisheit und Läuterung.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Betrachte die Verse, um die Erhörung des Bittgebets des Freundes Allahs durch die Entsendung des Propheten Muhammad ﷺ, das ewige Vermächtnis des Tauhid und das Prinzip der individuellen Verantwortung zu sehen.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 129,
+        "word": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ",
+        "label": "Das Bittgebet Ibrahims und Isma'ils um die Entsendung des abschließenden Propheten zum Lehren des Buches und der Weisheit sowie zur Läuterung der Seelen.",
+        "motif": "repentance_dawn"
+      },
+      {
+        "position": 5,
+        "ayah": 131,
+        "word": "أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَـٰلَمِينَ",
+        "label": "Das Geheimnis göttlicher Erwählung: bedingungslose Hingabe und sofortige Bereitschaft zum reinen Tauhid.",
+        "motif": "covenant_scroll"
+      },
+      {
+        "position": 1,
+        "ayah": 132,
+        "word": "وَوَصَّىٰ بِهَآ إِبْرَٰهِـۧمُ بَنِيهِ وَيَعْقُوبُ",
+        "label": "Das ewige Erbe des Tauhid und das Vermächtnis der Standhaftigkeit auf dem Islam bis zum Tod.",
+        "motif": "covenant_scroll"
+      },
+      {
+        "position": 4,
+        "ayah": 134,
+        "word": "تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ",
+        "label": "Festlegung des Gesetzes der Gerechtigkeit und der individuellen Verantwortung: Dem Menschen nützt nur sein eigenes Erwerben und Tun.",
+        "motif": "time_oath"
+      }
+    ],
+    "salvation": {
+      "action": "Standhaftigkeit im Tauhid und Unterwerfung unter den Befehl Allahs sowie Vertrauen auf aufrichtige rechtschaffene Taten statt auf Abstammung.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:132",
+          "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم",
+          "excerpt_translation": {
+            "text": "Und Ibrahim befahl dies(e Worte auch) seinen Söhnen an - (er) und (ebenfalls) Ya'qub (sagten): „O meine Kinder, Allah hat euch die Religion auserwählt; so sterbt denn nicht, außer (Ihm ergebene) Muslime zu sein!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/132",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:134",
+          "excerpt": "لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له",
+          "excerpt_translation": {
+            "text": "Dies ist eine Gemeinschaft, die schon vergangen ist; ihr kommt zu, was sie verdient hat, und euch, was ihr verdient habt. Und ihr werdet nicht danach befragt werden, was jene zu tun pflegten.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/134",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "prophetic_echo",
+      "trigger": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ",
+      "explanation": "Bewusstsein für die Verbindung zwischen dem Bittgebet des Freundes Allahs Ibrahim und der Entsendung des Propheten Muhammad ﷺ.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:129",
+          "excerpt": "وقد وافقت هذه الدعوة المستجابة قدر الله السابق في تعيين محمد صلوات الله وسلامه عليه رسولا",
+          "excerpt_translation": {
+            "text": "Unser Herr, schicke zu ihnen einen Gesandten von ihnen, der ihnen Deine Worte verliest, sie das Buch und die Weisheit lehrt und sie läutert. Wahrlich, Du bist ja der (All)mächtige und der (All)weise.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/129",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "accountability_mirror",
+      "trigger": "تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ",
+      "explanation": "Wachsamkeit für die persönliche Verantwortung und Befreiung von der Selbsttäuschung durch Abstammung oder falsche Wünsche.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:134",
+          "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم",
+          "excerpt_translation": {
+            "text": "Dies ist eine Gemeinschaft, die schon vergangen ist; ihr kommt zu, was sie verdient hat, und euch, was ihr verdient habt. Und ihr werdet nicht danach befragt werden, was jene zu tun pflegten.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/134",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

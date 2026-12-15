@@ -1,0 +1,1770 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1",
+      "status": "ok",
+      "chars": 34474
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:1",
+      "status": "ok",
+      "chars": 33473
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:1",
+      "status": "ok",
+      "chars": 367
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:1",
+      "status": "ok",
+      "chars": 466
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:1",
+      "status": "ok",
+      "chars": 8335
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:2",
+      "status": "ok",
+      "chars": 7860
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:2",
+      "status": "ok",
+      "chars": 25679
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:2",
+      "status": "ok",
+      "chars": 2317
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:2",
+      "status": "ok",
+      "chars": 381
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:2",
+      "status": "ok",
+      "chars": 8386
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:3",
+      "status": "ok",
+      "chars": 12970
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:3",
+      "status": "ok",
+      "chars": 24416
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:3",
+      "status": "ok",
+      "chars": 3046
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:3",
+      "status": "ok",
+      "chars": 784
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:3",
+      "status": "ok",
+      "chars": 27548
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:4",
+      "status": "ok",
+      "chars": 5795
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:4",
+      "status": "ok",
+      "chars": 5507
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:4",
+      "status": "ok",
+      "chars": 1566
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:4",
+      "status": "ok",
+      "chars": 574
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:4",
+      "status": "ok",
+      "chars": 2453
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:5",
+      "status": "ok",
+      "chars": 3965
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:5",
+      "status": "ok",
+      "chars": 8791
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:5",
+      "status": "ok",
+      "chars": 1346
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:5",
+      "status": "ok",
+      "chars": 333
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:5",
+      "status": "ok",
+      "chars": 2694
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "Al-Baqarah",
+      "journey": {
+        "opening_question": "When you open the Mushaf to read the words of Allah, how do you receive its verses so that they become light and guidance in your life?",
+        "options": [
+          "I seek certainty, reassurance, and the removal of doubts",
+          "I hope to learn the qualities of the pious so I may be among them",
+          "I seek a practical guide and a clear way of conduct",
+          "I desire to attain Allah's pleasure and deliverance from His punishment",
+          "I learn how to combine faith with righteous action"
+        ],
+        "glasses_line": "There is no doubt in the Quran, yet its light and guidance are attained only by a heart that has certainty in the unseen, establishes prayer, and spends from what Allah has provided.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 1,
+            "motif": "miracle_letters"
+          },
+          {
+            "ayah": 2,
+            "word_i": 4,
+            "motif": "justice_scale"
+          },
+          {
+            "ayah": 2,
+            "word_i": 7,
+            "motif": "guidance_beacon"
+          },
+          {
+            "ayah": 3,
+            "word_i": 3,
+            "motif": "seen_unseen"
+          },
+          {
+            "ayah": 4,
+            "word_i": 12,
+            "motif": "hereafter_horizon"
+          },
+          {
+            "ayah": 5,
+            "word_i": 8,
+            "motif": "victory_crown"
+          }
+        ],
+        "salvation": {
+          "text": "Realizing taqwa (consciousness of Allah) through complete faith in the unseen, establishing prayer, spending in avenues of righteousness, and having certainty in the Hereafter; through this the servant attains complete guidance and success.",
+          "action": "Renew your certainty in the Last Day, guard your prayers on time with humility, and set aside a daily portion of spending seeking the Face of Allah.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:5",
+              "excerpt": "الفلاح [هو] الفوز بالمطلوب والنجاة من المرهوب، حصر الفلاح فيهم؛ لأنه لا سبيل",
+              "excerpt_translation": {
+                "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:5",
+              "excerpt": "وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه",
+              "excerpt_translation": {
+                "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "Opening the surah with the disjointed letters to draw attention to the miraculous nature of the Quran and creation's inability to produce anything like it.",
+          "words": [
+            {
+              "i": 1,
+              "text": "الٓمٓ",
+              "focus": true,
+              "gloss": "Disjointed letters for attention and miraculousness",
+              "role": "Emphasis",
+              "simple": "Disjointed letters with which the surah opens to point to the miraculous nature of the Quran and the challenge posed by it.",
+              "deep": "Disjointed letters to draw attention to the miraculous nature of the Quran; despite being composed of these very letters that the Arabs speak, they were incapable of producing its like. It is also said that the safest stance regarding them is to refrain from delving into their meaning while affirming with certainty that Allah did not reveal them in vain.",
+              "interpretations": [
+                {
+                  "meaning": "Pointing to the miraculous nature of the Quran and challenging the Arabs that this Book is of the very stuff of their speech, yet they failed to match it",
+                  "by": [
+                    "Al-Zamakhshari, Ibn Kathir, and the majority",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطَّعة في أوائل السور فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي",
+                      "excerpt_translation": {
+                        "text": "Alif Lām Mīm[1].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطعة التي في أوائل السور ، فمنهم من قال : هي مما استأثر الله بعلمه ،",
+                      "excerpt_translation": {
+                        "text": "Alif Lām Mīm[1].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "A secret among the secrets of Allah, regarding which the safest course is silence where no explanation has been reported",
+                  "by": [
+                    "The Four Caliphs, Al-Sha'bi, and Sufyan al-Thawri",
+                    "Al-Sa'di"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير",
+                      "excerpt_translation": {
+                        "text": "Alif Lām Mīm[1].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:1",
+                      "excerpt": "استأثر الله بعلمه ، فردوا علمها إلى الله ، ولم يفسروها [ حكاه القرطبي في تفسيره",
+                      "excerpt_translation": {
+                        "text": "Alif Lām Mīm[1].",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Like the familiar letters of the alphabet from which the most eloquent speech is crafted, yet the most skilled masters of eloquence fail to produce anything like it.",
+              "analogy_editorial": true,
+              "motif": "miracle_letters",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:1",
+                  "excerpt": "الحروف المقطَّعة في أوائل السور فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي",
+                  "excerpt_translation": {
+                    "text": "Alif Lām Mīm[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:1",
+                  "excerpt": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير",
+                  "excerpt_translation": {
+                    "text": "Alif Lām Mīm[1].",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "Negating doubt and suspicion from the great Quran and affirming that it is guidance and light specifically for the pious.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ذَٰلِكَ",
+              "focus": true,
+              "gloss": "This great Book",
+              "role": "Indefiniteness for magnification",
+              "simple": "Referring to the Quran with 'dhalika' (that) to indicate veneration, loftiness of rank, and grandeur.",
+              "deep": "He pointed to it with 'dhalika' (which is used for what is distant) to convey the loftiness and elevation of this Quran—meaning this great Book that no other book approaches in greatness and truth, and which is the Book in the truest sense.",
+              "interpretations": [],
+              "analogy": "Like one pointing to a towering mountain peak on the horizon to signify its loftiness and high standing.",
+              "analogy_editorial": true,
+              "motif": "book_guidance",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة, المشتمل على ما لم تشتمل عليه",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلْكِتَـٰبُ",
+              "focus": false,
+              "gloss": "The Quran, comprehensive of the truth",
+              "role": "Definiteness",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "لَا",
+              "focus": false,
+              "gloss": "A decisive negation of doubt",
+              "role": "Restriction / Exclusivity",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "رَيْبَ ۛ",
+              "focus": true,
+              "gloss": "Doubt in any respect whatsoever",
+              "role": "Emphasis",
+              "simple": "There is no doubt in it in any respect that it is truth revealed from Allah.",
+              "deep": "Negating doubt from it entails its opposite, which is complete certainty; for this Book contains certain knowledge that removes doubts, so no fair-minded person can rightly doubt its truth given the clarity of its proofs.",
+              "interpretations": [],
+              "analogy": "Like the light of the blazing sun at midday, whose visibility no sane person disputes.",
+              "analogy_editorial": true,
+              "motif": "justice_scale",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ولا شك بوجه من الوجوه، ونفي الريب عنه, يستلزم ضده, إذ ضد الريب والشك اليقين،",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "فِيهِ ۛ",
+              "focus": false,
+              "gloss": "In itself and in its revelation",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "هُدًۭى",
+              "focus": true,
+              "gloss": "Direction, indication, and light",
+              "role": "Clarification",
+              "simple": "Guidance and direction to truth and goodness, and a light that brings people out of darkness.",
+              "deep": "Guidance (al-huda) is pointing to what leads to the desired goal; it is used indefinitely here for magnification, for the Quran guides to all interests of worldly livelihood and the Hereafter, leading whoever holds fast to it to success and the felicity of both abodes.",
+              "interpretations": [],
+              "analogy": "Like a radiant full moon on a dark night that dispels all confusion and guides the night traveler along his path.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الهدى: ما تحصل به الهداية من الضلالة والشبه، وما به الهداية إلى سلوك الطرق",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:2",
+                  "excerpt": "والريب : الشك ، قال السدي عن أبي مالك ، وعن أبي صالح عن ابن عباس ، وعن مرة",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "لِّلْمُتَّقِينَ",
+              "focus": true,
+              "gloss": "Those who placed a shield between themselves and Allah's punishment",
+              "role": "Attribute / Adjective",
+              "simple": "The pious (al-muttaqun) are those who place a protection between themselves and Allah's displeasure by carrying out commands and avoiding prohibitions.",
+              "deep": "He singled out the pious for guidance even though it is guidance for all mankind, because they are the ones who benefited from it and acted upon it so it became true guidance for them; taqwa is avoiding what displeases Allah by obeying Him and abstaining from disobeying Him.",
+              "interpretations": [],
+              "analogy": "Like a sturdy shield that protects you from arrows; taqwa of Allah is a protection guarding the servant from his Lord's displeasure.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "التقوى التي حقيقتها: اتخاذ ما يقي سخط الله وعذابه, بامتثال أوامره, واجتناب",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون",
+                  "excerpt_translation": {
+                    "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "Stating the first qualities of the pious: faith in the unseen, establishing prayer, and spending from what Allah has provided them.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "gloss": "The pious thus described",
+              "role": "Attribute / Adjective",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "ثم وصف المتقين بالعقائد والأعمال الباطنة, والأعمال الظاهرة, لتضمن التقوى لذلك",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُؤْمِنُونَ",
+              "focus": true,
+              "gloss": "They believe with complete affirmation and their limbs submit",
+              "role": "Clarification",
+              "simple": "Complete, resolute affirmation of what the messengers informed of, accompanied by the submission of the limbs and deeds.",
+              "deep": "Faith (al-iman) is a comprehensive term for affirming Allah, His angels, His books, His messengers, the Last Day, and divine decree; it is resolute belief in the heart, statement with the tongue, and action with the limbs, whose effect appears in the servant's obedience to his Lord.",
+              "interpretations": [],
+              "analogy": "Like the root of a tree firmly anchored deep in the soil, nourishing all the branches and fruits.",
+              "analogy_editorial": true,
+              "motif": "heart_faith",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "حقيقة الإيمان: هو التصديق التام بما أخبرت به الرسل, المتضمن لانقياد الجوارح،",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "والإيمان: كلمة جامعة للإقرار بالله وملائكته وكتبه ورسله واليوم الآخر والقدر",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِٱلْغَيْبِ",
+              "focus": true,
+              "gloss": "In what is hidden from the senses and reported by revelation",
+              "role": "Attribute / Adjective",
+              "simple": "Believing in what is unseen by the eyes and senses from what the messengers reported, such as the angels and the Last Day.",
+              "deep": "The unseen (al-ghayb) is what is hidden from the senses and not witnessed directly, being known instead through Allah's revelation; praise is given for believing in the unseen because believing in what is directly seen carries no distinction, whereas the truthful believer firmly believes in what Allah has reported without seeing it.",
+              "interpretations": [],
+              "analogy": "Like one who is completely confident of the coming light and warmth of dawn while still in the darkness of night, relying on the report of a truthful informer.",
+              "analogy_editorial": true,
+              "motif": "seen_unseen",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "بالغيب, الذي لم نره ولم نشاهده, وإنما نؤمن به, لخبر الله وخبر رسوله. فهذا",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "يُصَدِّقون بالغيب الذي لا تدركه حواسُّهم ولا عقولهم وحدها; لأنه لا يُعْرف إلا",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "وَيُقِيمُونَ",
+              "focus": true,
+              "gloss": "They perform it completely with its pillars and conditions",
+              "role": "Conjunction",
+              "simple": "Establishing it by performing it outwardly with its pillars and conditions, and inwardly with presence of heart and humility.",
+              "deep": "He did not say 'they do prayer' but 'they establish it'; establishing it is done by perfecting its bowing, prostration, and humility, and guarding it at its appointed times with all its rights, so that it bears the fruit of restraining from immorality and wrongdoing.",
+              "interpretations": [],
+              "analogy": "Like a solid structure raised upon strong, straight pillars with neither tilt nor crack.",
+              "analogy_editorial": true,
+              "motif": "prayer_prostration",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "فإقامة الصلاة, إقامتها ظاهرا, بإتمام أركانها, وواجباتها, وشروطها. وإقامتها",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "ٱلصَّلَوٰةَ",
+              "focus": false,
+              "gloss": "The obligatory and voluntary prayers",
+              "role": "Clarification",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَمِمَّا",
+              "focus": false,
+              "gloss": "And from a portion of what",
+              "role": "Conjunction",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "التبعيض, لينبههم أنه لم يرد منهم إلا جزءا يسيرا من أموالهم, غير ضار لهم ولا",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "رَزَقْنَـٰهُمْ",
+              "focus": true,
+              "gloss": "We gave them and bestowed upon them out of grace",
+              "role": "Attribute / Adjective",
+              "simple": "He reminded them with 'razaqnahum' (We provided them) that wealth is Allah's wealth, and He is the One who bestows it upon His servants out of grace.",
+              "deep": "He included the partitive 'min' (from) to show that He only obligated them with a small portion of their wealth that does not harm them, and attributed provision to Himself as a reminder that they are entrusted with Allah's bounty so they may show kindness with it to the needy.",
+              "interpretations": [],
+              "analogy": "Like one who entrusts you with an orchard full of produce and asks you to gift a small handful of it to a needy poor person.",
+              "analogy_editorial": true,
+              "motif": "pure_olive_branch",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "التبعيض, لينبههم أنه لم يرد منهم إلا جزءا يسيرا من أموالهم, غير ضار لهم ولا",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "الزكاة .وقال جويبر ، عن الضحاك : كانت النفقات قربات ، يتقربون بها إلى الله على",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "يُنفِقُونَ",
+              "focus": true,
+              "gloss": "They give out in avenues of obedience and righteousness",
+              "role": "Clarification",
+              "simple": "They spend wealth in obligatory avenues such as zakah and maintaining one's family, and recommended avenues such as charity and benevolence.",
+              "deep": "Spending encompasses obligations such as zakah and required maintenance for family and entitled recipients, as well as recommended acts of all forms of righteousness; Allah paired prayer and spending because together they uphold the right of Allah and the right of His servants.",
+              "interpretations": [],
+              "analogy": "Like a flowing river that waters every land it passes through, reviving it and spreading growth within it.",
+              "analogy_editorial": true,
+              "motif": "seven_ears",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "النفقة على الزوجات والأقارب, والمماليك ونحو ذلك. والنفقات المستحبة بجميع طرق",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "صدقة أموالهم الواجبة والمستحبة.",
+                  "excerpt_translation": {
+                    "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "Stating the faith of the pious in all books and messengers, and their resolute certainty in the Hereafter and recompense.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَٱلَّذِينَ",
+              "focus": false,
+              "gloss": "The pious who affirm the divine messages",
+              "role": "Conjunction",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه,",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُؤْمِنُونَ",
+              "focus": false,
+              "gloss": "They believe with their hearts and deeds",
+              "role": "Clarification",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه,",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِمَآ",
+              "focus": false,
+              "gloss": "In that which Allah revealed",
+              "role": "Genitive construct (Idafah)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وهو القرآن والسنة، قال تعالى: { وَأَنْزَلَ اللَّهُ عَلَيْكَ الْكِتَابَ",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "أُنزِلَ",
+              "focus": false,
+              "gloss": "He inspired of revelation",
+              "role": "Attribute / Adjective",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وهو القرآن والسنة، قال تعالى: { وَأَنْزَلَ اللَّهُ عَلَيْكَ الْكِتَابَ",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "إِلَيْكَ",
+              "focus": false,
+              "gloss": "To the Prophet Muhammad (peace and blessings be upon him)",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "بما أُنزل إليك أيها الرسول من القرآن، وبما أنزل إليك من الحكمة، وهي السنة، وبكل",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَمَآ",
+              "focus": false,
+              "gloss": "And in that which was sent down",
+              "role": "Conjunction",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وبكل ما أُنزل مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "أُنزِلَ",
+              "focus": false,
+              "gloss": "Allah revealed it",
+              "role": "Attribute / Adjective",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وبكل ما أُنزل مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "مِن",
+              "focus": false,
+              "gloss": "In earlier times",
+              "role": "Clarification",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون بدار الحياة",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 9,
+              "text": "قَبْلِكَ",
+              "focus": false,
+              "gloss": "Before your mission",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون بدار الحياة",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 10,
+              "text": "وَبِٱلْـَٔاخِرَةِ",
+              "focus": true,
+              "gloss": "And in the Hereafter and what it holds of resurrection and recompense",
+              "role": "Conjunction",
+              "simple": "Faith in the Last Day and what it contains of reckoning, Paradise, Hellfire, and the reward of deeds.",
+              "deep": "He singled out the Hereafter for mention after the general mention of faith in the unseen due to its immense gravity, and because resolute faith in recompense and reckoning is the greatest motivator for righteous action, fear of sin, and avoiding vain desires.",
+              "interpretations": [],
+              "analogy": "Like one who keeps his final destination firmly before his eyes, arranging every step and provision so he arrives safely and prosperously.",
+              "analogy_editorial": true,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "ويُصَدِّقون بدار الحياة بعد الموت وما فيها من الحساب والجزاء، تصديقا بقلوبهم",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليوم الآخر, أحد أركان الإيمان؛ ولأنه أعظم باعث على الرغبة والرهبة والعمل، و\"",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 11,
+              "text": "هُمْ",
+              "focus": false,
+              "gloss": "They, to the exclusion of the doubters",
+              "role": "Emphasis",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليقين \" هو العلم التام الذي ليس فيه أدنى شك, الموجب",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 12,
+              "text": "يُوقِنُونَ",
+              "focus": true,
+              "gloss": "They possess complete certainty untouched by doubt",
+              "role": "Clarification",
+              "simple": "Certainty (al-yaqin) is complete, firmly rooted knowledge untouched by the slightest doubt or hesitation.",
+              "deep": "Certainty is the highest degree of knowledge; it is knowledge settled in the heart that produces reverent fear, diligent action, and readiness to meet Allah—unlike mere conjecture or passing doubt.",
+              "interpretations": [],
+              "analogy": "Like seeing a solid rock with the naked eye, unshaken by storm winds and unmoved by waves.",
+              "analogy_editorial": true,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليقين \" هو العلم التام الذي ليس فيه أدنى شك, الموجب",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "تصديقا بقلوبهم يظهر على ألسنتهم وجوارحهم وخص يوم الآخرة بالذكر; لأن الإيمان به",
+                  "excerpt_translation": {
+                    "text": "and those who believe in what has been sent down to you [O Prophet] and in what was sent down before you[1], and in the Hereafter they believe with certainty.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "The outcome of the pious: firm mastery of guidance and light by their Lord's facilitation, and complete success restricted to them.",
+          "words": [
+            {
+              "i": 1,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "gloss": "Those characterized by those great qualities",
+              "role": "Apposition (Badal)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الموصوفون بتلك الصفات الحميدة { عَلَى هُدًى مِنْ رَبِّهِمْ } أي: على هدى عظيم,",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "عَلَىٰ",
+              "focus": true,
+              "gloss": "Elevated upon and firmly grounded in guidance",
+              "role": "Adverbial (time/place)",
+              "simple": "He used the preposition of elevation 'ala' (upon) to indicate their great mastery of guidance and steadfastness upon it.",
+              "deep": "The use of 'ala' conveys mastery and elevation through truth—like one riding a sturdy mount that carries him to his goal; thus the guided one is elevated by his Lord's guidance with firm footing in it, unlike the people of misguidance who are immersed in error.",
+              "interpretations": [],
+              "analogy": "Like one riding a noble steed that carries him steadily and confidently along a smooth, level road.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الاستعلاء, وفي الضلالة يأتي بـ \\\" في \\\" كما في قوله: { وَإِنَّا أَوْ إِيَّاكُمْ",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:5",
+                  "excerpt": "هدى من ربهم ) أي : على نور من ربهم ، واستقامة على ما جاءهم ، ( وأولئك هم",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "هُدًۭى",
+              "focus": true,
+              "gloss": "Great guidance and clear light",
+              "role": "Indefiniteness for magnification",
+              "simple": "Guidance is made indefinite to magnify its stature; it is the most complete guidance and facilitation from Allah for His allies.",
+              "deep": "The indefiniteness here is for utmost magnification; what guidance could be greater than the guidance of one who combines faith in the unseen, revelation, certainty in the Hereafter, and action through prayer and spending, thus standing upon a tremendous guidance unmatched by any other.",
+              "interpretations": [],
+              "analogy": "Like the light of dawn when it breaks, flooding the entire horizon with radiance and serenity.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "على هدى عظيم, لأن التنكير للتعظيم، وأي هداية أعظم من تلك الصفات المذكورة",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "أصحاب هذه الصفات على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "مِّن",
+              "focus": false,
+              "gloss": "Issuing by facilitation and favor",
+              "role": "Clarification",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "رَّبِّهِمْ ۖ",
+              "focus": true,
+              "gloss": "Their Creator and Nurturer through guidance",
+              "role": "Name of Allah",
+              "simple": "From their Lord who nurtured them with His blessings and bestowed upon them the facilitation to attain faith and righteous deeds.",
+              "deep": "Annexing Lordship to their pronoun ('Rabbihim' — their Lord) denotes special Lordship: nurturing Allah's allies with His gentleness, facilitating them to what He loves and is pleased with, and protecting them from misguidance—so all grace is from Him from beginning to end.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا،",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وهل الهداية [الحقيقية] إلا هدايتهم، وما سواها [مما خالفها]، فهو ضلالة. وأتى بـ",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَأُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "gloss": "And these specifically described ones",
+              "role": "Conjunction",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "حصر الفلاح فيهم؛ لأنه لا سبيل إلى الفلاح إلا بسلوك سبيلهم, وما عدا تلك السبيل,",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "هُمُ",
+              "focus": false,
+              "gloss": "They are the successful ones, to the exclusion of others",
+              "role": "Restriction / Exclusivity",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "حصر الفلاح فيهم؛ لأنه لا سبيل إلى الفلاح إلا بسلوك سبيلهم, وما عدا تلك السبيل,",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "ٱلْمُفْلِحُونَ",
+              "focus": true,
+              "gloss": "Those who attain what is sought and are saved from what is feared",
+              "role": "Attribute / Adjective",
+              "simple": "Success (al-falah) is attaining every beloved objective and being saved from every feared evil and harm.",
+              "deep": "The successful (al-muflihun) are the winners who attain what they sought in this world and the Hereafter and are saved from the evil they fled; success is restricted to them because whoever treads a path other than theirs suffers manifest loss.",
+              "interpretations": [],
+              "analogy": "Like a racer who crosses the finish line winning the crown and honor, safe from all harm.",
+              "analogy_editorial": true,
+              "motif": "victory_crown",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الفلاح [هو] الفوز بالمطلوب والنجاة من المرهوب، حصر الفلاح فيهم؛ لأنه لا سبيل",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه",
+                  "excerpt_translation": {
+                    "text": "It is they who are upon guidance from their Lord, and it is they who are successful.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "mushaf_or_quran_book",
+      "label_ar": "The noble Mushaf or the Book of the Quran",
+      "opens": {
+        "surah": 2,
+        "ayah": 2
+      },
+      "why": "'The Book' in Allah's statement 'dhalika al-kitab' (that Book) is this great Quran in which there is no doubt, a guidance for the pious; seeing the Mushaf reminds one of its truth and lofty rank.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:2",
+          "excerpt": "أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة, المشتمل على ما لم تشتمل عليه",
+          "excerpt_translation": {
+            "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:2",
+          "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه",
+          "excerpt_translation": {
+            "text": "This is the Book about which there is no doubt, a guidance for the righteous[1],",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/2",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "standing_in_prayer_mihrab",
+      "label_ar": "The prayer niche (mihrab) or performing prayer with humility",
+      "opens": {
+        "surah": 2,
+        "ayah": 3
+      },
+      "why": "Establishing prayer by perfecting its pillars, obligations, and its spirit—which is humility—is among the foremost qualities of the pious at the opening of Surah Al-Baqarah.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:3",
+          "excerpt": "فإقامة الصلاة, إقامتها ظاهرا, بإتمام أركانها, وواجباتها, وشروطها. وإقامتها",
+          "excerpt_translation": {
+            "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:3",
+          "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال",
+          "excerpt_translation": {
+            "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "giving_charity_or_coins",
+      "label_ar": "Charity or giving wealth to the needy",
+      "opens": {
+        "surah": 2,
+        "ayah": 3
+      },
+      "why": "Spending from what Allah has provided is among the foundational qualities of the pious, paired with establishing prayer in both obligatory and recommended giving.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:3",
+          "excerpt": "النفقة على الزوجات والأقارب, والمماليك ونحو ذلك. والنفقات المستحبة بجميع طرق",
+          "excerpt_translation": {
+            "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:3",
+          "excerpt": "صدقة أموالهم الواجبة والمستحبة.",
+          "excerpt_translation": {
+            "text": "those who believe in the unseen, establish prayer[1], and spend out of what We[2] have provided for them,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In verse 2:1 (Alif-Lam-Mim), exegetes held multiple views on the disjointed letters: verifying scholars such as Ibn Kathir, Al-Qurtubi, and Al-Zamakhshari preferred that they point to the miraculous nature of the Quran, while Al-Sa'di and a group of the Salaf preferred refraining from definitively interpreting them; we documented both views in the interpretations field.",
+    "In verse 2:2, the paired pause (waqf al-mu'anaqah: 'la rayb' / 'la rayba fih') was observed, along with explaining that negating doubt entails complete certainty and truth."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

@@ -1,0 +1,1409 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "Al-Baqarah",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "119-123"
+  },
+  "verses": [
+    {
+      "ayah": 119,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِنَّآ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "A particle of emphasis confirming the truthfulness of the Prophet's message and the soundness of his mission with truth.",
+          "deep": "Opening the verse with the emphatic particle 'inna' and the royal 'We' to affirm the sending of the Prophet (peace and blessings be upon him) with the upright religion and remove all doubt.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "Like an official royal seal authenticating the origin of a message and its decisive delivery.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:119",
+              "excerpt": "وهي ترجع إلى ثلاثة أمور: الأول: في نفس إرساله, والثاني: في سيرته وهديه ودله، والثالث: في معرفة ما جاء به من القرآن والسنة",
+              "excerpt_translation": {
+                "text": "We have sent you with the truth [O Prophet] as a bearer of glad tidings and a warner, and you will not be questioned about the people of the Blazing Fire.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "أَرْسَلْنَـٰكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "We sent you as a messenger with guidance",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "بِٱلْحَقِّ",
+          "role": "Clarification",
+          "focus": false,
+          "gloss": "With the true religion backed by proofs",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "بَشِيرًۭا",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Giving glad tidings to the believers of abundant reward and Paradise.",
+          "deep": "The first function of the message is bringing glad tidings of everlasting bliss and divine pleasure to whoever believes and follows Allah's guidance.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "Like a messenger carrying glad tidings of victory and safety to travelers on paths of fear.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:119",
+              "excerpt": "بشيرا بالجنة ، ونذيرا من النار",
+              "excerpt_translation": {
+                "text": "We have sent you with the truth [O Prophet] as a bearer of glad tidings and a warner, and you will not be questioned about the people of the Blazing Fire.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "وَنَذِيرًۭا ۖ",
+          "role": "Conjunction",
+          "focus": true,
+          "simple": "Warning and cautioning the obstinate of Allah's punishment.",
+          "deep": "Pairing warning with glad tidings achieves balanced calling—encouragement for the obedient and deterrence for the disobedient.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "Like an alarm bell warning travelers before they fall into an abyss.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:119",
+              "excerpt": "وتخويف المعاندين بما ينتظرهم من عذاب الله، ولست -بعد البلاغ- مسئولا عن كفر مَن كفر بك",
+              "excerpt_translation": {
+                "text": "We have sent you with the truth [O Prophet] as a bearer of glad tidings and a warner, and you will not be questioned about the people of the Blazing Fire.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَلَا",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "And you are not",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "تُسْـَٔلُ",
+          "role": "other",
+          "focus": true,
+          "simple": "You are not held accountable for the disbelief of those who disbelieve after you have conveyed the message.",
+          "deep": "Negation of liability: the Messenger's duty is conveyance and clarification; he is not charged with forcing souls, nor will he be questioned about the fate of the doomed.",
+          "interpretations": [
+            {
+              "view": "The majority reading with a dammah on the ta' as a declarative statement ('la tus'alu' — you will not be questioned)",
+              "scholar": "Al-Tabari",
+              "source_book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:119",
+              "excerpt": "بضم \" التاء \" من \" تسأل \"، ورفع \" اللام \" منها على الخبر",
+              "excerpt_translation": {
+                "text": "We have sent you with the truth [O Prophet] as a bearer of glad tidings and a warner, and you will not be questioned about the people of the Blazing Fire.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "four_pillars",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:119",
+              "excerpt": "بضم \" التاء \" من \" تسأل \"، ورفع \" اللام \" منها على الخبر",
+              "excerpt_translation": {
+                "text": "We have sent you with the truth [O Prophet] as a bearer of glad tidings and a warner, and you will not be questioned about the people of the Blazing Fire.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/119",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "عَنْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "About the fate of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "أَصْحَـٰبِ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "The people and permanent companions of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "ٱلْجَحِيمِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The blazing Fire",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 120,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَن",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "A decisive, perpetual negation of their approval except by abandoning truth and following their falsehood.",
+          "deep": "A negative particle governing the subjunctive, confirming that the Jews and Christians will never be pleased until the Prophet leaves his religion and follows their creed.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "Like a tightly bolted door that will never open through bargaining or compromising fundamentals.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ولن ترضى عنك -أيها الرسول- اليهود ولا النصارى إلا إذا تركت دينك واتبعتَ دينهم",
+              "excerpt_translation": {
+                "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "تَرْضَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Accept and be content",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "عَنكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "With you, O Messenger",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْيَهُودُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The people of the Torah who altered it",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَلَا",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Nor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلنَّصَـٰرَىٰ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "The people of the Gospel",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "حَتَّىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Until a limit",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "تَتَّبِعَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "You walk upon",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مِلَّتَهُمْ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Their religion and their whims",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "قُلْ",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "A decisive command to proclaim the truth and disavow their whims.",
+          "deep": "A divine command to proclaim tawhid and clear distinction, for true guidance is Allah's guidance and His message alone.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Like declaring an unequivocal stance in the face of doctrinal compromises.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "قل لهم: إن دين الإسلام هو الدين الصحيح",
+              "excerpt_translation": {
+                "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "إِنَّ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "هُدَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Religion and direction",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱللَّهِ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty—the supreme proper name of the True Deity, Creator of guidance.",
+          "deep": "Attributing guidance to the Name of Majesty 'Allah' indicates that He is the sole source of truth and the Straight Path.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "قل لهم: إن دين الإسلام هو الدين الصحيح",
+              "excerpt_translation": {
+                "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "هُوَ",
+          "role": "Restriction / Exclusivity",
+          "focus": false,
+          "gloss": "It alone",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْهُدَىٰ ۗ",
+          "role": "Restriction / Exclusivity",
+          "focus": true,
+          "simple": "Restricting complete guidance to the religion of Islam, while all else is misguidance.",
+          "deep": "Defining the predicate with 'al-' alongside the separating pronoun 'huwa' restricts true guidance exclusively to Allah's religion, showing that all else consists of false whims.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "Like the single illuminated road amid a maze of dark, branching trails.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:120",
+              "excerpt": "فهذا فيه النهي العظيم, عن اتباع أهواء اليهود والنصارى",
+              "excerpt_translation": {
+                "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "وَلَئِنِ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "And if indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "ٱتَّبَعْتَ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "You agreed with and walked behind",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "أَهْوَآءَهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Their false opinions and desires",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "بَعْدَ",
+          "role": "Adverbial (time/place)",
+          "focus": false,
+          "gloss": "After",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "ٱلَّذِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Which",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "جَآءَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Has come to you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "ٱلْعِلْمِ ۙ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Revelation and certainty",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "What",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "لَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "For you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "ٱللَّهِ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty, the Subduing King from whose might there is no protector.",
+          "deep": "Clarifying that no one can ward off Allah's punishment if a servant defies His command and follows whims after the proof has been established.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ما لك عند الله مِن وليٍّ ينفعك، ولا نصير ينصرك",
+              "excerpt_translation": {
+                "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 28,
+          "text": "مِن",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Any whatsoever",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "وَلِىٍّۢ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "No close ally to undertake your protection or bring you benefit.",
+          "deep": "Inserting the exhaustive 'min' emphasizes the categorical negation of any protector or helper who could ward off Allah's might.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Like every shield and fortress vanishing before Allah's decree and judgment.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ما لك عند الله مِن وليٍّ ينفعك، ولا نصير ينصرك",
+              "excerpt_translation": {
+                "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 30,
+          "text": "وَلَا",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Nor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "نَصِيرٍ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "A helper to ward off punishment from you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 121,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Those who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَـٰهُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "We gave them",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The Torah and the Gospel",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يَتْلُونَهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "They follow it and act upon what is in it with true action and adherence.",
+          "deep": "Recitation (tilawah) here has been interpreted as following, acting upon the clear verses, and believing in the allegorical ones—and also as reading it without distortion.",
+          "interpretations": [
+            {
+              "view": "They follow it with its true following and act upon it",
+              "scholar": "Al-Tabari",
+              "source_book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:121",
+              "excerpt": "والصواب من القول في تأويل ذلك أنه بمعنى: يتبعونه حق اتباعه ، من قول القائل: ما زلت أتلو أثره ، إذا اتبع أثره، (9) لإجماع الحجة من أهل التأويل على أن ذلك تأويله",
+              "excerpt_translation": {
+                "text": "Those to whom We have given the Book, who recite it as it should be recited – it is they who believe in it. As for those who disbelieve in it, it is they who are the losers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/121",
+                "level": "meanings"
+              }
+            },
+            {
+              "view": "They recite it as it was revealed and do not distort it",
+              "scholar": "Ibn Mas'ud and a group of scholars",
+              "source_book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:121",
+              "excerpt": "يحلون حلاله ويحرمون حرامه ، ويقرءونه كما أنـزل",
+              "excerpt_translation": {
+                "text": "Those to whom We have given the Book, who recite it as it should be recited – it is they who believe in it. As for those who disbelieve in it, it is they who are the losers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "book_guidance",
+          "analogy": "Like a traveler who precisely follows the path of a map to reach his destination safely.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:121",
+              "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه",
+              "excerpt_translation": {
+                "text": "Those to whom We have given the Book, who recite it as it should be recited – it is they who believe in it. As for those who disbelieve in it, it is they who are the losers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "حَقَّ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "The utmost mastery and sincerity in following and compliance.",
+          "deep": "An emphatic cognate accusative showing the pinnacle of adhering to the Scripture's rulings without distortion or concealment.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Like executing strict standards without the slightest breach of any clause.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:121",
+              "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه",
+              "excerpt_translation": {
+                "text": "Those to whom We have given the Book, who recite it as it should be recited – it is they who believe in it. As for those who disbelieve in it, it is they who are the losers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "تِلَاوَتِهِۦٓ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Its following and recitation",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Those who truly follow it",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "يُؤْمِنُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Believe in it and submit",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "بِهِۦ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "In the Scripture and in Muhammad",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَمَن",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "And whoever",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "يَكْفُرْ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "Denies and distorts",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "بِهِۦ",
+          "role": "other",
+          "focus": false,
+          "gloss": "In the Scripture",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "فَأُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Then those deniers",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "هُمُ",
+          "role": "Restriction / Exclusivity",
+          "focus": false,
+          "gloss": "They specifically",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْخَـٰسِرُونَ",
+          "role": "Restriction / Exclusivity",
+          "focus": true,
+          "simple": "Restricting complete and permanent loss to whoever denies and disbelieves.",
+          "deep": "Defining 'the losers' with 'al-' alongside the separating pronoun indicates that their loss is total loss after which there is no profit.",
+          "interpretations": [],
+          "motif": "balance_to_zero",
+          "analogy": "Like a merchant who traded his precious goods for worthless rubble and went completely bankrupt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:121",
+              "excerpt": "ومن يكفر به فأولئك هم أشد الناس خسرانًا عند الله",
+              "excerpt_translation": {
+                "text": "Those to whom We have given the Book, who recite it as it should be recited – it is they who believe in it. As for those who disbelieve in it, it is they who are the losers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/121",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 122,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰبَنِىٓ",
+          "role": "Vocative (Direct address)",
+          "focus": true,
+          "simple": "A call reminding them of their noble lineage to Allah's prophet Ya'qub.",
+          "deep": "Repeating the address to appeal to them and remind them of the virtue of their righteous forefathers so they might emulate them in faith and submission to truth.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Like reminding children of their noble father's honor so they rise to their responsibility.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:122",
+              "excerpt": "وتذكير منه لهم ما سلف من أياديه إليهم في صنعه بأوائلهم ، استعطافا منه لهم على دينه وتصديق رسوله محمد صلى الله عليه وسلم",
+              "excerpt_translation": {
+                "text": "O Children of Israel, remember My favor that I bestowed upon you, and that I favored you over all other people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/122",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "إِسْرَٰٓءِيلَ",
+          "role": "Clarification",
+          "focus": false,
+          "gloss": "Ya'qub (Jacob), peace be upon him",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱذْكُرُوا۟",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "A command to remember blessings with the heart and thank Him for them through deeds and faith.",
+          "deep": "A repeated command emphasizing and urging gratitude for Allah's blessing, following the unlettered Prophet, and warning against concealing his description.",
+          "interpretations": [],
+          "motif": "praise_gratitude",
+          "analogy": "Like an urgent repeated call to a heedless person to wake up before the opportunity passes.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:122",
+              "excerpt": "قد تقدم نظير هذه الآية في صدر السورة ، وكررت هاهنا للتأكيد والحث على اتباع الرسول النبي الأمي",
+              "excerpt_translation": {
+                "text": "O Children of Israel, remember My favor that I bestowed upon you, and that I favored you over all other people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/122",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "نِعْمَتِىَ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "My goodness and care",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱلَّتِىٓ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Which",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "أَنْعَمْتُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "With which I favored you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "عَلَيْكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Upon you and upon your forefathers",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "وَأَنِّى",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "And that I",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "فَضَّلْتُكُمْ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Distinguished you with prophethood and scriptures over the people of your time.",
+          "deep": "A reminder of their historical favoring over the nations of their era through abundant messengers and books, to motivate them to follow the final Messenger.",
+          "interpretations": [],
+          "motif": "pure_olive_branch",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:122",
+              "excerpt": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، وأني فَضَّلتكم على عالَمي زمانكم بكثرة أنبيائكم، وما أُنزل عليهم من الكتب",
+              "excerpt_translation": {
+                "text": "O Children of Israel, remember My favor that I bestowed upon you, and that I favored you over all other people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/122",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Over",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱلْعَـٰلَمِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The worlds of your era",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 123,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَٱتَّقُوا۟",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "Beware and place a shield between yourselves and the punishment of that Day.",
+          "deep": "A command to taqwa and a warning of the terrors of the Day of Resurrection, repeated to emphasize the severing of lineages and intercessions.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Like a shield by which a person protects himself from the heavy blows of the Day of Reckoning.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir at-Tabari",
+              "tafsir_id": 15,
+              "ayah_ref": "2:123",
+              "excerpt": "وهذه الآية ترهيب من الله جل ثناؤه للذين سلفت عظته إياهم بما وعظهم به في الآية قبلها",
+              "excerpt_translation": {
+                "text": "And beware of the Day when no soul will avail another in any way; no compensation will be accepted from it, and no intercession will benefit it, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/123",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "يَوْمًۭا",
+          "role": "Indefiniteness for magnification",
+          "focus": false,
+          "gloss": "A tremendous, terrifying Day",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "لَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "No",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "تَجْزِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Pays or avails",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "نَفْسٌ",
+          "role": "Indefiniteness for variety",
+          "focus": false,
+          "gloss": "Any believing or closely related soul",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "On behalf of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "نَّفْسٍۢ",
+          "role": "Indefiniteness for variety",
+          "focus": false,
+          "gloss": "A sinful soul",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "شَيْـًۭٔا",
+          "role": "Indefiniteness for variety",
+          "focus": false,
+          "gloss": "Anything, however small",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَلَا",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Nor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "يُقْبَلُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Is taken",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مِنْهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "From that soul",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "عَدْلٌۭ",
+          "role": "Indefiniteness for variety",
+          "focus": true,
+          "simple": "A ransom and substitute by which a soul redeems itself from the Fire.",
+          "deep": "Adl here means an equivalent ransom; on that Day Allah accepts no wealth or substitute to free a sinner from the torment of the Hereafter.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "Like a strict court that flatly rejects financial bail and relies solely on personal deeds.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:123",
+              "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها",
+              "excerpt_translation": {
+                "text": "And beware of the Day when no soul will avail another in any way; no compensation will be accepted from it, and no intercession will benefit it, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/123",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "وَلَا",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Nor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "تَنفَعُهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Benefits it",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "شَفَـٰعَةٌۭ",
+          "role": "Indefiniteness for variety",
+          "focus": true,
+          "simple": "No mediation wards off punishment from it without Allah's permission.",
+          "deep": "Negating independent intercession upon which the Children of Israel relied through kinship to prophets without faith and righteous deeds.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "Like all connections collapsing when a defendant stands alone before a Judge who knows every secret and what is even more hidden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:123",
+              "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها",
+              "excerpt_translation": {
+                "text": "And beware of the Day when no soul will avail another in any way; no compensation will be accepted from it, and no intercession will benefit it, nor will they be helped.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/123",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "وَلَا",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "Nor",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "هُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "They",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "يُنصَرُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Are forcibly rescued from Allah's punishment",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Is mere descent from prophets sufficient for salvation without following revelation and doing righteous deeds?",
+    "options": [
+      {
+        "text": "Yes, mere affiliation with prophets and righteous predecessors guarantees salvation and intercession on the Day of Resurrection.",
+        "correct": false
+      },
+      {
+        "text": "Salvation is achieved through mere outward appeasement and compromise with the People of the Book, even at the expense of fundamentals.",
+        "correct": false
+      },
+      {
+        "text": "No; salvation is tied to following Allah's guidance and reciting His Book with its true observance, without distortion or relying on mediation.",
+        "correct": true
+      },
+      {
+        "text": "The previous scriptures were completely abolished and never contained a single sincere believer.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Examine the verses to see how the Quran settled that guidance is Allah's guidance alone, and that true recitation requires complete adherence.",
+    "inspect": [
+      {
+        "position": 1,
+        "ayah": 119,
+        "word": "إِنَّآ أَرْسَلْنَـٰكَ بِٱلْحَقِّ",
+        "label": "Affirming the foundation of the message and the conveyance of the final Prophet.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 10,
+        "ayah": 120,
+        "word": "قُلْ إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ",
+        "label": "Proclaiming clear distinction and restricting true guidance to Allah's guidance.",
+        "motif": "book_guidance"
+      },
+      {
+        "position": 4,
+        "ayah": 121,
+        "word": "يَتْلُونَهُۥ حَقَّ تِلَاوَتِهِۦٓ",
+        "label": "The scale of sincere faith through acting upon clear rulings and complete adherence.",
+        "motif": "four_pillars"
+      },
+      {
+        "position": 3,
+        "ayah": 122,
+        "word": "ٱذْكُرُوا۟ نِعْمَتِىَ",
+        "label": "Repeating the admonition and warning of the terror of a Day when independent intercessions fail.",
+        "motif": "repentance_dawn"
+      }
+    ],
+    "salvation": {
+      "action": "Holding fast to revealed scripture and observing it with true recitation through righteous deeds, without leaning on wishes or lineages.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:121",
+          "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه",
+          "excerpt_translation": {
+            "text": "Those to whom We have given the Book, who recite it as it should be recited – it is they who believe in it. As for those who disbelieve in it, it is they who are the losers.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/121",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:122",
+          "excerpt": "قد تقدم نظير هذه الآية في صدر السورة ، وكررت هاهنا للتأكيد والحث على اتباع الرسول النبي الأمي",
+          "excerpt_translation": {
+            "text": "O Children of Israel, remember My favor that I bestowed upon you, and that I favored you over all other people.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/122",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "look_around",
+      "trigger": "إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ",
+      "explanation": "Sensing the clear distinction of truth and the firmness of the Straight Path against the whims and pressures of misguiders.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:120",
+          "excerpt": "فهذا فيه النهي العظيم, عن اتباع أهواء اليهود والنصارى",
+          "excerpt_translation": {
+            "text": "The Jews and the Christians will never be pleased with you until you follow their religion. Say, “The guidance of Allah is the [true] guidance.” If you were to follow their desires after the knowledge that has come to you, then you would have no protector or helper against Allah.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/120",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "salvation_shield",
+      "trigger": "وَٱتَّقُوا۟ يَوْمًۭا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍۢ شَيْـًۭٔا",
+      "explanation": "Fortifying oneself with taqwa of Allah and righteous deeds before the Day of Resurrection when neither ransom nor intercession avails.",
+      "sources": [
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "2:123",
+          "excerpt": "وهذه الآية ترهيب من الله جل ثناؤه للذين سلفت عظته إياهم بما وعظهم به في الآية قبلها",
+          "excerpt_translation": {
+            "text": "And beware of the Day when no soul will avail another in any way; no compensation will be accepted from it, and no intercession will benefit it, nor will they be helped.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/123",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

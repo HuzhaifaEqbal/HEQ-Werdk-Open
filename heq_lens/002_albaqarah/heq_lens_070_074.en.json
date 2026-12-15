@@ -1,0 +1,2393 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Al-Baqarah",
+  "ayah_range": "70-74",
+  "verses": [
+    {
+      "ayah": 70,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They said, repeating their obstinacy",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱدْعُ",
+          "focus": false,
+          "role": "Command (Imperative)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ask",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For our sake",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "Your Lord and Creator—repeating the harshness of address for a third time instead of saying 'our Lord'.",
+          "deep": "Entrenched harshness: they repeated attributing the Lord to Musa three times, indicating the hardness of their nature and their lack of direct awareness of servitude and humility.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "قوله : ( إن البقر تشابه علينا ) أي : لكثرتها ، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) ل",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:70",
+              "excerpt": "قال بنو إسرائيل لموسى: ادع لنا ربك يوضح لنا صفات أخرى غير ما سبق; لأن البقر -بهذه الصفات- كثير فاشْتَبَه",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُبَيِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To make clear",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For us",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "What she is",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "هِىَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "That cow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "إِنَّ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Indeed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْبَقَرَ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The category of cows",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَشَـٰبَهَ",
+          "focus": true,
+          "role": "other",
+          "motif": "kaaba_pillars",
+          "simple": "Has become ambiguous and confusing to us because of the many cows sharing similar traits.",
+          "deep": "The result of obstinacy: their excessive questioning and branching out plunged them into confusion and ambiguity after the matter had been wide and easy had they slaughtered any cow.",
+          "gloss": null,
+          "analogy": "Like one who piles up hiring conditions until applicants' files all blur together and he cannot choose.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "قوله : ( إن البقر تشابه علينا ) أي : لكثرتها ، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) ل",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:70",
+              "excerpt": "لنا ربك يوضح لنا صفات أخرى غير ما سبق; لأن البقر -بهذه الصفات- كثير فاشْتَبَهَ علينا ماذا نختار؟ وإننا -إن شاء الله- لمهتدون إلى البقرة",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلَيْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In our understanding and identification",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَإِنَّآ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And indeed we",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "إِن",
+          "focus": false,
+          "role": "Condition",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Indeed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "شَآءَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wills and decrees",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: their exception by His will was the cause of their rescue and guidance to what was sought.",
+          "deep": "The blessing of saying 'if Allah wills': it is narrated in the reports that had they not said 'if Allah wills', they would never have been guided to it; tying the matter to Allah's will lifted their distress.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:70",
+              "excerpt": "َ إِنَّ الْبَقَرَ تَشَابَهَ عَلَيْنَا } فلم نهتد إلى ما تريد { وَإِنَّا إِنْ شَاءَ اللَّهُ لَمُهْتَدُونَ }",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) لمهتدون ) إليها .وقال ابن أبي حاتم : حدثنا أحمد بن يحيى",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "لَمُهْتَدُونَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "guidance_beacon",
+          "simple": "Will surely reach the exact cow commanded to be slaughtered, by the grace of Allah's will.",
+          "deep": "Realizing arrival: they affirmed their resolve to comply and end the bickering, coupled with acknowledging their need for Allah's help and will to guide them.",
+          "gloss": null,
+          "analogy": "Like a lost traveler who is finally guided to the right path after decisive direction.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:70",
+              "excerpt": "صفات- كثير فاشْتَبَهَ علينا ماذا نختار؟ وإننا -إن شاء الله- لمهتدون إلى البقرة المأمور بذبحها.",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:70",
+              "excerpt": "، فميز لنا هذه البقرة وصفها وحلها لنا ( وإنا إن شاء الله ) إذا بينتها لنا ) لمهتدون ) إليها .وقال ابن أبي حاتم : حدثنا أحمد بن يحيى",
+              "excerpt_translation": {
+                "text": "They again said, “Call upon your Lord to make clear to us what it is. All cows look alike to us. If Allah wills, we will surely be guided.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/70",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 71,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Musa said",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Indeed Allah the Exalted",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "He informs you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "إِنَّهَا",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "That she is",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَقَرَةٌۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A cow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Not",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ذَلُولٌۭ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "praise_gratitude",
+          "simple": "Not trained for labor and toil; rather, honored and sheltered, untouched by hardship.",
+          "deep": "Dignity of the cow: she is neither accustomed to hard labor nor broken in for plowing; rather, she is handsome, delightful, and spared from drudgery.",
+          "gloss": null,
+          "analogy": "Like a luxury vehicle kept for display and prestige, never used for hauling heavy loads.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "ا ذلول تثير الأرض ولا تسقي الحرث ) أي : إنها ليست مذللة بالحراثة ولا معدة للسقي في السانية ، بل هي مكرمة حسنة صبيحة ( مسلمة ) صحيحة لا عيب فيها ( لا شية في",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "قال لهم موسى: إن الله يقول: إنها بقرة غير مذللة للعمل في حراثة الأرض للزراعة، وغير معدة للسقي من الساقية، وخالية من العيوب جميعها، وليس فيها علا",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تُثِيرُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Turns over and plows",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ٱلْأَرْضَ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The farmland",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nor",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَسْقِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Irrigates by drawing water from a waterwheel",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَرْثَ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The crops and plants",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مُسَلَّمَةٌۭ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "dua_hands_ascend",
+          "simple": "Sound and free of all defects, flaws, lameness, and marks of labor.",
+          "deep": "Absolute soundness: free of any blemish or defect that would reduce her value or mar her beauty, free of blindness, fractures, or wear from toil.",
+          "gloss": null,
+          "analogy": "Like an instrument crafted to the highest quality standards, free of any manufacturing flaw.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "تَسْقِي الْحَرْثَ } أي: ليست بساقية، { مُسَلَّمَةٌ } من العيوب أو من العمل { لَا شِيَةَ فِيهَا } أي: لا لون فيها غير لونها الموصوف المتقدم. { قَالُوا الْآنَ جِئْتَ بِالْح",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "ي في السانية ، بل هي مكرمة حسنة صبيحة ( مسلمة ) صحيحة لا عيب فيها ( لا شية فيها ) أي : ليس فيها لون غير لونها .وقال عبد الرزاق ، عن معمر ، عن قتادة (",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "لَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "No",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "شِيَةَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "people_many",
+          "simple": "No mark or color differing from her pure, unmixed yellow hue.",
+          "deep": "Complete color uniformity: 'shiyah' is a color contrasting with the main coat of the body; thus she is entirely yellow with no white, no black, and no contrasting spot.",
+          "gloss": null,
+          "analogy": "Like fabric dyed with a uniform dye of supreme purity without the slightest variation in shade.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "تَسْقِي الْحَرْثَ } أي: ليست بساقية، { مُسَلَّمَةٌ } من العيوب أو من العمل { لَا شِيَةَ فِيهَا } أي: لا لون فيها غير لونها الموصوف المتقدم. { قَالُوا الْآنَ جِئْتَ بِالْح",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "ي في السانية ، بل هي مكرمة حسنة صبيحة ( مسلمة ) صحيحة لا عيب فيها ( لا شية فيها ) أي : ليس فيها لون غير لونها .وقال عبد الرزاق ، عن معمر ، عن قتادة (",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "فِيهَا ۚ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Upon her body",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They said",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلْـَٔـٰنَ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "At this time",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "جِئْتَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You have brought us",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِٱلْحَقِّ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "people_many",
+          "simple": "The clear, decisive description—containing harshness by insinuating that his earlier speech was not true.",
+          "deep": "Absurdity of obstinacy: they claimed he had now brought sufficient clarification, even though he had brought the plain truth from the very first time while they kept stalling.",
+          "gloss": null,
+          "analogy": "Like someone who rejects simple advice until forced by strict court orders, then claims he is finally convinced.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "فيها علامة من لون غير لون جلدها. قالوا: الآن جئت بحقيقة وصف البقرة، فاضطروا إلى ذبحها بعد طول المراوغة، وقد قاربوا ألا يفعلوا ذلك لعنادهم. وهكذا شددوا فشدَّد الله عليهم.",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "\\\" إن شاء الله \\\" لم يهتدوا أيضا إليها، { فَذَبَحُوهَا } أي: البقرة التي وصفت بتلك الصفات، { وَمَا كَادُوا يَفْعَلُونَ } بسبب التعنت الذي جرى منهم.",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَذَبَحُوهَا",
+          "focus": true,
+          "role": "other",
+          "motif": "dua_hands_ascend",
+          "simple": "They slaughtered her after severe hardship, exhausting search, and paying an exorbitant price.",
+          "deep": "End of the arduous ordeal: they found her with an orphan, bought her for her hide's fill of gold, and slaughtered her after every avenue had narrowed upon them.",
+          "gloss": null,
+          "analogy": "Like a debtor who stalls on repaying his debt until forced to sell at auction for double the price and a heavy loss.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:71",
+              "excerpt": "\\\" إن شاء الله \\\" لم يهتدوا أيضا إليها، { فَذَبَحُوهَا } أي: البقرة التي وصفت بتلك الصفات، { وَمَا كَادُوا يَفْعَلُونَ } بسبب التعنت الذي جرى منهم.",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "فيها علامة من لون غير لون جلدها. قالوا: الآن جئت بحقيقة وصف البقرة، فاضطروا إلى ذبحها بعد طول المراوغة، وقد قاربوا ألا يفعلوا ذلك لعنادهم. وهكذا شددوا فشدَّد الله عليهم.",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And they did not",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "كَادُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "They nearly failed to do it due to her exorbitant price or fear of scandal regarding the killer.",
+          "deep": "Reluctance and hesitation: they almost refrained from slaughtering her because her price weighed heavily on them and they feared the killer's exposure and the scandal of the crime among them.",
+          "gloss": null,
+          "analogy": "Like someone hesitating before a mandatory step that exposes his wrongdoing to all and costs him his entire savings.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:71",
+              "excerpt": "بن أسلم : وقبل ذلك والله قد جاءهم الحق .( فذبحوها وما كادوا يفعلون ) قال الضحاك ، عن ابن عباس : كادوا ألا يفعلوا ، ولم يكن ذلك الذي أرادوا ، لأنهم أرادو",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:71",
+              "excerpt": "فيها علامة من لون غير لون جلدها. قالوا: الآن جئت بحقيقة وصف البقرة، فاضطروا إلى ذبحها بعد طول المراوغة، وقد قاربوا ألا يفعلوا ذلك لعنادهم. وهكذا شددوا فشدَّد الله عليهم.",
+              "excerpt_translation": {
+                "text": "He said, “Allah says, ‘It is a cow neither trained to plow the earth nor water the field; sound, without blemish.’” They said, “Now you have come with the truth.” Then they slaughtered it, although they would almost not do it.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/71",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "يَفْعَلُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Perform the commanded slaughter",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 72,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And remember when",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَتَلْتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Some of you killed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "نَفْسًۭا",
+          "focus": true,
+          "role": "Indefiniteness for magnification",
+          "motif": "lock",
+          "simple": "An innocent human being whose blood was inviolable—made indefinite to magnify the atrocity of the crime.",
+          "deep": "Sanctity of human life: making 'a soul' indefinite magnifies the horror of murder and highlights the atrocity of shedding inviolable blood, which sparked great strife among the tribes.",
+          "gloss": null,
+          "analogy": "Like a mysterious assassination shaking the pillars of society and demanding the highest level of investigation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:72",
+              "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "فَٱدَّٰرَْٰٔتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "You disputed and quarreled, each tribe deflecting the accusation of murder from itself and pinning it on another.",
+          "deep": "Deflection and dispute: originally 'tadara'tum' (assimilated), meaning mutual pushing away and intense quarreling where each faction deflects blame from itself to clear its name.",
+          "gloss": null,
+          "analogy": "Like suspects trading blame before investigators to deny the crime.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:72",
+              "excerpt": "قال البخاري : ( فادارأتم ) اختلفتم . وهكذا قال مجاهد فيما رواه ابن أبي حاتم ، عن أبيه ، عن أ",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فِيهَا ۖ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Regarding the blood of that murdered man",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: the All-Knowing from Whom no secret or concealment in the earth or heaven is hidden.",
+          "deep": "Authority of divine knowledge: no scheme avails against Allah's knowledge; no matter how criminals conspire to hide the traces of their crime, Allah exposes it and foils their plot.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:72",
+              "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مُخْرِجٌۭ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "sirat_path",
+          "simple": "Bringing forth, revealing, and exposing what you kept secret and concealed of the crime.",
+          "deep": "Inevitability of truth emerging: 'bringing forth' here means revealing what was hidden and covered; Allah's power is fully able to break natural norms and bring truth out into broad daylight.",
+          "gloss": null,
+          "analogy": "Like advanced forensic examination uncovering hidden, conclusive evidence using cutting-edge technology.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:72",
+              "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:72",
+              "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+              "excerpt_translation": {
+                "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Which",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You are",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "تَكْتُمُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "What you were hiding and concealing about the killer",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 73,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَقُلْنَا",
+          "focus": false,
+          "role": "Command (Imperative)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So We commanded them through Our revelation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱضْرِبُوهُ",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "divine_name_glow",
+          "simple": "Strike the body of the dead murder victim with a piece of this slaughtered cow.",
+          "deep": "The miracle of reviving the dead through the dead: Allah commanded striking a dead person with part of a dead animal to prove that giving life is in His Hand alone without any customary material cause.",
+          "gloss": null,
+          "analogy": "Like a resuscitating electrical shock restoring a heartbeat to a stopped heart at a decisive moment.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:73",
+              "excerpt": "( فقلنا اضربوه ببعضها ) هذا البعض أي شيء كان من أعضاء هذه البقرة فالمعجزة حاصلة به .وخرق العادة به كائن ، وقد كان معينا في",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "بِبَعْضِهَا ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "With a part and limb of her body",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "كَذَٰلِكَ",
+          "focus": false,
+          "role": "Clarification",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Just like that witnessed revival",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُحْىِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Resurrects and restores life",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: the Giver of Life and Death, Able to resurrect all creatures together.",
+          "deep": "Perfection of power over resurrection: linking this sensory event to the proof of the Great Resurrection on the Day of Judgment—the One Able to revive a single soul is Able to revive all creation.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:73",
+              "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلْمَوْتَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "hereafter_horizon",
+          "simple": "He resurrects the dead from their graves for reckoning and recompense, just like this eyewitness revival.",
+          "deep": "Proof of resurrection: seeing the murdered man shake off death and speak is a sensory eyewitness proof leaving no room for doubt about the possibility of resurrection.",
+          "gloss": null,
+          "analogy": "Like seeing a dry seed in barren earth stir and swell after water descends, as eyewitness proof of life.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:73",
+              "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَيُرِيكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And shows you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ءَايَـٰتِهِۦ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "time_oath",
+          "simple": "His decisive indications and dazzling proofs testifying to His oneness and power.",
+          "deep": "Succession of miracles: clear, sensory signs leaving no excuse and compelling minds to submit and believe in meeting Allah.",
+          "gloss": null,
+          "analogy": "Like airtight scientific evidence that refutes every rival hypothesis and establishes truth alone.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:73",
+              "excerpt": "( فقلنا اضربوه ببعضها ) هذا البعض أي شيء كان من أعضاء هذه البقرة فالمعجزة حاصلة به .وخرق العادة به كائن ، وقد كان معينا في",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So that",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَعْقِلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "You may reflect with your insight and realize that the One Able to do this is Able to do all things.",
+          "deep": "Exercising reason: sound intellect obligates submission to Allah and belief in the Last Day when witnessing such extraordinary miracles.",
+          "gloss": null,
+          "analogy": "Like grasping a self-evident mathematical equation the moment one sees its clear premises and results.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:73",
+              "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:73",
+              "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+              "excerpt_translation": {
+                "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 74,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Then after that great revival",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَسَتْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "They hardened, grew coarse, and dried up against accepting truth and being moved by admonition.",
+          "deep": "Ugliness of relapse: after witnessing the revival of the dead, softened hearts were expected, yet they petrified, resisted, and turned away from guidance.",
+          "gloss": null,
+          "analogy": "Like clay exposed to intense fire that grows harder and petrifies instead of softening.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "قُلُوبُكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your hearts",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "Adverbial (time/place)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "After witnessing",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Those tremendous miracles",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَهِىَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So they are, in hardness,",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "كَٱلْحِجَارَةِ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "heart_seal_veil",
+          "simple": "Like solid stones in dryness, coarseness, and lack of responsiveness and pliability.",
+          "deep": "Likening to solid inanimate rock: they were likened to stones because they absorb no good, do not soften to the call of truth, and the light of faith does not penetrate them.",
+          "gloss": null,
+          "analogy": "Like solid, dense rock upon which water is poured only to run right off without a single drop penetrating it.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَوْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Rather",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَشَدُّ",
+          "focus": true,
+          "role": "Escalation in description",
+          "motif": "kaaba_pillars",
+          "simple": "Rather, even greater in hardness and dryness than the hardest known stones.",
+          "deep": "Escalation in coarseness: their hearts surpass stones in hardness, because from stones one may still expect gushing, splitting, and awe, whereas their hearts are completely sealed.",
+          "gloss": null,
+          "analogy": "Like a substance that surpasses the hardest natural minerals in opacity and rigidity.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "قَسْوَةًۭ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In hardness and coarseness",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "وَإِنَّ",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And indeed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From the kind of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "ٱلْحِجَارَةِ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Rocks",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "لَمَا",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "There is a kind",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "يَتَفَجَّرُ",
+          "focus": true,
+          "role": "Clarification",
+          "motif": "seven_ears",
+          "simple": "From which abundant water bursts and gushes forth until it becomes flowing rivers.",
+          "deep": "Softness and gushing of inanimate rock: springs of life and mercy burst forth with water from stones, yet the hearts of these people do not ooze the slightest drop of awe or mercy.",
+          "gloss": null,
+          "analogy": "Like a roaring spring bursting from the depths of a harsh rocky cliff to bring life to the valley.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "مِنْهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From that stone",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلْأَنْهَـٰرُ ۚ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Flowing rivers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَإِنَّ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And indeed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "مِنْهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From among stones",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "لَمَا",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "There is a kind",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "يَشَّقَّقُ",
+          "focus": true,
+          "role": "Clarification",
+          "motif": "praise_gratitude",
+          "simple": "That splits lengthwise or crosswise so water issues from it as springs or seepage.",
+          "deep": "Degrees of benefit: if it does not reach the level of gushing rivers, it still splits to seep beneficial water, whereas their hearts are frozen—neither light nor guidance breaks through them.",
+          "gloss": null,
+          "analogy": "Like a small crack in rock from which pure water springs to quench the thirsty.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:74",
+              "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "فَيَخْرُجُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So it issues forth",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "مِنْهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From its cracks",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلْمَآءُ ۚ",
+          "focus": false,
+          "role": "Definiteness",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Water",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "وَإِنَّ",
+          "focus": false,
+          "role": "Conjunction",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And indeed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "مِنْهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From among rocks",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "لَمَا",
+          "focus": false,
+          "role": "Emphasis",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "There is a kind",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "يَهْبِطُ",
+          "focus": true,
+          "role": "Clarification",
+          "motif": "patience_mountain",
+          "simple": "Falls and tumbles down from mountaintops in submission and compliance to the awe of its Lord.",
+          "deep": "Humility of inanimate creation: mighty rocks tumble and roll down in fear of Allah and awe of His majesty, yet the Children of Israel witnessed the revival of the dead and their hearts did not humble themselves.",
+          "gloss": null,
+          "analogy": "Like a massive mountain rockslide submitting to the laws of the cosmos and the awe of the Creator.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "مِنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "From",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 31,
+          "text": "خَشْيَةِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Out of awe and fear",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 32,
+          "text": "ٱللَّهِ ۗ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: the Awesome One before Whom solid mountains humble themselves and split in awe.",
+          "deep": "Grandeur of Lordship: the submission of all creatures—even inanimate objects—to their Lord and their compliance with His command, in contrast to human arrogance and hardness of heart.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "الحجارة لألين من قلوبكم عما تدعون إليه من الحق ( وما الله بغافل عما تعملون )[ وقال أبو علي الجبائي في تفسيره : ( وإن",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 33,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And they did not",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 34,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty: the All-Encompassing Watcher Whom not an atom's weight of deeds escapes.",
+          "deep": "Comprehensiveness of oversight: reminding them of Allah, the Watchful, All-Knowing of everything they conceal and do, to cut off any hope of escaping recompense.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "الحجارة لألين من قلوبكم عما تدعون إليه من الحق ( وما الله بغافل عما تعملون )[ وقال أبو علي الجبائي في تفسيره : ( وإن",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 35,
+          "text": "بِغَـٰفِلٍ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "hereafter_horizon",
+          "simple": "He is neither heedless nor absent from the sins and hardness you commit.",
+          "deep": "A decisive warning: negating heedlessness from Allah confirms that every small and great deed of theirs is recorded and He will recompense them for it with complete justice.",
+          "gloss": null,
+          "analogy": "Like a precise, audited accounting system that tracks every transaction and never loses a record.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:74",
+              "excerpt": "الحجارة لألين من قلوبكم عما تدعون إليه من الحق ( وما الله بغافل عما تعملون )[ وقال أبو علي الجبائي في تفسيره : ( وإن",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:74",
+              "excerpt": "{ ثُمَّ قَسَتْ قُلُوبُكُمْ } أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة، { مِنْ بَعْدِ ذَلِكَ } أي: من بعد ما أ",
+              "excerpt_translation": {
+                "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 36,
+          "text": "عَمَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of what",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 37,
+          "text": "تَعْمَلُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "You do of sins and obstinacy",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "How did the miracle of the cow uncover the concealed murder, and why did the hearts of the Children of Israel harden until they surpassed solid stones?",
+    "options": [
+      "That the crime remained unknown and that stones are naturally softer than hearts without any faith-related meaning",
+      "That Allah revived the dead man by striking him with a dead piece as proof of resurrection, yet their hearts hardened in denial after witnessing the signs, surpassing stones in hardness",
+      "That the Children of Israel quickly complied with the slaughter without hesitation or argument, seeking reward",
+      "That reviving the murdered man was merely an imaginary symbol and there was no real miracle"
+    ],
+    "glasses_line": "The Lens examines how Allah revives the dead through the strike of a dead part, and contrasts the humility of solid rock with the hardness of obstinate hearts.",
+    "inspect": [
+      "His saying, the Exalted, {وَاللَّهُ مُخْرِجٌ مَا كُنْتُمْ تَكْتُمُونَ}: highlighting the inevitability of truth coming to light no matter how perpetrators conspire to conceal a crime and deflect accusations.",
+      "His saying, the Exalted, {كَذَٰلِكَ يُحْيِي اللَّهُ الْمَوْتَىٰ}: making the eyewitness miracle of reviving the murdered man a decisive sensory proof of the reality of resurrection on the Day of Judgment.",
+      "His saying, the Exalted, {فَهِيَ كَالْحِجَارَةِ أَوْ أَشَدُّ قَسْوَةً}: illustrating the relapse of souls that witness extraordinary miracles and then harden until they become denser than solid rock.",
+      "His saying, the Exalted, {وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ}: an astonishing contrast between silent inanimate objects humbling themselves and splitting in awe of Allah, and the rigidity of rebellious human hearts."
+    ],
+    "salvation": {
+      "action": "Softening hearts through the remembrance of Allah and calling His greatness to mind, guarding against hardness and nitpicking, and certainty that whatever is hidden from people is open to Allah.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:74",
+          "excerpt": "يقول تعالى توبيخا لبني إسرائيل ، وتقريعا لهم على ما شاهدوه من آيات الله تعالى ، وإحيائه الموتى : ( ثم قست قلوبكم من بعد ذلك ) كله ( فهي كالحجارة ) التي لا تلين أبدا . ولهذا نهى الله المؤمنين عن مثل حالهم",
+          "excerpt_translation": {
+            "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:73",
+          "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+          "excerpt_translation": {
+            "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "boulder_rock",
+      "detected_action": "Seeing a rock, a hard stone, or a stream of water among rocks",
+      "trigger_text": "The Lesson of Stones: {وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ}. Solid rock humbles itself and softens, so beware lest your heart grow hard.",
+      "simple_explanation": "Rocks split, gush with water, and fall in awe of Allah, whereas the hearts of the Children of Israel hardened after witnessing the signs, surpassing them in coarseness.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:74",
+          "excerpt": "م ذكر فضيلة الأحجار على قلوبهم، فقال: { وَإِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْأَنْهَارُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاءُ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ } فبهذه الأمور فضلت قلوبكم. ثم توعدهم ت",
+          "excerpt_translation": {
+            "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:74",
+          "excerpt": "ِنْ أمام الآيات الباهرة التي أريتكموها، حتى صارت قلوبكم مثل الحجارة الصمَّاء، بل هي أشد منها غلظة; لأن من الحجارة ما يتسع وينفرج حتى تنصبَّ منه المياه صبًا، فتصير أنهارًا جاريةً، ومن الحجارة ما ي",
+          "excerpt_translation": {
+            "text": "Then your hearts became hardened after that, like rocks or even harder. There are rocks from which rivers gush forth, and there are others that split open from which water comes out, while others fall down out of fear of Allah. And Allah is not unaware of what you do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/74",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "crime_puzzle",
+      "detected_action": "Seeing a scene of dispute, a mysterious crime, or trading of blame",
+      "trigger_text": "Emergence of Hidden Truth: {وَإِذْ قَتَلْتُمْ نَفْسًا فَادَّارَأْتُمْ فِيهَا وَاللَّهُ مُخْرِجٌ مَا كُنْتُمْ تَكْتُمُونَ}. The scheme of concealment is foiled by Allah's knowledge.",
+      "simple_explanation": "No matter how perpetrators quarrel and conceal their crimes, Allah is the Revealer of secrets and the Exposer of transgressors through His signs.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:72",
+          "excerpt": "واذكروا إذ قتلتم نفسًا فتنازعتم بشأنها، كلٌّ يدفع عن نفسه تهمة القتل، والله مخرج ما كنتم تخفون مِن قَتْل القتيل.",
+          "excerpt_translation": {
+            "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:72",
+          "excerpt": "أي: واذكروا ما جرى لكم مع موسى, حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله, حتى تفاقم الأمر بينكم وكاد - لولا تبيي",
+          "excerpt_translation": {
+            "text": "And [remember] when you [Israelites] slew a man and disputed as to who the killer was, but Allah exposed what you were concealing.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/72",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "object": "revival_spark",
+      "detected_action": "Seeing resuscitation or life returning to something dead",
+      "trigger_text": "Proof of Resurrection: {كَذَٰلِكَ يُحْيِي اللَّهُ الْمَوْتَىٰ وَيُرِيكُمْ آيَاتِهِ لَعَلَّكُمْ تَعْقِلُونَ}. The One Able to revive a murdered man by striking him with a dead part is Able to resurrect all existence.",
+      "simple_explanation": "Reviving the murdered man before their eyes is a sensory proof obligating certainty in the Last Day.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:73",
+          "excerpt": "فإن الله سيبعثه حيًا، ويخبركم عن قاتله. فضربوه ببعضها فأحياه الله وأخبر بقاتله. كذلك يُحيي الله الموتى يوم القيامة، ويريكم -يا بني إسرائيل- معجزاته الدالة",
+          "excerpt_translation": {
+            "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:73",
+          "excerpt": ", أو أي عضو منها, فليس في تعيينه فائدة, فضربوه ببعضها فأحياه الله, وأخرج ما كانوا يكتمون, فأخبر بقاتله، وكان في إحيائه وهم يشاهدون ما يدل على إحياء الله الموتى، { لعلكم تعقلون } فتنزجرون عن ما يضركم.",
+          "excerpt_translation": {
+            "text": "We said, “Strike the slain with a piece of it.” This is how Allah brings the dead to life and shows you His signs, so that you may understand.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/73",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

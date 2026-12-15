@@ -1,0 +1,2266 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:17",
+      "status": "ok",
+      "chars": 3823
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:17",
+      "status": "ok",
+      "chars": 26577
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:17",
+      "status": "ok",
+      "chars": 1266
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:17",
+      "status": "ok",
+      "chars": 556
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:17",
+      "status": "ok",
+      "chars": 3484
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:18",
+      "status": "ok",
+      "chars": 5931
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:18",
+      "status": "ok",
+      "chars": 10626
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:18",
+      "status": "ok",
+      "chars": 667
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:18",
+      "status": "ok",
+      "chars": 358
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:18",
+      "status": "ok",
+      "chars": 2075
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:19",
+      "status": "ok",
+      "chars": 2391
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:19",
+      "status": "ok",
+      "chars": 32457
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:19",
+      "status": "ok",
+      "chars": 812
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:19",
+      "status": "ok",
+      "chars": 528
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:19",
+      "status": "ok",
+      "chars": 8577
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:20",
+      "status": "ok",
+      "chars": 11038
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:20",
+      "status": "ok",
+      "chars": 14353
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:20",
+      "status": "ok",
+      "chars": 1587
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:20",
+      "status": "ok",
+      "chars": 431
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:20",
+      "status": "ok",
+      "chars": 5475
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "al-Baqara",
+      "journey": {
+        "opening_question": "Wenn der Koran zwei Gleichnisse für die Heuchler prägt – ein Feuergleichnis, dessen Flamme erlischt, und ein Wassergleichnis, vor dem die Glieder erzittern: Wie decken die Gleichnisse des Korans das Verborgene der Seele und ihre Schwankungen auf?",
+        "options": [
+          "Ich bedenke das Unheil, wenn das Licht des Glaubens erlischt, nachdem man es erkannt und in ihm Erleuchtung gefunden hat",
+          "Ich hüte mich vor dem Weg des Eigennutzes: mit der Wahrheit im Wohlstand zu gehen und in der Not zurückzuweichen",
+          "Ich bin gewiss, dass der Versuch, vor Allahs Geboten zu fliehen, wie die Flucht eines Wanderers vor den Blitzschlägen des Himmels ist",
+          "Ich weiß, dass Allah die Ungläubigen umschließt und dass Sein Aufschub keine Vernachlässigung, sondern schrittweise Hinleitung ins Verderben ist",
+          "Ich bitte Allah um Standhaftigkeit auf der Rechtleitung, damit die Einsicht nicht schwindet und das Licht nicht abreißt"
+        ],
+        "glasses_line": "Das Gleichnis der Heuchler ist eine mehrschichtige Verwirrung: Sie suchten Licht am Feuer, doch als ihnen sein Licht genommen wurde, blieben sie in Finsternis; und sie gingen im Wolkenbruch, erschraken vor seinen Blitzschlägen und wichen bei seinen Härten zurück.",
+        "inspect": [
+          "Das Feuergleichnis enthüllt den Zustand dessen, der am äußeren Islam Licht suchte, dessen Licht dann durch sein Verharren in der Heuchelei erlosch, sodass er blind in Finsternissen zurückblieb",
+          "Taubheit, Stummheit und Blindheit sind bleibende Eigenschaften dessen, der die Wahrheit nach ihrer Erkenntnis verlässt, sodass seine Rückkehr nicht mehr zu erhoffen ist",
+          "Das Wassergleichnis schildert die Unruhe und Furcht der Heuchler vor den Warnungen und Pflichten des Korans, wie die Furcht des Wanderers inmitten von Regen und Blitzschlägen",
+          "Das Schwanken der Heuchler – beim Aufleuchten des Wohlstands voranzugehen und beim Dunkelwerden der Prüfungen stehenzubleiben – beweist, dass ihre Herzen frei von aufrichtigem Vertrauen auf Allah sind"
+        ],
+        "salvation": {
+          "action": "Das Festhalten am beständigen Licht des Glaubens, Aufrichtigkeit im Erfüllen der religiösen Pflichten in guten wie in schweren Zeiten und die Gewissheit, dass Allahs Macht jeden Ränkeschmied umschließt.",
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:17",
+              "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+              "excerpt_translation": {
+                "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:17",
+              "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+              "excerpt_translation": {
+                "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:20",
+              "excerpt": "وأما المنافقون فأنى لهم السلامة, وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا",
+              "excerpt_translation": {
+                "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 17,
+          "words": [
+            {
+              "i": 1,
+              "text": "مَثَلُهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "four_pillars",
+              "simple": "Ihr Zustand und ihre erstaunliche Beschaffenheit, die ihrem Schwanken und ihrer Heuchelei genau entspricht.",
+              "deep": "Ein Gleichnis (Mathal) ist eine bemerkenswerte Geschichte und Zustandsbeschreibung; Allah prägte für sie ein Feuergleichnis, das deutlich macht, wie sie nach der Rechtleitung in Verwirrung geraten.",
+              "gloss": null,
+              "analogy": "Wie ein meisterhaftes Gemälde, das enthüllt, was der Schauspieler hinter seinen prachtvollen Gewändern verbirgt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "أي: مثلهم المطابق لما كانوا عليه كمثل الذي استوقد نارا، أي: كان في ظلمة عظيمة,",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كَمَثَلِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Wie das Ebenbild, der Zustand und die Geschichte",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "Bestimmtheit",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Relativpronomen, das sowohl für einen Einzelnen als auch für eine Gruppe stehen kann, wie „diejenigen, die ein Feuer entfachten“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱسْتَوْقَدَ",
+              "focus": true,
+              "role": "other",
+              "motif": "fire_parable",
+              "simple": "Er entfachte ein Feuer und bemühte sich um dessen Aufflammen in einer dunklen, unheimlichen Nacht, um sein Licht und seine Wärme zu suchen.",
+              "deep": "Die Buchstaben Sin und Ta zeigen das Bemühen an: Er suchte ein Feuer, um sich daran zu leuchten und Gefahren abzuwehren – wie ein Heuchler, der in den Schutzbereich des Islams eintritt, um sein Blut zu schützen und sein Vermögen zu bewahren.",
+              "gloss": null,
+              "analogy": "Wie ein Reisender in einer unheimlichen Einöde, der zwei Steine aneinanderschlägt, um einen Funken zu entzünden, der ihn vor den wilden Tieren der Dunkelheit rettet.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "كان في ظلمة عظيمة, وحاجة إلى النار شديدة فاستوقدها من غيره, ولم تكن عنده معدة,",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "نَارًۭا",
+              "focus": true,
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "motif": "allah_rope",
+              "simple": "Ein gewaltiges Feuer, das den Weg erhellt und Dunkelheit sowie Furcht vertreibt.",
+              "deep": "Die Unbestimmtheit von „Feuer“ unterstreicht seinen großen Nutzen und die Stärke seiner Flamme in jener dunklen Nacht, um zu zeigen, wie dringend sein Licht gebraucht wurde.",
+              "gloss": null,
+              "analogy": "Wie eine lodernde Fackel, die das gesamte Lager erhellt und allen Reisenden Sicherheit schenkt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما أضاءت النار ما حوله, ونظر المحل الذي هو فيه, وما فيه من المخاوف وأمنها,",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَلَمَّآ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die verbindende temporale Konjunktion „als nun“ (fa-lamma)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "أَضَآءَتْ",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "Es erleuchtete, strahlte hell und machte sichtbar, was ihn an Sicherheit, Gefahren und Ruhe umgab.",
+              "deep": "Das Erleuchten ist die Ausbreitung und das Aufstrahlen des Lichts; als es hell wurde, er seinen Tritt sah und sich seiner Sicherheit und seines Nutzens gewiss fühlte, überraschte ihn das Erlöschen des Lichts.",
+              "gloss": null,
+              "analogy": "Wie ein starker Autoscheinwerfer, der die gefährliche Kurve ausleuchtet und dann plötzlich am Rand des Abgrunds erlischt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما أضاءت النار ما حوله, ونظر المحل الذي هو فيه, وما فيه من المخاوف وأمنها,",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما سطعت النار وأنارت ما حوله، انطفأت وأعتمت، فصار أصحابها في ظلمات لا يرون",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Relativpronomen im Sinne des Raumes, der ihn umgibt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "حَوْلَهُۥ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ortsadverb für seine Umgebung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ذَهَبَ",
+              "focus": true,
+              "role": "other",
+              "motif": "loss_state",
+              "simple": "Allah nahm sein Licht weg und löschte es plötzlich aus, sodass ihnen der Nutzen entzogen wurde und der Schmerz der Verbrennung zurückblieb.",
+              "deep": "Das Wegnehmen des Lichts bedeutet sein Auslöschen: Allah nahm Helligkeit und Glanz hinweg, und es blieb über ihnen das Schädliche an der Flamme des Feuers, seinem Rauch und seiner Dunkelheit.",
+              "gloss": null,
+              "analogy": "Wie eine Lampe, die in kaltes Wasser fällt, sodass ihr Licht erlischt und nur ihr brennender, rauchgeschwärzter Draht zurückbleibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وهو النور ، وأبقى لهم ما يضرهم ، وهو الإحراق والدخان ( وتركهم في ظلمات ) وهو ما",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Allbezwingende und Gerechte, nahm ihr Licht als gerechte Vergeltung für ihre Heuchelei und Täuschung hinweg.",
+              "deep": "Der Name der Majestät (Allah); das Wegnehmen wurde Ihm, gepriesen sei Er, zugeschrieben, weil Er der gerechte Richter ist, der ihnen die Rechtleitung entzog, als sie vorsätzlich und hochmütig ungläubig waren.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "بِنُورِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "fire_parable",
+              "simple": "Ihr Licht, ihre Einsicht und die Merkmale des Islams, an denen sie vorübergehend Licht gesucht hatten.",
+              "deep": "Er sagte „ihr Licht“ und nicht „ihr Feuer“, denn das Feuer enthält Licht und Verbrennung; so entzog Er das nützliche Licht und ließ die schädliche Verbrennung zurück.",
+              "gloss": null,
+              "analogy": "Wie eine Sonne, die unterging, sodass ihre Wärme und ihr Licht verschwanden und an ihre Stelle ein eisiger, heftiger Sturmwind trat.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وهو النور ، وأبقى لهم ما يضرهم ، وهو الإحراق والدخان ( وتركهم في ظلمات ) وهو ما",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "وَتَرَكَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Er ließ sie zurück und überließ sie in Seiner Weisheit und Gerechtigkeit sich selbst",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "فِى",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Präposition für eine übertragene räumliche Verortung",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "ظُلُمَـٰتٍۢ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Vielfalt",
+              "motif": "warning_flame",
+              "simple": "Übereinanderliegende Finsternisse: die Finsternis der Nacht, des Unglaubens, des Zweifels, der Heuchelei sowie der Strafe des Grabes und des Höllenfeuers.",
+              "deep": "Der Plural „Finsternisse“ zeigt ihre Vielschichtigkeit an: die Finsternis der Versiegelung, die Finsternis des Zweifels, die Finsternis der Enttäuschung und die Finsternis der schmerzhaften Vergeltung.",
+              "gloss": null,
+              "analogy": "Wie ein Taucher in den Tiefen eines abgrundtiefen Ozeans, über dem Welle über Welle liegt und darüber Wolken.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وتركهم في ظلمات ) وهو ما هم فيه من الشك والكفر والنفاق ، ( لا يبصرون ) لا",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها،",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "لَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "يُبْصِرُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "Sie finden keinen Weg zur Rettung und sehen keinen Ausweg aus dem Schrecken der Verwirrung und Verlorenheit.",
+              "deep": "Die Verneinung des Sehens und der Einsicht: Sie sind verwirrt und ihre Herzen sind blind, sodass sie keinen Weg finden, den sie gehen könnten, und keinen Ausweg aus ihrer Verblendung erhoffen.",
+              "gloss": null,
+              "analogy": "Wie ein Verirrter auf dem Grund eines dunklen Brunnens, dem Seil und Licht abgeschnitten wurden, sodass er nicht einmal seine eigene Hand sieht.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها،",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فسلبهم الانتفاع بذلك النور, وحصل لهم كل هم وغم وعذاب, وحصل لهم ظلمة القبر,",
+                  "excerpt_translation": {
+                    "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 18,
+          "words": [
+            {
+              "i": 1,
+              "text": "صُمٌّۢ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Taub dafür, die Wahrheit und das Gute mit Annahme, Nachsinnen und Folge leisten zu hören.",
+              "deep": "Geistige Taubheit: Ihr Gehör ist davor verschlossen, Nutzen aus der Offenbarung und Ermahnung zu ziehen, sodass es wie die Ohren der Tauben geworden ist, die nichts begreifen.",
+              "gloss": null,
+              "analogy": "Wie ein taubes Ohr, das weder die schönsten Melodien noch die furchtbarsten Warnrufe hört.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "{ صُمٌّ } أي: عن سماع الخير، { بُكْمٌ } [أي]: عن النطق به، { عُمْيٌ } عن رؤية",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية;",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "بُكْمٌ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Stumm für das Aussprechen der Wahrheit und das Reden des Wahren, sodass sie es weder aussprechen noch anerkennen.",
+              "deep": "Al-Bakam ist die Stummheit der Zunge gegenüber dem Bezeugen der Wahrheit und dem Bekenntnis zum Glauben, selbst wenn sie Falsches reden und mit Lügen streiten.",
+              "gloss": null,
+              "analogy": "Wie ein Stummer, der unfähig ist, einen Rettungsruf auszustoßen, um seine Gefährten vor der Gefahr zu warnen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "بُكْم عن النطق به، عُمْي عن إبصار نور الهداية; لذلك لا يستطيعون الرجوع إلى",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "بكم ) لا يتكلمون بما ينفعهم ( عمي ) في ضلالة وعماية البصيرة ، كما قال تعالى : (",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عُمْىٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "Ihre innere Einsicht ist blind gegenüber dem Erkennen der Wahrheit, dem Licht der Rechtleitung und den Beweisen des Glaubens.",
+              "deep": "Die Blindheit ist die Blindheit der Herzen: Sie erkennen nicht, was ihnen zum Heil dient, und unterscheiden nicht zwischen Wahrheit und Falschheit, wie ein Blinder in tiefster Finsternis.",
+              "gloss": null,
+              "analogy": "Wie jemand ohne Augenlicht in stockdunkler Nacht, der den geraden Weg nicht vom Abgrund unterscheiden kann.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "{ عُمْيٌ } عن رؤية الحق، { فَهُمْ لَا يَرْجِعُونَ } لأنهم تركوا الحق بعد أن",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "عمي ) في ضلالة وعماية البصيرة ، كما قال تعالى : ( فإنها لا تعمى الأبصار ولكن",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "فَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Folgerndes Fa mit dem Subjektpronomen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verneinungspartikel",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَرْجِعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "Sie kehren nicht zu Rechtleitung und Glauben zurück, nachdem sie diese wissentlich und trotzig verlassen haben.",
+              "deep": "Das Abreißen der Hoffnung auf ihre Rückkehr, weil sie die Wahrheit nach ihrer Erkenntnis verließen und die Rechtleitung gegen den Irrtum verkauften, sodass ihr Unglück feststeht.",
+              "gloss": null,
+              "analogy": "Wie ein Pfeil, der mit enormer Geschwindigkeit vom Bogen abgeschossen wurde, das Ziel überschoss und niemals mehr zu seiner Sehne zurückkehrt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "لأنهم تركوا الحق بعد أن عرفوه, فلا يرجعون إليه، بخلاف من ترك الحق عن جهل وضلال,",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "فلهذا لا يرجعون إلى ما كانوا عليه من الهداية التي باعوها بالضلالة .ذكر أقوال",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه",
+                  "excerpt_translation": {
+                    "text": "(Sie sind) taub, stumm und blind: So werden sie nicht umkehren.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/18",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 19,
+          "words": [
+            {
+              "i": 1,
+              "text": "أَوْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Konjunktion zur Unterscheidung und Einteilung, um ein weiteres Gleichnis zu prägen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كَصَيِّبٍۢ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Vielfalt",
+              "motif": "rain_lightning",
+              "simple": "Wie ein starker, heftiger Wolkenbruch, der reichlich und unaufhörlich vom Himmel herabströmt.",
+              "deep": "As-Sayyib kommt von „saba yasubu“ (herabfallen, herabströmen); der Koran wurde mit heftigem Regen verglichen wegen des Lebens für die Herzen und der Gesetze, die er enthält.",
+              "gloss": null,
+              "analogy": "Wie heftige tropische Regengüsse, die in einer stürmischen Nacht niedergehen, Leben wecken und die Wanderer in Schrecken versetzen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "وهو المطر الذي يصوب, أي: ينزل بكثرة، { فِيهِ ظُلُمَاتٌ } ظلمة الليل, وظلمة",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب : المطر ، قاله ابن مسعود ، وابن عباس ، وناس من الصحابة ، وأبو العالية ،",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب الفعيل , من قولك : صاب المطر يصوب صوبا : إذا انحدر ونزل , كما قال الشاعر",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "مِّنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Präposition zur Bezeichnung des Ausgangspunkts",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Die Wolken in der Höhe",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "فِيهِ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In diesen Wolken und dem herabströmenden Regen",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "ظُلُمَـٰتٌۭ",
+              "focus": true,
+              "role": "Unbestimmtheit zur Vielfalt",
+              "motif": "blessing_rain",
+              "simple": "Übereinanderliegende Finsternisse aus dem Dunkel der Nacht, der Schwärze der Wolken und der Dichte des niederprasselnden Regens.",
+              "deep": "Die Zweifel und Einflüsterungen, die die Herzen der Heuchler befallen, wurden mit den übereinanderliegenden Finsternissen verglichen, die im Regen die Sicht verhüllen.",
+              "gloss": null,
+              "analogy": "Wie Schichten dichter schwarzer Wolken, die das Licht des Mondes und der Sterne vollständig verdecken.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "ظلمة الليل, وظلمة السحاب, وظلمات المطر، { وَرَعْدٌ } وهو الصوت الذي يسمع من",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَرَعْدٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "Der dröhnende Laut der Wolken – ein Gleichnis für die Warnungen, Drohungen und Einschüchterungen des Korans.",
+              "deep": "Donner (Ra'd) ist der gewaltige Laut; mit ihm wurden die Warnungen und erschütternden Mahnungen des Korans verglichen, die die Heuchler beunruhigen und ihre Herzen vor Angst erbeben lassen.",
+              "gloss": null,
+              "analogy": "Wie das Dröhnen gewaltiger Kanonen, von dem die Erde erbebt und die furchtsamen Herzen erschrecken.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "{ وَرَعْدٌ } وهو الصوت الذي يسمع من السحاب، { وَبَرْقٌ } وهو الضوء [اللامع]",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَبَرْقٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "Das blendende, zuckende Licht in den Wolken – ein Gleichnis für die strahlenden Blitze der überwältigenden Beweise des Korans.",
+              "deep": "Blitz (Barq) ist das helle Aufleuchten des Lichts; ein Gleichnis dafür, wie ihnen bisweilen die Richtigkeit der Beweise und Argumente des Islams aufleuchtet und sie blendet.",
+              "gloss": null,
+              "analogy": "Wie ein zuckender Blitz, der im Bruchteil einer Sekunde den weiten Horizont erhellt und dann verschwindet.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "{ وَبَرْقٌ } وهو الضوء [اللامع] المشاهد مع",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "يَجْعَلُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Sie stecken und pressen in ihre Ohren",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "أَصَـٰبِعَهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "Ihre Fingerspitzen, mit denen sie aus Panik und Flucht vor dem Hören des Warners ihre Ohren verstopfen.",
+              "deep": "Es wurde mit „die Finger“ übertreibend ausgedrückt, um das äußerste Ausmaß ihres Schreckens und ihrer Panik beim Zuhalten der Ohren zu zeigen; sie fliehen vor dem Hören der Koranverse aus Angst, sie könnten sie entlarven oder ihnen Pflichten auferlegen.",
+              "gloss": null,
+              "analogy": "Wie jemand, der sich mit aller Kraft beide Hände auf die Ohren presst, um dem Dröhnen einer furchtbaren Explosion zu entfliehen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "تجعلهم من شدة الهول يضعون أصابعهم في آذانهم; خوفًا من الهلاك. والله تعالى محيط",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "جعلوا أصابعهم في آذانهم, وأعرضوا عن أمره ونهيه ووعده ووعيده, فيروعهم وعيده",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "فِىٓ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "In",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ءَاذَانِهِم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ihre Hörorgane",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "مِّنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Kausale Präposition, das heißt „wegen“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "ٱلصَّوَٰعِقِ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "Die vernichtenden Himmelsfeuer und Donnerschläge – wie die klaren Verse, die sie scharf zurechtweisen.",
+              "deep": "Sawa'iq ist der Plural von Sa'iqa (Blitzschlag/Donnerschlag), ein brennendes Feuer vom Himmel; mit ihnen wurden die Warnungen, erschütternden Mahnungen und Dschihad-Gebote des Korans verglichen, die ihnen zuwider sind.",
+              "gloss": null,
+              "analogy": "Wie brennende Meteore, die vom Himmel auf die Übertreter herabstürzen und sie vernichten.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم; خوفًا من",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "كراهة صاحب الصيب الذي يسمع الرعد, ويجعل أصابعه في أذنيه خشية الموت, فهذا تمكن",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "حَذَرَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Akkusativ des Grundes, das heißt „aus Angst und Furcht“",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱلْمَوْتِ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "loss_state",
+              "simple": "Aus Angst vor Verderben und Tod wegen der Heftigkeit der Donnerschläge; doch Vorsicht rettet sie nicht vor Allahs Bestimmung.",
+              "deep": "Das Klammern der Heuchler an das weltliche Leben und ihre Flucht vor dem Dschihad und dem Tod auf dem Weg Allahs, ohne zu wissen, dass ihre Vorsicht ihnen nichts nützt.",
+              "gloss": null,
+              "analogy": "Wie jemand, der vor einem Erdbeben flieht und sich unter einer einsturzgefährdeten Mauer versteckt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "يضعون أصابعهم في آذانهم; خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ويجعل أصابعه في أذنيه خشية الموت, فهذا تمكن له السلامة. وأما المنافقون فأنى لهم",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "وَٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Gewaltige und Allmächtige, umschließt sie und ihre Taten, sodass sie Ihm weder entkommen noch Ihn ohnmächtig machen können.",
+              "deep": "Der Name der Majestät (Allah); ein Zustandssatz, der feststellt, dass ihre Flucht und das Verstopfen ihrer Ohren vergeblicher Unsinn sind, weil Allah über sie Bescheid weiß und sie fest in Seiner Gewalt hält.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وأما المنافقون فأنى لهم السلامة, وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "مُحِيطٌۢ",
+              "focus": true,
+              "role": "Eigenschaft / Attribut",
+              "motif": "loss_state",
+              "simple": "Allwissend über sie, sie versammelnd und fähig, sie durch Seine allumfassende Herrschaft zu vernichten.",
+              "deep": "Das Umschließen umfasst Macht, Wissen und Überwältigung; sie entkommen Seinem Willen nicht, und ihre List rettet sie nicht, sondern sie sind in Seiner Hand und Er wird ihnen gerecht vergelten.",
+              "gloss": null,
+              "analogy": "Wie ein dichtes Fischernetz, das die Fische auf dem Grund des Flusses umschließt, sodass kein Ausweg zur Flucht bleibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا يعجزونه, بل يحفظ عليهم أعمالهم,",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "بِٱلْكَـٰفِرِينَ",
+              "focus": true,
+              "role": "Bestimmtheit",
+              "motif": "blessing_rain",
+              "simple": "Die widerspenstigen Leugner, die die Botschaft der Wahrheit abstreiten.",
+              "deep": "Das explizite Nomen wurde anstelle eines Pronomens gesetzt, um den Unglauben über sie festzuschreiben und anzudeuten, dass ihre Heuchelei offener Unglaube ist, der die unterste Stufe des Höllenfeuers verdient.",
+              "gloss": null,
+              "analogy": "Wie das Abstempeln eines Strafregisters mit dem vollen Schuldspruch anstelle des bloßen Namens.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب : المطر ، قاله ابن مسعود ، وابن عباس ، وناس من الصحابة ، وأبو العالية ،",
+                  "excerpt_translation": {
+                    "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 20,
+          "words": [
+            {
+              "i": 1,
+              "text": "يَكَادُ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verb der Annäherung, das ausdrückt, dass die Handlung beinahe eintritt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلْبَرْقُ",
+              "focus": true,
+              "role": "Bestimmtheit",
+              "motif": "book_guidance",
+              "simple": "Das Licht der überwältigenden koranischen Beweise wegen seines starken Glanzes und seiner klaren Offenkundigkeit.",
+              "deep": "Der Blitz ist eine Metapher für die Stärke der Beweise des Korans und der Zeichen für die Wahrhaftigkeit des Gesandten, die die Heuchler blenden und die Schwäche ihrer Falschheit bloßlegen.",
+              "gloss": null,
+              "analogy": "Wie ein blendendes Licht, das demjenigen ins Gesicht strahlt, der es gewohnt ist, in dunklen Höhlen zu leben.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:20",
+                  "excerpt": "أي : لشدته وقوته في نفسه ، وضعف بصائرهم ، وعدم ثباتها للإيمان .وقال علي بن أبي",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "يَخْطَفُ",
+              "focus": true,
+              "role": "other",
+              "motif": "seven_ears",
+              "simple": "Er reißt und entreißt ihnen rasch das Augenlicht wegen seines starken Aufleuchtens und der Schwäche ihrer Augen.",
+              "deep": "Al-Khatf bedeutet das schnelle Wegreißen: Beinahe entlarven die Verse des Korans ihre Heuchelei und rauben ihnen den Anschein von Einsicht, weil sie nicht standhalten können.",
+              "gloss": null,
+              "analogy": "Wie ein Raubvogel, der blitzschnell herabstößt, um eine Beute vom Boden wegzureißen.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:20",
+                  "excerpt": "أي : لشدته وقوته في نفسه ، وضعف بصائرهم ، وعدم ثباتها للإيمان .وقال علي بن أبي",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "أَبْصَـٰرَهُمْ ۖ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ihre schwachen, verwirrten Augen und Einsichten",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "كُلَّمَآ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Bedingungspartikel, die Wiederholung anzeigt, sooft die Bedingung eintritt",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "أَضَآءَ",
+              "focus": true,
+              "role": "other",
+              "motif": "dawn_split",
+              "simple": "Sooft ihnen Licht aufleuchtete und der Weg durch Sieg, Wohlstand, Beute oder Wohlergehen sichtbar wurde.",
+              "deep": "Das Aufleuchten des Blitzes steht für Zeiten des Wohlstands, des Wohlergehens und der Beute: Wenn der Islam ihren Neigungen und weltlichen Interessen entspricht, kommen sie freudig herbei.",
+              "gloss": null,
+              "analogy": "Wie ein flüchtiges Aufleuchten, das den Weg mitten in tiefster Nacht für einige wenige Schritte erhellt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "لَهُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Für sie",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَّشَوْا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "repentance_dawn",
+              "simple": "Sie gingen in seinem Licht, fühlten sich sicher und setzten ihren Weg fort, solange das Licht anhielt.",
+              "deep": "Das Mitgehen der Heuchler mit dem Islam ist ein eigennütziger, zweckgerichteter Weg: Im Wohlstand bleiben sie dabei und beteiligen sich an der Beute aus Streben nach dem Diesseits.",
+              "gloss": null,
+              "analogy": "Wie ein eigennütziger Reisender, der sich nur dann bewegt, wenn ihm auf dem Weg völlige Bequemlichkeit garantiert ist.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "فِيهِ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Im Licht des Blitzes und des Wohlstands",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "وَإِذَآ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Und die bedingend-temporale Konjunktion „wenn“ (wa-idha)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "أَظْلَمَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "Das Licht brach ab und Dunkelheit senkte sich herab, wenn eine Notlage oder eine schwere Pflicht eintrat.",
+              "deep": "Das Dunkelwerden des Weges steht für das Eintreten von Prüfungen, Heimsuchungen sowie Geboten zum Dschihad und zum Spenden; das fällt ihnen schwer, und die Wege werden vor ihnen dunkel.",
+              "gloss": null,
+              "analogy": "Wie ein plötzliches Erlöschen der Lichter, das den Wanderer verwirrt inmitten von Trümmern und Hindernissen zurücklässt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "عَلَيْهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Über sie",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "قَامُوا۟ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "patience_mountain",
+              "simple": "Sie blieben stehen und verharrten verwirrt und bestürzt, ohne einen Schritt vor oder zurück zu tun.",
+              "deep": "Al-Qiyam bedeutet hier das Stehenbleiben und Erstarren: In schweren Zeiten zögern sie und ziehen sich von der Unterstützung der Religion zurück, weil der Glaube nicht fest in ihren Herzen verwurzelt ist.",
+              "gloss": null,
+              "analogy": "Wie ein feiger Soldat, der beim ersten Kanonenschuss vor Angst wie angewurzelt stehenbleibt.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "وَلَوْ",
+              "focus": false,
+              "role": "Bedingung",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Irreale Bedingungspartikel (wenn ... hätte)",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "شَآءَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Er gewollt und in Seiner vollkommenen Weisheit bestimmt hätte",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Besitzer von Majestät und Ehre, fähig, die Strafe zu beschleunigen und ihnen Gehör und Augenlicht zu nehmen.",
+              "deep": "Der Name der Majestät (Allah); Bekundung Seiner Macht und Fähigkeit, ihnen die äußeren Sinne ebenso wegzunehmen, wie ihnen die innere Einsicht des Glaubens genommen wurde – doch Er gewährt ihnen in Seiner Weisheit Aufschub.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "قال تعالى: { وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ } أي:",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "لَذَهَبَ",
+              "focus": true,
+              "role": "other",
+              "motif": "rain_lightning",
+              "simple": "Er hätte gewiss ihr Gehör durch die Donnerschläge und ihr Augenlicht durch den blendenden Blitz geraubt, vernichtet und hinweggenommen.",
+              "deep": "Das Lam steht im Nachsatz von „lau“; eine entschiedene Drohung, ihre äußeren Sinnesorgane als Vergeltung für ihren Spott und ihre Heuchelei zu vernichten.",
+              "gloss": null,
+              "analogy": "Wie ein Blitzschlag, der die Leitungen durchtrennt und die Empfangsgeräte im Bruchteil eines Augenblicks zerstört.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "قال تعالى: { وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ } أي:",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "بِسَمْعِهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ihr äußeres Gehör durch die Wucht des Donnergrollens",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "وَأَبْصَـٰرِهِمْ ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Und ihr äußeres Augenlicht durch die Stärke des aufblitzenden Lichts",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "إِنَّ",
+              "focus": false,
+              "role": "Bekräftigung",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Verbähnliche Bekräftigungspartikel",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "divine_name_glow",
+              "simple": "Allah, der Gewaltige und Allmächtige, dem kein Ziel zu schwer ist und dem kein Flüchtender in Seiner Schöpfung entkommt.",
+              "deep": "Der Name der Majestät (Allah); Bekräftigung der Vollkommenheit Seiner Göttlichkeit und Seiner uneingeschränkten Verfügung über alle Geschöpfe durch Seine Macht und Weisheit.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ } فلا يعجزه شيء، ومن قدرته أنه إذا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "إنه على كل شيء قدير.",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "عَلَىٰ",
+              "focus": false,
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Über",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "كُلِّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Ein Wort der Allgemeinheit und Allumfassendheit für alles Mögliche",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "شَىْءٍۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Jedes Ding aus den Geschöpfen und dem in Seiner Macht Stehenden",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "قَدِيرٌۭ",
+              "focus": true,
+              "role": "Name Allahs",
+              "motif": "people_many",
+              "simple": "Einer der schönsten Namen Allahs: der Besitzer vollkommener Allmacht, der niemals etwas unmöglich ist.",
+              "deep": "Al-Qadir ist eine Steigerungsform: vollkommen allmächtig, dem kein Wille verwehrt bleibt; und zu Seiner Allmacht gehört es, den Heuchlern Aufschub zu gewähren und ihnen gerecht zu vergelten.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ } فلا يعجزه شيء، ومن قدرته أنه إذا",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "إنه على كل شيء قدير.",
+                  "excerpt_translation": {
+                    "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "campfire_or_extinguished_torch",
+      "label_ar": "Das entfachte Feuer oder die erloschene Flamme",
+      "opens": {
+        "surah": 2,
+        "ayah": 17
+      },
+      "why": "Das Feuergleichnis des Heuchlers, der ein Feuer entfachte, eine Zeit lang in seinem Licht stand, bis Allah ihm sein Licht nahm und ihn in den Finsternissen zurückließ.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:17",
+          "excerpt": "كان في ظلمة عظيمة, وحاجة إلى النار شديدة فاستوقدها من غيره, ولم تكن عنده معدة,",
+          "excerpt_translation": {
+            "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:17",
+          "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد",
+          "excerpt_translation": {
+            "text": "Ihr Gleichnis ist wie das Gleichnis dessen, der ein Feuer anzündete. Als es dann erleuchtete, was um ihn herum war, nahm Allah ihnen das Licht weg und ließ sie in Finsternissen zurück; (und) sie sehen nicht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/17",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "thunderstorm_rain_cloud",
+      "label_ar": "Die Regenwolke oder der Himmel mit Donner und Blitz",
+      "opens": {
+        "surah": 2,
+        "ayah": 19
+      },
+      "why": "Das Wassergleichnis für jene im Wolkenbruch, umgeben von Finsternissen, Donner, Blitz und gewaltigen Blitzschlägen.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:19",
+          "excerpt": "وهو المطر الذي يصوب, أي: ينزل بكثرة، { فِيهِ ظُلُمَاتٌ } ظلمة الليل, وظلمة",
+          "excerpt_translation": {
+            "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:19",
+          "excerpt": "فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق،",
+          "excerpt_translation": {
+            "text": "Oder es ist wie ein Gewitterregen vom Himmel mit Finsternissen, Donner und Blitz. Sie stecken sich die Finger in die Ohren vor den Donnerschlägen, (und) dies aus Angst vor dem Tod. Und Allah umfasst die Ungläubigen.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/19",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "flashing_lightning_or_strobe",
+      "label_ar": "Der zuckende Blitz oder das plötzliche helle Aufleuchten",
+      "opens": {
+        "surah": 2,
+        "ayah": 20
+      },
+      "why": "Der Blitz reißt ihnen beinahe das Augenlicht weg; in seinem flüchtigen Schein gehen sie voran, und wenn es über ihnen dunkel wird, bleiben sie verwirrt stehen.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:20",
+          "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في",
+          "excerpt_translation": {
+            "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:20",
+          "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا",
+          "excerpt_translation": {
+            "text": "Der Blitz raubt ihnen beinahe das Augenlicht. Jedes Mal, wenn er ihnen (etwas Helligkeit) leuchtet, gehen sie darin. Und wenn es finster um sie wird, bleiben sie stehen. Und wenn Allah wollte, würde Er ihnen gewiss ihr Gehör und Augenlicht fortnehmen. Wahrlich, Allah hat zu allem die Macht.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/20",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In den Versen 2:17 und 2:19 prägte Allah zwei Gleichnisse für die Heuchler: ein Feuergleichnis für den, der Licht suchte, dem Allah dann aber sein Licht nahm, und ein Wassergleichnis für die Schwankenden zwischen dem Aufleuchten der Beweise und den Donnerschlägen der Drohung.",
+    "In Vers 2:20 wurde die Vollkommenheit der Macht Allahs, des Erhabenen, dokumentiert, ihnen ihre Sinne zu nehmen, und dass Sein Aufschub für sie allein aus Weisheit und schrittweiser Hinleitung ins Verderben geschieht."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

@@ -1,0 +1,2492 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "al-Baqara",
+  "ayah_range": "30-34",
+  "verses": [
+    {
+      "ayah": 30,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenke der Zeit, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Erhabene sprach zu den Engeln, mitteilend und ankündigend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "رَبُّكَ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Dein Herr, dein Schöpfer und der Lenker der Angelegenheiten Seiner Schöpfung in Seiner vollkommenen Weisheit.",
+          "deep": "Die Verbindung von „Herr“ mit dem Anredepronomen ehrt den Propheten ﷺ und erinnert an den Beginn der Erschaffung des Menschen und die Lenkung der höchsten Versammlung.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "يخبر تعالى بامتنانه على بني آدم ، بتنويهه بذكرهم في الملأ الأعلى قبل إيجادهم ، فقال تعالى : ( وإذ قال ربك للملا",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "هذا شروع في ذكر فضل آدم عليه السلام أبي البشر أن الله حين أراد خلقه أخبر الملائكة بذلك, وأن الله مستخلفه في الأرض. فقالت",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu den edlen, reinen Engeln",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "إِنِّى",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Bekräftigungspartikel „inna“ mit dem Pronomen der ersten Person für Allah, gepriesen sei Er",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "جَاعِلٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "Erschaffend, bestimmend und zum Statthalter einsetzend nach Meiner Weisheit und Meinem Willen.",
+          "deep": "Partizip Aktiv zum Ausdruck von Gewissheit und Festigkeit: ein fester Wille Allahs, eine neue Stufe der Schöpfung zur Kultivierung der Erde und Errichtung der Gerechtigkeit hervorzubringen.",
+          "gloss": null,
+          "analogy": "Wie ein weiser Baumeister, der eine neue Stadt gründet und dort jemanden einsetzt, der ihre Einrichtungen mit Sorgfalt verwaltet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ربك للملائكة: إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْ",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "الملائكة بذلك, وأن الله مستخلفه في الأرض. فقالت الملائكة عليهم السلام: { أَت",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فِى",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَرْضِ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Planet Erde als Ort der Statthalterschaft und Prüfung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "خَلِيفَةًۭ ۖ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "Einen Statthalter (Khalifa), wobei eine Generation auf die andere folgt, um die Erde zu kultivieren und Allahs Gesetz auf ihr anzuwenden.",
+          "deep": "Al-Khalifa ist jemand, der einem anderen nachfolgt: entweder Völker, die einander Generation um Generation nachfolgen, oder ein Statthalter Allahs zur Ausführung Seiner Gebote und Gesetze unter Seinen Geschöpfen.",
+          "gloss": null,
+          "analogy": "Wie ein Statthalter, den der König als seinen Vertreter zur Errichtung der Gerechtigkeit und Verwaltung der Angelegenheiten der Untertanen einsetzt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِد",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir al-Qurtubi",
+              "tafsir_id": 90,
+              "ayah_ref": "2:30",
+              "excerpt": "يقة \" بالقاف . والمعني بالخليفة هنا - في قول ابن مسعود وابن عباس وجميع أهل التأويل - آدم عليه السلام ، وهو خليفة الله في إمضاء أحكامه وأوامره ; لأنه أول رسول إلى الأرض ، كما في",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "meaning": "Menschen, die einander Generation um Generation zur Kultivierung der Erde nachfolgen",
+              "excerpt": "إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها.",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "source": "Tafsir al-Qurtubi",
+              "tafsir_id": 90,
+              "ayah_ref": "2:30",
+              "meaning": "Adam als Statthalter Allahs zur Ausführung Seiner Gesetze und Gebote",
+              "excerpt": "والمعني بالخليفة هنا - في قول ابن مسعود وابن عباس وجميع أهل التأويل - آدم عليه السلام ، وهو خليفة الله في إمضاء أحكامه وأوامره",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "قَالُوٓا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Engel sprachen fragend und um Einsicht bittend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "أَتَجْعَلُ",
+          "focus": true,
+          "role": "other",
+          "motif": "envy_glance",
+          "simple": "Eine Frage des Erkundigens und des Strebens nach Erkenntnis der Weisheit – weder Einspruch noch Neid.",
+          "deep": "Das Frage-Hamza dient der Erkundigung: Die Engel fragten, um die Weisheit hinter der Einsetzung der Kinder Adams als Statthalter zu erfahren, da sie wussten, welche Neigungen und Schwächen im Menschen angelegt sind.",
+          "gloss": null,
+          "analogy": "Wie ein fleißiger Schüler, der seinen Lehrer höflich nach der Weisheit einer bestimmten Aufgabe fragt, um das Geheimnis seiner Wahl zu verstehen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "راض على الله ، ولا على وجه الحسد لبني آدم ، كما قد يتوهمه بعض المفسرين [ وقد وصفهم الله تعالى بأنهم لا يس",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "عمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْنا ما الحكمة في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Auf der Erde",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Jemanden, von dem ein Teil dazu neigt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "يُفْسِدُ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "Unheil anzurichten durch Sünden, Unrecht und Widersetzlichkeit gegen Allahs Gesetz.",
+          "deep": "Unheilstiften (Ifsad) ist das Abweichen der Seelen von der Geradheit durch das Folgen von Gelüsten und Begierden sowie das Verbreiten von Zerstörung und Unrecht auf der Erde nach ihrer guten Ordnung.",
+          "gloss": null,
+          "analogy": "Wie jemand, der eine klare Wasserquelle verunreinigt, aus der die Dorfbewohner trinken, und so ihr Leben verdirbt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "عليهم السلام: { أَتَجْعَلُ فِيهَا مَنْ يُفْسِدُ فِيهَا } بالمعاصي { وَيَسْفِكُ الدِّمَاءَ } [و]هذا ت",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Auf der Erde",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَيَسْفِكُ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "praise_gratitude",
+          "simple": "Der zu Unrecht und aus Feindseligkeit Blut vergießt und verströmt.",
+          "deep": "Safk bedeutet das Vergießen; das Anfügen des Blutvergießens nach dem Unheilstiften ist eine Hervorhebung des Besonderen nach dem Allgemeinen, um die Abscheulichkeit des Mordverbrechens und das Ausmaß seines Unheils zu zeigen.",
+          "gloss": null,
+          "analogy": "Wie das Legen eines Feuers, das das Gefüge der Gesellschaft zerstört und das Kostbarste in ihr vernichtet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "مَاءَ } [و]هذا تخصيص بعد تعميم, لبيان [شدة] مفسدة القتل، وهذا بحسب ظنهم أن الخليفة المجعول",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "إفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "ٱلدِّمَآءَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "lock",
+          "simple": "Das unantastbare Blut Unschuldiger – der schwerste Übergriff auf die Heiligkeit der Geschöpfe.",
+          "deep": "Der bestimmte Artikel bei „Blut“ betont die Schwere des Tötens; denn die menschliche Seele ist unantastbar, und sie zu Unrecht zu töten gehört zu den abscheulichsten großen Sünden.",
+          "gloss": null,
+          "analogy": "Wie das Einreißen eines kunstvoll errichteten Bauwerks, das der Baumeister sorgfältig aufgerichtet und gefestigt hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "مَاءَ } [و]هذا تخصيص بعد تعميم, لبيان [شدة] مفسدة القتل، وهذا بحسب ظنهم أن الخليفة المجعول",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "إفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "وَنَحْنُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Während wir, die Schar der Engel, Deinem Befehl gehorsam sind",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "نُسَبِّحُ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Wir preisen Dich erhaben, sprechen Dich frei von jedem Mangel und Makel und beschreiben Dich mit jeder Vollkommenheit.",
+          "deep": "Tasbih ist die vollkommene Lobpreisung der Erhabenheit: eine beständige Anbetung, die auf der Verherrlichung von Allahs Majestät und Seiner Erhabenheit über alles beruht, was Seiner heiligen Vollkommenheit nicht entspricht.",
+          "gloss": null,
+          "analogy": "Wie das Reinigen klaren Kristalls von jedem Staubkorn oder Makel, der seine Oberfläche berührt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "ملائكة هذا ليس على وجه الاعتراض على الله ، ولا على وجه الحسد لبني آدم ، كما قد يتوهمه بعض المفسرين [ وقد وصفهم الله تعالى بأنهم لا يس",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِحَمْدِكَ",
+          "focus": true,
+          "role": "other",
+          "motif": "four_pillars",
+          "simple": "Verbunden mit Deinem Lob und dem Preisen Deiner schönen Eigenschaften und Wohltaten.",
+          "deep": "Die Verbindung von Lobpreisung (Tasbih) und Lob (Hamd) vereint Entleerung von Mängeln und Bekleidung mit Vollkommenheit: die Verneinung von Mängeln durch Tasbih und die Bestätigung von Vollkommenheiten durch Hamd und Lobpreis.",
+          "gloss": null,
+          "analogy": "Wie ein blank polierter Spiegel, der die Strahlen der hellen Sonne ohne jede Verzerrung widerspiegelt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "عناها: ونقدسك, فتكون اللام مفيدة للتخصيص والإخلاص، ويحتمل أن يكون: ونقدس لك أنفسنا، أي: نطهرها بالأخلاق الجميلة, كمحب",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "وَنُقَدِّسُ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "hereafter_horizon",
+          "simple": "Wir verherrlichen Dich und reinigen Dein Gedenken und uns selbst von jedem Makel.",
+          "deep": "Taqdis bedeutet das Reinigen und Verherrlichen: die Reinigung der Herzen und Taten zur Verherrlichung Allahs und zur aufrichtigen Hingabe in reiner Dienerschaft allein für Ihn.",
+          "gloss": null,
+          "analogy": "Wie das Reinigen eines heiligen Ortes von jeder Spur von Unreinheit und Makel.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "لك أنفسنا، أي: نطهرها بالأخلاق الجميلة, كمحبة الله وخشيته وتعظيمه, ونطهرها من الأخلاق الرذيلة. قال ا",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "لَكَ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dir allein Anbetung und Heiligung widmend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah, der Erhabene, sprach als Antwort, um Seine Weisheit darzulegen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "إِنِّىٓ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Bekräftigungspartikel „inna“ mit dem Pronomen der ersten Person für Allah, gepriesen sei Er",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "أَعْلَمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "Ich weiß mit einem allumfassenden Wissen, das die Erkenntnis der Geschöpfe nicht erreicht.",
+          "deep": "Allahs allumfassendes Wissen: Er, gepriesen sei Er, kennt an großen Nutzen und höheren Zielen bei der Erschaffung dieses Menschengeschlechts das, wozu der Verstand der Engel nicht ausreicht.",
+          "gloss": null,
+          "analogy": "Wie ein Architekt, der das Gesamtbild des prächtigen Bauwerks sieht, während der Arbeiter nur die Stelle sieht, an der die Fundamente ausgehoben werden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "قال الله لهم: إني أعلم ما لا تعلمون من المصلحة الراجحة في خلقهم.",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "تعلمون ) أي : إني أعلم من المصلحة الراجحة في خلق هذا الصنف على المفاسد التي ذكرتموها ما لا تعلمون أنتم ؛ فإني سأجعل فيهم الأنبياء ، وأرسل",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Das, was euch an gewaltigen Nutzen verborgen ist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die verneinende Partikel „la“",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "تَعْلَمُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihr begreift sein wahres Wesen und seine verborgene Weisheit nicht",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 31,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَعَلَّمَ",
+          "focus": true,
+          "role": "other",
+          "motif": "time_oath",
+          "simple": "Er gab seinem Verstand und Herzen die Namen der Dinge und ihre Bedeutungen ein.",
+          "deep": "Die Belehrung durch Allah: Allah zeichnete Adam vor allen anderen Geschöpfen durch die Gabe der Erkenntnis, der Sprachfähigkeit und der Fähigkeit aus, Dinge zu benennen und ihre Wirklichkeit zu erfassen.",
+          "gloss": null,
+          "analogy": "Wie das Ausstatten eines Hochleistungsrechners mit der größten Datenbank und einem umfassenden Wörterbuch zur Erfassung der Welt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، وا",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَادَمَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Der Vater der Menschheit, den Allah mit Seiner Hand erschuf und durch das Licht des Wissens auszeichnete.",
+          "deep": "Adam, Friede sei mit ihm – Zeichen der Ehrung durch Allah und Beginn der menschlichen Statthalterschaft; Allah zeichnete ihn mit Verstand und der Fähigkeit zum Lernen und Aufsteigen aus.",
+          "gloss": null,
+          "analogy": "Wie ein begabter Schüler, den sein Lehrer erwählt hat, um die Fackel des Wissens zu tragen und das Forschungslabor zu leiten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:31",
+              "excerpt": "هذا مقام ذكر الله تعالى فيه شرف آدم على الملائكة ، بما اختصه به من علم أسماء كل شيء دونهم ، وهذا كان بعد سجودهم له ، وإنما ق",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "هذا شروع في ذكر فضل آدم عليه السلام أبي البشر أن الله حين أراد خلقه أخبر الملائك",
+              "excerpt_translation": {
+                "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلْأَسْمَآءَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "creation_many",
+          "simple": "Die Namen aller Geschöpfe und Dinge sowie ihre Eigenschaften und Aufgaben.",
+          "deep": "Sowohl die Wörter als auch die Bedeutungen: Er lehrte ihn die Namen der Wesen, Handlungen und Nutzen, und dadurch erhielt er den Schlüssel zu Verstehen, Kommunikation und Aufbau der Zivilisation.",
+          "gloss": null,
+          "analogy": "Wie ein umfassendes Katalogsystem, das jedes Wesen mit einer genauen Bezeichnung verknüpft, die es von anderen unterscheidet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، والمصغر كالقصيعة. { ثُمَّ عَرَضَهُمْ } أي: عرض المسم",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "كُلَّهَا",
+          "focus": true,
+          "role": "Bekräftigung",
+          "motif": "exception_door",
+          "simple": "Wörtliche und inhaltliche Bekräftigung, die zeigt, dass ausnahmslos alle Dinge eingeschlossen sind.",
+          "deep": "Ein Ausdruck der Vollständigkeit und Allumfassendheit: Kein nützlicher Name und kein Begriff blieb ausgenommen, sondern Er legte sie alle in sein Verständnis, damit sein großes Wissen und seine geistige Überlegenheit sichtbar würden.",
+          "gloss": null,
+          "analogy": "Wie ein vollständiges digitales Archiv, das alle Bücher und Begriffe enthält, ohne dass auch nur ein einziges Blatt fehlt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "اءَ كُلَّهَا } أي: أسماء الأشياء, وما هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:31",
+              "excerpt": "على الملائكة ، بما اختصه به من علم أسماء كل شيء دونهم ، وهذا كان بعد سجودهم له ، وإنما ق",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "„Thumma“ für zeitliche Abfolge und das Vorführen der Szene vor den Engeln",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "عَرَضَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Er stellte jene benannten Dinge und Geschöpfe vor ihnen vor",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "عَلَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Den nahestehenden Engeln",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فَقَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Da sprach Allah, der Erhabene, zur Prüfung und zur Darlegung ihrer Unfähigkeit",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَنۢبِـُٔونِى",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "justice_scale",
+          "simple": "Teilt Mir die Namen dieser vorgeführten Dinge mit und nennt sie Mir.",
+          "deep": "Ein Befehl zur Entlarvung ihrer Unfähigkeit und zur Darlegung der Weisheit: Er befahl ihnen, sie zu nennen, um ihnen ihre Unkenntnis vor Augen zu führen und Adams Vorzug sowie die Begründung seiner Statthalterschaft durch Wissen zu zeigen.",
+          "gloss": null,
+          "analogy": "Wie das Vorlegen einer komplexen Aufgabe vor einem großen Gremium, um die Auszeichnung dessen zu zeigen, dem der Experte das Geheimnis ihrer Lösung anvertraut hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "ا على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "الله في الأرض, أراد الله تعالى, أن يبين لهم من فضل آدم, ما يعرفون به فضله, وكمال حكمة الله وعلمه فـ { عَلَّمَ آدَمَ الْأَسْمَاءَ كُ",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "بِأَسْمَآءِ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über die Wirklichkeiten und Namen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "هَـٰٓؤُلَآءِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der vorgeführten Dinge und Geschöpfe",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "إِن",
+          "focus": false,
+          "role": "Bedingung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Bedingungspartikel „in“ (wenn)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wenn ihr in dem, was ihr meint",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "صَـٰدِقِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Wahrhaftig seid darin, dass ihr der Statthalterschaft würdiger und besser als dieser Statthalter seid.",
+          "deep": "Gemeint ist die Richtigkeit ihrer Vermutung über ihre größere Eignung zur Statthalterschaft; Er knüpfte den Befehl an ihre Wahrhaftigkeit, damit sie erkennen, dass jemand, der die Namen der Dinge auf Erden nicht kennt, sie nicht eigenständig verwalten kann.",
+          "gloss": null,
+          "analogy": "Wie jemand, der die Eignung zur Leitung eines weltweiten Projekts beansprucht, bevor er bewiesen hat, dass er die Grundlagen seiner Werkzeuge beherrscht.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "لاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض منهم.",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "عليهم السلام, فيه إشارة إلى فضلهم على الخليفة الذي يجعله الله في الأرض, أراد الله تعالى, أن يبين لهم من ف",
+              "excerpt_translation": {
+                "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 32,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Engel sprachen in Eingeständnis ihrer Unfähigkeit und in Lobpreisung der Erhabenheit Allahs",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "سُبْحَـٰنَكَ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "Wir preisen Dich erhaben und heiligen Dich über jeden Mangel oder Einspruch gegen Deine Weisheit.",
+          "deep": "Die Eröffnung der Entschuldigung mit Lobpreisung (Tasbih): Sie sprachen den Schöpfer, gepriesen sei Er, frei von jedem Fehler in Seinem Handeln und bekannten, dass Sein Wissen und Seine Weisheit über das Fassungsvermögen aller Geschöpfe erhaben sind.",
+          "gloss": null,
+          "analogy": "Wie das ehrfurchtsvolle Bekenntnis von Weisen vor einem mächtigen Herrscher, dass das Geheimnis seiner Weisheit ihr Wissen übersteigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "{ قَالُوا سُبْحَانَكَ } أي: ننزهك من الاعتراض منا عليك, ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجو",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَا",
+          "focus": true,
+          "role": "Einschränkung / Ausschließlichkeit",
+          "motif": "say_command",
+          "simple": "Verneinendes „la“ der Gattung, das eine entschiedene Verneinung jedes eigenständigen, unabhängigen Wissens ausdrückt.",
+          "deep": "Das Absprechen eigenständigen Wissens: ein vollständiges Bekenntnis der absoluten Bedürftigkeit gegenüber Allah; denn kein Geschöpf besitzt auch nur ein Stäubchen Wissen außer durch Allahs Willen und Eingebung.",
+          "gloss": null,
+          "analogy": "Wie ein vollkommen leeres weißes Blatt, auf dem kein einziger Buchstabe erscheint außer durch die Tinte des Schreibers.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:32",
+              "excerpt": "لعليم الحكيم ) هذا تقديس وتنزيه من الملائكة لله تعالى أن يحيط أحد بشيء من علمه إلا بما شاء ، وأن يعلموا شيئا إلا ما علمهم الل",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "عِلْمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wissen und Erkenntnis über die Wirklichkeit dieser Dinge",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَنَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Bei uns",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "إِلَّا",
+          "focus": true,
+          "role": "Ausnahme",
+          "motif": "patience_mountain",
+          "simple": "Einschränkungs- und Ausnahmepartikel, die bestätigt, dass Wissen eine reine Gabe Allahs ist.",
+          "deep": "Ein Stilmittel der Einschränkung: Die Engel begrenzten ihr Wissen auf das, was Allah ihnen an Erkenntnis geschenkt hat – in Anerkennung der Huld und Gunst des allwissenden Schöpfers allein.",
+          "gloss": null,
+          "analogy": "Wie eine schmale Öffnung in einem dunklen Raum, in den kein Licht dringt außer von der scheinenden Sonne.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "ِهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Welche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "عَلَّمْتَنَآ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was Du uns aus Huld und Gunst gelehrt hast",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "إِنَّكَ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Bekräftigungspartikel „inna“ mit dem Anredepronomen für Allah, gepriesen sei Er",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَنتَ",
+          "focus": false,
+          "role": "Einschränkung / Ausschließlichkeit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Trennungspronomen, das Einschränkung und Ausschließlichkeit ausdrückt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱلْعَلِيمُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Derjenige, Dessen Wissen alles umfasst, sodass Ihm nichts verborgen bleibt.",
+          "deep": "Der uneingeschränkt Allwissende: Er weiß, was war, was sein wird und wie das, was nicht war, wäre, wenn es gewesen wäre – Er umfasst jedes Stäubchen in den Himmeln und auf der Erde.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ } العليم الذي أحاط علما بكل شيء, فلا يغيب عنه ولا يعزب مثقال ذرة في السماوات والأرض, ولا أصغر من ذل",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك.",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَكِيمُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der Besitzer vollkommener Weisheit in Seiner Schöpfung, Seinem Gesetz und Seiner Lenkung der Dinge.",
+          "deep": "Al-Hakim, Der alles an seinen rechten Platz setzt; Er erschafft nichts umsonst, und Ihm gehört die vollkommene Weisheit bei der Bevorzugung Adams und seiner Einsetzung als Statthalter.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ذلك ولا أكبر. الحكيم: من له الحكمة التامة التي لا يخرج عنها مخلوق, ولا يشذ عنها مأمور، فما خلق شيئا إلا لحكمة: ولا أمر ب",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:32",
+              "excerpt": "عليم بكل شيء ، الحكيم في خلقك وأمرك وفي تعليمك من تشاء ومنعك من تشاء ، لك الحكمة في ذلك ، والعدل التام .قال ابن أبي حاتم : حدثنا أبو سعيد",
+              "excerpt_translation": {
+                "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 33,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah, der Erhabene, sprach, indem Er Adam rief und ehrte",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "يَـٰٓـَٔادَمُ",
+          "focus": true,
+          "role": "Anrede (Vokativ)",
+          "motif": "ascension_light",
+          "simple": "Ein Ruf der Ehrung und Beauftragung, um Adams Vorzug vor den Engeln hervorzuheben.",
+          "deep": "Der unmittelbare Ruf Allahs: das Vortretenlassen Adams in dieser erhabenen himmlischen Versammlung, damit er die Namen darlege – als lebendiges Zeugnis für den hohen Rang des Wissens.",
+          "gloss": null,
+          "analogy": "Wie der Ruf des Vorsitzenden an den innovativen Gelehrten, seinen Vortrag vor dem Weltkongress zu halten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للمل",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "فحينئذ قال الله: { يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ } أي: أسماء المسميات التي عرضها الله على الملائكة; فعجزوا عنها، { فَلَمَّا أَنْبَأَهُمْ بِأَسْمَا",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "أَنۢبِئْهُم",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "seven_ears",
+          "simple": "Teile ihnen ihre Namen und Wirklichkeiten mit, die sie nicht erfassen konnten.",
+          "deep": "Ein Befehl zur Darlegung des Wissens: Naba' ist eine bedeutsame, gewichtige Nachricht; so war Adams Mitteilung ein strahlender Beweis für seine Eignung zur Statthalterschaft und zur Kultivierung der Erde.",
+          "gloss": null,
+          "analogy": "Wie die Darlegung eines erfahrenen Ingenieurs, der dem Aufsichtsgremium die Einzelheiten seines komplexen Entwurfs erklärt, um seine Befähigung zu beweisen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للم",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "فعجزوا عنها، { فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ } تبين للملائكة فضل آدم عليهم; وحكمة الباري وعلمه في استخلاف هذا الخليفة، { قَالَ أَ",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بِأَسْمَآئِهِمْ ۖ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Mit den Namen der benannten Dinge und Geschöpfe",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَلَمَّآ",
+          "focus": false,
+          "role": "Bedingung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die verbindende temporale Konjunktion „als nun“ (fa-lamma)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "أَنۢبَأَهُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Adam nannte ihnen einen Namen nach dem anderen in erschöpfender Darlegung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِأَسْمَآئِهِمْ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Mit den Namen jener Dinge",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah, der Erhabene, sprach erinnernd und bestätigend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Bestätigende und erinnernde Frage",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَقُل",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Habe Ich euch nicht gesagt, als ihr nach der Statthalterschaft fragtet",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "لَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euch, o Schar der Engel",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنِّىٓ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Bekräftigungspartikel „inna“ mit dem Pronomen der ersten Person für Allah, gepriesen sei Er",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "أَعْلَمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ich weiß mit einem allumfassenden Wissen, dem nichts entgeht",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "غَيْبَ",
+          "focus": true,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": "hereafter_horizon",
+          "simple": "Was den Blicken und der Erkenntnis der Geschöpfe entzogen und verborgen ist.",
+          "deep": "Das uneingeschränkte Verborgene: Allah allein besitzt das Wissen um die Geheimnisse, die in den Weiten des Universums verborgen sind; und wenn Er das Verborgene kennt, so kennt Er das Sichtbare erst recht.",
+          "gloss": null,
+          "analogy": "Wie eine verschlossene Landkarte in einem gesicherten Tresor, deren Inhalt niemand kennt außer dem, der sie eigenhändig gezeichnet hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "ف هذا الخليفة، { قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ } وهو ما غاب عنا; فلم نشاهده، فإذا كان عالما بالغيب; فالشهادة م",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "الله للملائكة: لقد أخبرتكم أني أعلم ما خفي عنكم في السموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der hohen Himmel und ihrer Geheimnisse",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَٱلْأَرْضِ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und der Erde und jedes Wesens auf ihr",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "وَأَعْلَمُ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und Ich weiß, gepriesen sei Er, was sichtbar ist und was verborgen bleibt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Welche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "تُبْدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "seen_unseen",
+          "simple": "Was ihr mit euren Zungen und Gliedern an Worten und Taten offenlegt.",
+          "deep": "Die Gegenüberstellung von Äußerem und Innerem: Allahs Wissen umfasst sowohl das, was die Engel offen aussprachen, als auch das, was Iblis in seiner Brust an Hochmut und Neid verbarg.",
+          "gloss": null,
+          "analogy": "Wie ein offener Bildschirm, der alle Vorgänge vor aller Augen anzeigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "لسموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:33",
+              "excerpt": "نبأهم بأسمائهم قال ألم أقل لكم إني أعلم غيب السماوات والأرض وأعلم ما تبدون وما كنتم تكتمون ) قال زيد بن أسلم . قال : أنت جبري",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und das, was",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihr in der Vergangenheit und in eurem Inneren wart",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "تَكْتُمُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "hypocrisy_mask",
+          "simple": "Was ihr in eurem Inneren und in euren Brüsten an Geheimnissen und Gedanken verbergt.",
+          "deep": "Kitman bedeutet das Verbergen: vollkommene Kenntnis dessen, was die Seelen geheim hielten – darunter auch das, was der verfluchte Iblis an Verweigerung, Ungehorsam und Überheblichkeit in sich trug.",
+          "gloss": null,
+          "analogy": "Wie die Tiefen eines dunklen Ozeans, die das Auge nicht sieht, während das Sonar jede einzelne Bewegung darin erfasst.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "لسموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "َسْمَائِهِمْ } تبين للملائكة فضل آدم عليهم; وحكمة الباري وعلمه في استخلاف هذا الخليفة، { قَالَ أَلَمْ أَقُلْ لَكُمْ إِنّ",
+              "excerpt_translation": {
+                "text": "Er sagte: „O Adam, teile ihnen ihre Namen mit!“ Als er ihnen dann ihre Namen mitgeteilt hatte, sagte Er: „Habe Ich euch nicht gesagt, Ich kenne gewiss das Verborgene der Himmel und der Erde, und Ich weiß, was ihr offenlegt und was ihr zu verbergen pflegt?“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/33",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 34,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenke der Zeit, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah, der Erhabene, sprach in Erhabenheit Seines Befehls",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لِلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu den Engeln, wobei Iblis mit ihnen zusammen angesprochen und beauftragt war",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱسْجُدُوا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "prayer_prostration",
+          "simple": "Eine Niederwerfung der Begrüßung und Ehrung für Adam sowie der Dienerschaft und des Gehorsams gegenüber Allah, dem Erhabenen.",
+          "deep": "Eine Niederwerfung der Ehrerbietung und zur Hervorhebung des Vorzugs des Wissens – keine Anbetung eines anderen neben Allah, sondern Befolgung von Allahs Befehl in klarem Gehorsam und Ehrung für den Vater der Menschheit.",
+          "gloss": null,
+          "analogy": "Wie eine ehrenvolle Verbeugung vor einer hohen königlichen Auszeichnung, die der Herrscher dem Geehrten auf seinen souveränen Befehl hin verleiht.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "حانه للملائكة: اسجدوا لآدم إكرامًا له وإظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا و",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم ب",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لِـَٔادَمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für Adam zur Ehrung und Auszeichnung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فَسَجَدُوٓا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "Sie gehorchten und eilten ohne Zögern zur Niederwerfung aus Ehrfurcht vor dem Befehl ihres Herrn.",
+          "deep": "Das Fa drückt unmittelbare Folge und Eile aus: Alle Engel eilten sofort gehorsam zur Niederwerfung – ein strahlendes Bild vollkommenen Gehorsams der Engel gegenüber dem Befehl des Schöpfers.",
+          "gloss": null,
+          "analogy": "Wie eine disziplinierte Truppe, die sofort bei Ergehen des Befehls der obersten Führung den Gruß erweist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "دية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "إظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "إِلَّآ",
+          "focus": true,
+          "role": "Ausnahme",
+          "motif": "exception_door",
+          "simple": "Eine getrennte Ausnahme (Istithna' munqati'), die den ungläubigen Rebellen von den Scharen der Gehorsamen scheidet.",
+          "deep": "Eine Ausnahmepartikel, die beide Gruppen voneinander trennt: die Abspaltung des Iblis aus den Reihen der sich niederwerfenden Engel, wodurch sein verdorbenes Inneres und seine Auflehnung offenbar wurden.",
+          "gloss": null,
+          "analogy": "Wie eine Tür, durch die der hochmütige Ungehorsame hinaustritt, um allein im Kreis des Zorns und des Ausschlusses zurückzubleiben.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع عن السجود; واستكبر عن أمر الله وعلى آدم، قال: { أَأَسْجُدُ لِمَنْ خَلَقْتَ",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "إِبْلِيسَ",
+          "focus": true,
+          "role": "other",
+          "motif": "whisper_retreat",
+          "simple": "Das Haupt des Bösen und der oberste Teufel, der alle Hoffnung auf Allahs Barmherzigkeit verlor.",
+          "deep": "Der verfluchte Iblis: Er war von den Dschinn und frevelte gegen den Befehl seines Herrn; Hochmut und Neid auf Adam trieben ihn dazu, dem Schöpfer offen mit Ungehorsam und Auflehnung entgegenzutreten.",
+          "gloss": null,
+          "analogy": "Wie ein verbitterter Rebell, der den Vorzug eines anderen nicht anerkennt, sodass ihn sein Hass ins eigene Verderben führt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكفره واستكباره. وفي هذه الآيات من العبر والآيات; إ",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:34",
+              "excerpt": "وهذه كرامة عظيمة من الله تعالى لآدم امتن بها على ذريته ، حيث أخبر أنه تعالى أمر الملائكة",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَبَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "Er weigerte sich und lehnte die Niederwerfung mit Trotz und offener Herausforderung ab.",
+          "deep": "Iba' ist die entschiedene Weigerung trotz vorhandenen Vermögens: Er verweigerte den Gehorsam gegen Allahs Befehl aus Leugnung und Starrsinn – und dies war der Beginn des ewigen Sturzes.",
+          "gloss": null,
+          "analogy": "Wie jemand, der aus Trotz das Rettungsschiff nicht besteigt, obwohl er von der vernichtenden Flut weiß.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع عن السجود; واستكبر عن أمر الله وعلى آدم، قال: { أَأَسْجُدُ لِمَنْ خَلَقْتَ",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَٱسْتَكْبَرَ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "justice_scale",
+          "simple": "Er erhob sich und blähte sich hochmütig gegen Allahs Befehl und gegen Adam auf.",
+          "deep": "Hochmut (Kibr) ist die tödliche Krankheit der Herzen: Er hielt sich für besser als Adam, weil er aus Feuer und Adam aus Lehm erschaffen war, und dieser falsche Analogieschluss führte ihn in den Unglauben.",
+          "gloss": null,
+          "analogy": "Wie eine Seifenblase, die sich mit Luft aufbläht, bis sie platzt und im Nichts vergeht.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "َقْتَ طِينًا } وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكف",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "يعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَكَانَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und er war in Allahs Wissen und wurde durch seine Tat",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Aus der Zahl",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْكَـٰفِرِينَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "seven_ears",
+          "simple": "Der Leugner, die Allahs Befehl ungehorsam sind und aus Seiner Barmherzigkeit verstoßen wurden.",
+          "deep": "Der Abschluss der Szene: Er gehörte in Allahs Wissen und infolge seiner Auflehnung zu den Ungläubigen – ein gerechtes Urteil, das ihn auf ewig in Fluch und schmerzhafter Strafe hält.",
+          "gloss": null,
+          "analogy": "Wie jemand, der sich selbst aus dem Reich der Sicherheit vertreibt und zu einem Geächteten wird, der zum Verlust verurteilt ist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكفره واستكباره. وفي هذه الآيات من العبر والآيات; إ",
+              "excerpt_translation": {
+                "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Warum setzte Allah den Menschen als Statthalter auf Erden ein, obwohl die Engel wussten, dass er Unheil anrichten und Blut vergießen könnte?",
+    "options": [
+      "Nur weil die Erde jemanden brauchte, der sie besiedelt, ohne besondere geistige oder wissenschaftliche Auszeichnung",
+      "Weil Allah den Menschen mit Verstand, Lernfähigkeit, dem Tragen der Verantwortung (Amana) und der Errichtung der Gerechtigkeit auszeichnete",
+      "Weil die Engel Allah nicht lobpriesen und Er daher jemanden brauchte, der Ihn anbetet",
+      "Weil Iblis die Statthalterschaft forderte, Allah sie ihm verwehrte und sie Adam gab"
+    ],
+    "glasses_line": "Betrachte das Gespräch der höchsten Versammlung und bedenke, wie Allah Adam mit der Kraft des Wissens um die Namen auszeichnete und warum die Engel gehorsam niederfielen, während Iblis aus Hochmut und Neid rebellierte.",
+    "inspect": [
+      {
+        "ayah": 30,
+        "title": "Die Frage der höchsten Versammlung",
+        "text": "Die Engel fragten nicht aus Widerspruch oder Neid, sondern um die Weisheit Allahs bei der Erschaffung eines Wesens zu ergründen, das Unheil anrichten und Blut vergießen könnte, während sie selbst Ihn lobpreisen und heiligen.",
+        "motif": "ascension_light"
+      },
+      {
+        "ayah": 31,
+        "title": "Die Kraft des Wissens und der Benennung",
+        "text": "Allah lehrte Adam die Namen aller Dinge und ihre Bedeutungen, damit das Wissen der wahre Maßstab für Eignung, Statthalterschaft und den Aufbau der Zivilisation sei.",
+        "motif": "time_oath"
+      },
+      {
+        "ayah": 32,
+        "title": "Der Anstand der Engel und das Eingeständnis der Grenzen",
+        "text": "Die Engel bekannten ihre vollkommene Unfähigkeit und priesen ihren Herrn mit den Worten 'سبحانك لا علم لنا إلا ما علمتنا' – eine zeitlose Lehre in wissenschaftlicher Bescheidenheit.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 34,
+        "title": "Die Prüfung des Gehorsams und der Hochmut des Iblis",
+        "text": "Allah befahl die Niederwerfung vor Adam zur Ehrung; die Engel eilten gehorsam herbei, während Iblis seinen Hochmut und Neid offenbarte, sich weigerte und zu den verstoßenen Ungläubigen wurde.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "Spüre die Würde des Wissens und der Verantwortung, wisse, dass die Statthalterschaft auf Erden ein anvertrautes Gut zur Errichtung von Gerechtigkeit und Güte ist, und hüte dich vor dem Hochmut und Neid des Iblis, der seinen Träger in den Abgrund des Verlustes stürzt.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:34",
+          "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم ب",
+          "excerpt_translation": {
+            "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:30",
+          "excerpt": "قال الله لهم: إني أعلم ما لا تعلمون من المصلحة الراجحة في خلقهم.",
+          "excerpt_translation": {
+            "text": "Und als dein Herr zu den Engeln sagte: „Wahrlich, Ich werde auf der Erde einen Statthalter einsetzen.“ Sie sagten: „Willst Du auf ihr etwa jemanden einsetzen, der auf ihr Unheil stiftet und Blut vergießt, wo wir Dich doch lobpreisen und Deine Heiligkeit rühmen?“ Er sagte: „Wahrlich, Ich weiß, was ihr nicht wisst.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/30",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "book",
+      "title": "Das Buch und die Namen des Wissens",
+      "ayah_ref": "2:31",
+      "explanation": "Wenn du ein Buch aufschlägst oder einen neuen Begriff lernst, erinnere dich daran, wie Allah deinen Vater Adam dadurch ehrte, dass Er ihn alle Namen lehrte, damit das Wissen das Fundament der Statthalterschaft sei.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:31",
+          "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، وا",
+          "excerpt_translation": {
+            "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:31",
+          "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال",
+          "excerpt_translation": {
+            "text": "Und Er lehrte Adam die Namen (der Dinge) allesamt. Hierauf führte Er sie den Engeln vor und sagte dann: „Teilt Mir die Namen dieser mit, wenn ihr wahrhaftig seid!“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/31",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "classroom",
+      "title": "Der Hörsaal und das Eingeständnis der Unwissenheit",
+      "ayah_ref": "2:32",
+      "explanation": "Wenn du eine Aufgabe nicht lösen kannst oder eine Antwort nicht weißt, erinnere dich an den Anstand der Engel, als sie sagten: 'سبحانك لا علم لنا إلا ما علمتنا'.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:32",
+          "excerpt": "ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ",
+          "excerpt_translation": {
+            "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:32",
+          "excerpt": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال",
+          "excerpt_translation": {
+            "text": "Sie sagten: „Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Wahrlich, Du bist ja der Allwissende und Allweise.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/32",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "mirror",
+      "title": "Der Spiegel und der Kampf gegen den Hochmut",
+      "ayah_ref": "2:34",
+      "explanation": "Wenn du dich selbst betrachtest, hüte dich vor Selbstgefälligkeit und Selbstüberschätzung, und erinnere dich daran, dass Iblis durch seine Weigerung und seinen Hochmut zugrunde ging: 'أبى واستكبر وكان من الكافرين'.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:34",
+          "excerpt": "َقْتَ طِينًا } وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكف",
+          "excerpt_translation": {
+            "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:34",
+          "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+          "excerpt_translation": {
+            "text": "Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“ Da warfen sie sich nieder, außer Iblis; er weigerte sich, verhielt sich hochmütig und gehörte zu den Ungläubigen.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/34",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

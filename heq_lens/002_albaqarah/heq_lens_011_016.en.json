@@ -1,0 +1,2590 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:11",
+      "status": "ok",
+      "chars": 4034
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:11",
+      "status": "ok",
+      "chars": 10193
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:11",
+      "status": "ok",
+      "chars": 673
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:11",
+      "status": "ok",
+      "chars": 350
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:11",
+      "status": "ok",
+      "chars": 5102
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:12",
+      "status": "ok",
+      "chars": 441
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:12",
+      "status": "ok",
+      "chars": 957
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:12",
+      "status": "ok",
+      "chars": 1191
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:12",
+      "status": "ok",
+      "chars": 329
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:12",
+      "status": "ok",
+      "chars": 1617
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:13",
+      "status": "ok",
+      "chars": 1817
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:13",
+      "status": "ok",
+      "chars": 8614
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:13",
+      "status": "ok",
+      "chars": 1092
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:13",
+      "status": "ok",
+      "chars": 529
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:13",
+      "status": "ok",
+      "chars": 1935
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:14",
+      "status": "ok",
+      "chars": 3266
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:14",
+      "status": "ok",
+      "chars": 13504
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:14",
+      "status": "ok",
+      "chars": 633
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:14",
+      "status": "ok",
+      "chars": 454
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:14",
+      "status": "ok",
+      "chars": 1928
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:15",
+      "status": "ok",
+      "chars": 6127
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:15",
+      "status": "ok",
+      "chars": 25619
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:15",
+      "status": "ok",
+      "chars": 1197
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:15",
+      "status": "ok",
+      "chars": 299
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:15",
+      "status": "ok",
+      "chars": 4176
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:16",
+      "status": "ok",
+      "chars": 2442
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:16",
+      "status": "ok",
+      "chars": 15461
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:16",
+      "status": "ok",
+      "chars": 1296
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:16",
+      "status": "ok",
+      "chars": 342
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:16",
+      "status": "ok",
+      "chars": 1953
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "Al-Baqarah",
+      "journey": {
+        "opening_question": "When standards become confused in society—the corrupter claims to be a reformer and the hypocrite mocks the people of faith—how do you weigh stances with the firm scale of the Quran?",
+        "options": [
+          "I distinguish between true reform and mere verbal claims and slogans",
+          "I emulate the firm faith of the Companions and pay no heed to the mockery of hypocrites",
+          "I beware of double-faced stances and shifting colors between the people of truth and falsehood",
+          "I am certain that the plotting of deceivers is being gradually led to ruin and encompassed by Allah's just punishment",
+          "I know that selling religion for worldly gain is a losing bargain with no profit"
+        ],
+        "glasses_line": "Reform is obeying Allah and following His Messenger, and the greatest loss is for a servant to trade guidance for misguidance while imagining himself a mocking winner.",
+        "inspect": [
+          "The hypocrite turns realities upside down, seeing his corruption through disbelief, sins, and allying with enemies as reform",
+          "The call to faith requires emulating the Companions, and arrogance against their path is true foolishness",
+          "Chameleon-like duplicity by meeting privately with the devils of disbelief is met with divine gradual entrapment and deserved punishment",
+          "Trading guidance for misguidance is the bankrupt trade that destroys the servant's capital and leaves him in blind bewilderment"
+        ],
+        "salvation": {
+          "action": "Steadfastness upon sincere, pure faith; adhering to the methodology of the Companions in following; and disavowing the ways of hypocrisy and false claims of reform.",
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:13",
+              "excerpt": "أي: كإيمان الصحابة رضي الله عنهم، وهو الإيمان بالقلب واللسان, قالوا بزعمهم",
+              "excerpt_translation": {
+                "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:11",
+              "excerpt": "الفساد هو الكفر ، والعمل بالمعصية .وقال أبو جعفر ، عن الربيع بن أنس ، عن أبي",
+              "excerpt_translation": {
+                "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:16",
+              "excerpt": "فإنه جعل الضلالة, التي هي غاية الشر, كالسلعة، وجعل الهدى الذي هو غاية الصلاح",
+              "excerpt_translation": {
+                "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 11,
+          "words": [
+            {
+              "i": 1,
+              "text": "وَإِذَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An adverb of future time governing its conditional clause and governed by its apodosis",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "قِيلَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "They were advised and admonished with gentleness and wisdom to desist from paths of corruption.",
+              "deep": "Using the passive voice indicates the widespread nature of the counsel and its coming from every compassionate, sincere advisor among the believers.",
+              "gloss": null,
+              "analogy": "Like a physician offering preventive advice to someone about to eat poisoned food.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:11",
+                  "excerpt": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:11",
+                  "excerpt": "وهو العمل بالكفر والمعاصي, ومنه إظهار سرائر المؤمنين لعدوهم وموالاتهم للكافرين",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "لَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "To these corrupting hypocrites",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The prohibitive jussive 'la'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "تُفْسِدُوا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Do not commit disbelief and sins, ally with the enemies of Allah, and divulge the secrets of the believers.",
+              "deep": "Corruption (al-fasad) is departing from obedience to Allah, and the greatest corruption is allying with disbelievers, spreading doubts, and undermining the security of the Muslims.",
+              "gloss": null,
+              "analogy": "Like one who bores a hole in the bottom of the ship carrying him and its passengers while claiming to make an improvement.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:11",
+                  "excerpt": "وهو العمل بالكفر والمعاصي, ومنه إظهار سرائر المؤمنين لعدوهم وموالاتهم للكافرين",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:11",
+                  "excerpt": "الفساد هو الكفر ، والعمل بالمعصية .وقال أبو جعفر ، عن الربيع بن أنس ، عن أبي",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:11",
+                  "excerpt": "والفساد ضد الصلاح ، وحقيقته العدول عن الاستقامة إلى ضدها . فسد الشيء يفسد فسادا",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Corruption is committing disobedience and disbelief in Allah and aiding the enemies of Islam.",
+                  "who": "Ibn Abbas, Ibn Mas'ud, Al-Suddi, and Al-Rabi' ibn Anas",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:11",
+                      "excerpt": "الفساد هو الكفر ، والعمل بالمعصية .وقال أبو جعفر ، عن الربيع بن أنس ، عن أبي",
+                      "excerpt_translation": {
+                        "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Corruption on earth is turning away from uprightness, allying with disbelievers, and divulging the secrets of the Muslims.",
+                  "who": "Al-Sa'di and Al-Qurtubi",
+                  "sources": [
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "2:11",
+                      "excerpt": "وهو العمل بالكفر والمعاصي, ومنه إظهار سرائر المؤمنين لعدوهم وموالاتهم للكافرين",
+                      "excerpt_translation": {
+                        "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "2:11",
+                      "excerpt": "والفساد ضد الصلاح ، وحقيقته العدول عن الاستقامة إلى ضدها . فسد الشيء يفسد فسادا",
+                      "excerpt_translation": {
+                        "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 6,
+              "text": "فِى",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition denoting spatial containment",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ٱلْأَرْضِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Allah's earth, which He created sound and commanded to be cultivated through obedience",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "قَالُوٓا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They replied defending their falsehood and arguing with falsehood",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "إِنَّمَا",
+              "focus": true,
+              "role": "Restriction / Exclusivity",
+              "motif": "heart_faith",
+              "simple": "A particle of restriction by which they claim to confine reform to their side and negate it from the believers.",
+              "deep": "A formula of restriction conveying their claim that their affair is confined purely to reform, combining corruption with inverting realities out of delusion.",
+              "gloss": null,
+              "analogy": "Like one who locks the door and claims he alone holds the key to salvation while tearing down the wall.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:12",
+                  "excerpt": "قلب الله عليهم دعواهم بقوله: { ألا إنهم هم المفسدون } فإنه لا أعظم فسادا ممن",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:11",
+                  "excerpt": "قالوا -كذبًا وجدالاً- إنما نحن أهل",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "نَحْنُ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A detached subject pronoun emphasizing exclusivity",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "مُصْلِحُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "People striving for conciliation, appeasement, and calming strife—according to their false claim.",
+              "deep": "They claimed that their flattery of the Jews and polytheists was reform and diplomacy, whereas in reality it is empowering the enemy and demolishing the edifice of Islam.",
+              "gloss": null,
+              "analogy": "Like one who mixes poison into rich food and claims to be making a healing medicine.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:11",
+                  "excerpt": "فجمعوا بين العمل بالفساد في الأرض, وإظهارهم أنه ليس بإفساد بل هو إصلاح, قلبا",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:12",
+                  "excerpt": "ألا إن هذا الذي يعتمدونه ويزعمون أنه إصلاح هو عين الفساد ، ولكن من جهلهم لا",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 12,
+          "words": [
+            {
+              "i": 1,
+              "text": "أَلَآ",
+              "focus": true,
+              "role": "Emphasis",
+              "motif": "justice_scale",
+              "simple": "An introductory particle of alert confirming the falsehood of their claim and exposing the reality of their clear corruption.",
+              "deep": "An opening alert to awaken hearts and ears to the gravity of what Allah declares in exposing their inner state and decisively refuting their slander.",
+              "gloss": null,
+              "analogy": "Like a loud alarm bell waking the heedless to reveal a hidden, imminent danger.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:12",
+                  "excerpt": "ردا عليهم وتكذيبا لقولهم . قال أرباب المعاني : من أظهر الدعوى كذب ، ألا ترى أن",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:12",
+                  "excerpt": "وهذا القول من الله جل ثناؤه تكذيبٌ للمنافقين في دعواهم. إذا أمِروا بطاعة الله",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "إِنَّهُمْ",
+              "focus": false,
+              "role": "Emphasis",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The emphatic particle 'inna' with its noun referring back to the hypocrites",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "هُمُ",
+              "focus": true,
+              "role": "Restriction / Exclusivity",
+              "motif": "hypocrisy_mask",
+              "simple": "A separating pronoun confining complete corruption exclusively to these hypocrites.",
+              "deep": "Restricting the description of corruption to them, because the corruption of one who claims righteousness and wears the garb of reformers is far more lethal and dangerous to the Ummah.",
+              "gloss": null,
+              "analogy": "Like confining a deadly contagion to the hidden microbe rather than all apparent causes.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:12",
+                  "excerpt": "قلب الله عليهم دعواهم بقوله: { ألا إنهم هم المفسدون } فإنه لا أعظم فسادا ممن",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:12",
+                  "excerpt": "ألا إن هذا الذي يعتمدونه ويزعمون أنه إصلاح هو عين الفساد ، ولكن من جهلهم لا",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱلْمُفْسِدُونَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "heart_seal_veil",
+              "simple": "Those deeply entrenched in corruption, for whom corruption has become a fixed nature and disposition.",
+              "deep": "Making 'al-mufsidun' (the corrupters) definite with 'al-' denotes encompassing the entire category—meaning they are the ones complete in the quality of corruption and ruin.",
+              "gloss": null,
+              "analogy": "Like a malignant cancer eating away at the body while its host claims it is a sign of vitality.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:12",
+                  "excerpt": "فإنه لا أعظم فسادا ممن كفر بآيات الله, وصد عن سبيل الله، وخادع الله وأولياءه,",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:12",
+                  "excerpt": "ألا إن هذا الذي يعتمدونه ويزعمون أنه إصلاح هو عين الفساد ، ولكن من جهلهم لا",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "وَلَـٰكِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of rectification removing the assumption that they know of their own corruption",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "لَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of negation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "يَشْعُرُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "chest_whisper",
+              "simple": "They do not sense or realize, out of extreme ignorance and the rust upon their hearts, that their deed is the very essence of corruption.",
+              "deep": "Negating perception indicates the dulling of their awareness and inner senses; they lost the ability to distinguish between truth and falsehood, righteousness and corruption.",
+              "gloss": null,
+              "analogy": "Like a sedated person deprived of the sense of pain, who does not feel his bleeding wounds until he drops dead.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:12",
+                  "excerpt": "ولكن من جهلهم لا يشعرون بكونه فسادا",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:12",
+                  "excerpt": "لكنهم بسبب جهلهم وعنادهم لا",
+                  "excerpt_translation": {
+                    "text": "Indeed, it is they who spread corruption, but they do not realize.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/12",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 13,
+          "words": [
+            {
+              "i": 1,
+              "text": "وَإِذَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "An adverb of future time",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "قِيلَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They were invited and advised by the Messenger of Allah and the believers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "لَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "To the hypocrites",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ءَامِنُوا۟",
+              "focus": true,
+              "role": "Command (Imperative)",
+              "motif": "heart_faith",
+              "simple": "A command to sincere, pure faith—outwardly and inwardly—in Allah, His Messenger, and His religion.",
+              "deep": "A divine call to match word with deed and align the outward with the inward, upon the path of truthfulness and sincerity without hypocrisy.",
+              "gloss": null,
+              "analogy": "Like ordering a soldier to truly join the army with his heart and weapon, not merely with his uniform.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "أي: كإيمان الصحابة رضي الله عنهم، وهو الإيمان بالقلب واللسان, قالوا بزعمهم",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:13",
+                  "excerpt": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "كَمَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The 'kaf' of comparison with the infinitival 'ma'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "ءَامَنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Believed, submitted, and sacrificed life and wealth",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ٱلنَّاسُ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "heart_faith",
+              "simple": "The truthful believers from among the Companions of the Prophet (peace and blessings be upon him), such as Abu Bakr and Umar.",
+              "deep": "What is meant by 'the people' here are the noble Companions who are to be emulated, who were true to what they pledged to Allah and sincerely supported His religion.",
+              "gloss": null,
+              "analogy": "Like the early pioneers who crossed the rugged road and became role models for every traveler after them.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "أي: كإيمان الصحابة رضي الله عنهم، وهو الإيمان بالقلب واللسان, قالوا بزعمهم",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:13",
+                  "excerpt": "قال: هذا قول المنافقين, يريدون أصحابَ النبي صلى الله عليه وسلم.347- حدثنا أبو",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:13",
+                  "excerpt": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "قَالُوٓا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They replied out of arrogance and contempt for the believers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "أَنُؤْمِنُ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "A rhetorical question of rejection by which they refuse to be equal to the believers out of arrogance and delusion.",
+              "deep": "The hamzah of denial and dismissal; they rejected having faith like the faith of the Companions, and regarded sacrificing worldly gains as ignorance.",
+              "gloss": null,
+              "analogy": "Like an arrogant person who refuses to sit at the table of the noble on the pretext that their clothes are humble.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "قالوا بزعمهم الباطل: أنؤمن كما آمن السفهاء؟ يعنون - قبحهم الله - الصحابة رضي",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:13",
+                  "excerpt": "يقولون: أنقول كما تقولُ السفهاء؟ يعنون أصحابَ محمد صلى الله عليه وسلم, لخِلافهم",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "كَمَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The 'kaf' of comparison",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ءَامَنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "Believed and sacrificed",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ٱلسُّفَهَآءُ ۗ",
+              "focus": true,
+              "role": "other",
+              "motif": "diverging_paths",
+              "simple": "The ignorant ones of weak judgment—according to the hypocrites' claim and their reviling of the righteous Companions of the Prophet.",
+              "deep": "Foolishness (al-safah) is lightness of mind and weakness of judgment; the hypocrites claimed that sacrificing one's life, leaving one's homeland, and opposing disbelievers was foolishness and weak-mindedness.",
+              "gloss": null,
+              "analogy": "Like a miser who regards generosity and spending in the path of Allah as folly and a waste of wealth.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "بزعمهم أن سفههم أوجب لهم الإيمان, وترك الأوطان, ومعاداة الكفار، والعقل عندهم",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:13",
+                  "excerpt": "والسفيه : هو الجاهل الضعيف الرأي القليل المعرفة بمواضع المصالح والمضار ؛ ولهذا",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "أَلَآ",
+              "focus": true,
+              "role": "Emphasis",
+              "motif": "covenant_scroll",
+              "simple": "An introductory particle of alert establishing the decisive divine rebuttal and exposing the reality of their foolishness.",
+              "deep": "A decisive divine alert to repel their aggression and expose their ignorance, showing that what they accused the Companions of is the very quality inseparable from themselves.",
+              "gloss": null,
+              "analogy": "Like a fair referee's whistle exposing the aggressor's deceit and restoring right to its rightful owner before everyone.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "فرد الله ذلك عليهم, وأخبر أنهم هم السفهاء على الحقيقة, لأن حقيقة السفه جهل",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:13",
+                  "excerpt": "وقال: (ألا إنهم هم السفهاء) - دون المؤمنين المصدّقين بالله وبكتابه، وبرسوله",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "إِنَّهُمْ",
+              "focus": false,
+              "role": "Emphasis",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The emphatic 'inna' with its noun",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "هُمُ",
+              "focus": true,
+              "role": "Restriction / Exclusivity",
+              "motif": "hypocrisy_mask",
+              "simple": "A separating pronoun confining complete, true foolishness exclusively to these hypocrites.",
+              "deep": "Restricting absolute foolishness to them, because the greatest foolishness is selling eternal bliss for permanent disgrace and the pleasure of devils for the displeasure of Allah.",
+              "gloss": null,
+              "analogy": "Like confining the label of bankruptcy to a merchant who threw his gold to the bottom of the sea thinking he was lightening his load.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "فرد الله ذلك عليهم, وأخبر أنهم هم السفهاء على الحقيقة, لأن حقيقة السفه جهل",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:13",
+                  "excerpt": "وقال: (ألا إنهم هم السفهاء) - دون المؤمنين المصدّقين بالله وبكتابه، وبرسوله",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱلسُّفَهَآءُ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "diverging_paths",
+              "simple": "The truly ignorant ones who squandered their own interests in this world and the Hereafter.",
+              "deep": "The reality of foolishness is a person's ignorance of his own interests, striving in what harms him, and preferring immediate and ultimate loss.",
+              "gloss": null,
+              "analogy": "Like one who buys broken glass with pieces of pure gold and then boasts of his deal.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:13",
+                  "excerpt": "لأن حقيقة السفه جهل الإنسان بمصالح نفسه, وسعيه فيما يضرها, وهذه الصفة منطبقة",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:13",
+                  "excerpt": "والسفيه : هو الجاهل الضعيف الرأي القليل المعرفة بمواضع المصالح والمضار ؛ ولهذا",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "وَلَـٰكِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of rectification",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "لَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A particle of negation",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "يَعْلَمُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "diverging_paths",
+              "simple": "They do not know the outcome of their misguidance nor realize their foolishness, because their minds are devoid of the light of beneficial knowledge.",
+              "deep": "Negating beneficial knowledge from them; for whoever does not know that he is foolish is drowned in compound ignorance for which no cure is hoped.",
+              "gloss": null,
+              "analogy": "Like a patient in total ignorance who refuses medicine because he does not even know he is sick.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:13",
+                  "excerpt": "وهم لا يعلمون أن ما هم فيه هو الضلال",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:13",
+                  "excerpt": "(ولكن لا يعلمون)، يقول: ولكن لا يعقلون (85) .وأما وَجْهُ دخول الألف واللام في\"",
+                  "excerpt_translation": {
+                    "text": "When it is said to them, “Believe as the people have believed,” they say, “Shall we believe as the fools[1] have believed?” Indeed, it is they who are the fools, but they do not know.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/13",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 14,
+          "words": [
+            {
+              "i": 1,
+              "text": "وَإِذَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A conditional adverb of time",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "لَقُوا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "When they meet the believers and gather with them, they display agreement with their tongues out of dissimulation and plotting.",
+              "deep": "Meeting (al-liqa') means showing one's face and sitting with them; they meet the believers claiming brotherhood in order to spare their blood and share in the spoils.",
+              "gloss": null,
+              "analogy": "Like an impostor wearing a smiling mask in front of worshippers while lying in wait for their misfortune.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:14",
+                  "excerpt": "أنهم إذا اجتمعوا بالمؤمنين, أظهروا أنهم على طريقتهم وأنهم معهم, فإذا خلوا إلى",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:14",
+                  "excerpt": "وإذا لقي هؤلاء المنافقون المؤمنين قالوا : ( آمنا ) أي : أظهروا لهم الإيمان",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun referring to the truthful believers",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ءَامَنُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They believed in Allah and His Messenger with their hearts and limbs",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "قَالُوٓا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They spoke with their tongues in falsehood and deception",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "ءَامَنَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "We believe in your religion and we are with you",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَإِذَا",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A coordinated adverb of time",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "خَلَوْا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "praise_gratitude",
+              "simple": "They withdrew, returned, and went off privately to their allies and leaders of disbelief, away from the eyes of the Muslims.",
+              "deep": "Seclusion (al-khalwah) means being alone; it is imbued with the meaning of departing and going off to their leaders in disbelief, revealing what their hearts harbor.",
+              "gloss": null,
+              "analogy": "Like spies returning to their secret den after finishing a mission of deception and camouflage.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:14",
+                  "excerpt": "يعني : وإذا انصرفوا وذهبوا وخلصوا إلى شياطينهم . فضمن ( خلوا ) معنى انصرفوا ؛",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:14",
+                  "excerpt": "فإذا خلوا إلى شياطينهم - أي: رؤسائهم وكبرائهم في الشر - قالوا: إنا معكم في",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "إِلَىٰ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition conveying the implied meaning of departing and going off",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "شَيَـٰطِينِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "Their chiefs, notables, and leaders in disbelief and evil from among the Jewish rabbis and heads of the polytheists.",
+              "deep": "Human devils—rebellious, hardened leaders in disbelief who whisper to them and command them to deny and fight Islam.",
+              "gloss": null,
+              "analogy": "Like the bosses of a scheming gang who direct their followers to execute wicked plots.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:14",
+                  "excerpt": "سادتهم وكبراءهم ورؤساءهم من أحبار اليهود ورءوس المشركين والمنافقين .قال السدي",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:14",
+                  "excerpt": "شياطينهم من يهودَ، الذين يأمرونهم بالتكذيب وخلاف ما جاء به الرسول (قالوا إنا",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:14",
+                  "excerpt": "فإذا خلوا إلى شياطينهم - أي: رؤسائهم وكبرائهم في الشر - قالوا: إنا معكم في",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "What is meant by 'their devils' are the Jewish rabbis and the heads of disbelief among the polytheists and hypocrites.",
+                  "who": "Ibn Abbas, Ibn Mas'ud, Al-Suddi, and Qatadah",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:14",
+                      "excerpt": "سادتهم وكبراءهم ورؤساءهم من أحبار اليهود ورءوس المشركين والمنافقين .قال السدي",
+                      "excerpt_translation": {
+                        "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "2:14",
+                      "excerpt": "شياطينهم من يهودَ، الذين يأمرونهم بالتكذيب وخلاف ما جاء به الرسول (قالوا إنا",
+                      "excerpt_translation": {
+                        "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 11,
+              "text": "قَالُوٓا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "They affirmed to them their disbelief and collusion",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "إِنَّا",
+              "focus": false,
+              "role": "Emphasis",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The emphatic 'inna' with its noun",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "مَعَكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "covenant_scroll",
+              "simple": "Upon your religion, in agreement with you, and supporting you in truth and inwardly.",
+              "deep": "Affirming loyalty to the leaders of disbelief, and clarifying that their outward appearance with the believers is merely a ruse, deception, and appeasement.",
+              "gloss": null,
+              "analogy": "Like a treacherous ally assuring his homeland's enemy that he remains bound to their secret pact of conspiracy.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:14",
+                  "excerpt": "قالوا: إنا معكم في الحقيقة, وإنما نحن مستهزءون بالمؤمنين بإظهارنا لهم, أنا على",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:14",
+                  "excerpt": "أكَّدوا لهم أنهم على ملة الكفر لم يتركوها، وإنما كانوا يَسْتَخِفُّون بالمؤمنين،",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "إِنَّمَا",
+              "focus": true,
+              "role": "Restriction / Exclusivity",
+              "motif": "heart_faith",
+              "simple": "A particle of restriction by which they confine their stance with the believers to mockery and ridicule.",
+              "deep": "They confined their conduct and agreement with the Muslims to the sphere of mockery and derision, in order to deflect the reproach of their disbelieving allies.",
+              "gloss": null,
+              "analogy": "Like a tightly shut door they close to convince their followers that they have not strayed an inch from their loyalty.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:14",
+                  "excerpt": "وإنما نحن مستهزءون بالمؤمنين بإظهارنا لهم, أنا على طريقتهم، فهذه حالهم الباطنة",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:14",
+                  "excerpt": "وإنما كانوا يَسْتَخِفُّون بالمؤمنين، ويسخرون",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "نَحْنُ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A separating and emphatic pronoun for the subject",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "مُسْتَهْزِءُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "Mocking and ridiculing the believers by displaying agreement while concealing disbelief and denial.",
+              "deep": "Mockery (al-istihza') is derision and belittlement; they imagined in their ignorance that their games would fool Allah, His Messenger, and the believers.",
+              "gloss": null,
+              "analogy": "Like one who sarcastically applauds a skilled duelist while incapable of facing him in the arena.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:14",
+                  "excerpt": "وإنما نحن مستهزءون بالمؤمنين بإظهارنا لهم, أنا على طريقتهم، فهذه حالهم الباطنة",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:14",
+                  "excerpt": "إنما نحن مستهزئون ) أي : إنما نحن نستهزئ بالقوم ونلعب بهم .وقال الضحاك ، عن ابن",
+                  "excerpt_translation": {
+                    "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 15,
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "Name of Allah",
+              "motif": "divine_name_glow",
+              "simple": "Allah, Possessor of Might and Majesty, who Himself undertakes requiting them and taking retribution from them with His justice and wisdom.",
+              "deep": "The Name of Majesty; He, Glorified is He, Himself undertook answering them and meeting their mockery with what disgraces them and exposes their hypocrisy in both abodes.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:15",
+                  "excerpt": "وهذا جزاء لهم, على استهزائهم بعباده، فمن استهزائه بهم أن زين لهم ما كانوا فيه",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:15",
+                  "excerpt": "الله يستهزئ بهم ويُمهلهم; ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "يَسْتَهْزِئُ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "He requites them for their mockery with disgrace and gradual entrapment in this world and humiliation in the Hereafter.",
+              "deep": "Allah named the punishment after the sin by way of recompense and rhetorical correspondence; He mocks them by gradually leading them on and giving them respite, then seizing them with punishment.",
+              "gloss": null,
+              "analogy": "Like a shrewd commander who lets the enemy advance into a tight trap until he surrounds them from every side.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:15",
+                  "excerpt": "أي ينتقم منهم ويعاقبهم ، ويسخر بهم ويجازيهم على استهزائهم ، فسمى العقوبة باسم",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:15",
+                  "excerpt": "يوم يقول المنافقون والمنافقات للذين آمنوا انظرونا نقتبس من نوركم قيل ارجعوا",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:15",
+                  "excerpt": "فمن استهزائه بهم أن زين لهم ما كانوا فيه من الشقاء والحالة الخبيثة, حتى ظنوا",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Mockery means His requiting and punishing them for mocking the believers, naming the punishment after the sin.",
+                  "who": "The majority of scholars and exegetes, such as Qatadah, Al-Suddi, and Al-Qurtubi",
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "2:15",
+                      "excerpt": "أي ينتقم منهم ويعاقبهم ، ويسخر بهم ويجازيهم على استهزائهم ، فسمى العقوبة باسم",
+                      "excerpt_translation": {
+                        "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "view": "Allah's mockery of them on the Day of Resurrection when a wall is placed between them and the believers and their light is extinguished.",
+                  "who": "Ibn Abbas and Ibn Mas'ud, chosen by Ibn Jarir al-Tabari",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:15",
+                      "excerpt": "يوم يقول المنافقون والمنافقات للذين آمنوا انظرونا نقتبس من نوركم قيل ارجعوا",
+                      "excerpt_translation": {
+                        "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 3,
+              "text": "بِهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "With these scheming hypocrites",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "وَيَمُدُّهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "diverging_paths",
+              "simple": "He grants them respite and prolongs their delay and misguidance so they increase in sin and entitlement to punishment.",
+              "deep": "Prolonging (al-madd) is granting respite and gradual entrapment; He leaves them to persist in their error and transgression until, when He seizes them, He does not let them escape.",
+              "gloss": null,
+              "analogy": "Like one who loosens the tether of a tied bird until it thinks itself free, then suddenly yanks it back into its cage.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:15",
+                  "excerpt": "الله يستهزئ بهم ويُمهلهم; ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:15",
+                  "excerpt": "قوله: { وَيَمُدُّهُمْ } أي: يزيدهم { فِي طُغْيَانِهِمْ } أي: فجورهم وكفرهم، {",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "فِى",
+              "focus": false,
+              "role": "Adverbial (time/place)",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A preposition denoting figurative containment",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "طُغْيَـٰنِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "blessing_rain",
+              "simple": "Their exceeding the bounds in disbelief, obstinacy, arrogance, and opposing Allah's command.",
+              "deep": "The root of transgression (al-tughyan) is exceeding the permitted limit; they plunged deeply into falsehood and scheming until their wretchedness and corruption became entrenched.",
+              "gloss": null,
+              "analogy": "Like a river whose waters overflowed, breaching its banks and drowning the surrounding fields and homes.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:15",
+                  "excerpt": "ابن زيد في قوله \" في طغيانهم \"، قال: طغيانهم , كفرهم وضلالتهم (113) .القول في",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:15",
+                  "excerpt": "{ فِي طُغْيَانِهِمْ } أي: فجورهم وكفرهم، { يَعْمَهُونَ } أي: حائرون مترددون,",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "يَعْمَهُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "diverging_paths",
+              "simple": "They waver in bewilderment, wandering lost in their misguidance like a blind person stumbling in the dark.",
+              "deep": "Al-'amah is blindness of insight, bewilderment, and wavering in misguidance, unlike al-'ama which refers to physical blindness of the eye.",
+              "gloss": null,
+              "analogy": "Like one lost in a dark desert with no stars and no landmarks, walking in circles without guidance.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:15",
+                  "excerpt": "الله يستهزئ بهم ويُمهلهم; ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:15",
+                  "excerpt": "{ يَعْمَهُونَ } أي: حائرون مترددون, وهذا من استهزائه تعالى",
+                  "excerpt_translation": {
+                    "text": "Allah will mock them[1] and leave them to wander blindly in their transgression.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/15",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 16,
+          "words": [
+            {
+              "i": 1,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A distant demonstrative pronoun showing the lowness of their rank and their loss",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "Definiteness",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A relative pronoun in the nominative case as an adjective or predicate",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ٱشْتَرَوُا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "diverging_paths",
+              "simple": "They exchanged and chose disbelief and misguidance, desiring it over faith and guidance.",
+              "deep": "Purchasing is a metaphor for choosing and exchanging; they desired misguidance as a buyer desires merchandise, spending themselves and their religion for it.",
+              "gloss": null,
+              "analogy": "Like a merchant who traded rare golden goods for pieces of burnt clay, rejoicing in the deal.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:16",
+                  "excerpt": "رغبوا في الضلالة, رغبة المشتري بالسلعة, التي من رغبته فيها يبذل فيها الأثمان",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:16",
+                  "excerpt": "أخذوا الضلالة وتركوا الهدى .وقال [ محمد ] بن إسحاق ، عن محمد بن أبي محمد ، عن",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:16",
+                  "excerpt": "واشتروا : من الشراء . والشراء هنا مستعار . والمعنى استحبوا الكفر على الإيمان ،",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "Purchasing is a metaphor for exchanging: they took misguidance, desired it, and abandoned guidance.",
+                  "who": "Ibn Abbas, Ibn Mas'ud, the majority, and Qatadah",
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:16",
+                      "excerpt": "أخذوا الضلالة وتركوا الهدى .وقال [ محمد ] بن إسحاق ، عن محمد بن أبي محمد ، عن",
+                      "excerpt_translation": {
+                        "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "2:16",
+                      "excerpt": "واشتروا : من الشراء . والشراء هنا مستعار . والمعنى استحبوا الكفر على الإيمان ،",
+                      "excerpt_translation": {
+                        "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 4,
+              "text": "ٱلضَّلَـٰلَةَ",
+              "focus": true,
+              "role": "Definiteness",
+              "motif": "divine_name_glow",
+              "simple": "Disbelief, doubt, hypocrisy, and blindness which they chose for themselves.",
+              "deep": "Misguidance (al-dalalah) is diverging from the straight path and falling into bewilderment; they made it like purchased merchandise and ended up in disappointment.",
+              "gloss": null,
+              "analogy": "Like a dead-end road fraught with dangers that a traveler chose while leaving the safe highway.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:16",
+                  "excerpt": "فإنه جعل الضلالة, التي هي غاية الشر, كالسلعة، وجعل الهدى الذي هو غاية الصلاح",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:16",
+                  "excerpt": "أخذوا الضلالة وتركوا الهدى .وقال [ محمد ] بن إسحاق ، عن محمد بن أبي محمد ، عن",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "بِٱلْهُدَىٰ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "At the price of faith, certainty, and light which they abandoned and spurned.",
+              "deep": "The preposition 'bi-' attaches to the price given up; they squandered guidance, light, and salvation and settled for eternal loss.",
+              "gloss": null,
+              "analogy": "Like pure gold that the buyer tossed into the dirt in order to hold onto a dull piece of glass.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:16",
+                  "excerpt": "أخذوا الضلالة وتركوا الهدى .وقال [ محمد ] بن إسحاق ، عن محمد بن أبي محمد ، عن",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:16",
+                  "excerpt": "أولئك المنافقون باعوا أنفسهم في صفقة خاسرة، فأخذوا الكفر، وتركوا الإيمان، فما",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The 'fa' of causation and the negative particle 'ma'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "رَبِحَت",
+              "focus": true,
+              "role": "other",
+              "motif": "divine_name_glow",
+              "simple": "Their bargain neither won, gained, nor prospered, but rather suffered manifest loss.",
+              "deep": "An absolute negation of profit and success in their trade; rather they lost the capital itself—which is faith—and returned with ruin and disappointment.",
+              "gloss": null,
+              "analogy": "Like a business venture that declared total bankruptcy, in which its owner lost all his life's savings.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:16",
+                  "excerpt": "فما كسبوا شيئًا، بل خَسِروا الهداية. وهذا هو الخسران",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:16",
+                  "excerpt": "فما ربحت تجارته, بل خسر فيها أعظم خسارة. { قُلْ إِنَّ الْخَاسِرِينَ الَّذِينَ",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "تِّجَـٰرَتُهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "Their bargain and transaction in which they gave up their Hereafter for their fleeting worldly life.",
+              "deep": "A compound metaphor for their state; their deed is likened to the transaction of a bankrupt merchant who lost both this world and the Hereafter—and that is manifest loss.",
+              "gloss": null,
+              "analogy": "Like stock markets when fraudulent shares collapse in a single moment.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:16",
+                  "excerpt": "فهذه تجارتهم, فبئس التجارة, وبئس الصفقة صفقتهم وإذا كان من بذل دينارا في مقابلة",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:16",
+                  "excerpt": "أولئك المنافقون باعوا أنفسهم في صفقة خاسرة، فأخذوا الكفر، وتركوا الإيمان، فما",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "The coordinating 'waw' with the negative particle 'ma'",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "كَانُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "A deficient past verb indicating settledness and realization",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "مُهْتَدِينَ",
+              "focus": true,
+              "role": "other",
+              "motif": "allah_rope",
+              "simple": "They were neither rightly guided, nor granted success in their choice, nor treading the path of truth.",
+              "deep": "Negating the very basis of sound judgment and guidance from them; for a merchant may lose a deal yet still know the ways of trade, whereas these people acted foolishly in their very choice.",
+              "gloss": null,
+              "analogy": "Like a traveler who lost his compass and provisions and walked deliberately into a minefield.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:16",
+                  "excerpt": "وقوله: { وَمَا كَانُوا مُهْتَدِينَ } تحقيق لضلالهم, وأنهم لم يحصل لهم من",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:16",
+                  "excerpt": "فما كسبوا شيئًا، بل خَسِروا الهداية. وهذا هو الخسران",
+                  "excerpt_translation": {
+                    "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "marketplace_deal_or_scale",
+      "label_ar": "A balance scale or a commercial contract",
+      "opens": {
+        "surah": 2,
+        "ayah": 16
+      },
+      "why": "The hypocrite purchased misguidance at the price of guidance in a losing bargain in which he lost his capital, his religion, and his eternal bliss.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:16",
+          "excerpt": "رغبوا في الضلالة, رغبة المشتري بالسلعة, التي من رغبته فيها يبذل فيها الأثمان",
+          "excerpt_translation": {
+            "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:16",
+          "excerpt": "أخذوا الضلالة وتركوا الهدى .وقال [ محمد ] بن إسحاق ، عن محمد بن أبي محمد ، عن",
+          "excerpt_translation": {
+            "text": "They are those who purchased misguidance in exchange for guidance, but their trade was profitless, and they were not guided.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/16",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "stage_mask_or_costume",
+      "label_ar": "A theatrical mask or disguised garments",
+      "opens": {
+        "surah": 2,
+        "ayah": 14
+      },
+      "why": "The hypocrite shifts colors—with one face among the believers and another face when alone with his devils for mockery and scheming.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:14",
+          "excerpt": "أنهم إذا اجتمعوا بالمؤمنين, أظهروا أنهم على طريقتهم وأنهم معهم, فإذا خلوا إلى",
+          "excerpt_translation": {
+            "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:14",
+          "excerpt": "وإذا لقي هؤلاء المنافقون المؤمنين قالوا : ( آمنا ) أي : أظهروا لهم الإيمان",
+          "excerpt_translation": {
+            "text": "When they meet those who believe, they say, “We believe.” But when they are alone with their evil ones[1], they say, “We are certainly with you; we were only mocking.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/14",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "broken_sprout_or_ruin",
+      "label_ar": "Ruined land or blighted crops",
+      "opens": {
+        "surah": 2,
+        "ayah": 11
+      },
+      "why": "Sins and disbelief are corruption on earth that ruins its cultivation and destroys its people, even while claiming reform.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:11",
+          "excerpt": "الفساد هو الكفر ، والعمل بالمعصية .وقال أبو جعفر ، عن الربيع بن أنس ، عن أبي",
+          "excerpt_translation": {
+            "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:11",
+          "excerpt": "وهو العمل بالكفر والمعاصي, ومنه إظهار سرائر المؤمنين لعدوهم وموالاتهم للكافرين",
+          "excerpt_translation": {
+            "text": "When it is said to them, “Do not spread corruption in the land,” they say, “We are only reformers.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/11",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In verse 2:13, exegetes explained that what is meant by 'as the people have believed' are the noble Companions, and the foolishness of whoever called them fools is turned back upon him by the text of the verse.",
+    "In verse 2:15, we documented the majority view on Allah's mockery of the hypocrites—that it is His requiting and mocking them by naming the punishment after the sin—alongside Ibn Jarir's view that it occurs on the Day of Resurrection when their light is extinguished."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

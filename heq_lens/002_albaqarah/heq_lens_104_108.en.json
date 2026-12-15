@@ -1,0 +1,2535 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Al-Baqarah",
+  "range": "104-108",
+  "journey": {
+    "opening_question": "How does this passage establish the etiquette of addressing prophethood, reveal the philosophy of divine abrogation (naskh), and warn against obstinate questioning?",
+    "options": [
+      "By refining speech to block avenues of insult, showing that abrogation is a mercy rooted in Allah's sovereignty and power, and warning against repeating the obstinacy of the Children of Israel.",
+      "By obligating believers to use Hebrew Torah terms exclusively when addressing the Messenger (peace and blessings be upon him).",
+      "By proving that the law of Islam is not subject to any gradualism or abrogation in legislative rulings.",
+      "By encouraging frequent demands for sensory miracles in imitation of what the Children of Israel asked of Musa (peace be upon him)."
+    ],
+    "correct_index": 0,
+    "glasses_line": "The lens observes the construction of Islamic etiquette: safeguarding the prophetic station by abandoning ambiguous wording ('رَاعِنَا') and replacing it with 'ٱنظُرْنَا', instilling submission to the wisdom of abrogation and replacement grounded in Allah's absolute sovereignty and power, and decisively forbidding ruinous obstinate questioning.",
+    "inspect": [
+      {
+        "point": "Etiquette of Speech and Blocking the Means to Harm in 'رَاعِنَا'",
+        "ayah_ref": "2:104",
+        "explanation": "Forbidding believers from the word 'رَاعِنَا'—which overlapped with a Hebrew insult intended by the Jews—and commanding them to use the clear word 'ٱنظُرْنَا', blocking the means to obscenity and upholding etiquette with the Prophet.",
+        "motif": "four_pillars"
+      },
+      {
+        "point": "Exposing the Motive of Envy in 'مَّا يَوَدُّ ٱلَّذِينَ كَفَرُوا۟'",
+        "ayah_ref": "2:105",
+        "explanation": "Clarifying that the enmity of the People of the Book and polytheists is built on envy that begrudges Muslims even the slightest good, while Allah's bounty and exclusive mercy are unbounded by their scheming.",
+        "motif": "four_pillars"
+      },
+      {
+        "point": "The Philosophy of Abrogation and Perfection of Sovereignty and Power",
+        "ayah_ref": "2:106-107",
+        "explanation": "Establishing abrogation as mercy and facilitation that brings only what is better or equal, grounded in Allah's complete sovereignty over the heavens and the earth and His absolute power to legislate.",
+        "motif": "four_pillars"
+      },
+      {
+        "point": "Warning Against Obstinate Questioning and Exchanging Faith for Disbelief",
+        "ayah_ref": "2:108",
+        "explanation": "Forbidding the questioning of the Messenger with obstinate demands as the Children of Israel did with Musa, because agitating against revelation leads one into misguidance and deviation.",
+        "motif": "four_pillars"
+      }
+    ],
+    "salvation": {
+      "action": "Upholding complete etiquette with the prophetic station and noble revelation, submitting wholly to Allah's rulings and wisdom in legislation and abrogation, and shunning obstinate, pretentious questioning.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:104",
+          "excerpt": "فيها نوع تشويش أو احتمال لأمر غير لائق، فأمرهم بلفظة لا تحتمل إلا الحسن فقال: { وَقُولُوا انْظُرْنَا } فإنها كافية يحصل بها المقصود من غير محذور، { وَاسْمَعُوا } لم يذكر المسموع, ليعم",
+          "excerpt_translation": {
+            "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:107",
+          "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+          "excerpt_translation": {
+            "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "Blocking the Means of Ambiguous Wording and the Obligation of Etiquette",
+      "trigger_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقُولُوا۟ رَٰعِنَا وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟",
+      "explanation": "Forbidding expressions that bear a corrupt meaning exploited by enemies, and commanding clear, pure expressions to safeguard the prophetic station.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:104",
+          "excerpt": "كان المسلمون يقولون حين خطابهم للرسول عند تعلمهم أمر الدين: { رَاعِنَا } أي: راع أحوالنا, فيقصدون بها معنى صحيحا، وكان اليهود ير",
+          "excerpt_translation": {
+            "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:104",
+          "excerpt": "يا أيها الذين آمنوا لا تقولوا للرسول محمد صلى الله عليه وسلم: راعنا، أي: راعنا سمعك، فافهم عنا وأفهمنا; لأن اليهود كانوا يق",
+          "excerpt_translation": {
+            "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Exposing the Envy of Enemies and Affirming Allah's Bounty",
+      "trigger_text": "مَّا يَوَدُّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَلَا ٱلْمُشْرِكِينَ أَن يُنَزَّلَ عَلَيْكُم مِّنْ خَيْرٍۢ مِّن رَّبِّكُمْ ۗ وَٱللَّهُ يَخْتَصُّ بِرَحْمَتِهِۦ مَن يَشَآءُ",
+      "explanation": "Exposing what the disbelievers harbor in their chests of hatred for any blessing descending upon the Muslims, and affirming that Allah bestows His bounty and mercy upon whomever He wills in His wisdom.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:105",
+          "excerpt": "أخبر عن عداوة اليهود والمشركين للمؤمنين, أنهم ما يودون { أَنْ يُنَزَّلَ عَلَيْكُمْ مِنْ خَيْرٍ } أي: لا قليلا ولا كثيرا { مِنْ رَبِّكُمْ } حسدا منهم, وبغضا لكم",
+          "excerpt_translation": {
+            "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:105",
+          "excerpt": "ما يحب الكفار من أهل الكتاب والمشركين أن يُنزَّل عليكم أدنى خير من ربكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته م",
+          "excerpt_translation": {
+            "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Affirming the Wisdom of Abrogation and the Power of Allah",
+      "trigger_text": "۞ مَا نَنسَخْ مِنْ ءَايَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍۢ مِّنْهَآ أَوْ مِثْلِهَآ ۗ أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ",
+      "explanation": "Establishing the reality of legislative abrogation and that every replacement is more suitable and beneficial for the servants, refuting the Jews' denial and resting on the perfection of Allah's power.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:106",
+          "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ، وكان اليهود ينكرون النسخ، ويزعمون أنه",
+          "excerpt_translation": {
+            "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:106",
+          "excerpt": "ما نبدِّل من آية أو نُزِلها من القلوب والأذهان نأت بأنفع لكم منها، أو نأت بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت",
+          "excerpt_translation": {
+            "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Forbidding Obstinate Questioning and Imitating the Children of Israel",
+      "trigger_text": "أَمْ تُرِيدُونَ أَن تَسْـَٔلُوا۟ رَسُولَكُمْ كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ ۗ وَمَن يَتَبَدَّلِ ٱلْكُفْرَ بِٱلْإِيمَـٰنِ فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ",
+      "explanation": "A stern warning against affectation and obstinacy in questioning the Prophet by demanding signs out of stubbornness, as the Children of Israel did.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:108",
+          "excerpt": "بل أتريدون -أيها الناس- أن تطلبوا من رسولكم محمد صلى الله عليه وسلم أشياء بقصد العناد والمكابرة، كما طُلِبَ مثل ذلك من موسى. علموا أن م",
+          "excerpt_translation": {
+            "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:108",
+          "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+          "excerpt_translation": {
+            "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "ayah": 104,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰٓأَيُّهَا",
+          "focus": true,
+          "role": "Vocative (Direct address)",
+          "motif": "heart_faith",
+          "simple": "A call of honor and alertness to the believers to receive refined divine etiquette.",
+          "deep": "Opening the address with a direct call highlights the importance of the ruling; it trains believers to choose their words carefully and safeguard the prophetic station.",
+          "gloss": null,
+          "analogy": "Like the supreme commander calling his loyal soldiers to adhere to the highest standards of protocol and discipline.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:104",
+              "excerpt": "يا أيها الذين آمنوا لا تقولوا للرسول محمد صلى الله عليه وسلم: راعنا، أي: راعنا سمعك، فافهم عنا وأفهمنا; لأن اليهود كانوا يق",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:104",
+              "excerpt": "كان المسلمون يقولون حين خطابهم للرسول عند تعلمهم أمر الدين: { رَاعِنَا } أي: راع أحوالنا, فيقصدون بها معنى صحيحا، وكان اليهود ير",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Relative pronoun for the believers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ءَامَنُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Believed in Allah and His Messenger",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Jussive particle of prohibition",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "تَقُولُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Utter and address the Messenger with it",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "رَٰعِنَا",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "blessing_rain",
+          "simple": "A prohibition of this word because the Jews twisted their tongues with it intending foolishness and insult.",
+          "deep": "Blocking the means to obscenity; the believers meant 'grant us your attention,' while the Jews exploited it as a Hebrew insult, so it was forbidden to cut off falsehood.",
+          "gloss": null,
+          "analogy": "Like banning a colloquial word that has a polite local meaning because it carries a vulgar insult in another people's language.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:104",
+              "excerpt": "كان المسلمون يقولون حين خطابهم للرسول عند تعلمهم أمر الدين: { رَاعِنَا } أي: راع أحوالنا, فيقصدون بها معنى صحيحا، وكان اليهود ير",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:104",
+              "excerpt": "يا أيها الذين آمنوا لا تقولوا للرسول محمد صلى الله عليه وسلم: راعنا، أي: راعنا سمعك، فافهم عنا وأفهمنا; لأن اليهود كانوا يق",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "وَقُولُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And use the good alternative wording",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱنظُرْنَا",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "say_command",
+          "simple": "Say instead 'unzurna'—that is, be patient with us, look toward us, and help us understand.",
+          "deep": "Guidance to a fitting alternative that carries only a good meaning, out of etiquette toward the prophetic station and achieving the aim without any pitfall.",
+          "gloss": null,
+          "analogy": "Like replacing a loose phrase that might be misunderstood with a completely clear and respectful formal expression.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:104",
+              "excerpt": "فيها نوع تشويش أو احتمال لأمر غير لائق، فأمرهم بلفظة لا تحتمل إلا الحسن فقال: { وَقُولُوا انْظُرْنَا } فإنها كافية يحصل بها المقصود من غير محذور، { وَاسْمَعُوا } لم يذكر المسموع, ليعم",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:104",
+              "excerpt": "م بها، يقصدون سبَّه ونسبته إلى الرعونة، وقولوا -أيها المؤمنون- بدلا منها: انظرنا، أي انظر إلينا وتعهَّدْنا، وهي تؤدي المعنى المطلوب نفسه واسمعوا م",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَٱسْمَعُوا۟ ۗ",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "ascension_light",
+          "simple": "Listen to what is revealed to you with reflection, understanding, obedience, and responsiveness.",
+          "deep": "Omitting the object broadens it to everything Allah commanded to be heard—Allah's Speech and His Prophet's Sunnah—with attentive comprehension and full compliance.",
+          "gloss": null,
+          "analogy": "Like a trainee asked to listen intently to the instructor's directions rather than interrupting to ask for repetition.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:104",
+              "excerpt": "ها كافية يحصل بها المقصود من غير محذور، { وَاسْمَعُوا } لم يذكر المسموع, ليعم ما أمر باستماعه، فيدخل فيه سماع القرآن, وسماع السنة التي هي الحكمة, لفظا ومعنى واستجابة، فف",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:104",
+              "excerpt": "تعهَّدْنا، وهي تؤدي المعنى المطلوب نفسه واسمعوا ما يتلى عليكم من كتاب ربكم وافهموه. وللجاحدين عذاب موجع.",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَلِلْكَـٰفِرِينَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "heart_faith",
+          "simple": "For the obstinate deniers who seized upon the word to insult the Prophet.",
+          "deep": "A decisive threat against the Jews and all disbelievers who disparage the station of prophethood and show ill etiquette toward the messengers.",
+          "gloss": null,
+          "analogy": "Like the severe deterrent penalty prescribed by law for anyone who deliberately attacks symbols of justice and the state.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:104",
+              "excerpt": "فظا ومعنى واستجابة، ففيه الأدب والطاعة. ثم توعد الكافرين بالعذاب المؤلم الموجع.",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:104",
+              "excerpt": "عوا ما يتلى عليكم من كتاب ربكم وافهموه. وللجاحدين عذاب موجع.",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "عَذَابٌ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Severe punishment from Allah",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "أَلِيمٌۭ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "warning_flame",
+          "simple": "Painful, whose agony reaches the utmost extremes in Hellfire.",
+          "deep": "Describing the punishment as painful illustrates its horror and severity—a fitting recompense for their wicked inner nature and evil intent.",
+          "gloss": null,
+          "analogy": "Like a burn that strikes a nerve directly, sending unbearable pain through the entire body.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:104",
+              "excerpt": "فظا ومعنى واستجابة، ففيه الأدب والطاعة. ثم توعد الكافرين بالعذاب المؤلم الموجع.",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:104",
+              "excerpt": "عوا ما يتلى عليكم من كتاب ربكم وافهموه. وللجاحدين عذاب موجع.",
+              "excerpt_translation": {
+                "text": "O you who believe, do not say, “Rā‘inā,” [i.e., consider our situation!] but say, “Unzhurnā,” [i.e., wait for us!] and listen. And for the disbelievers, there will be a painful punishment.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/104",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 105,
+      "words": [
+        {
+          "i": 1,
+          "text": "مَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A particle of negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "يَوَدُّ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "The people of disbelief neither wish nor love any good for the believers.",
+          "deep": "Exposing the inner depths of the enemies' souls; envy and hatred have taken over their hearts so completely that they detest any favor descending upon the Muslim Ummah.",
+          "gloss": null,
+          "analogy": "Like a spiteful rival whose chest tightens at the mere sight of any blessing or promotion coming to his competitor.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "أخبر عن عداوة اليهود والمشركين للمؤمنين, أنهم ما يودون { أَنْ يُنَزَّلَ عَلَيْكُمْ مِنْ خَيْرٍ } أي: لا قليلا ولا كثيرا { مِنْ رَبِّكُمْ } حسدا منهم, وبغضا لكم",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ما يحب الكفار من أهل الكتاب والمشركين أن يُنزَّل عليكم أدنى خير من ربكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته م",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Relative pronoun",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "كَفَرُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Denied the truth and the message of Islam",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "مِنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For specification",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "أَهْلِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Bearers of the Torah and the Gospel",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلْكِتَـٰبِ",
+          "focus": true,
+          "role": "other",
+          "motif": "envy_glance",
+          "simple": "The Jews and Christians whom envy drove to hate the final prophethood.",
+          "deep": "Singling out the People of the Book highlights the ugliness of their stance, for it was most fitting for them to recognize the virtue of prophethood and submit to what is in their scriptures.",
+          "gloss": null,
+          "analogy": "Like a knowledgeable academic whose envy drives him to deny a colleague's achievement despite knowing the rigor of his research.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "أخبر عن عداوة اليهود والمشركين للمؤمنين, أنهم ما يودون { أَنْ يُنَزَّلَ عَلَيْكُمْ مِنْ خَيْرٍ } أي: لا قليلا ولا كثيرا { مِنْ رَبِّكُمْ",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ما يحب الكفار من أهل الكتاب والمشركين أن يُنزَّل عليكم أدنى خير من ربكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته م",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Conjunction and negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ٱلْمُشْرِكِينَ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "pure_olive_branch",
+          "simple": "The idol-worshipers among the Arabs and other nations.",
+          "deep": "Disbelievers of differing creeds united in hating good for the Muslims, necessitating clear distinction from them and reliance upon Allah alone.",
+          "gloss": null,
+          "analogy": "Like quarreling rivals who agree on nothing except thwarting the progress of an upright newcomer.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "أخبر عن عداوة اليهود والمشركين للمؤمنين, أنهم ما يودون { أَنْ يُنَزَّلَ عَلَيْكُمْ مِنْ خَيْرٍ } أي: لا قليلا ولا كثيرا { مِنْ رَبِّكُمْ",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ما يحب الكفار من أهل الكتاب والمشركين أن يُنزَّل عليكم أدنى خير من ربكم قرآنًا أو علمًا، أو نصرًا أو بشارة. وال",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The infinitival 'an'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "يُنَزَّلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Descends and pours down from the heavens",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلَيْكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "O community of Muslims",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مِّنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To emphasize the exhaustiveness of the negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "خَيْرٍۢ",
+          "focus": true,
+          "role": "Indefiniteness for variety",
+          "motif": "book_guidance",
+          "simple": "Any good whatsoever, small or great, whether revelation, knowledge, or victory.",
+          "deep": "Indefiniteness encompassing the slightest degree of good; their hatred is all-encompassing, begrudging believers any material or spiritual blessing.",
+          "gloss": null,
+          "analogy": "Like a jealous neighbor who envies his neighbor even a single drop of pure water falling on his garden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "هود والمشركين للمؤمنين, أنهم ما يودون { أَنْ يُنَزَّلَ عَلَيْكُمْ مِنْ خَيْرٍ } أي: لا قليلا ولا كثيرا { مِنْ رَبِّكُمْ } حسدا منهم, وبغضا لكم أن يختصكم بفضله فإنه { ذُو ا",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ما يحب الكفار من أهل الكتاب والمشركين أن يُنزَّل عليكم أدنى خير من ربكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته مَن يشاء مِن عباده با",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Preposition denoting the origin of bounty",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "رَّبِّكُمْ ۗ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Your Creator, Provider, and Nurturer with blessings",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the Sole Bestower, Withholder, and Possessor of mercy.",
+          "deep": "The decisive divine response: bounty is in Allah's hand, not theirs, and their envy cannot prevent His gift from reaching whomever He chooses.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "بكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته مَن يشاء مِن عباده بالنبوة والرسالة. والله ذو العطاء الكثير الواسع.",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "} حسدا منهم, وبغضا لكم أن يختصكم بفضله فإنه { ذُو الْفَضْلِ الْعَظِيمِ } ومن فضله عليكم, إنزال الكتاب على رسولكم, ليزكيكم ويعلمكم الكتاب والحكمة, ويعلمك",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "يَخْتَصُّ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Chooses and singles out by His bounty and wisdom whomever He wills for prophethood and faith.",
+          "deep": "Bestowing special favor is a pure divine will based on His knowledge and wisdom; none can overturn His decree or repel His bounty.",
+          "gloss": null,
+          "analogy": "Like one who awards a high medal of honor to whomever he deems worthy by merit and wisdom, without asking permission from the envious.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "بكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته مَن يشاء مِن عباده بالنبوة والرسالة. والله ذو العطاء الكثير الواسع.",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": ": لا قليلا ولا كثيرا { مِنْ رَبِّكُمْ } حسدا منهم, وبغضا لكم أن يختصكم بفضله فإنه { ذُو الْفَضْلِ الْعَظِيمِ } ومن فضله عليكم, إنزال الكتاب على رسولكم",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "بِرَحْمَتِهِۦ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "With His prophethood, guidance, and law",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Whomever of His servants is qualified for His bounty",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "يَشَآءُ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In accordance with His complete knowledge and wisdom",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, Vast in generosity and munificence, whose treasuries never run dry.",
+          "deep": "A second affirmation of the Name of Majesty, reinforcing reliance upon Him and reassuring believers of the vastness of His giving.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ته مَن يشاء مِن عباده بالنبوة والرسالة. والله ذو العطاء الكثير الواسع.",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "} حسدا منهم, وبغضا لكم أن يختصكم بفضله فإنه { ذُو الْفَضْلِ الْعَظِيمِ } ومن فضله عليكم, إنزال الكتاب على رسولكم, ليزكيكم ويعلمكم الكتاب والحكمة, ويعلمك",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "ذُو",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Possessor of giving and generosity",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "ٱلْفَضْلِ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "blessing_rain",
+          "simple": "Vast giving and complete bestowal that knows no limit.",
+          "deep": "The divine bounty that showered this Ummah with the Quran and the final prophethood, overflowing upon them with worldly and otherworldly good.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "} حسدا منهم, وبغضا لكم أن يختصكم بفضله فإنه { ذُو الْفَضْلِ الْعَظِيمِ } ومن فضله عليكم, إنزال الكتاب على رسولكم, ليزكيكم ويعلمكم الكتاب والحكمة, ويعلمك",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ته مَن يشاء مِن عباده بالنبوة والرسالة. والله ذو العطاء الكثير الواسع.",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلْعَظِيمِ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "praise_gratitude",
+          "simple": "One of the Names of Allah, Possessor of absolute greatness in His Essence, attributes, and giving.",
+          "deep": "An attribute of the greatness of the bounty and the majesty of the Bestower (glory be to Him); every gift besides His is paltry and fleeting.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:105",
+              "excerpt": "} حسدا منهم, وبغضا لكم أن يختصكم بفضله فإنه { ذُو الْفَضْلِ الْعَظِيمِ } ومن فضله عليكم, إنزال الكتاب على رسولكم, ليزكيكم ويعلمكم الكتاب والحكمة, ويعلمك",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:105",
+              "excerpt": "ته مَن يشاء مِن عباده بالنبوة والرسالة. والله ذو العطاء الكثير الواسع.",
+              "excerpt_translation": {
+                "text": "Neither those who disbelieved from the People of the Book nor the polytheists wish that your Lord would send down any good to you [O Muslims]. But Allah chooses for His mercy whom He wills, for Allah is the Possessor of Great Bounty.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/105",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 106,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ مَا",
+          "focus": true,
+          "role": "Condition",
+          "motif": "four_pillars",
+          "simple": "A jussive conditional noun: whatever ruling or recitation We replace or lift.",
+          "deep": "Opening this quarter of the hizb by establishing the principle of abrogation—one of the beauties of the Shari'ah and its care for the servants' welfare through gradualism and ease.",
+          "gloss": null,
+          "analogy": "Like a legislative update that repeals an older clause to replace it with a newer, easier system for citizens.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:106",
+              "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ، وكان اليهود ينكرون النسخ، ويزعمون أنه",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:106",
+              "excerpt": "ما نبدِّل من آية أو نُزِلها من القلوب والأذهان نأت بأنفع لكم منها، أو نأت بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "نَنسَخْ",
+          "focus": true,
+          "role": "other",
+          "motif": "pure_olive_branch",
+          "simple": "We replace or lift a legal ruling or the wording of a verse for the benefit of the servants.",
+          "deep": "Abrogation (naskh) in Islamic law is transferring those morally responsible from one ruling to another or lifting it, refuting the Jews' denial and obstinacy regarding it.",
+          "gloss": null,
+          "analogy": "Like a doctor adjusting a medication dosage according to the progression of a patient's condition and recovery.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:106",
+              "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ، وكان اليهود ينكرون النسخ، ويزعمون أنه",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:106",
+              "excerpt": "قال ابن أبي طلحة ، عن ابن عباس : ( ما ننسخ من آية ) ما نبدل من آية .وقال ابن جريج ، عن مجاهد : ( ما ننسخ م",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To specify the category of what is abrogated",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ءَايَةٍ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of the verses and rulings of the Quran",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "أَوْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Conjunction of division (or)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "نُنسِهَا",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "We remove it from hearts and minds, or delay its revelation and ruling.",
+          "deep": "Causing to be forgotten (insa') is lifting the wording from memory by Allah's decree and will, as a mercy and lightening for the believers.",
+          "gloss": null,
+          "analogy": "Like clearing a temporary file from memory to install the final, more stable approved version.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:106",
+              "excerpt": "ما نبدِّل من آية أو نُزِلها من القلوب والأذهان نأت بأنفع لكم منها، أو نأت بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:106",
+              "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ، وكان اليهود ينكرون النسخ، ويزعمون أنه",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "نَأْتِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Response to the condition: We send down and replace",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "بِخَيْرٍۢ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "With what is more beneficial to the servants, easier for them, or greater in reward.",
+          "deep": "Every replacement Allah legislates for what is abrogated is better either in ease of obligation or in multiplied reward and recompense.",
+          "gloss": null,
+          "analogy": "Like replacing a heavy old machine with a modern one that completes the work with less effort and double the return.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:106",
+              "excerpt": "ما نبدِّل من آية أو نُزِلها من القلوب والأذهان نأت بأنفع لكم منها، أو نأت بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:106",
+              "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ، وكان اليهود ينكرون النسخ، ويزعمون أنه",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِّنْهَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Than the abrogated verse",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَوْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For alternation (or)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "مِثْلِهَآ ۗ",
+          "focus": true,
+          "role": "other",
+          "motif": "pure_olive_branch",
+          "simple": "Equal to it in benefit, reward, and obligation.",
+          "deep": "Equivalence in general benefit and welfare for those accountable in its time; each stage has what suits it from the rulings of the All-Wise, All-Aware.",
+          "gloss": null,
+          "analogy": "Like exchanging a banknote for smaller denominations of the exact same value to facilitate daily transactions.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:106",
+              "excerpt": "من القلوب والأذهان نأت بأنفع لكم منها، أو نأت بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت وأمتك أن الله",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:106",
+              "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ، وكان اليهود ينكرون النسخ، ويزعمون أنه",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "أَلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "An emphatic rhetorical question of affirmation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "تَعْلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Be certain and know, O Muhammad and your Ummah",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "أَنَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Particle of emphasis and accusative governance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the Absolutely Capable who manages the affairs of His creation as He wills.",
+          "deep": "The perfection of divine power; whoever has power over all things has the power to abrogate and replace rulings according to His knowledge and wisdom.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:106",
+              "excerpt": "بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت وأمتك أن الله قادر لا يعجزه شيء؟",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:106",
+              "excerpt": "قال ابن أبي طلحة ، عن ابن عباس : ( ما ننسخ من آية ) ما نبدل من آية .وقال ابن جريج ، عن مجاهد : ( ما ننسخ م",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Preposition denoting mastery and encompassment",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "كُلِّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Encompassing all possibilities",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "شَىْءٍۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of legislation, creation, and governance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "قَدِيرٌ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "people_many",
+          "simple": "One of the Names of Allah, Possessor of complete, effective power that nothing can thwart.",
+          "deep": "An attribute of absolute power that invalidates every doubt of those who deny abrogation; the All-Powerful Lord does in His dominion as He wills and legislates what He knows is best.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:106",
+              "excerpt": "بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت وأمتك أن الله قادر لا يعجزه شيء؟",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:106",
+              "excerpt": "قال ابن أبي طلحة ، عن ابن عباس : ( ما ننسخ من آية ) ما نبدل من آية .وقال ابن جريج ، عن مجاهد : ( ما ننسخ م",
+              "excerpt_translation": {
+                "text": "We do not abrogate a verse or cause it to be forgotten except that We bring a better one or one like it. Do you not know that Allah is Most Capable of all things?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/106",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 107,
+      "words": [
+        {
+          "i": 1,
+          "text": "أَلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Rhetorical question of affirmation and emphasis",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "تَعْلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Be certain and realize with conviction",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "أَنَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Particle of emphasis and accusative governance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the Sovereign Disposer over His creation in creation, command, and legislation.",
+          "deep": "The sole Owner of the universe; He may alter His laws just as He alters His decrees, and the duty of servants is to hear and obey.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:107",
+              "excerpt": "أما علمتَ -أيها النبي- أنتَ وأمتك أنَّ الله تعالى هو المالك المتصرف في السموات والأرض؟ يفعل ما يشاء، ويحكم ما يريد، ويأمر عباد",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:107",
+              "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَهُۥ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To Him alone, with no partner",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "مُلْكُ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "people_many",
+          "simple": "Complete sovereignty, dominion, and effective governance in existence.",
+          "deep": "Fronting the prepositional phrase 'to Him belongs the dominion' conveys exclusivity; no one owns even an atom's weight alongside Allah, so how dare anyone object to His law?",
+          "gloss": null,
+          "analogy": "Like the owner of a house who alone holds the absolute right to rearrange its rooms and renew its furnishings.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:107",
+              "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:107",
+              "excerpt": "أما علمتَ -أيها النبي- أنتَ وأمتك أنَّ الله تعالى هو المالك المتصرف في السموات والأرض؟ يفعل ما يشاء، ويحكم ما يريد، ويأمر عباد",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": true,
+          "role": "other",
+          "motif": "prayer_prostration",
+          "simple": "The upper realms, their orbits, and the majesty they contain.",
+          "deep": "Mentioning the heavens highlights the grandeur of His dominion; the One who governs those colossal bodies is Wise in everything He commands and forbids.",
+          "gloss": null,
+          "analogy": "Like vast, magnificent horizons all subject to precise, harmonious laws laid down by the Wise Maker.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:107",
+              "excerpt": "أما علمتَ -أيها النبي- أنتَ وأمتك أنَّ الله تعالى هو المالك المتصرف في السموات والأرض؟ يفعل ما يشاء، ويحكم ما يريد، ويأمر عباد",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:107",
+              "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَٱلْأَرْضِ ۗ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The lower realm and those accountable within it",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A particle of negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "لَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "O mankind",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Preposition",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "دُونِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Excluding and other than",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the True Protector and Sole Helper of the servants.",
+          "deep": "Total devotion to Allah; whomever Allah takes as His ally He supports and suffices, and whoever takes another fails and loses.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:107",
+              "excerpt": "هاهم كيفما شاء، وعليهم الطاعة والقَبول. وليعلم من عصى أن ليس لأحد من دون الله من وليٍّ يتولاهم، ولا نصير يمنعهم من عذاب الله.",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:107",
+              "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To emphasize the generality of negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "وَلِىٍّۢ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "praise_gratitude",
+          "simple": "An ally who manages your affairs and brings you benefit.",
+          "deep": "Negating any protector besides Allah signals that no one has the power to safeguard the servants or manage their interests except Him (glory be to Him).",
+          "gloss": null,
+          "analogy": "Like a traveler in a barren desert who has no helper or guarantor to protect him except his loyal guide.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:107",
+              "excerpt": "هاهم كيفما شاء، وعليهم الطاعة والقَبول. وليعلم من عصى أن ليس لأحد من دون الله من وليٍّ يتولاهم، ولا نصير يمنعهم من عذاب الله.",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:107",
+              "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Conjunction and negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "نَصِيرٍ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "warning_flame",
+          "simple": "A defender who wards off Allah's might and punishment from you if you disobey His command.",
+          "deep": "The absence of any helper calls for complete submission to Allah's command and law, for there is no refuge from Him except in Him.",
+          "gloss": null,
+          "analogy": "Like an impregnable fortress that no earthly force can breach, nor can it protect one who seeks refuge elsewhere.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:107",
+              "excerpt": "هاهم كيفما شاء، وعليهم الطاعة والقَبول. وليعلم من عصى أن ليس لأحد من دون الله من وليٍّ يتولاهم، ولا نصير يمنعهم من عذاب الله.",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:107",
+              "excerpt": "يرشد تعالى بهذا إلى أنه المتصرف في خلقه بما يشاء ، فله الخلق والأمر وهو المتصرف ، فكما خلقهم كما يشاء ، ويسعد من يشاء ،",
+              "excerpt_translation": {
+                "text": "Do you not know that to Allah belongs the dominion of the heavens and earth, and that you have no protector or helper besides Allah?",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/107",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 108,
+      "words": [
+        {
+          "i": 1,
+          "text": "أَمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "four_pillars",
+          "simple": "Or rather do you wish—a digression and rebuke to obstinate demanders.",
+          "deep": "A disjunctive 'am' equivalent to 'rather' plus an interrogative hamzah; transitioning to rebuke those who ask the Messenger obstinate, demanding questions like the Children of Israel.",
+          "gloss": null,
+          "analogy": "Like a principal reproaching his students: 'Or do you intend to repeat last year's disruptions that ruined you?'",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "بل أتريدون -أيها الناس- أن تطلبوا من رسولكم محمد صلى الله عليه وسلم أشياء بقصد العناد والمكابرة، كما طُلِبَ مثل ذلك من موسى. علموا أن م",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "تُرِيدُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Intend and desire",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The infinitival 'an'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "تَسْـَٔلُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Demand miracles out of obstinacy and skepticism.",
+          "deep": "A prohibition against obstinate questioning, such as demanding to see Allah openly or ascending to the sky, due to the lack of etiquette and corrupt intent it reflects.",
+          "gloss": null,
+          "analogy": "Like someone demanding a judge prove his identity with ten impossible documents despite knowing him full well.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "بل أتريدون -أيها الناس- أن تطلبوا من رسولكم محمد صلى الله عليه وسلم أشياء بقصد العناد والمكابرة، كما طُلِبَ مثل ذلك من موسى. علموا أن م",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "رَسُولَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Muhammad (peace and blessings be upon him), who is deeply compassionate toward you",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "كَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Likening it to the questioning of their predecessors",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "سُئِلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Signs were demanded of him out of obstinacy",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مُوسَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "Musa, the one spoken to directly by Allah (peace be upon him), when his people demanded to see Allah openly.",
+          "deep": "A reminder of the obstinacy the Children of Israel committed with Musa, and a warning against taking the same deviant path with the Prophet of Islam.",
+          "gloss": null,
+          "analogy": "Like warning a team against repeating the mistake of a previous leader who wrecked the plan with absurd proposals.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "عليه وسلم أشياء بقصد العناد والمكابرة، كما طُلِبَ مثل ذلك من موسى. علموا أن من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Preposition",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "قَبْلُ ۗ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Before your mission and era",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَمَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A jussive conditional noun",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "يَتَبَدَّلِ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "Exchanges firm certainty and faith for disbelief and doubt.",
+          "deep": "Exchanging depicts a devastating loss; whoever abandons certainty and turns to doubt and obstinacy has purchased misguidance at the price of guidance.",
+          "gloss": null,
+          "analogy": "Like someone who throws a rare genuine gem into the sea to pick up a useless smooth pebble instead.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "والمكابرة، كما طُلِبَ مثل ذلك من موسى. علموا أن من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل والضَّلال.",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْكُفْرَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Denial, doubt, and obstinacy",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "بِٱلْإِيمَـٰنِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In place of belief and certainty",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَقَدْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The fa' introducing the apodosis and 'qad' of certainty",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ضَلَّ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "praise_gratitude",
+          "simple": "Strayed, deviated, and swerved from the right path.",
+          "deep": "Misguidance is departing from the Straight Path; obstinate questioning leads its practitioner into doubt and sinking into bewilderment.",
+          "gloss": null,
+          "analogy": "Like someone who leaves a paved, well-lit highway to walk into a dark swamp filled with mud.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "ى. علموا أن من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل والضَّلال.",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "سَوَآءَ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "The middle of the road—its balanced, clear course.",
+          "deep": "Sawa' al-sabil is its middle and balanced course; deviating from it means falling into excess or negligence and inevitable ruin.",
+          "gloss": null,
+          "analogy": "Like the center of a safe bridge that keeps the traveler from plunging into the deep abyss on either side.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "ى. علموا أن من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل والضَّلال.",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلسَّبِيلِ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "Allah's Straight Path and the upright religion of Islam.",
+          "deep": "The clear path with which Allah sent His messengers; whoever holds fast to it is saved, and whoever deviates from it through obstinacy loses both this world and the Hereafter.",
+          "gloss": null,
+          "analogy": "Like an open royal highway leading directly to the shore of safety and salvation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:108",
+              "excerpt": "ى. علموا أن من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل والضَّلال.",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:108",
+              "excerpt": "نهى الله تعالى في هذه الآية الكريمة ، عن كثرة سؤال النبي صلى الله عليه وسلم عن الأشياء قبل كونها ، كما قال تعالى : ( يا أيها الذين آمنوا",
+              "excerpt_translation": {
+                "text": "Or do you wish to question your Messenger, as Moses was questioned before? Whoever exchanges faith for disbelief has indeed strayed from the sound path.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/108",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ]
+}

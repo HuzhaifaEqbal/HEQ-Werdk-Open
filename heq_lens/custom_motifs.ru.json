@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "description": "Библиотека динамических дополнительных рисунков (OTA JSON Motifs) — вы можете добавить сюда любой новый ключ рисунка, чтобы он отрисовывался со скоростью 60fps внутри приложения без обновления версии в Google Play.",
+  "motifs": {
+    "olive_lamp": {
+      "label_ar": "Ниша света и благословенная олива",
+      "shapes": [
+        {
+          "type": "ring",
+          "radius": 0.72,
+          "stroke": "gold",
+          "pulse": 0.05
+        },
+        {
+          "type": "ray_burst",
+          "count": 12,
+          "inner": 0.25,
+          "outer": 0.65,
+          "color": "gold",
+          "rotate": true
+        },
+        {
+          "type": "diamond",
+          "cx": 0,
+          "cy": 0,
+          "rx": 0.22,
+          "ry": 0.34,
+          "fill": "gold",
+          "stroke": "emerald"
+        },
+        {
+          "type": "arc",
+          "cx": 0,
+          "cy": 0.22,
+          "radius": 0.42,
+          "start_deg": 20,
+          "sweep_deg": 140,
+          "stroke": "emerald"
+        }
+      ]
+    },
+    "ark_wave": {
+      "label_ar": "Ковчег спасения и морская волна",
+      "shapes": [
+        {
+          "type": "arc",
+          "cx": 0,
+          "cy": -0.05,
+          "radius": 0.48,
+          "start_deg": 15,
+          "sweep_deg": 150,
+          "stroke": "gold"
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": -0.55,
+          "x2": 0,
+          "y2": 0.15,
+          "stroke": "gold"
+        },
+        {
+          "type": "wave",
+          "y": 0.28,
+          "amplitude": 0.08,
+          "frequency": 2,
+          "stroke": "emerald"
+        },
+        {
+          "type": "wave",
+          "y": 0.46,
+          "amplitude": 0.07,
+          "frequency": 2,
+          "stroke": "gold"
+        }
+      ]
+    },
+    "palm_oasis": {
+      "label_ar": "Оазис пальм и сады с трельяжами",
+      "shapes": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0.55,
+          "x2": 0,
+          "y2": -0.22,
+          "stroke": "gold"
+        },
+        {
+          "type": "ray_burst",
+          "cx": 0,
+          "cy": -0.24,
+          "count": 8,
+          "inner": 0.05,
+          "outer": 0.38,
+          "color": "emerald",
+          "rotate": false
+        },
+        {
+          "type": "wave",
+          "y": 0.58,
+          "amplitude": 0.06,
+          "frequency": 1.5,
+          "stroke": "emerald"
+        }
+      ]
+    },
+    "fortress_wall": {
+      "label_ar": "Неприступная крепость и стройное здание",
+      "shapes": [
+        {
+          "type": "pillars",
+          "count": 5,
+          "width": 0.12,
+          "height": 0.55,
+          "y_base": 0.38,
+          "color": "gold"
+        },
+        {
+          "type": "arc",
+          "cx": 0,
+          "cy": -0.1,
+          "radius": 0.68,
+          "start_deg": 200,
+          "sweep_deg": 140,
+          "stroke": "emerald"
+        }
+      ]
+    },
+    "star_compass": {
+      "label_ar": "И знаки, и по звёздам они находят путь",
+      "shapes": [
+        {
+          "type": "ring",
+          "radius": 0.68,
+          "stroke": "emerald",
+          "pulse": 0.03
+        },
+        {
+          "type": "diamond",
+          "cx": 0,
+          "cy": 0,
+          "rx": 0.14,
+          "ry": 0.58,
+          "fill": "gold",
+          "stroke": "gold"
+        },
+        {
+          "type": "diamond",
+          "cx": 0,
+          "cy": 0,
+          "rx": 0.58,
+          "ry": 0.14,
+          "fill": "gold",
+          "stroke": "gold"
+        },
+        {
+          "type": "ray_burst",
+          "count": 8,
+          "inner": 0.22,
+          "outer": 0.45,
+          "color": "emerald",
+          "rotate": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2400 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "al-Baqara",
+  "ayah_range": "49-54",
+  "verses": [
+    {
+      "ayah": 49,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "نَجَّيْنَـٰكُم",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "Wir euch aus Unserer Barmherzigkeit aus der Versklavung und Unterdrückung Pharaos und seines Volkes retteten und befreiten.",
+          "deep": "Die Gnade der Befreiung und Errettung: Allah befreite sie in Begleitung Seines Propheten Moses aus den Händen der Tyrannen nach Jahrzehnten der Erniedrigung, Versklavung und Ungerechtigkeiten.",
+          "gloss": null,
+          "analogy": "Wie das Zerbrechen der Fesseln eines unterdrückten Gefangenen und das Öffnen der Tore seines dunklen Kerkers hin zur Sonne der Freiheit.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:49",
+              "excerpt": "كم من آل فرعون أي :خلصتكم منهم وأنقذتكم من أيديهم صحبة موسى ، عليه السلام ، وقد كانوا يسومونكم ، أي : يوردونكم ويذيقونكم ويولونكم سوء العذاب . وذلك أن فرعو",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويست",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِّنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Aus dem Griff",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ءَالِ",
+          "focus": true,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": "sirat_path",
+          "simple": "Die Anhänger Pharaos, seine Vornehmen, seine Soldaten und sein ungerechtes Gefolge.",
+          "deep": "Umfassendheit der pharaonischen Gewalt: Die Qual wurde den Leuten Pharaos zugeschrieben, weil sie die Ausführungsorgane seiner ungerechten Gesetze und offenen Grausamkeit waren.",
+          "gloss": null,
+          "analogy": "Wie die Gewaltapparate eines tyrannischen Regimes, die sich darin abwechseln, die Schwachen zu unterdrücken und ihnen ihre Rechte zu nehmen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "التفصيل فقال: { وَإِذْ نَجَّيْنَاكُمْ مِنْ آلِ فِرْعَوْنَ } أي: من فرعون وملئه وجنوده وكانوا قبل ذلك { يَسُومُونَكُمْ }",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكث",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فِرْعَوْنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der hochmütige Tyrann Ägyptens, der für sich die Herrschaft beanspruchte",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "يَسُومُونَكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "Sie ließen euch kosten, legten euch auf und zwangen euch zu den härtesten Arbeiten voller Erniedrigung.",
+          "deep": "Fortdauer der Demütigung: „Yasumunakum“ bedeutet, dass sie euch fortwährende, ununterbrochene Qual in schweren Berufen und erniedrigenden Arbeiten zufügten.",
+          "gloss": null,
+          "analogy": "Wie eine ungerechte Zwangsarbeit, die Arbeiter zwingt, unter brennenden Peitschenhieben ohne Pause Felsen zu tragen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:49",
+              "excerpt": "عليه السلام ، وقد كانوا يسومونكم ، أي : يوردونكم ويذيقونكم ويولونكم سوء العذاب . وذلك أن فرعون - لعنه",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ن وملئه وجنوده وكانوا قبل ذلك { يَسُومُونَكُمْ } أي: يولونهم ويستعملونهم، { سُوءَ الْعَذَابِ } أي: أشده بأن",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "سُوٓءَ",
+          "focus": true,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": "warning_flame",
+          "simple": "Die schwerste, abscheulichste und in ihrer Wirkung grausamste Qual.",
+          "deep": "Verschärfung der Qual: „Su' al-Adhab“ ist die furchtbarste und härteste Pein, da sie für sie das Töten der Söhne, die Demütigung der Frauen und die Erniedrigung der Männer vereinte.",
+          "gloss": null,
+          "analogy": "Wie ein verheerender Sturm, der einen Brand auf der Erde mit dem Einsturz der Dächer auf die Köpfe ihrer Bewohner vereint.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "م ويستعملونهم، { سُوءَ الْعَذَابِ } أي: أشده بأن كانوا { يُذَبِّحُونَ أَبْنَاءَكُمْ } خشية نموكم، { وَيَسْتَحْيُونَ نِسَ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْعَذَابِ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Pein, Unterdrückung und Tötung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "يُذَبِّحُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Sie schlachteten die neugeborenen Knaben brutal ab aus Furcht vor dem Untergang der Herrschaft Pharaos.",
+          "deep": "Systematisches, organisiertes Töten: Fortwährendes Abschlachten der männlichen Neugeborenen aus Furcht Pharaos vor der Weissagung, seine Herrschaft werde durch die Hand eines Mannes aus den Kindern Israels untergehen.",
+          "gloss": null,
+          "analogy": "Wie das Abschneiden junger Zweige gleich bei ihrem Hervorsprießen aus Furcht, dass sie zu einem starken Baum heranwachsen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "أشده بأن كانوا { يُذَبِّحُونَ أَبْنَاءَكُمْ } خشية نموكم، { وَيَسْتَحْيُونَ نِسَاءَكُمْ } أ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إن",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَبْنَآءَكُمْ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Eure männlichen Säuglinge",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَيَسْتَحْيُونَ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "hereafter_horizon",
+          "simple": "Sie ließen die Mädchen am Leben für Dienstbarkeit, Erniedrigung und Unterwerfung.",
+          "deep": "„Istihya'“ bedeutet hier das Am-Leben-Lassen zur Demütigung: Die weiblichen Kinder am Leben zu lassen, damit sie in Dienstbarkeit und Versklavung erniedrigt werden – eine weitere Form seelischer und gesellschaftlicher Qual.",
+          "gloss": null,
+          "analogy": "Wie das Einfangen eines schönen Vogels und das Einsperren in einen engen Käfig, um ihn gewaltsam in den Dienst seines Fängers zu stellen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "} خشية نموكم، { وَيَسْتَحْيُونَ نِسَاءَكُمْ } أي: فلا يقتلونهن، فأنتم بين قتيل ومذلل بالأعمال الشاقة، مستحيًى على وجه المنة عليه والاست",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إن",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "نِسَآءَكُمْ ۚ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Eure Töchter und Frauen zur Dienstbarkeit",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَفِى",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und darin",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "ذَٰلِكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In jener Qual oder in der Errettung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "بَلَآءٌۭ",
+          "focus": true,
+          "role": "Unbestimmtheit zur Vielfalt",
+          "motif": "warning_flame",
+          "simple": "Eine schwere Prüfung und Heimsuchung in der Qual oder eine gewaltige Wohltat und Gnade in der Errettung.",
+          "deep": "Möglichkeit beider Bedeutungen: „Bala'“ bezeichnet sowohl eine schwere Heimsuchung durch Qual als auch eine große Gnade durch Errettung, und beides ist eine Prüfung für Dankbarkeit und Geduld.",
+          "gloss": null,
+          "analogy": "Wie Gold, das im Feuer geläutert wird, um seine Reinheit zu prüfen, und dann zu einer prachtvollen Krone geschmiedet wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ية الإهانة.... { وَفِي ذَلِكم } أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "دمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوج",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "meaning": "Gewaltige Güte und Gnade in der Errettung",
+              "excerpt": "{ وَفِي ذَلِكم } أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "source": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "meaning": "Prüfung und Heimsuchung in der schweren Qual",
+              "excerpt": "وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Vonseiten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "رَّبِّكُمْ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Eures Herrn, der euch mit Seinen Gaben umsorgt und euch mit Seiner Weisheit prüft.",
+          "deep": "Herrschaft der Prüfung und Barmherzigkeit: Er lenkt die Angelegenheiten Seiner Diener mal durch Härte und mal durch Wohlstand, um ihren Glauben zu läutern und sie zu Flehen und Dankbarkeit zu führen.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام بأوامره.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "دمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوج",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "عَظِيمٌۭ",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "blessing_rain",
+          "simple": "Das äußerste Maß erreichend an Größe der Heimsuchung wie auch der Gnade gleichermaßen.",
+          "deep": "Größe des Ereignisses: Eine gewaltige Prüfung, deren Not niemand außer Allah abwenden kann, und eine große Gnade, die zu fortwährender Dankbarkeit über die Generationen hinweg verpflichtet.",
+          "gloss": null,
+          "analogy": "Wie ein gewaltiges Erdbeben, dem völlige Ruhe und der Aufbau einer neuen, sicheren Stadt folgen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "} أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام بأوامره.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "ر لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir euch von den Leuten Fir'auns erretteten, die euch eine böse Qual zufügten, indem sie eure Söhne allesamt abschlachteten und (nur) eure Frauen am Leben ließen. Und darin war für euch eine gewaltige Prüfung von eurem Herrn.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/49",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 50,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "فَرَقْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "Wir teilten und spalteten das Meer um euretwillen und machten darin trockene, sichere Wege.",
+          "deep": "Das übernatürliche Wunder: Moses schlug mit seinem Stab auf das Meer, da spaltete es sich, sodass jeder Teil wie ein gewaltiger Berg war, und der Meeresgrund wurde zu einem trockenen Pfad, auf dem sie weder Einholung noch Furcht befürchteten.",
+          "gloss": null,
+          "analogy": "Wie das Sich-Öffnen einer hohen Wasserwand, als wäre sie fester Fels, um einen trockenen Durchgang mitten in den Fluten zu schaffen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرع",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "عليه السلام ، خرج فرعون في طلبكم ، ففرقنا بكم البحر ، كما أخبر تعالى عن ذلك مفصلا كما",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "بِكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Um euretwillen und zu eurer Rettung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْبَحْرَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "sea_split",
+          "simple": "Das Meer von Qulzum (das Rote Meer), der Schauplatz des großen Wunders.",
+          "deep": "Dienstbarmachung der leblosen Natur: Allah machte die tobenden Wasser des Meeres dienstbar und ließ sie zu schützenden Mauern für die Gläubigen werden, dann schloss Er sie in einem einzigen Augenblick über den Köpfen der Ungläubigen zusammen.",
+          "gloss": null,
+          "analogy": "Wie ein gigantischer Wasservorhang, der sich für den Durchzug eines königlichen Zuges öffnet und sich dann schließt, um die Verfolger zu vernichten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "عليه السلام ، خرج فرعون في طلبكم ، ففرقنا بكم البحر ، كما أخبر تعالى عن ذلك مفصلا كما سيأتي في مواضعه ومن أبسطها في",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن ال",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَأَنجَيْنَـٰكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "Wir führten euch unversehrt an das andere Ufer hinaus, ohne dass euch Schaden traf.",
+          "deep": "Das „Fa“ bezeichnet unmittelbare Folge: Allah vollendete ihre Rettung über den trockenen Weg, bevor die Wellen das hinter ihnen nachrückende Heer Pharaos verschlangen.",
+          "gloss": null,
+          "analogy": "Wie das Betreten sicheren Bodens durch Reisende genau in dem Augenblick, als die Brücke hinter dem letzten Überquerenden einstürzt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "ابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكنا",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَأَغْرَقْنَآ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "sea_split",
+          "simple": "Wir ließen das Meer über Pharao und seinen Soldaten zusammenschlagen, sodass sie alle bis auf den letzten Mann umkamen.",
+          "deep": "Allahs Gerechtigkeit: Dasselbe Element des Wassers, das Rettung für die Gläubigen war, verwandelte sich in eine Waffe der vollständigen Vernichtung, die die Tyrannen auslöschte und sie zu einer Lehre für die Welten machte.",
+          "gloss": null,
+          "analogy": "Wie der Bruch eines gewaltigen Staudamms, der ein Heer angreifender Invasoren im Nu verschlingt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "هلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكناهم في الماء أمام أعينكم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ءَالَ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Pharao, seine Soldaten und seine Anhänger",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فِرْعَوْنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Tyrann Pharao",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Während ihr",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "تَنظُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "loss_state",
+          "simple": "Ihr saht den Untergang eures Feindes mit eigenen Augen, damit eure Seelen Ruhe finden und eure Ängste schwinden.",
+          "deep": "Heilende Augenzeugenschaft: Allah ließ sie den Untergang ihres Feindes mit eigenen Augen sehen, damit ihre Augen sich erfreuen, jeder Zweifel am Tod Pharaos beseitigt wird und die Gewissheit über Allahs Sieg vollkommen wird.",
+          "gloss": null,
+          "analogy": "Wie Belagerte, die vor ihren eigenen Augen den Einsturz der Festung des Angreifers sehen, sodass sich ihre Angst in die Freude eines strahlenden Sieges verwandelt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "أغرقناهم وأنتم تنظرون ؛ ليكون ذلك أشفى لصدوركم ، وأبلغ في إهانة عدوكم .قال عبد الرزاق : أنبأنا معمر ، عن أ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 51,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "وَٰعَدْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Wir verabredeten mit Moses, dem Sprecher mit Allah, eine festgesetzte Zeit zur vertrauten Zwiesprache mit seinem Herrn und zur Herabsendung der Tora.",
+          "deep": "Die gesegnete Verabredung: Allah verabredete mit Moses dreißig Nächte und vervollständigte sie dann mit zehn weiteren, sodass die festgesetzte Zeit seines Herrn vierzig Nächte betrug, damit er die Tafeln der Tora als Rechtleitung für sein Volk empfange.",
+          "gloss": null,
+          "analogy": "Wie ein Termin zur Entgegennahme der höchsten Verfassung einer Nation auf dem Gipfel des Berges der Wahrhaftigkeit und Gerechtigkeit.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "ثم ذكر منته عليهم بوعده لموسى أربعين ليلة لينزل عليهم التوراة المتضمنة للنعم العظيمة والمصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الم",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "نعمتنا عليكم: حين واعدنا موسى أربعين ليلة لإنزال التوراة هدايةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه ا",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Der Sprecher mit dem Allerbarmer, ihr Prophet und Führer",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "أَرْبَعِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "divine_name_glow",
+          "simple": "Eine festgelegte Dauer von vierzig Nächten zur Zwiesprache mit Allah und zum Empfang des Gesetzes.",
+          "deep": "Die festgelegte Frist: Eine kurze Zeitspanne, die sie nicht geduldig aushielten; so nutzte as-Samiri die Abwesenheit Moses', um die Versuchung zu schüren, wodurch die Schnelligkeit ihres Rückfalls und die Schwäche ihrer Gewissheit offenbar wurden.",
+          "gloss": null,
+          "analogy": "Wie eine kurze Prüfungszeit, die der Lehrer ankündigt, woraufhin er den Raum verlässt – und die Schüler sogleich alle Regeln der Disziplin über Bord werfen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "ةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَيْلَةًۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nächte samt ihren Tagen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "„Thumma“ zur zeitlichen Folge und zur Betonung der Ungeheuerlichkeit dieser schändlichen Tat",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱتَّخَذْتُمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "Ihr nahmt das Kalb als angebeteten Götzen an und richtetet die Anbetung an es statt an Allah.",
+          "deep": "Der abscheulichste Abfall vom Glauben: Sie formten aus Goldschmuck ein Kalb als Körper mit muhendem Laut und beteten es an – ein verheerender Rückfall im Glauben, nachdem sie die Spaltung des Meeres mit eigenen Augen gesehen hatten.",
+          "gloss": null,
+          "analogy": "Wie jemand, der ein kostbares, lebendiges Juwel wegwirft, um sich vor einer Tonstatue niederzuwerfen, die er mit eigener Hand geformt hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْعِجْلَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "book_guidance",
+          "simple": "Ein aus Gold gegossenes Standbild eines Kalbes, das as-Samiri zu ihrer Versuchung anfertigte.",
+          "deep": "Symbol des Götzendienstes: Eine Statue, die weder spricht noch nützt noch schadet; sie ließen sich von ihrem Muhen täuschen und beteten sie an, was Oberflächlichkeit des Denkens und eine tiefe Abweichung vom Monotheismus offenbarte.",
+          "gloss": null,
+          "analogy": "Wie eine stumme Puppe, der der Getäuschte Gewänder der Verehrung anlegt und die er um Fürsprache anfleht.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بَعْدِهِۦ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nach seinem Weggang zur Verabredung mit seinem Herrn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Während ihr",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ظَـٰلِمُونَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "justice_scale",
+          "simple": "Ungerechte Frevler, indem ihr einem verächtlichen leblosen Gegenstand Anbetung erwieset statt dem Schöpfer.",
+          "deep": "Beigesellung (Schirk) ist das größte Unrecht: Eine Sache an den falschen Platz zu stellen, indem man ein angefertigtes Geschöpf anbetet, obwohl ihr wisst, dass es keinen anbetungswürdigen Herrn außer Allah gibt – das war ein gewaltiges Unrecht gegen euch selbst.",
+          "gloss": null,
+          "analogy": "Wie jemand, der die Königskrone auf den Kopf eines Tieres setzt und dem wahren Herrscher den Gehorsam aufkündigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "كم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالمون باتخاذكم العجل إلهًا.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "ده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون بظلمكم, قد قامت عليكم الحجة, فهو أعظم جرما وأكبر إثما.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 52,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "„Thumma“ zur zeitlichen Folge und als Hinweis auf die Größe der Huld nach dem Vergehen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "عَفَوْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "Wir sahen über euren Abfall hinweg und nahmen eure Reue nach der Rückkehr Moses' in Unserer Milde und Huld an.",
+          "deep": "Die Weite der Vergebung Allahs: Trotz der Schwere des Verbrechens der Kalbsanbetung öffnete Allah das Tor der Reue und vergab ihnen aus Seiner Huld und Barmherzigkeit, damit sie nicht an Seiner Vergebung verzweifeln.",
+          "gloss": null,
+          "analogy": "Wie die Begnadigung eines großmütigen Herrschers nach einer schweren Rebellion und das Löschen der Strafregister sogleich nach der Erklärung der Unterwerfung.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:52",
+              "excerpt": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى; رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+              "excerpt_translation": {
+                "text": "Hierauf verziehen Wir euch nach alledem, auf dass ihr dankbar wäret.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/52",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:51",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في عفوي عنكم ، لما عبدتم العجل بعد ذهاب موسى لميقات ربه ، عند انقضاء أمد المواعدة ، وكانت",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "عَنكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euch, ihr Gemeinschaft der Kinder Israels",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nach dem Begehen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Jenes abscheulichen Verbrechens",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In der Hoffnung, dass",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تَشْكُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "Damit ihr Allah für die Gnade der Vergebung und Nachsicht durch Standhaftigkeit und Gehorsam dankt.",
+          "deep": "Das Ziel der Vergebung: Dank für die Gnade durch Festigkeit im Monotheismus, Befolgung der Gebote Allahs und das Nicht-Verharren in Undankbarkeit und Abweichung nach der Begnadigung.",
+          "gloss": null,
+          "analogy": "Wie jemand, der durch eine außergewöhnliche Begnadigung dem Galgen entkam und sein Leben lang demjenigen treu bleibt, der ihn befreit hat.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:52",
+              "excerpt": "بعد عودة موسى; رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+              "excerpt_translation": {
+                "text": "Hierauf verziehen Wir euch nach alledem, auf dass ihr dankbar wäret.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/52",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:51",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في عفوي عنكم ، لما عبدتم العجل بعد ذهاب موسى لميقات ربه ، عند انقضاء أمد المواعدة ، وكانت",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 53,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Wir sandten herab und gaben Unserem Sprecher Moses die gewaltige Tora zu eurer Rechtleitung.",
+          "deep": "Herabsendung des Gesetzes: Die Übergabe der Tora, die Licht, Unterscheidung und leitende Wegzeichen für die Kinder Israels nach ihrem Auszug aus dem Meer enthielt.",
+          "gloss": null,
+          "analogy": "Wie die Übergabe einer klar verfassten Verfassungsurkunde zur Ordnung der Angelegenheiten eines Volkes nach seiner Befreiung.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "واذكروا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Moses (Friede sei mit ihm)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْكِتَـٰبَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "book_guidance",
+          "simple": "Die auf den Tafeln herabgesandte Tora, die Allahs Bestimmungen und Rechtleitung enthält.",
+          "deep": "Das umfassende Buch: Ein himmlisches Buch, das Erlaubtes und Verbotenes, Ermahnungen und ausführliche Bestimmungen enthält, um eine auf Monotheismus gegründete muslimische Gemeinschaft zu errichten.",
+          "gloss": null,
+          "analogy": "Wie ein vollständiges Gesetzbuch, das die Wege der Rechtsprechung erleuchtet und das Zusammenleben der Untertanen ordnet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "ا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "وَٱلْفُرْقَانَ",
+          "focus": true,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": "diverging_paths",
+          "simple": "Das Unterscheidungskriterium zwischen Wahrheit und Falschheit, Rechtleitung und Irrtum, Erlaubtem und Verbotenem.",
+          "deep": "Beiordnung einer Eigenschaft zu einem Beschriebenen zur Verdeutlichung seiner Vollkommenheit: Das Buch ist ein „Furqan“, der zwischen den Wegen der Rechtschaffenheit und der Verirrung unterscheidet und zwischen nichtigem Argument und klarer Wahrheit trennt.",
+          "gloss": null,
+          "analogy": "Wie ein feines Sieb, das die reinen Körner von Verunreinigungen und Steinchen trennt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "ين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Damit",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "تَهْتَدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "Ihr euch dadurch leiten lasst und den Finsternissen der Verwirrung und des Irrtums entrinnt.",
+          "deep": "Das Ziel der Offenbarung: Die Rechtleitung zum geraden Weg Allahs und das Handeln nach Seinen Bestimmungen, damit Rettung und Glückseligkeit in beiden Welten verwirklicht werden.",
+          "gloss": null,
+          "analogy": "Wie ein präziser Kompass, der die Passagiere eines Schiffes in einem tiefen, dunklen Meer sicher in den Hafen führt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "-وهو التوراة-; لكي تهتدوا من الضلالة.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir Musa die Schrift und die Unterscheidung gaben, auf dass ihr rechtgeleitet werdet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/53",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 54,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Moses sprach rufend und tadelnd",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Moses (Friede sei mit ihm)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِقَوْمِهِۦ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu seinem Volk, den Kindern Israels, die das Kalb angebetet hatten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يَـٰقَوْمِ",
+          "focus": true,
+          "role": "Anrede (Vokativ)",
+          "motif": "repentance_dawn",
+          "simple": "Ein sanfter Anruf und eine Erinnerung an Verwandtschaft und Verbundenheit, um ihr Gewissen zur Reue zu wecken.",
+          "deep": "Ein mitfühlender und warnender Aufruf: Er sprach sie mit 'يا قوم' an, um ihr Ehrgefühl zu wecken und sie an ihre Brüderlichkeit im Glauben und in der Abstammung zu erinnern, damit sie von ihrem Abfall ablassen und zu ihrem Schöpfer umkehren.",
+          "gloss": null,
+          "analogy": "Wie ein aufrichtiger Arzt, der seine Angehörigen und Verwandten ruft und sie davor warnt, tödliches Gift zu trinken.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "واذكروا نعمتنا عليكم حين قال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعض",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "إِنَّكُمْ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wahrlich, ihr – zur Bekräftigung des Vergehens",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ظَلَمْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "Ihr habt das schwerste Verbrechen gegen euch selbst begangen, indem ihr ein gegossenes Kalb anbetetet, das weder Schaden noch Nutzen bewirken kann.",
+          "deep": "Übergriff gegen die eigene Seele: Beigesellung ist das größte Unrecht, weil der Beigeseller sich selbst in den Untergang und den Zorn des Allmächtigen stürzt, indem er etwas anbetet, dem keine Anbetung gebührt.",
+          "gloss": null,
+          "analogy": "Wie jemand, der heißes Öl über seinen eigenen Körper gießt in dem Wahn, sich damit in der Mittagshitze abzukühlen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعض",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَنفُسَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euch selbst, indem ihr euch dem Zorn Allahs aussetzet",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "بِٱتِّخَاذِكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wegen eures Annehmens und Machens",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْعِجْلَ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Des goldenen Kalbes zu einem Angebeteten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "فَتُوبُوٓا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "say_command",
+          "simple": "Kehrt zu eurem Schöpfer zurück in Reue, Abkehr von der Sünde und völliger Hingabe an Seinen Befehl.",
+          "deep": "Das „Fa“ steht für unmittelbare Folge und Eile: Eilt zur Umkehr und Reue zu eurem Herrn, der euch aus dem Nichts erschaffen hat, um diese abscheuliche Verfehlung zu sühnen.",
+          "gloss": null,
+          "analogy": "Wie ein Rebell, der sofort seine Waffe niederlegt und niederkniet, um seinen rechtmäßigen Herrn um Nachsicht und Vergebung zu bitten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Zu",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَارِئِكُمْ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "justice_scale",
+          "simple": "Eurem Erschaffer, der euch ins Dasein rief und in schönster Gestalt formte.",
+          "deep": "Al-Bari', der einzigartige Erschaffer: Die Wahl dieses Namens erinnert daran, dass derjenige, der eure Gestalten schuf, auch imstande ist, euch zu vernichten und wiederherzustellen, und dass die Rückkehr allein zu Ihm Pflicht ist.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلت",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "فَٱقْتُلُوٓا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "repentance_dawn",
+          "simple": "So möge der Unschuldige unter euch denjenigen töten, der das Kalb angebetet hat, als Strafe, Läuterung und Reue.",
+          "deep": "Eine harte Reue und außergewöhnliche Sühne: Demjenigen, der das Kalb nicht angebetet hatte, wurde befohlen, denjenigen zu töten, der es angebetet hatte; sie gehorchten geduldig dem Befehl ihres Erschaffers, bis Allah das Schwert von ihnen abwandte und ihnen vergab.",
+          "gloss": null,
+          "analogy": "Wie eine Operation zur Entfernung eines vergifteten, verdorbenen Gliedes, um das Leben des gesamten Körpers vor dem sicheren Tod zu retten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "وا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "أَنفُسَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So tötet einander, da ihr eine einzige Gemeinschaft seid",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ذَٰلِكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Jener harte Gehorsam in der Reue",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "خَيْرٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "Ist besser für euch als das ewige Verweilen in der Strafe des Höllenfeuers und im Zorn des Allmächtigen.",
+          "deep": "Abwägung der Strafe: Die Härte des raschen Todes im Diesseits ist tausendfach leichter als die ewige Pein der Hölle; daher war diese Auflage eine Barmherzigkeit im Hinblick auf ihren Ausgang im Jenseits.",
+          "gloss": null,
+          "analogy": "Wie das Schlucken einer bitteren, schmerzhaften Medizin, um den Kranken vor dem sicheren Tod zu retten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "لَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für euch im Ausgang eurer Angelegenheit",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "عِندَ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Im Urteil und nach dem Maßstab",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بَارِئِكُمْ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "book_guidance",
+          "simple": "Eures Erschaffers, dem eure Seelen, euer Leben und euer Tod gehören.",
+          "deep": "Wiederholung des Namens Al-Bari': Die Wiederholung dieser Eigenschaft bekräftigt, dass die Seelen ihrem Erschaffer gehören; wenn Er also befiehlt, sie im Gehorsam und zur Sühne hinzugeben, so ist das reine Gerechtigkeit und der Schlüssel zur Rettung.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَتَابَ",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "Er nahm eure Reue an, vergab euch und nahm das Schwert aus Seiner Huld und Barmherzigkeit von euch.",
+          "deep": "Frucht des Gehorsams: Als Allah ihre Aufrichtigkeit in der Ergebung in Seinen Befehl und ihre Entschlossenheit zur Ausführung des Tötens sah, vergab Er ihnen, sah über ihre Sünde hinweg und nahm sie mit Wohlgefallen auf.",
+          "gloss": null,
+          "analogy": "Wie die Begnadigung eines großen Königs und der Erlass einer allgemeinen Amnestie sogleich beim Anblick der aufrichtigen Unterwerfung der Reuigen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "تل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "أبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عب",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "عَلَيْكُمْ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euch gegenüber in Seiner Barmherzigkeit und Vergebung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "Bekräftigung",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Bekräftigungspartikel „inna“ mit dem Pronomen der dritten Person für Allah, gepriesen sei Er",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "هُوَ",
+          "focus": false,
+          "role": "Einschränkung / Ausschließlichkeit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Trennungspronomen, das Ausschließlichkeit und Vollkommenheit ausdrückt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلتَّوَّابُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "repentance_dawn",
+          "simple": "Der stets Reue Annehmende und Vergebende gegenüber jedem Seiner Diener, der bereut und umkehrt.",
+          "deep": "Der absolut Reue-Annehmende (At-Tawwab): Er nimmt die Reue der Reuigen an, wie groß ihre Sünden auch sein mögen – selbst wenn sie das Ausmaß der Beigesellung und der Kalbsanbetung erreichen –, sofern sie aufrichtig umkehren.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "ٱلرَّحِيمُ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Der allumfassend Barmherzige, der Fehltritte vergibt und schlechte Taten in gute verwandelt.",
+          "deep": "Die weite Barmherzigkeit: Zu Seiner Barmherzigkeit ihnen gegenüber gehörte, dass Er ihnen eine Sühne vorschrieb, die sie vom Schmutz der Beigesellung reinigte, den Übrigen vergab und sie in die Geborgenheit des Monotheismus und der Würde zurückführte.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "تل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Wie verwandelte sich das Wunder der Meeresspaltung in eine gewaltige Gnade, und welche harte Lehre erhielten die Kinder Israels nach der Versuchung durch das Kalb?",
+    "options": [
+      "Die Kinder Israels entkamen mit Schiffen, und Allah akzeptierte ihre Anbetung des Kalbes ohne Reue",
+      "Allah spaltete das Meer zu einem trockenen Pfad für ihre Rettung und ertränkte Pharao vor ihren Augen, und verpflichtete sie dann zu einer harten Reue durch den Gehorsam des Tötens zur Läuterung vom Abfall zum Kalb",
+      "Die Kinder Israels lehnten die Tora ab, sodass Allah sie zusammen mit Pharao im Meer ertränkte",
+      "Moses fertigte das Kalb für sein Volk an, um es während seiner vierzigtägigen Abwesenheit in Geduld zu üben"
+    ],
+    "glasses_line": "Betrachte die großen Ereignisse der Kinder Israels: von der Erniedrigung unter Pharaos Gewalt bis zur Spaltung des hoch aufragenden Meeres, dann die Versuchung durch das Kalb, von der nur die aufrichtige Reue vor dem Erschaffer – gepriesen sei Er – reinigte.",
+    "inspect": [
+      {
+        "ayah": 49,
+        "title": "Die Fesseln des Pharaonentums und die Gewalt der Tyrannen",
+        "text": "Allah rettete die Kinder Israels aus der Versklavung durch Pharao und seine Leute, die ihre Söhne abschlachteten und ihre Frauen am Leben ließen – in einer überaus schweren Heimsuchung.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 50,
+        "title": "Das Wunder der Meeresspaltung und der Untergang des Feindes",
+        "text": "Allah spaltete das Meer wie hoch aufragende Berge, sodass sie sicher hindurchzogen, und ertränkte Pharao und seine Soldaten sichtbar vor ihren Augen, damit ihre Herzen beruhigt würden.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 51,
+        "title": "Der Abfall zum Kalb und das Offenbarwerden des Rückfalls",
+        "text": "Während Moses' Abwesenheit zur vierzigtägigen Verabredung eilten sie zur Anbetung eines gegossenen Kalbstandbildes – ein schändlicher Rückfall nach all den überwältigenden Zeichen.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 54,
+        "title": "Die strenge Läuterung und die Reueannahme des Erschaffers",
+        "text": "Ihr Erschaffer befahl ihnen eine harte Reue durch das Befolgen der Tötung der Verführten unter ihnen; als sie sich geduldig ergaben, nahm Allah ihre Reue an, denn Er ist der Reue-Annehmende, der Barmherzige.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "Danke für die Gaben Allahs durch reinen Monotheismus, verfalle nach der Klarheit der Beweise nicht den Versuchungen moderner Kälber aus Begierden und Materialismus, und flüchte bei jedem Fehltritt in aufrichtige Reue zu deinem Erschaffer.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:54",
+          "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:50",
+          "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+          "excerpt_translation": {
+            "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "sea",
+      "title": "Das Meer und die übernatürlichen Wege der Rettung",
+      "ayah_ref": "2:50",
+      "explanation": "Wenn du vor den tosenden Wellen des Meeres stehst, erinnere dich an das Wunder 'وإذ فرقنا بكم البحر' und spüre die Macht Allahs, mitten in den schwersten Bedrängnissen einen Weg der Sicherheit zu bahnen.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:50",
+          "excerpt": "نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرع",
+          "excerpt_translation": {
+            "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:50",
+          "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم.",
+          "excerpt_translation": {
+            "text": "Und (gedenkt auch,) als Wir für euch das Meer teilten und euch so retteten und die Leute Fir'auns ertrinken ließen, während ihr zuschautet!",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/50",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "gold",
+      "title": "Das Gold und die Versuchung des angebeteten Kalbes",
+      "ayah_ref": "2:51",
+      "explanation": "Wenn du den Glanz des Goldes und den Schmuck der Welt siehst, hüte dich davor, dass dich vergängliche materielle Dinge verführen, und erinnere dich daran, wie das goldene Kalb seine Anhänger in die Finsternis der Beigesellung stürzte.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:51",
+          "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:51",
+          "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir Uns mit Musa auf vierzig Nächte verabredeten, ihr (aber) dann das Kalb nach ihm annahmt, womit ihr Ungerechte wart.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/51",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "sword",
+      "title": "Das Schwert und die Läuterung der Seele durch Reue",
+      "ayah_ref": "2:54",
+      "explanation": "Wenn du an ein strenges Urteil denkst, vergegenwärtige dir das harte Gebot der Reue 'فاقتلوا أنفسكم' und wisse, dass das Entwöhnen der Seele von ihren Begierden besser ist als der ewige Verlust.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:54",
+          "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:54",
+          "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك.",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Musa zu seinem Volk sagte: „O mein Volk, ihr habt euch fürwahr selbst Unrecht zugefügt, indem ihr euch das Kalb (zum Gegenstand der Anbetung) genommen habt. So bereut vor eurem Erschaffer und tötet sodann einander! Dies ist besser für euch vor eurem Erschaffer! Da nahm Er eure Reue an; Er ist ja der Reue-Annehmende und Barmherzige.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/54",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

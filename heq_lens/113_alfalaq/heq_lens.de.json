@@ -1,0 +1,2036 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 4 Argon (Medium)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/113?words=true&word_fields=text_uthmani&per_page=50",
+      "status": "ok",
+      "chars": 8706
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:1",
+      "status": "ok",
+      "chars": 15988
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:1",
+      "status": "ok",
+      "chars": 7937
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:1",
+      "status": "ok",
+      "chars": 501
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:1",
+      "status": "ok",
+      "chars": 262
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:1",
+      "status": "ok",
+      "chars": 7247
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:2",
+      "status": "ok",
+      "chars": 389
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:2",
+      "status": "ok",
+      "chars": 452
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:2",
+      "status": "ok",
+      "chars": 383
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:2",
+      "status": "ok",
+      "chars": 239
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:2",
+      "status": "ok",
+      "chars": 311
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:3",
+      "status": "ok",
+      "chars": 2615
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:3",
+      "status": "ok",
+      "chars": 6914
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:3",
+      "status": "ok",
+      "chars": 459
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:3",
+      "status": "ok",
+      "chars": 278
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:3",
+      "status": "ok",
+      "chars": 1875
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:4",
+      "status": "ok",
+      "chars": 6967
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:4",
+      "status": "ok",
+      "chars": 2463
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:4",
+      "status": "ok",
+      "chars": 400
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:4",
+      "status": "ok",
+      "chars": 271
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:4",
+      "status": "ok",
+      "chars": 2582
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:5",
+      "status": "ok",
+      "chars": 6967
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:5",
+      "status": "ok",
+      "chars": 2001
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:5",
+      "status": "ok",
+      "chars": 697
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:5",
+      "status": "ok",
+      "chars": 306
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:5",
+      "status": "ok",
+      "chars": 1924
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 113,
+      "name": "al-Falaq",
+      "journey": {
+        "opening_question": "In einer Welt voller Gefahren, über die du keine Kontrolle hast – was weckt bei dir am meisten Angst?",
+        "options": [
+          "Die Unheimlichkeit der dunklen Nacht und das Unheil, das sich darin ausbreitet",
+          "Neid und böser Blick von Seelen, die einem die Gnade missgönnen",
+          "Verborgene List oder Zauberei, die Schaden anrichten soll",
+          "Die Übel schädlicher Geschöpfe um mich herum",
+          "Plötzliche Wendungen des Lebens, die ich nicht abwehren kann"
+        ],
+        "glasses_line": "Derjenige, der die Finsternis der Nacht für das Licht des Morgens spaltet, vermag allein jede Finsternis, List und jeden Neid, der dich umgibt, zu durchbrechen, wenn du bei Ihm Zuflucht suchst.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 4,
+            "motif": "dawn_split"
+          },
+          {
+            "ayah": 2,
+            "word_i": 3,
+            "motif": "creation_many"
+          },
+          {
+            "ayah": 3,
+            "word_i": 3,
+            "motif": "night_falls"
+          },
+          {
+            "ayah": 3,
+            "word_i": 5,
+            "motif": "night_falls"
+          },
+          {
+            "ayah": 4,
+            "word_i": 3,
+            "motif": "knot_bind"
+          },
+          {
+            "ayah": 5,
+            "word_i": 3,
+            "motif": "envy_glance"
+          }
+        ],
+        "salvation": {
+          "text": "Das beständige Zufluchtsuchen mit den beiden Schutzsuren (al-Mu'awwidhatan) nach jedem Gebet, beim Schlafengehen und Aufwachen, dreimal am Abend und am Morgen sowie bei Beschwerden; denn kein Zufluchtsuchender hat je mit etwas Gleichwertigem Zuflucht gesucht.",
+          "action": "Lies die Suren al-Falaq, an-Nas und al-Ikhlas dreimal morgens und abends, und rezitiere sie jedes Mal, wenn du schlafen gehst, wenn du aufwachst und nach jedem Gebet.",
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "113:1",
+              "excerpt": "فقال : \" كيف رأيت يا عقيب ، اقرأ بهما كلما نمت وكلما قمت \" .",
+              "excerpt_translation": {
+                "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "113:1",
+              "excerpt": "عن عقبة بن عامر قال : أمرني رسول الله صلى الله عليه وسلم أن أقرأ بالمعوذات في دبر كل صلاة .",
+              "excerpt_translation": {
+                "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir al-Qurtubi",
+              "tafsir_id": 90,
+              "ayah_ref": "113:1",
+              "excerpt": "قال : \" قل هو الله أحد والمعوذتين حين تمسي ، وحين تصبح ثلاثا ، يكفيك كل شيء \" .",
+              "excerpt_translation": {
+                "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "Das Gebot, beim Herrn des anbrechenden Morgens – dem Spalter der Morgendämmerung und Schöpfer der Schöpfung – Schutz und Zuflucht vor allen Übeln zu suchen.",
+          "words": [
+            {
+              "i": 1,
+              "text": "قُلْ",
+              "focus": true,
+              "gloss": "Sprich, indem du Zuflucht suchst",
+              "role": "Befehl (Imperativ)",
+              "simple": "Ein Befehl von Allah an Seinen Propheten ﷺ und an jeden Rezitierenden, dieses Zufluchtsuchen auszusprechen.",
+              "deep": "Der Prophet ﷺ sagte: «Mir wurde gesagt: Sprich, da sprach ich; so sprechen auch wir, wie der Gesandte Allahs ﷺ gesprochen hat.» Das Beibehalten des Wortes (Qul – Sprich) in der Rezitation erinnert daran, dass dieses Zufluchtsuchen Offenbarung und Belehrung von Allah ist, die genau so ausgesprochen wird, wie sie herabgesandt wurde.",
+              "interpretations": [],
+              "analogy": "Wie jemand, der dir den Schlüssel zur Sicherheit überreicht und dir befiehlt, ihn genau so zu verwenden, ohne etwas zu verändern.",
+              "analogy_editorial": true,
+              "motif": "say_command",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "113:1",
+                  "excerpt": "فقال : إني سألت رسول الله صلى الله عليه وسلم ، فقال : \" قيل لي : قل ، فقلت \" . فنحن نقول كما قال رسول الله صلى الله عليه وسلم .",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:1",
+                  "excerpt": "أي: { قل } متعوذًا { أَعُوذُ } أي: ألجأ وألوذ، وأعتصم",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "أَعُوذُ",
+              "focus": true,
+              "gloss": "Ich suche Schutz, nehme Zuflucht und klammere mich fest",
+              "role": "Zufluchtsuche",
+              "simple": "Ich suche Schutz, nehme Zuflucht und klammere mich an Allah allein; denn kein Zufluchtsuchender hat je mit etwas Gleichwertigem wie den beiden Schutzsuren Zuflucht gesucht.",
+              "deep": "Die Bekundung der Zufluchtnahme und des Festhaltens an Allah vor allen Arten von Übeln im Allgemeinen und im Besonderen; der Prophet ﷺ hat mitgeteilt, dass die Zufluchtsuchenden niemals mit etwas Gleichwertigem wie diesen beiden Suren Zuflucht gesucht haben.",
+              "interpretations": [],
+              "analogy": "Wie das Schutzsuchen hinter einem festen Schild, das die Pfeile aus jeder Richtung von dir abwehrt.",
+              "analogy_editorial": true,
+              "motif": "refuge_shield",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:1",
+                  "excerpt": "أي: { قل } متعوذًا { أَعُوذُ } أي: ألجأ وألوذ، وأعتصم",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "113:1",
+                  "excerpt": "ثم قال رسول الله صلى الله عليه وسلم عند ذلك : \" ما سأل سائل بمثلهما ، ولا استعاذ مستعيذ بمثلهما \" .",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِرَبِّ",
+              "focus": true,
+              "gloss": "Schöpfer, Besitzer und Spalter",
+              "role": "Name Allahs",
+              "simple": "Das Festhalten am Herrn des anbrechenden Morgens (al-Falaq); denn Er ist der Schöpfer aller Dinge, der Spalter des Samenkorns und des Fruchtkerns und der Spalter der Morgendämmerung.",
+              "deep": "Zufluchtsuchen bei der Herrschaft Allahs, der imstande ist, die Finsternisse zu spalten und Bedrängnisse zu beseitigen; denn da Allah der Herr alles Erschaffenen ist, ist Er allein fähig, das Übel der Geschöpfe von dem abzuwenden, der bei Ihm Schutz sucht.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:1",
+                  "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:1",
+                  "excerpt": "وكان الله تعالى ذكره ربّ كل ما خلق من شيء، وجب أن يكون معنيا به كل ما اسمه الفَلَق، إذ كان ربّ جميع ذلك.",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "ٱلْفَلَقِ",
+              "focus": true,
+              "gloss": "Der anbrechende Morgen, oder die Schöpfung, oder alles, was sich spaltet",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": "Al-Falaq ist nach der zutreffendsten Ansicht der Morgen, der aus der Dunkelheit hervorbricht; es wurde auch gesagt: die gesamte Schöpfung, oder ein Kerker in der Hölle.",
+              "deep": "Die Korankommentatoren vertraten zur Bedeutung von al-Falaq verschiedene Ansichten; die bekannteste ist das Anbrechen des Morgens gemäß Seinem Wort (Spalter der Morgendämmerung), was Ibn Kathir und al-Bukhari als zutreffend erklärten, während at-Tabari und al-Qurtubi die Umfassendheit des Ausdrucks für alles wählten, was Falaq genannt wird oder sich spaltet – wie Morgen, Korn, Kern und Schöpfung.",
+              "interpretations": [
+                {
+                  "meaning": "Das Anbrechen des Morgens, wenn er aus der Dunkelheit hervorbricht (die Ansicht, die Ibn Kathir und al-Bukhari als zutreffend erklärten)",
+                  "by": [
+                    "Ibn Abbas",
+                    "Jabir ibn Abdullah",
+                    "Mujahid",
+                    "Sa'id ibn Jubayr",
+                    "al-Hasan",
+                    "Qatada",
+                    "al-Qarazi",
+                    "Ibn Zayd",
+                    "Ibn Kathir (erklärte es für zutreffend)",
+                    "al-Bukhari (wählte es)",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال العوفي عن ابن عباس : ( الفلق ) الصبح . وروي عن مجاهد ، وسعيد بن جبير ، وعبد الله بن محمد بن عقيل ، والحسن ، وقتادة ، ومحمد بن كعب القرظي ، وابن زيد ، ومالك ، عن زيد بن أسلم ، مثل هذا .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "قال ابن جرير : والصواب القول الأول ، أنه فلق الصبح . وهذا هو الصحيح ، وهو اختيار البخاري رحمه الله ، في صحيحه .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "113:1",
+                      "excerpt": "قل -أيها الرسول-: أعوذ وأعتصم برب الفلق، وهو الصبح.",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Die gesamte Schöpfung oder alles, was sich aus etwas spaltet – Tiere, Morgen, Korn, Kern, Wasser und Berge (dazu gehört: Spalter des Samenkorns und des Fruchtkerns sowie Spalter der Morgendämmerung)",
+                  "by": [
+                    "Ibn Abbas (Überlieferung von Ali ibn Abi Talhah)",
+                    "ad-Dahhak",
+                    "al-Hasan",
+                    "As-Sa'di",
+                    "al-Qurtubi (bezeugte es anhand der Wortableitung)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال علي بن أبي طلحة عن ابن عباس : ( الفلق ) الخلق . وكذا قال الضحاك : أمر الله نبيه أن يتعوذ من الخلق كله .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "113:1",
+                      "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقيل : إنه كل ما انفلق عن جميع ما خلق من الحيوان والصبح والحب [ ص: 229 ] والنوى ، وكل شيء من نبات وغيره ؛ قاله الحسن وغيره .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:1",
+                      "excerpt": "قلت : هذا القول يشهد له الاشتقاق ؛ فإن الفلق الشق . فلقت الشيء فلقا أي شققته .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Ein Kerker, Brunnen, Haus, Tal oder Baum in der Hölle, oder einer der Namen der Hölle",
+                  "by": [
+                    "Eine Überlieferung von Ibn Abbas",
+                    "as-Suddi",
+                    "Ka'b al-Ahbar",
+                    "Abu Abd ar-Rahman al-Hubuli",
+                    "al-Kalbi",
+                    "Abdullah ibn Umar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:1",
+                      "excerpt": "واختلف أهل التأويل في معنى ( الفلق ) فقال بعضهم: هو سجن في جهنم يسمى هذا الاسم.",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال أبو عبد الرحمن الحبلي : ( الفلق ) من أسماء جهنم .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال الكلبي : واد في جهنم . وقال عبد الله بن عمر : شجرة في النار . سعيد بن جبير : جب في النار .",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Die Umfassendheit des Ausdrucks für alles, was al-Falaq heißt (das Anbrechen des Morgens und anderes), da es keinen einschränkenden Beleg gibt (Bevorzugung von at-Tabari in seinem Text)",
+                  "by": [
+                    "at-Tabari (bevorzugte die allgemeine Bedeutung)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وإذا كان ذلك كذلك، ولم يكن جلّ ثناؤه وضعَ دلالة على أنه عُنِي بقوله: ( بِرَبِّ الْفَلَقِ ) بعض ما يُدْعَى الفلق دون بعض، وكان الله تعالى ذكره ربّ كل ما خلق من شيء، وجب أن يكون معنيا به كل ما اسمه الفَلَق، إذ كان ربّ جميع ذلك.",
+                      "excerpt_translation": {
+                        "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Wie die stockfinstere Nacht durch den leuchtenden Faden der Morgendämmerung gespalten wird, so löst Allah die Bedrängnis dessen, der bei Ihm Zuflucht sucht.",
+              "analogy_editorial": true,
+              "motif": "dawn_split",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:1",
+                  "excerpt": "والفلق في كلام العرب: فلق الصبح، تقول العرب: هو أبين من فَلَق الصُّبح، ومن فرق الصبح.",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:1",
+                  "excerpt": "فكل ما انفلق عن شيء من حيوان وصبح وحب ونوى وماء فهو فلق",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "Das umfassende Zufluchtsuchen vor dem Übel aller Geschöpfe, in denen Übel liegt – Menschen, Dschinn, Tiere und andere.",
+          "words": [
+            {
+              "i": 1,
+              "text": "مِن",
+              "focus": false,
+              "gloss": "Präposition zur Angabe dessen, wovor Zuflucht gesucht wird",
+              "role": null,
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:2",
+                  "excerpt": "وقال جلّ ثناؤه: ( مِنْ شَرِّ مَا خَلَقَ ) لأنه أمر نبيه أن يستعيذ (من شرّ كل شيء)",
+                  "excerpt_translation": {
+                    "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "Leid und Schaden",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:2",
+                  "excerpt": "من شر جميع المخلوقات وأذاها.",
+                  "excerpt_translation": {
+                    "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "مَا",
+              "focus": true,
+              "gloss": "alles, was Allah an Wesen mit Übel erschaffen hat",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": "Ein allgemeiner Ausdruck, der alle Geschöpfe umfasst – Menschen, Dschinn und Tiere; es wurde auch gesagt: Iblis, seine Nachkommenschaft und die Hölle.",
+              "deep": "Das Relativpronomen (ma) steht für die Allgemeinheit; somit umfasst das Zufluchtsuchen das Übel jedes Geschöpfs, in dem Übel liegt. Denn alles außer Allah gehört zu dem, was Er erschaffen hat; so sucht man beim Schöpfer Zuflucht vor dem Übel, das in Seinen Geschöpfen verborgen ist.",
+              "interpretations": [
+                {
+                  "meaning": "Allgemein für alle Geschöpfe, in denen Übel liegt – Menschen, Dschinn, Tiere und andere",
+                  "by": [
+                    "At-Tabari",
+                    "Ibn Kathir",
+                    "As-Sa'di",
+                    "Al-Tafsir al-Muyassar",
+                    "wurde bei al-Qurtubi erwähnt"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:2",
+                      "excerpt": "وقوله تعالى \"من شر ما خلق\" أي من شر جميع المخلوقات",
+                      "excerpt_translation": {
+                        "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:2",
+                      "excerpt": "لأنه أمر نبيه أن يستعيذ (من شرّ كل شيء)، إذ كان كلّ ما سواه، فهو ما خَلَق.",
+                      "excerpt_translation": {
+                        "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "113:2",
+                      "excerpt": "{ مِنْ شَرِّ مَا خَلَقَ } وهذا يشمل جميع ما خلق الله، من إنس، وجن، وحيوانات، فيستعاذ بخالقها، من الشر الذي فيها،",
+                      "excerpt_translation": {
+                        "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Die Hölle sowie Iblis und seine Nachkommenschaft unter dem, was Er erschaffen hat",
+                  "by": [
+                    "Thabit al-Bunani",
+                    "al-Hasan al-Basri"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:2",
+                      "excerpt": "وقال ثابت البناني والحسن البصري جهنم وإبليس وذريته مما خلق.",
+                      "excerpt_translation": {
+                        "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:2",
+                      "excerpt": "قيل : هو إبليس وذريته .وقيل جهنم .وقيل : هو عام ; أي من شر كل ذي شر خلقه الله عز وجل .",
+                      "excerpt_translation": {
+                        "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Wie das Erbitten einer umfassenden Schutzgarantie vom Hersteller selbst, die dich vor jedem Schaden schützt, der von irgendeinem Erzeugnis im Universum ausgehen könnte.",
+              "analogy_editorial": true,
+              "motif": "creation_many",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:2",
+                  "excerpt": "فيستعاذ بخالقها، من الشر الذي فيها،",
+                  "excerpt_translation": {
+                    "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:2",
+                  "excerpt": "إذ كان كلّ ما سواه، فهو ما خَلَق.",
+                  "excerpt_translation": {
+                    "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "خَلَقَ",
+              "focus": false,
+              "gloss": "ins Dasein rief und erschuf",
+              "role": null,
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:2",
+                  "excerpt": "أي من شر كل ذي شر خلقه الله عز وجل .",
+                  "excerpt_translation": {
+                    "text": "vor dem Übel dessen, was Er erschaffen hat,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "Besondere Hervorhebung des Zufluchtsuchens vor dem Übel der dunklen Nacht und des Mondes, wenn er eintritt und sich ausbreitet, sowie vor den Übeln, die sich darin verbreiten.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِن",
+              "focus": false,
+              "gloss": "Konjunktion der Verbindung und Erläuterung",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:3",
+                  "excerpt": "ثم خص بعد ما عم، فقال: { وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ }",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "Leid und schädliche Dinge",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:3",
+                  "excerpt": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "غَاسِقٍ",
+              "focus": true,
+              "gloss": "Die dunkle Nacht, oder der Mond, oder der Stern",
+              "role": "Unbestimmtheit zur Hervorhebung der Größe",
+              "simple": "Al-Ghasiq ist das Dunkle; es wurde als die Nacht gedeutet, wenn sie mit ihrer Finsternis hereinbricht, als der Mond gemäß dem Hadith von A'ishah sowie als der Stern.",
+              "deep": "Al-Ghasiq wurde nach der allgemeinen Erwähnung besonders hervorgehoben, weil sich in der Nacht, wenn sie die Menschen umhüllt, böse Geister, Kriechtiere und Raubtiere ausbreiten und die Übeltäter hervorkommen. At-Tabari und die Vertreter der ersten Ansicht vereinigten die Deutung als Nacht und als Mond damit, dass der Mond das Zeichen der Nacht ist und beide unter die Bedeutung von al-Ghasiq fallen.",
+              "interpretations": [
+                {
+                  "meaning": "Die Nacht, wenn sie dunkel wird und mit ihrer Finsternis hereinbricht (oder der Sonnenuntergang, wenn die Nacht kommt, oder weil sie kühler ist als der Tag)",
+                  "by": [
+                    "Ibn Abbas",
+                    "Mujahid",
+                    "al-Hasan",
+                    "Qatada",
+                    "Muhammad ibn Ka'b al-Qarazi",
+                    "ad-Dahhak",
+                    "Khasif",
+                    "az-Zuhri",
+                    "az-Zajjaj",
+                    "As-Sa'di",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال مجاهد : غاسق الليل إذا وقب : غروب الشمس . حكاه البخاري عنه . ورواه ابن أبي نجيح ، عنه . وكذا قال ابن عباس ، ومحمد بن كعب القرظي ، والضحاك ، وخصيف ، والحسن ، وقتادة : إنه الليل إذا أقبل بظلامه .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وقال الزجاج : قيل الليل غاسق لأنه أبرد من النهار . والغاسق : البارد . والغسق : البرد ؛ ولأن في الليل تخرج السباع من آجامها ، والهوام من أماكنها ، وينبعث أهل الشر على العبث والفساد .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Der Mond (sie stützten sich auf den Hadith von A'ishah, wonach der Prophet ﷺ ihr den Mond zeigte und sagte: Suche bei Allah Zuflucht vor dem Übel dieses Ghasiq, wenn es eintritt)",
+                  "by": [
+                    "Der auf den Propheten zurückgeführte Hadith von A'ishah bei Ahmad, at-Tirmidhi und an-Nasa'i",
+                    "al-Qutabi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال ابن جرير : وقال آخرون : هو القمر .قلت : وعمدة أصحاب هذا القول ما رواه الإمام أحمد :حدثنا أبو داود الحفري ، عن ابن أبي ذئب ، عن الحارث ، عن أبي سلمة قال : قالت عائشة رضي الله عنها : أخذ رسول الله صلى الله عليه وسلم بيدي ، فأراني القمر حين يطلع ، وقال : \" تعوذي بالله من شر هذا الغاسق إذا وقب \" .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال أصحاب القول الأول وهو أنه الليل إذا ولج - : هذا لا ينافي قولنا ; لأن القمر آية الليل ، ولا يوجد له سلطان إلا فيه",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Ein Himmelskörper oder der dunkle Stern oder der Untergang der Plejaden (da Krankheiten bei ihrem Untergang häufiger wurden)",
+                  "by": [
+                    "Abu al-Muhazzim nach Abu Hurayrah",
+                    "Ibn Zayd"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وقال أبو المهزم : عن أبي هريرة : ( ومن شر غاسق إذا وقب ) كوكب . وقال ابن زيد : كانت العرب تقول : الغاسق : سقوط الثريا ، وكان الأسقام والطواعين تكثر عند وقوعها ، وترتفع عند طلوعها .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Die Allgemeinheit jedes dunklen Ghasiq, das in seine Finsternis eintritt: die Nacht, der Stern, wenn er untergeht, und der Mond, wenn er eintritt (Bevorzugung von at-Tabari)",
+                  "by": [
+                    "at-Tabari (bevorzugte die allgemeine Bedeutung)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وأولى الأقوال في ذلك عندي بالصواب، أن يقال: إن الله أمر نبيه صلى الله عليه وسلم أن يستعيذ ( وَمِنْ شَرِّ غَاسِقٍ ) وهو الذي يُظْلم، يقال: قد غَسَق الليل يَغُسْق غسوقا: إذا أظلم ( إِذَا وَقَبَ ) يعني: إذا دخل في ظلامه؛ والليل إذا دخل في ظلامه غاسق، والنجم إذا أفل غاسق، والقمر غاسق إذا وقب، ولم يخصص بعض ذلك بل عمّ الأمر بذلك",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Die Schlange, wenn sie beißt und ihr Gift aus ihrem Zahn fließt, oder jeder Angreifer, der Schaden zufügt",
+                  "by": [
+                    "Ansichten, die bei al-Qurtubi mit «es wurde gesagt» angeführt wurden"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وقيل : الغاسق : الحية إذا لدغت . وكأن الغاسق نابها ؛ لأن السم يغسق منه ؛ أي يسيل . ووقب نابها : إذا دخل في اللديغ . وقيل : الغاسق : كل هاجم يضر ، كائنا ما كان",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Wie der Einbruch der Dunkelheit, wenn die Lichter erlöschen, sodass Eindringlinge und Kriechtiere aktiv werden und der Mensch eine wachsame Bewachung braucht.",
+              "analogy_editorial": true,
+              "motif": "night_falls",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:3",
+                  "excerpt": "أي: من شر ما يكون في الليل، حين يغشى الناس، وتنتشر فيه كثير من الأرواح الشريرة، والحيوانات المؤذية.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:3",
+                  "excerpt": "يقول: ومن شرّ مظلم إذا دخل، وهجم علينا بظلامه.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "إِذَا",
+              "focus": false,
+              "gloss": "wenn und sobald",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:3",
+                  "excerpt": "أي: من شر ما يكون في الليل، حين يغشى الناس",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "وَقَبَ",
+              "focus": true,
+              "gloss": "eintrat und mit seiner Finsternis hereinbrach, oder schwand und sich verfinsterte",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": "Waqaba bedeutet: eintrat, hereinbrach und mit seiner Finsternis einfiel; es wurde auch gesagt: schwand und unterging, und beim Mond: in die Mondfinsternis eintrat.",
+              "deep": "Das Zufluchtsuchen wurde an die Zeit des Eintretens (Wuqub) geknüpft, weil das Übel erst dann erstarkt, wenn die Nacht eintritt und ihre Finsternis tief eindringt, oder wenn der Mond untergeht und in die Finsternis eintritt, sodass Leute des Zweifels und des Verderbens diese Dunkelheit abpassen.",
+              "interpretations": [
+                {
+                  "meaning": "eintrat, hereinbrach, dunkel wurde und herabsank (dies ist im Sprachgebrauch der Araber nach at-Tabari bekannt)",
+                  "by": [
+                    "Ibn Abbas",
+                    "Mujahid",
+                    "al-Hasan",
+                    "ad-Dahhak",
+                    "at-Tabari (bevorzugte es sprachlich)",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:3",
+                      "excerpt": "بل المعروف من كلامها من معنى وقب: دخل.",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "و وقب على هذا التفسير : أظلم ؛ قاله ابن عباس . والضحاك : دخل . قتادة : ذهب . يمان بن رئاب : سكن . وقيل : نزل",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "schwand und unterging, oder der Mond trat in seinen Schatten (Sahur) ein, wenn er verfinstert wird (al-Qurtubi erklärte es im Anschluss an den Mond-Hadith für zutreffend)",
+                  "by": [
+                    "Qatada",
+                    "Atiyyah",
+                    "al-Qutabi",
+                    "al-Qurtubi (sagte über die Aussage Qatadahs: Sie ist am zutreffendsten)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وعن عطية وقتادة : إذا وقب الليل : إذا ذهب .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال القتبي : إذا وقب القمر : إذا دخل في ساهوره ، وهو كالغلاف له ، وذلك إذا خسف به . وكل شيء أسود فهو غسق . وقال قتادة : إذا وقب إذا غاب . وهو أصح",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "night_falls",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:3",
+                  "excerpt": "يقول: ومن شرّ مظلم إذا دخل، وهجم علينا بظلامه.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:3",
+                  "excerpt": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "Das Zufluchtsuchen bei Allah vor dem Übel der Zauberinnen, die auf Fadenknoten blasen, während sie darauf Zauberformeln sprechen.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِن",
+              "focus": false,
+              "gloss": "Konjunktion der Verbindung und Erläuterung",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:4",
+                  "excerpt": "وقوله: ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) يقول: ومن شرّ السواحر",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Knotenanbläserinnen",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "Schaden, List und Zauberei",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:5",
+                  "excerpt": "ودلت على أن السحر له حقيقة يخشى من ضرره، ويستعاذ بالله منه [ومن أهله].",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "ٱلنَّفَّـٰثَـٰتِ",
+              "focus": true,
+              "gloss": "Die Zauberinnen, die in die Knoten blasen",
+              "role": "Eigenschaft / Attribut",
+              "simple": "Die Zauberinnen, die sanft ohne Speichel in Fadenknoten blasen, während sie in magischer Absicht Formeln darüber sprechen.",
+              "deep": "Die Korankommentatoren in den herangezogenen Texten stimmen darin überein, dass mit an-Naffathat die Zauberinnen (oder magische Seelen und Beschwörungen) gemeint sind, die sich für ihre Zauberei des Blasens in Knoten bedienen; der Vers belegt, dass Zauberei eine Realität besitzt, deren Schaden zu fürchten ist und den niemand außer Allah abwehrt.",
+              "interpretations": [
+                {
+                  "meaning": "Die Zauberinnen und Zauberer, die in Fadenknoten blasen, während sie darauf Formeln sprechen",
+                  "by": [
+                    "Mujahid",
+                    "Ikrimah",
+                    "al-Hasan",
+                    "Qatada",
+                    "ad-Dahhak",
+                    "Ibn Zayd",
+                    "At-Tabari",
+                    "Ibn Kathir",
+                    "As-Sa'di",
+                    "Al-Qurtubi",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:4",
+                      "excerpt": "وقوله : ( ومن شر النفاثات في العقد ) قال مجاهد ، وعكرمة ، والحسن ، وقتادة ، والضحاك : يعني : السواحر - قال مجاهد : إذا رقين ونفثن في العقد .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Knotenanbläserinnen",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:4",
+                      "excerpt": "وقوله: ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) يقول: ومن شرّ السواحر الّلاتي ينفُثن في عُقَد الخيط، حين يَرْقِين عليها.",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Knotenanbläserinnen",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Was an Beschwörungen und Bindungen in Fadenknoten mit Zauberei vermischt ist",
+                  "by": [
+                    "Ibn Abbas",
+                    "Qatada",
+                    "Mujahid",
+                    "Ikrimah"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:4",
+                      "excerpt": "عن ابن عباس (7) ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) قال: ما خالط السِّحر من الرُّقَي .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Knotenanbläserinnen",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:4",
+                      "excerpt": "قال مجاهد: الرُّقَى في عقد الخيط، وقال عكرِمة: الأخذ في عقد الخيط .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel der Knotenanbläserinnen",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "knot_bind",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:4",
+                  "excerpt": "{ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ } أي: ومن شر السواحر، اللاتي يستعن على سحرهن بالنفث في العقد، التي يعقدنها على السحر.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Knotenanbläserinnen",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:1",
+                  "excerpt": "النفث : النفخ ليس معه ريق .",
+                  "excerpt_translation": {
+                    "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "فِى",
+              "focus": false,
+              "gloss": "auf und hinein in",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:4",
+                  "excerpt": "ينفُثن في عُقَد الخيط",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Knotenanbläserinnen",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "ٱلْعُقَدِ",
+              "focus": true,
+              "gloss": "die Fadenknoten, welche die Zauberer knüpfen",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": "Die Fadenknoten, die sie für die Zauberei knüpfen und in die sie blasen, um Schaden anzurichten.",
+              "deep": "Das Blasen in Knoten wurde besonders hervorgehoben, weil damit die seelenschädigende Zauberei gemeint ist – im Gegensatz zur islamisch legitimen Ruqyah mit den beiden Schutzsuren ohne Knoten, die der Genesung der Körper und der Heilung dient; durch das Zufluchtsuchen bei Allah lösen sich die Knoten der List und die Zauberei wird zunichtegemacht.",
+              "interpretations": [],
+              "analogy": "Wie ein festgezogener Knoten in einem Seil, mit dem ein Angreifer einen anderen zu fesseln versucht; da steigt das Licht des Zufluchtsuchens bei Allah herab, löst ihn und hebt seine Wirkung auf.",
+              "analogy_editorial": true,
+              "motif": "knot_bind",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:4",
+                  "excerpt": "ولأن النفث في العقد إنما أريد به السحر المضر بالأرواح ، وهذا النفث لاستصلاح الأبدان ، فلا يقاس ما ينفع بما يضر .",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Knotenanbläserinnen",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:4",
+                  "excerpt": "ومن شر الساحرات اللاتي ينفخن فيما يعقدن من عُقَد بقصد السحر.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel der Knotenanbläserinnen",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "Abschluss des Zufluchtsuchens vor dem Übel des Neiders und dessen, der den bösen Blick wirft, wenn er seinen Neid zeigt und mit Blick oder Schaden danach trachtet, dass die Gnade schwindet.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِن",
+              "focus": false,
+              "gloss": "Konjunktion der Verbindung und Erläuterung",
+              "role": "Verknüpfung (Konjunktion)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:5",
+                  "excerpt": "وقوله: ( وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ )",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "Leid, List und böser Blick",
+              "role": "Genitivverbindung (Idāfa)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:5",
+                  "excerpt": "أن يستعيذ من شرّ عينه ونفسه.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "حَاسِدٍ",
+              "focus": true,
+              "gloss": "wer den Verlust der Gnade beim Beneideten wünscht",
+              "role": "Unbestimmtheit zur Vielfalt",
+              "simple": "Derjenige, der die Gnade Allahs an einem anderen hasst und deren Schwinden wünscht; darin eingeschlossen ist auch der, der mit dem bösen Blick trifft.",
+              "deep": "(Hasid – ein Neider) steht indeterminiert, um jeden Neider einzuschließen; der Neider ist derjenige, der den Verlust der Gnade beim Beneideten liebt und auf dessen Beseitigung hinarbeitet. Eingeschlossen ist auch der Träger des bösen Blicks, da der böse Blick nur von einem Neider ausgeht – im Gegensatz zur lobenswerten Nacheiferung (Ghibtah), bei der man sich eine gleiche Gnade wünscht, ohne dass sie dem anderen genommen wird.",
+              "interpretations": [
+                {
+                  "meaning": "Allgemein für jeden Neider, vor dem Übel seines Blicks, seiner Seele und seiner Ungerechtigkeit Zuflucht gesucht wird (Bevorzugung der Allgemeinheit durch at-Tabari)",
+                  "by": [
+                    "Qatada",
+                    "Ata al-Khurasani",
+                    "at-Tabari (bevorzugte die allgemeine Bedeutung)",
+                    "As-Sa'di",
+                    "Al-Qurtubi",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:5",
+                      "excerpt": "فقال بعضهم: ذلك كلّ حاسد أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ عينه ونفسه.",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:5",
+                      "excerpt": "وأولى القولين بالصواب في ذلك، قول من قال: أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ كلّ حاسد إذا حسد، فعابه أو سحره، أو بغاه سوءًا.",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "113:5",
+                      "excerpt": "والحاسد، هو الذي يحب زوال النعمة عن المحسود فيسعى في زوالها بما يقدر عليه من الأسباب، فاحتيج إلى الاستعاذة بالله من شره، وإبطال كيده، ويدخل في الحاسد العاين",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Die Juden, die den Propheten ﷺ beneideten",
+                  "by": [
+                    "Ibn Zayd"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:5",
+                      "excerpt": "قال ابن زيد، في قوله: ( وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ ) قال: يهود، لم يمنعهم أن يؤمنوا به إلا حسدهم .",
+                      "excerpt_translation": {
+                        "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                        "source": "QuranEnc.com",
+                        "work": "German Translation - Rowwad Translation Center",
+                        "version": "1.0.16",
+                        "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "envy_glance",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:5",
+                  "excerpt": "معنى الحسد ، وأنه تمني زوال نعمة المحسود وإن لم يصر للحاسد مثلها . والمنافسة هي تمني مثلها وإن لم تزل . فالحسد شر مذموم . والمنافسة مباحة وهي الغبطة .",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:5",
+                  "excerpt": "ومن شر حاسد مبغض للناس إذا حسدهم على ما وهبهم الله من نعم، وأراد زوالها عنهم، وإيقاع الأذى بهم.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "إِذَا",
+              "focus": false,
+              "gloss": "wenn und sobald",
+              "role": "Umstandsbestimmung (Zeit/Ort)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:5",
+                  "excerpt": "الحاسد لا يضر إلا إذا ظهر حسده بفعل أو قول",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "حَسَدَ",
+              "focus": true,
+              "gloss": "seinen Neid zeigte und mit Schaden oder dem bösen Blick handelte",
+              "role": "Bedingung",
+              "simple": "Wenn der Neid aus seinem Herzen in Tat, Wort oder neidischen Blick übergeht, um dem Beneideten Schaden zuzufügen.",
+              "deep": "Die Gelehrten sagten: Der Neider schadet dem Beneideten erst dann, wenn sein Neid durch Tat, Wort oder Blick zutage tritt, indem ihn sein Neid zur Ungerechtigkeit, zum Zufügen von Übel oder zum Ausspähen der Fehltritte des Beneideten antreibt; dann sucht man bei Allah Zuflucht, um seine List zunichtezumachen.",
+              "interpretations": [],
+              "analogy": "Wie ein kalter Strahl, der vom Auge des Neiders ausgeht, sobald sich sein Neid gegen die Gnade eines anderen richtet, und den der Schutzschild der Zuflucht bei Allah abwehrt.",
+              "analogy_editorial": true,
+              "motif": "envy_glance",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:5",
+                  "excerpt": "قلت : قال العلماء : الحاسد لا يضر إلا إذا ظهر حسده بفعل أو قول ، وذلك بأن يحمله الحسد على إيقاع الشر بالمحسود ، فيتبع مساوئه ، ويطلب عثراته .",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:5",
+                  "excerpt": "أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ كلّ حاسد إذا حسد، فعابه أو سحره، أو بغاه سوءًا.",
+                  "excerpt_translation": {
+                    "text": "und vor dem Übel eines (jeden) Neidenden, wenn er neidet.“",
+                    "source": "QuranEnc.com",
+                    "work": "German Translation - Rowwad Translation Center",
+                    "version": "1.0.16",
+                    "url": "https://quranenc.com/en/browse/german_rwwad/113/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "dawn_sky",
+      "label_ar": "Der Morgenhimmel und das Aufleuchten der Dämmerung",
+      "opens": {
+        "surah": 113,
+        "ayah": 1
+      },
+      "why": "Al-Falaq ist nach der zutreffendsten Ansicht der Korankommentatoren das Anbrechen des Morgens, wenn er aus der Dunkelheit hervorbricht; sein Anblick erinnert an das Zufluchtsuchen beim Herrn des anbrechenden Morgens, dem Spalter der Morgendämmerung.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:1",
+          "excerpt": "قال ابن جرير : والصواب القول الأول ، أنه فلق الصبح . وهذا هو الصحيح ، وهو اختيار البخاري رحمه الله ، في صحيحه .",
+          "excerpt_translation": {
+            "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "113:1",
+          "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+          "excerpt_translation": {
+            "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "seed_or_plant_sprout",
+      "label_ar": "Ein Samenkorn oder ein Keimling, der aus der Erde hervorbricht",
+      "opens": {
+        "surah": 113,
+        "ayah": 1
+      },
+      "why": "Al-Falaq wurde auch so gedeutet, dass es alles umfasst, was Allah spaltet – Korn, Kern und Pflanzen –, wie as-Sa'di, al-Qurtubi und al-Qarazi sagten (Spalter des Samenkorns und des Fruchtkerns).",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "113:1",
+          "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+          "excerpt_translation": {
+            "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir al-Qurtubi",
+          "tafsir_id": 90,
+          "ayah_ref": "113:1",
+          "excerpt": "فكل ما انفلق عن شيء من حيوان وصبح وحب ونوى وماء فهو فلق ؛ قال الله تعالى : فالق الإصباح قال : فالق الحب والنوى .",
+          "excerpt_translation": {
+            "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "night_sky_or_moon",
+      "label_ar": "Der dunkle Nachthimmel oder der Mond",
+      "opens": {
+        "surah": 113,
+        "ayah": 3
+      },
+      "why": "Al-Ghasiq, wenn es eintritt, wurde als die Nacht gedeutet, wenn sie mit ihrer Finsternis hereinbricht, sowie als der Mond gemäß dem Hadith von A'ishah (möge Allah mit ihr zufrieden sein), als der Prophet ﷺ ihr den Mond zeigte und ihr befahl, Zuflucht zu suchen.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:3",
+          "excerpt": "قالت عائشة رضي الله عنها : أخذ رسول الله صلى الله عليه وسلم بيدي ، فأراني القمر حين يطلع ، وقال : \" تعوذي بالله من شر هذا الغاسق إذا وقب \" .",
+          "excerpt_translation": {
+            "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "113:3",
+          "excerpt": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+          "excerpt_translation": {
+            "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "sunset_horizon",
+      "label_ar": "Der Sonnenuntergang und das Hereinbrechen der Dunkelheit",
+      "opens": {
+        "surah": 113,
+        "ayah": 3
+      },
+      "why": "Mujahid, az-Zuhri und Muhammad ibn Ka'b al-Qarazi deuteten (Ghasiq, wenn es eintritt) als den Sonnenuntergang, wenn die Nacht kommt und eintritt.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:3",
+          "excerpt": "قال مجاهد : غاسق الليل إذا وقب : غروب الشمس . حكاه البخاري عنه .",
+          "excerpt_translation": {
+            "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "113:3",
+          "excerpt": "عن محمد بن كعب ( وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ) قال: هو غروب الشمس إذا جاء الليل، إذا وقب .",
+          "excerpt_translation": {
+            "text": "und vor dem Übel der Dunkelheit, wenn sie zunimmt,",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/3",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "knotted_rope_or_thread",
+      "label_ar": "Ein geknoteter Faden oder ein geknotetes Seil",
+      "opens": {
+        "surah": 113,
+        "ayah": 4
+      },
+      "why": "Erinnerung an das Zufluchtsuchen bei Allah vor dem Übel der Knotenbläserinnen, nämlich der Zauberinnen, die in Fadenknoten blasen; aufgrund des Bezugs zum Thema Zauberei wurde es mit «Überprüfung erforderlich» gekennzeichnet.",
+      "sources": [
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "113:4",
+          "excerpt": "وقوله: ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) يقول: ومن شرّ السواحر الّلاتي ينفُثن في عُقَد الخيط، حين يَرْقِين عليها.",
+          "excerpt_translation": {
+            "text": "und vor dem Übel der Knotenanbläserinnen",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/4",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "review_required"
+    },
+    {
+      "object": "palm_hands_before_sleep",
+      "label_ar": "Die Handflächen beim Schlafengehen oder bei der Ruqyah",
+      "opens": {
+        "surah": 113,
+        "ayah": 1
+      },
+      "why": "Im Hadith von A'ishah ist belegt, dass der Prophet ﷺ die beiden Schutzsuren rezitierte, in seine Handflächen blies und damit über seinen Kopf, sein Gesicht und die Vorderseite seines Körpers strich.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:1",
+          "excerpt": "وتقدم حديث عائشة أن رسول الله صلى الله عليه وسلم كان يقرأ بهن ، وينفث في كفيه ، ويمسح بهما رأسه ووجهه ، وما أقبل من جسده .",
+          "excerpt_translation": {
+            "text": "Sag: „Ich nehme Zuflucht beim Herrn des Tagesanbruchs",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/113/1",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In Sure an-Nas (114: 2, 3, 6) gab die Schnittstelle api.quran.com in einigen Kommentaren (wie Ibn Kathir, as-Sa'di und at-Tabari bei 114:6) denselben Tafsir-Text wie für Vers (114:1) oder (114:5) wieder, weil der Kommentator die Erklärung aufeinanderfolgender Verse an einer Stelle zusammenfasste; wir haben uns daran gehalten, die ayah_ref anzugeben, die dem Vers entspricht, aus dem der Text tatsächlich abgerufen wurde.",
+    "In Sure al-Falaq (113:5) gab die Schnittstelle api.quran.com im Tafsir von Ibn Kathir (tafsir_id=14) denselben Text wie für den vorherigen Vers (113:4) zurück, ohne eine eigenständige Erklärung zu (und vor dem Übel eines Neiders, wenn er neidet) abgesehen von dem, was im Hadith über die Ruqyah von Jibril (und vor dem Übel jedes Neiders und bösen Blicks) vorkam; daher stützten wir uns für die Einzelheiten zu (eines Neiders, wenn er neidet) auf die für Vers (113:5) abgerufenen Texte von at-Tabari, as-Sa'di, al-Qurtubi und at-Tafsir al-Muyassar.",
+    "Ibn Kathir und al-Qurtubi führten bei (113:1, 113:4 und 114:4) einige Überlieferungen an, auf deren Schwäche oder Befremdlichkeit sie selbst im selben Text hinwiesen (wie die Aussage von Wahb ibn Munabbih über al-Khannas, über die al-Qurtubi sagte: «Ich glaube nicht, dass sie authentisch ist», sowie der auf den Propheten zurückgeführte Hadith über al-Falaq als Brunnen in der Hölle, über den Ibn Kathir sagte: «Seine Überlieferungskette ist befremdlich und seine Zurückführung auf den Propheten ist nicht authentisch», und der Bericht von ath-Tha'labi ohne Überlieferungskette); daher haben wir uns in der Erklärung nicht auf diese abgelehnten Überlieferungen gestützt."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

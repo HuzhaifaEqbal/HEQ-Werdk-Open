@@ -1,0 +1,1671 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 4 Argon (Medium)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/114?words=true&word_fields=text_uthmani&per_page=50",
+      "status": "ok",
+      "chars": 8408
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/114:1",
+      "status": "ok",
+      "chars": 2996
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/114:1",
+      "status": "ok",
+      "chars": 761
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/114:1",
+      "status": "ok",
+      "chars": 1086
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:1",
+      "status": "ok",
+      "chars": 284
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/114:1",
+      "status": "ok",
+      "chars": 786
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/114:2",
+      "status": "ok",
+      "chars": 2996
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/114:2",
+      "status": "ok",
+      "chars": 631
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/114:2",
+      "status": "ok",
+      "chars": 1045
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:2",
+      "status": "ok",
+      "chars": 256
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/114:2",
+      "status": "ok",
+      "chars": 405
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/114:3",
+      "status": "ok",
+      "chars": 2996
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/114:3",
+      "status": "ok",
+      "chars": 343
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/114:3",
+      "status": "ok",
+      "chars": 1045
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:3",
+      "status": "ok",
+      "chars": 244
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/114:3",
+      "status": "ok",
+      "chars": 405
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/114:4",
+      "status": "ok",
+      "chars": 769
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/114:4",
+      "status": "ok",
+      "chars": 4023
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/114:4",
+      "status": "ok",
+      "chars": 1045
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:4",
+      "status": "ok",
+      "chars": 269
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/114:4",
+      "status": "ok",
+      "chars": 2924
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/114:5",
+      "status": "ok",
+      "chars": 426
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/114:5",
+      "status": "ok",
+      "chars": 1026
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/114:5",
+      "status": "ok",
+      "chars": 1045
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:5",
+      "status": "ok",
+      "chars": 249
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/114:5",
+      "status": "ok",
+      "chars": 1082
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/114:6",
+      "status": "ok",
+      "chars": 3911
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/114:6",
+      "status": "ok",
+      "chars": 1034
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/114:6",
+      "status": "ok",
+      "chars": 1770
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:6",
+      "status": "ok",
+      "chars": 233
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/114:6",
+      "status": "ok",
+      "chars": 1689
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 114,
+      "name": "An-Nas",
+      "journey": {
+        "opening_question": "When your chest feels heavy with worries or hesitation, what troubles you most in secret?",
+        "options": [
+          "Persistent thoughts and doubts during moments of heedlessness",
+          "Evil being made alluring to me while I am discouraged from doing good",
+          "Bad company among people pushing me toward disobedience",
+          "A sudden impulse or constriction during anger and sadness",
+          "A temptation that turns my heart away from worshipping Allah"
+        ],
+        "glasses_line": "The whisperer grows strong in heedlessness, yet retreats and shrinks the instant you remember the Lord, Sovereign, and Deity of mankind and seek refuge in Him.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 2,
+            "motif": "refuge_shield"
+          },
+          {
+            "ayah": 2,
+            "word_i": 1,
+            "motif": "heart_faith"
+          },
+          {
+            "ayah": 3,
+            "word_i": 1,
+            "motif": "hereafter_horizon"
+          },
+          {
+            "ayah": 4,
+            "word_i": 3,
+            "motif": "whisper_retreat"
+          },
+          {
+            "ayah": 4,
+            "word_i": 4,
+            "motif": "whisper_retreat"
+          },
+          {
+            "ayah": 5,
+            "word_i": 4,
+            "motif": "chest_whisper"
+          },
+          {
+            "ayah": 6,
+            "word_i": 2,
+            "motif": "seen_unseen"
+          }
+        ],
+        "salvation": {
+          "text": "Holding fast to Allah's Lordship, Sovereignty, and Divinity, and remembering Allah (Mighty and Majestic) at the onset of whispering thoughts; for whenever the heart remembers Allah, Satan shrinks, retreats, and draws back.",
+          "action": "Mention Allah's name, recall His greatness, and recite Surah al-Nas the moment you feel any whispering or constriction in your chest.",
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "114:1",
+              "excerpt": "وفيه دلالة على أن القلب متى ذكر الله تصاغر الشيطان وغلب ، وإن لم يذكر الله تعاظم وغلب .",
+              "excerpt_translation": {
+                "text": "Say, “I seek refuge with the Lord of mankind,",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "114:1",
+              "excerpt": "يوسوس ويخنس أي: يتأخر إذا ذكر العبد ربه واستعان على دفعه.فينبغي له أن [يستعين و] يستعيذ ويعتصم بربوبية الله للناس كلهم.",
+              "excerpt_translation": {
+                "text": "Say, “I seek refuge with the Lord of mankind,",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "A divine command to turn to and hold fast to the Lord of mankind and the Rectifier of their affairs to ward off the evil of the whisperer.",
+          "words": [
+            {
+              "i": 1,
+              "text": "قُلْ",
+              "focus": true,
+              "gloss": "Say, seeking refuge with your tongue and your heart",
+              "role": "Command (Imperative)",
+              "simple": "A command from Allah to His Prophet Muhammad ﷺ and to every believer to utter the seeking of refuge in the Lord of mankind.",
+              "deep": "A divine address commanding the Prophet ﷺ and his ummah to openly declare their refuge in Allah; the command to speak teaches the servant to confront hidden whispering with explicit remembrance that declares his utter need of his Lord.",
+              "interpretations": [],
+              "analogy": "Like someone teaching you the word of deliverance to pronounce yourself in times of danger so that it becomes your fortress.",
+              "analogy_editorial": true,
+              "motif": "say_command",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:1",
+                  "excerpt": "يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: قل يا محمد أستجير ( بِرَبِّ النَّاسِ * مَلِكِ النَّاسِ )",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "114:1",
+                  "excerpt": "قل -أيها الرسول-: أعوذ وأعتصم برب الناس، القادر وحده على ردِّ شر الوسواس.",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "أَعُوذُ",
+              "focus": true,
+              "gloss": "I seek protection and hold fast",
+              "role": "Seeking refuge",
+              "simple": "I seek protection, take shelter, and hold fast to Allah alone so He may ward off from me the evil of Satan and his whispering.",
+              "deep": "Seeking refuge (isti'adhah) is asking for shelter and holding fast to Allah against Satan, who is the root and source of evils; for the servant cannot repel this hidden enemy except by taking shelter in his Creator, Who grants refuge to whoever seeks refuge in Him.",
+              "interpretations": [],
+              "analogy": "Like taking shelter inside an impregnable fortress that one's enemy cannot breach.",
+              "analogy_editorial": true,
+              "motif": "refuge_shield",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:1",
+                  "excerpt": "قل يا محمد أستجير ( بِرَبِّ النَّاسِ * مَلِكِ النَّاسِ )",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:1",
+                  "excerpt": "وهذه السورة مشتملة على الاستعاذة برب الناس ومالكهم وإلههم، من الشيطان الذي هو أصل الشرور كلها ومادتها",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِرَبِّ",
+              "focus": true,
+              "gloss": "their Nurturer, Owner, and Rectifier of their affairs",
+              "role": "Name of Allah",
+              "simple": "The first attribute by which refuge is sought: Allah's Lordship over mankind, for He is their Creator, Owner, and Rectifier of their affairs.",
+              "deep": "The seeking of refuge begins with the attribute of Lordship because all things are created by Allah; thus the servant ought to hold fast to Allah's Lordship over all mankind, since He holds every living creature by its forelock and He alone is able to rectify their affairs and protect them.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "pure_olive_branch",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:1",
+                  "excerpt": "هذه ثلاث صفات من صفات الرب عز وجل : الربوبية ، والملك ، والإلهية ؛ فهو رب كل شيء ومليكه وإلهه ، فجميع الأشياء مخلوقة له",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:1",
+                  "excerpt": "قوله تعالى : قل أعوذ برب الناس أي مالكهم ومصلح أمورهم .",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:1",
+                  "excerpt": "فينبغي له أن [يستعين و] يستعيذ ويعتصم بربوبية الله للناس كلهم.",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "ٱلنَّاسِ",
+              "focus": true,
+              "gloss": "Human beings and all people held in esteem",
+              "role": "Genitive construct (Idafah)",
+              "simple": "Mankind was singled out for mention even though He is the Lord of all creation, to inform them that He is their Lord no matter how great they may be, and that He is the One Who grants refuge from their evil.",
+              "deep": "Even though Allah is the Lord of all creation—humans and jinn alike—mankind was singled out for two reasons noted by the exegetes: because people are held in esteem, so He informed them that He is the Lord of those whom they esteem; and because He commanded seeking refuge from their evil, so He informed them that He is the One Who protects from them.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "creation_many",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:1",
+                  "excerpt": "وإنما ذكر أنه رب الناس ، وإن كان ربا لجميع الخلق لأمرين : أحدهما : لأن الناس معظمون ؛ فأعلم بذكرهم أنه رب لهم وإن عظموا . الثاني : لأنه أمر بالاستعاذة من شرهم ، فأعلم بذكرهم أنه هو الذي يعيذ منهم .",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:1",
+                  "excerpt": "وهو ملك جميع الخلق: إنسهم وجنهم، وغير ذلك، إعلاما منه بذلك من كان يعظم الناس تعظيم المؤمنين ربهم أنه ملك من يعظمه",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "Ascending in seeking refuge through the attribute of absolute Sovereignty and prevailing authority over all people and their kings.",
+          "words": [
+            {
+              "i": 1,
+              "text": "مَلِكِ",
+              "focus": true,
+              "gloss": "The Disposer of their affairs, the Possessor of authority",
+              "role": "Escalation in description",
+              "simple": "The second attribute: the Sovereign of all creation, Whose authority and power prevail over them and Who disposes of all their affairs.",
+              "deep": "An ascent from Lordship to Sovereignty: because among mankind there are kings whom people venerate, Allah reminded them that He is the Sovereign of them all, that all creation falls under His dominion and authority and is subject to His power, so refuge is sought in none but Him.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "heart_faith",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:2",
+                  "excerpt": "وهو ملك جميع الخلق: إنسهم وجنهم، وغير ذلك، إعلاما منه بذلك من كان يعظم الناس تعظيم المؤمنين ربهم أنه ملك من يعظمه، وأن ذلك في مُلكه وسلطانه، تجري عليه قُدرته",
+                  "excerpt_translation": {
+                    "text": "the Sovereign of mankind[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:2",
+                  "excerpt": "وإنما قال : ملك الناس إله الناس لأن في الناس ملوكا يذكر أنه ملكهم .",
+                  "excerpt_translation": {
+                    "text": "the Sovereign of mankind[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "114:2",
+                  "excerpt": "ملك الناس المتصرف في كل شؤونهم، الغنيِّ عنهم.",
+                  "excerpt_translation": {
+                    "text": "the Sovereign of mankind[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلنَّاسِ",
+              "focus": true,
+              "gloss": "all created beings owned by Allah",
+              "role": "Repetition for emphasis",
+              "simple": "The word 'mankind' (al-nas) is repeated to emphasize the comprehensiveness of His sovereignty and authority over every revered and owned human being.",
+              "deep": "Repeating 'mankind' alongside the progression of attributes from Lord to Sovereign severs the heart's attachment to worldly kings and notables, affirming that all are servants owned by Allah, Who holds every creature by its forelock.",
+              "interpretations": [],
+              "analogy": "Like ascending steps that lift the seeker's gaze above every human authority to the True Sovereign.",
+              "analogy_editorial": true,
+              "motif": "repetition_steps",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:2",
+                  "excerpt": "فهو رب كل شيء ومليكه وإلهه ، فجميع الأشياء مخلوقة له ، مملوكة عبيد له ، فأمر المستعيذ أن يتعوذ بالمتصف بهذه الصفات",
+                  "excerpt_translation": {
+                    "text": "the Sovereign of mankind[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/2",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:2",
+                  "excerpt": "وأن الخلق كلهم، داخلون تحت الربوبية والملك، فكل دابة هو آخذ بناصيتها.",
+                  "excerpt_translation": {
+                    "text": "the Sovereign of mankind[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/2",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "Reaching the summit of seeking refuge with the Divinity of Allah, for He is the One truly worthy of worship for Whose worship mankind was created.",
+          "words": [
+            {
+              "i": 1,
+              "text": "إِلَـٰهِ",
+              "focus": true,
+              "gloss": "their true Object of worship, apart from all others",
+              "role": "Escalation in description",
+              "simple": "The third and highest attribute: the Deity (Ilah) of mankind and their Object of worship, besides Whom none is truly worthy of worship.",
+              "deep": "An ascent to the ultimate attribute—Divinity—for which Allah created creation; and because some people worship others besides Him, He reminded them that He is their true Deity and Object of worship, and their worship of Him cannot be perfected except by warding off the evil of their enemy who seeks to cut them off from it.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:3",
+                  "excerpt": "وقوله: ( إِلَهِ النَّاسِ ) يقول: معبود الناس، الذي له العبادة دون كل شيء سواه.",
+                  "excerpt_translation": {
+                    "text": "the God of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:3",
+                  "excerpt": "وفي الناس من يعبد غيره ، فذكر أنه إلههم ومعبودهم ، وأنه الذي يجب أن يستعاذ به ويلجأ إليه ، دون الملوك والعظماء .",
+                  "excerpt_translation": {
+                    "text": "the God of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:3",
+                  "excerpt": "وبألوهيته التي خلقهم لأجلها، فلا تتم لهم إلا بدفع شر عدوهم، الذي يريد أن يقتطعهم عنها ويحول بينهم وبينها",
+                  "excerpt_translation": {
+                    "text": "the God of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلنَّاسِ",
+              "focus": true,
+              "gloss": "the creation commanded to worship Him",
+              "role": "Repetition for emphasis",
+              "simple": "The third repetition of the word 'mankind' seals the three degrees of magnification: Lordship, then Sovereignty, then Divinity.",
+              "deep": "Repeating 'mankind' across the three verses binds the seeker of refuge to all three attributes together: people are created by His Lordship, subdued under His Sovereignty, and commanded to worship Him by His Divinity, so they have no refuge from the whisperer except in Him.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "repetition_steps",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:3",
+                  "excerpt": "هذه ثلاث صفات من صفات الرب عز وجل : الربوبية ، والملك ، والإلهية ؛ فهو رب كل شيء ومليكه وإلهه ، فجميع الأشياء مخلوقة له ، مملوكة عبيد له ، فأمر المستعيذ أن يتعوذ بالمتصف بهذه الصفات",
+                  "excerpt_translation": {
+                    "text": "the God of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/3",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "114:3",
+                  "excerpt": "إله الناس الذي لا معبود بحق سواه.",
+                  "excerpt_translation": {
+                    "text": "the God of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/3",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "Identifying what refuge is sought from: the evil of Satan, who whispers during heedlessness and retreats upon the remembrance of Allah.",
+          "words": [
+            {
+              "i": 1,
+              "text": "مِن",
+              "focus": false,
+              "gloss": "Preposition indicating what refuge is sought from",
+              "role": null,
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:4",
+                  "excerpt": "وقوله: ( مِنْ شَرِّ الْوَسْوَاسِ ) يعني: من شرّ الشيطان",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "harm, temptation, and corruption",
+              "role": "Genitive construct (Idafah)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "114:4",
+                  "excerpt": "من أذى الشيطان الذي يوسوس عند الغفلة، ويختفي عند ذكر الله.",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:4",
+                  "excerpt": "الذي من فتنته وشره، أنه يوسوس في صدور الناس، فيحسن لهم الشر، ويريهم إياه في صورة حسنة",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "ٱلْوَسْوَاسِ",
+              "focus": true,
+              "gloss": "the one who whispers hidden speech into the heart",
+              "role": "Attribute / Adjective",
+              "simple": "Satan, who casts hidden speech into the heart to make evil appear fair and good appear ugly during heedlessness.",
+              "deep": "Al-waswas (with a fathah on the waw) is a noun meaning the whisperer, or with an omitted governing noun meaning 'the possessor of whispering'. His whispering is a call to obey him through hidden speech whose meaning reaches the heart without an audible voice, especially during heedlessness, grief, and elation.",
+              "interpretations": [
+                {
+                  "meaning": "Satan the whisperer (a noun with a fathah on the waw, or meaning 'the possessor of whispering' with an omitted noun)",
+                  "by": [
+                    "Al-Farra'",
+                    "Ibn Abbas",
+                    "Qatadah",
+                    "Al-Tabari"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "114:4",
+                      "excerpt": "والمعنى : من شر ذي الوسواس ؛ فحذف المضاف ؛ قاله [ ص: 234 ] الفراء : وهو ( بفتح الواو ) بمعنى الاسم ؛ أي الموسوس .",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:4",
+                      "excerpt": "وقوله: ( مِنْ شَرِّ الْوَسْوَاسِ ) يعني: من شرّ الشيطان",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "The whispering itself, which is inner self-talk coming from jinn and mankind",
+                  "by": [
+                    "Mentioned as 'it is said' in al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "114:6",
+                      "excerpt": "وقيل : معنى من شر الوسواس أي الوسوسة التي تكون من الجنة والناس ، وهو حديث النفس .",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Like a covert whisper slipping in during a moment of distraction to make a wrong step look appealing without an audible sound.",
+              "analogy_editorial": true,
+              "motif": "whisper_retreat",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:5",
+                  "excerpt": "ووسوسته : هو الدعاء لطاعته بكلام خفي ، يصل مفهومه إلى القلب من غير سماع صوت .",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:4",
+                  "excerpt": "فيحسن لهم الشر، ويريهم إياه في صورة حسنة، وينشط إرادتهم لفعله، ويقبح لهم الخير ويثبطهم عنه",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:4",
+                  "excerpt": "ذكر لي أن الشيطان ، أو الوسواس ينفث في قلب ابن آدم عند الحزن وعند الفرح ، فإذا ذكر الله خنس .",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "ٱلْخَنَّاسِ",
+              "focus": true,
+              "gloss": "the one who constantly hides and retreats upon the remembrance of Allah",
+              "role": "Attribute / Adjective",
+              "simple": "The one who contracts, draws back, and hides when the servant remembers his Lord, and when he becomes heedless, returns and whispers.",
+              "deep": "He is described as al-khannas due to his frequent hiding and retreating; exegetes gave several explanations for how he retreats, and al-Tabari combined them by noting that his trait is to whisper at one time and retreat at another—whether he retreats when Allah is remembered and he is disobeyed, or retreats after he is obeyed in sin.",
+              "interpretations": [
+                {
+                  "meaning": "The one who contracts, draws back, and hides from the heart when the servant remembers his Lord, and when he grows heedless, whispers",
+                  "by": [
+                    "Ibn Abbas",
+                    "Mujahid",
+                    "Qatadah",
+                    "Al-Sa'di"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "114:4",
+                      "excerpt": "وقال سعيد بن جبير عن ابن عباس في قوله : ( الوسواس الخناس ) قال : الشيطان جاثم على قلب ابن آدم ، فإذا سها وغفل وسوس ، فإذا ذكر الله خنس . وكذا قال مجاهد وقتادة .",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:4",
+                      "excerpt": "قال: ينبسط فإذا ذكر الله خَنَس وانقبض، فإذا غفل انبسط .",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "The one who commands sin and calls to his obedience, and once he is obeyed and answered, retreats",
+                  "by": [
+                    "al-Awfi from Ibn Abbas"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "114:4",
+                      "excerpt": "وقال العوفي عن ابن عباس في قوله : ( الوسواس ) قال : هو الشيطان يأمر ، فإذا أطيع خنس .",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:4",
+                      "excerpt": "ورُوي عن ابن عباس رضى الله عنه أنه كان يقول في ذلك ( مِنْ شَرِّ الْوَسْوَاسِ ) الذي يوسوس بالدعاء إلى طاعته في صدور الناس، حتى يُستجاب له إلى ما دعا إليه من طاعته، فإذا استجيب له إلى ذلك خَنَس.",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "The one who whispers at one time and retreats at another, from jinn and mankind in general (al-Tabari's preference encompassing both cases)",
+                  "by": [
+                    "Ibn Zayd",
+                    "al-Tabari (favored the general meaning)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:4",
+                      "excerpt": "قال ابن زيد، في قوله: ( الْخَنَّاسِ ) قال: الخناس الذي يوسوس مرّة، ويخنس مرّة من الجنّ والإنس",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:4",
+                      "excerpt": "والصواب من القول في ذلك عندي أن يقال: إن الله أمر نبيه محمدا صلى الله عليه وسلم أن يستعيذ به من شرّ شيطان يوسوس مرّة ويخنس أخرى، ولم يخصَّ وسوسته على نوع من أنواعها، ولا خنوسه على وجه دون وجه",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "The one who turns back from guidance through whispering, or departs from certainty through whispering, or returns when the servant grows heedless",
+                  "by": [
+                    "Narration of Ibn Jubayr from Ibn Abbas in al-Qurtubi",
+                    "Mentioned as 'it is said' in al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "114:4",
+                      "excerpt": "وقيل : سمي خناسا لأنه يرجع إذا غفل العبد عن ذكر الله . والخنس : الرجوع .",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "114:4",
+                      "excerpt": "وقد روى ابن جبير عن ابن عباس في قوله تعالى : الوسواس الخناس وجهين : أحدهما : أنه الراجع بالوسوسة عن الهدى . الثاني : أنه الخارج بالوسوسة من اليقين .",
+                      "excerpt_translation": {
+                        "text": "from the harm of the retreating whisperer[1],",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Like a prowler in the dark: he advances when you neglect your watch, and retreats into hiding the instant you light the lamp with the remembrance of Allah.",
+              "analogy_editorial": true,
+              "motif": "whisper_retreat",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:4",
+                  "excerpt": "ووصف بالخناس لأنه كثير الاختفاء ؛ ومنه قول الله تعالى : فلا أقسم بالخنس يعني النجوم ، لاختفائها بعد ظهورها . وقيل : لأنه يخنس إذا ذكر العبد الله ؛ أي يتأخر .",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:4",
+                  "excerpt": "فهو في كلّ حالتيه وَسْواس خَناس، وهذه الصفة صفته.",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "Clarifying the arena of the whisperer's work and how he targets chests and hearts by casting doubts and beautifying evil.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "gloss": "Relative pronoun qualifying the whisperer",
+              "role": "Attribute / Adjective",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:5",
+                  "excerpt": "وقوله: ( الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ) يعني بذلك: الشيطان الوسواس",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُوَسْوِسُ",
+              "focus": true,
+              "gloss": "continually casts evil and doubts",
+              "role": "Clarification",
+              "simple": "He renews his whispering and casts evil and doubts into chests whenever a person grows heedless of remembering his Lord.",
+              "deep": "The present-tense verb is used to show his continuous state of whispering: he flows through the son of Adam like blood, making evil appear fair and stirring the will to commit it, and making good appear ugly and discouraging from it through hidden speech reaching the heart.",
+              "interpretations": [],
+              "analogy": "Like hidden notifications that never stop knocking at the door of your attention whenever you lose focus.",
+              "analogy_editorial": true,
+              "motif": "chest_whisper",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "114:5",
+                  "excerpt": "وهو دائمًا بهذه الحال يوسوس ويخنس أي: يتأخر إذا ذكر العبد ربه واستعان على دفعه.",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "114:5",
+                  "excerpt": "الذي يبثُّ الشر والشكوك في صدور الناس.",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:5",
+                  "excerpt": "وفي الصحيح عن النبي - صلى الله عليه وسلم - : إن الشيطان يجري من ابن آدم مجرى الدم .",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "فِى",
+              "focus": false,
+              "gloss": "inside",
+              "role": "Adverbial (time/place)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:5",
+                  "excerpt": "وقوله: ( الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ )",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "صُدُورِ",
+              "focus": true,
+              "gloss": "the seat of hearts and intentions",
+              "role": "Adverbial (time/place)",
+              "simple": "He targets chests because within them lie the hearts, which are the seat of faith, intention, and will.",
+              "deep": "Chests were singled out because the heart resides in the chest, and Satan perches upon the heart of the son of Adam; when a person grows heedless, he casts whispering into his chest to steer his will toward disobedience or hurl evil or doubt into his heart.",
+              "interpretations": [],
+              "analogy": "Like someone trying to infiltrate the control room, because the soundness of the entire body depends on the soundness of the heart.",
+              "analogy_editorial": true,
+              "motif": "chest_whisper",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:1",
+                  "excerpt": "فقال : \" إن الشيطان يجري من ابن آدم مجرى الدم ، وإني خشيت أن يقذف في قلوبكما شيئا ، أو قال : شرا \"",
+                  "excerpt_translation": {
+                    "text": "Say, “I seek refuge with the Lord of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:4",
+                  "excerpt": "يعني: الشيطان، يوسوس في صدر ابن آدم، ويخنس إذا ذُكر الله .",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "ٱلنَّاسِ",
+              "focus": true,
+              "gloss": "the children of Adam, or humans and jinn together",
+              "role": "Genitive construct (Idafah)",
+              "simple": "What is meant by 'mankind' (al-nas) here is the children of Adam according to the apparent meaning, and it is also said to include both humans and jinn.",
+              "deep": "Exegetes differed over the word 'al-nas' here: does it refer specifically to the children of Adam as is apparent, or does it encompass both the children of Adam and the jinn by predominance or because the Arabs used the phrase 'nas min al-jinn' (people of the jinn) just as they called them 'rijal' (men)?",
+              "interpretations": [
+                {
+                  "meaning": "Specific to the children of Adam, as is apparent",
+                  "by": [
+                    "One of the two views in Ibn Kathir"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "114:5",
+                      "excerpt": "هل يختص هذا ببني آدم كما هو الظاهر أو يعم بني آدم والجن؟ فيه قولان",
+                      "excerpt_translation": {
+                        "text": "who whispers into the hearts of mankind,",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Encompasses the children of Adam and the jinn together (either by predominance or because the term al-nas is applied to jinn as well)",
+                  "by": [
+                    "Al-Tabari",
+                    "Al-Farra'",
+                    "The second view in Ibn Kathir"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:5",
+                      "excerpt": "وقوله: ( الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ) يعني بذلك: الشيطان الوسواس، الذي يوسوس في صدور الناس: جنهم وإنسهم.",
+                      "excerpt_translation": {
+                        "text": "who whispers into the hearts of mankind,",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "114:5",
+                      "excerpt": "ويكونون قد دخلوا في لفظ الناس تغليبا وقال ابن جرير وقد استعمل فيهم رجال من الجن فلا بدع في إطلاق الناس عليهم.",
+                      "excerpt_translation": {
+                        "text": "who whispers into the hearts of mankind,",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "people_many",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:5",
+                  "excerpt": "هل يختص هذا ببني آدم كما هو الظاهر أو يعم بني آدم والجن؟ فيه قولان",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:5",
+                  "excerpt": "فجعل الجنّ رجالا وكذلك جعل منهم ناسا.",
+                  "excerpt_translation": {
+                    "text": "who whispers into the hearts of mankind,",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/5",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 6,
+          "core_idea": "Unveiling the two kinds of whisperers: devils of the jinn who whisper covertly, and devils of mankind who entice openly.",
+          "words": [
+            {
+              "i": 1,
+              "text": "مِنَ",
+              "focus": false,
+              "gloss": "Preposition explaining the kind/category",
+              "role": "Clarification",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:6",
+                  "excerpt": "ثم بينهم فقال : ( من الجنة والناس )",
+                  "excerpt_translation": {
+                    "text": "from among jinn and mankind[1].”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلْجِنَّةِ",
+              "focus": true,
+              "gloss": "Plural of jinni, referring to the devils of the jinn",
+              "role": "Clarification",
+              "simple": "Clarifying that the whisperer can be from the devils of the jinn who whisper into chests without you seeing them.",
+              "deep": "Al-jinnah is the plural of jinni; the verse is either an explanation of the whisperer—that he comes from both the devils of the jinn and the devils of mankind—or an explanation of those in whose chests Satan whispers from both groups; both meanings are established in the sources.",
+              "interpretations": [
+                {
+                  "meaning": "An explanation of the whisperer: that whispering comes from the devils of the jinn just as it comes from the devils of mankind",
+                  "by": [
+                    "al-Hasan",
+                    "Qatadah",
+                    "Ibn Zayd",
+                    "Al-Sa'di",
+                    "Al-Tafsir al-Muyassar",
+                    "A view in Ibn Kathir and al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "114:6",
+                      "excerpt": "وقيل قوله : ( من الجنة والناس ) تفسير للذي يوسوس في صدور الناس ، من شياطين الإنس والجن",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "114:6",
+                      "excerpt": "والوسواس كما يكون من الجن يكون من الإنس، ولهذا قال: { مِنَ الْجِنَّةِ وَالنَّاسِ } .",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "114:6",
+                      "excerpt": "قوله تعالى : من الجنة والناس أخبر أن الموسوس قد يكون من الناس . قال الحسن : هما شيطانان ؛ أما شيطان الجن فيوسوس في صدور الناس ، وأما شيطان الإنس فيأتي علانية .",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "An explanation of 'mankind' mentioned in 'in the chests of mankind'—that they encompass both jinn and humans",
+                  "by": [
+                    "Al-Tabari",
+                    "The view that Ibn Kathir favored first",
+                    "Al-Farra'"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "114:6",
+                      "excerpt": "وقوله: ( الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ) يعني بذلك: الشيطان الوسواس، الذي يوسوس في صدور الناس: جنهم وإنسهم.فإن قال قائل: فالجنّ ناس، فيقال: الذي يوسوس في صدور الناس من الجنة والناس. قيل: قد سماهم الله في هذا الموضع ناسا",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "114:6",
+                      "excerpt": "ثم بينهم فقال : ( من الجنة والناس ) وهذا يقوي القول الثاني .",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "'From the jinn' explains that the whisperer is a jinni, while 'and mankind' is coordinated with 'the whisperer', meaning: and from the evil of mankind",
+                  "by": [
+                    "Mentioned as 'it is said' in al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "114:6",
+                      "excerpt": "وقيل : الوسواس هو الشيطان . وقوله : من الجنة بيان أنه من الجن والناس معطوف على الوسواس . والمعنى : قل أعوذ برب الناس من شر الوسواس ، الذي هو من الجنة ، ومن شر الناس .",
+                      "excerpt_translation": {
+                        "text": "from among jinn and mankind[1].”",
+                        "source": "QuranEnc.com",
+                        "work": "English Translation - Rowwad Translation Center",
+                        "version": "1.0.22",
+                        "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                        "level": "meanings"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "seen_unseen",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "114:6",
+                  "excerpt": "والجنة : جمع جني ؛ كما يقال : إنس وإنسي . والهاء لتأنيث الجماعة .",
+                  "excerpt_translation": {
+                    "text": "from among jinn and mankind[1].”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "114:6",
+                  "excerpt": "من شياطين الجن والإنس.",
+                  "excerpt_translation": {
+                    "text": "from among jinn and mankind[1].”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "وَٱلنَّاسِ",
+              "focus": true,
+              "gloss": "devils of mankind, or human beings in general",
+              "role": "Conjunction",
+              "simple": "The devils of mankind who beautify evil openly, so refuge is sought in Allah from their evil just as refuge is sought from the devils of the jinn.",
+              "deep": "The verse alerts us that whispering and seduction are not limited to the unseen devil of the jinn; rather, among humans too are devils who come openly and beautify falsehood—which is why the Prophet ﷺ instructed Abu Dharr to seek refuge in Allah from the devils of mankind and the jinn.",
+              "interpretations": [],
+              "analogy": "Two enemies: one whispers to you from behind a veil you cannot see, and the other sits face-to-face with you to make wrongdoing look appealing.",
+              "analogy_editorial": true,
+              "motif": "seen_unseen",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "114:4",
+                  "excerpt": "وكان يقال: شيطان الإنس أشدّ على الناس من شيطان الجنّ، شيطان الجنّ يوسوس ولا تراه، وهذا يُعاينك معاينة .",
+                  "excerpt_translation": {
+                    "text": "from the harm of the retreating whisperer[1],",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/4",
+                    "level": "meanings"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "114:6",
+                  "excerpt": "فقال : \" يا أبا ذر ، تعوذ بالله من شر شياطين الإنس والجن \" .قال : قلت : يا رسول الله ، وللإنس شياطين ؟ قال : \" نعم \" .",
+                  "excerpt_translation": {
+                    "text": "from among jinn and mankind[1].”",
+                    "source": "QuranEnc.com",
+                    "work": "English Translation - Rowwad Translation Center",
+                    "version": "1.0.22",
+                    "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+                    "level": "meanings"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "prayer_mat_or_mosque",
+      "label_ar": "A prayer rug or a mosque",
+      "opens": {
+        "surah": 114,
+        "ayah": 1
+      },
+      "why": "The Prophet ﷺ commanded Uqbah ibn Amir to recite al-Mu'awwidhat after every prayer, and explained that Satan comes to a person in the mosque to divert him from the remembrance of Allah.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:1",
+          "excerpt": "عن عقبة بن عامر قال : أمرني رسول الله صلى الله عليه وسلم أن أقرأ بالمعوذات في دبر كل صلاة .",
+          "excerpt_translation": {
+            "text": "Say, “I seek refuge with the Lord of the daybreak,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/113/1",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "114:1",
+          "excerpt": "قال رسول الله صلى الله عليه وسلم : \" إن أحدكم إذا كان في المسجد ، جاءه الشيطان فأبس به كما يبس الرجل بدابته ، فإذا سكن له زنقه - أو : ألجمه \" .",
+          "excerpt_translation": {
+            "text": "Say, “I seek refuge with the Lord of mankind,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "crowd_of_people",
+      "label_ar": "A gathering of people",
+      "opens": {
+        "surah": 114,
+        "ayah": 6
+      },
+      "why": "A reminder to seek refuge in the Lord, Sovereign, and Deity of mankind from the evil of the whisperer who comes from the devils of jinn and mankind; because of its connection to people, it was tagged as requiring review.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "114:1",
+          "excerpt": "والوسواس كما يكون من الجن يكون من الإنس، ولهذا قال: { مِنَ الْجِنَّةِ وَالنَّاسِ } .",
+          "excerpt_translation": {
+            "text": "Say, “I seek refuge with the Lord of mankind,",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/114/1",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir al-Qurtubi",
+          "tafsir_id": 90,
+          "ayah_ref": "114:6",
+          "excerpt": "قوله تعالى : من الجنة والناس أخبر أن الموسوس قد يكون من الناس .",
+          "excerpt_translation": {
+            "text": "from among jinn and mankind[1].”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/114/6",
+            "level": "meanings"
+          }
+        }
+      ],
+      "sensitivity": "review_required"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "In Surah al-Nas (114:2, 3, 6), the api.quran.com interface repeated the same tafsir text as verse (114:1) or (114:5) in certain tafsirs (such as Ibn Kathir, al-Sa'di, and al-Tabari at 114:6) because the exegete combined the explanation of consecutive verses in one place; we have adhered to citing the ayah_ref corresponding to the verse from which the text was actually retrieved.",
+    "In Surah al-Falaq (113:5), the api.quran.com interface for Tafsir Ibn Kathir (tafsir_id=14) returned the same text as the preceding verse (113:4) without a separate explanation for 'and from the evil of an envier when he envies' beyond what appeared within the hadith of Jibril's ruqyah ('and from the evil of every envier and evil eye'); therefore, in detailing 'an envier when he envies', we relied on the retrieved texts of al-Tabari, al-Sa'di, al-Qurtubi, and al-Tafsir al-Muyassar for verse (113:5).",
+    "In (113:1, 113:4, and 114:4), Ibn Kathir and al-Qurtubi cited certain narrations whose weakness or strangeness they themselves pointed out in the very same text (such as the report of Wahb ibn Munabbih on al-khannas, about which al-Qurtubi said 'I do not think it is authentic'; the marfu' hadith that al-falaq is a pit in Hellfire, about which Ibn Kathir said 'its chain is strange and its attribution to the Prophet is not authentic'; and al-Tha'labi's narration without a chain); accordingly, we did not rely on those rejected narrations in the explanation."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

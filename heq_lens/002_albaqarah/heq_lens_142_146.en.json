@@ -1,0 +1,2271 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "Al-Baqarah",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "142-146"
+  },
+  "verses": [
+    {
+      "ayah": 142,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ سَيَقُولُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Will soon utter",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱلسُّفَهَآءُ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "The ignorant and weak-minded who object to Allah's law.",
+          "deep": "The foolish (sufaha') are those who do not know their own true interests and sell them for the cheapest price—among the Jews, Arab polytheists, and hypocrites.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "Like an ignorant arguer who objects to traffic rules without knowing the first thing about them.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:142",
+              "excerpt": "وهم الذين لا يعرفون مصالح أنفسهم, بل يضيعونها ويبيعونها بأبخس ثمن, وهم اليهود والنصارى, ومَنْ أَشبههم من المعترضين على أحكام الله وشرائعه",
+              "excerpt_translation": {
+                "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Of mankind",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "What thing",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَلَّىٰهُمْ",
+          "role": "other",
+          "focus": true,
+          "simple": "Turned them away and redirected their faces in prayer.",
+          "deep": "A mocking question and objection to the change of the qiblah from Bayt al-Maqdis (Jerusalem) to the noble Ka'bah in Makkah al-Mukarramah.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "سيقول الجهال وضعاف العقول من اليهود وأمثالهم، في سخرية واعتراض: ما الذي صرف هؤلاء المسلمين عن قبلتهم التي كانوا يُصَلُّون إلى جهتها أول الإسلام",
+              "excerpt_translation": {
+                "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "On behalf of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "قِبْلَتِهِمُ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Their direction in prayer (Bayt al-Maqdis)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلَّتِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Which",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "كَانُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "They used to",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "عَلَيْهَا ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Which they used to face in their prayer",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "قُل",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "A command to give the decisive reply: the east and the west belong to Allah.",
+          "deep": "A divine command silencing their doubt: all directions belong to Allah, and wherever He commands us to face, we face in compliance and obedience.",
+          "interpretations": [],
+          "motif": "dawn_split",
+          "analogy": "Like a king declaring that every corner of his kingdom is at his command to dispose of as he wills.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "قل لهم -أيها الرسول-: المشرق والمغرب وما بينهما ملك لله، فليست جهة من الجهات خارجة عن ملكه",
+              "excerpt_translation": {
+                "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "لِّلَّهِ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; Owner of all directions and regions.",
+          "deep": "Affirming Allah's absolute ownership (glory be to Him): no direction has intrinsic sanctity except by what He legislates and commands.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "قل لهم -أيها الرسول-: المشرق والمغرب وما بينهما ملك لله، فليست جهة من الجهات خارجة عن ملكه",
+              "excerpt_translation": {
+                "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "ٱلْمَشْرِقُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The direction of sunrise",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَٱلْمَغْرِبُ ۚ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "And the direction of sunset and all other directions",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "يَهْدِى",
+          "role": "other",
+          "focus": true,
+          "simple": "Guides and directs by His kindness and wisdom whomever He wills.",
+          "deep": "Guidance is a divine favor bestowed upon one who turns his heart in submission to his Lord's command without stubbornness or arrogance.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Like a light illuminating the trail for a traveler seeking direction.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا",
+              "excerpt_translation": {
+                "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "يَشَآءُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Whomever His wisdom entails guiding",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "إِلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "To",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "صِرَٰطٍۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "A path and religion",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "مُّسْتَقِيمٍۢ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "An upright, balanced path with no crookedness—namely Islam.",
+          "deep": "The religion of Islam and the qiblah of Ibrahim are the Straight Path leading to Allah's pleasure and Paradise without deviation.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "Like a straight line—the shortest and clearest path between two points.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا",
+              "excerpt_translation": {
+                "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 143,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَكَذَٰلِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "And just as We guided you to the noblest of qiblahs",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "جَعَلْنَـٰكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "We have made you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "أُمَّةًۭ",
+          "role": "Indefiniteness for magnification",
+          "focus": false,
+          "gloss": "A nation of majestic stature",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "وَسَطًۭا",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "The best, just, and balanced—between excess and negligence.",
+          "deep": "Wasat means the choicest, best, and most just—balanced in beliefs, morals, and laws, free from Christian excess and Jewish harshness.",
+          "interpretations": [
+            {
+              "view": "Al-wasat in Arabic speech refers to the choicest and best",
+              "scholar": "Al-Tabari and Ibn Kathir",
+              "source_book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "والوسط هاهنا : الخيار والأجود",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            },
+            {
+              "view": "The just and choicest, while everything beyond the middle lies at perilous extremes",
+              "scholar": "Al-Sa'di",
+              "source_book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:143",
+              "excerpt": "أي: عدلا خيارا، وما عدا الوسط, فأطراف داخلة تحت الخطر، فجعل الله هذه الأمة, وسطا في كل أمور الدين",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "praise_gratitude",
+          "analogy": "Like the center point of a circle where all sides balance safely.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "والوسط هاهنا : الخيار والأجود",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لِّتَكُونُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "So that you may be on the Day of Resurrection",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "شُهَدَآءَ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Testifying over the nations that their messengers conveyed the message to them.",
+          "deep": "A tremendous honor for the Ummah of Muhammad: nations and messengers will call upon it as a witness on Resurrection Day because of its justice and the truthfulness of its Book.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "Like trusted, upright witnesses in the Supreme Court whose testimony is accepted for their integrity.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "إنما حولناكم إلى قبلة إبراهيم ، عليه السلام ، واخترناها لكم لنجعلكم خيار الأمم ، لتكونوا يوم القيامة شهداء على الأمم",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Over",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "All previous nations",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَيَكُونَ",
+          "role": "Conjunction",
+          "focus": false,
+          "gloss": "And so that may be",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "ٱلرَّسُولُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Muhammad (peace and blessings be upon him)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "عَلَيْكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Upon you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "شَهِيدًۭا ۗ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "The Prophet testifies over you that he conveyed to you and nurtured you.",
+          "deep": "A testimony of commendation and conveyance: the Prophet testifies for his Ummah that he delivered the message and that they stood upright upon it.",
+          "interpretations": [],
+          "motif": "balance_to_zero",
+          "analogy": "Like a mentor commending his outstanding students on a witnessed day of honor.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "ويكون الرسول في الآخرة -كذلك- شهيدًا عليكم أنَّه بلَّغكم رسالة ربه",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "And they did not",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "جَعَلْنَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "We legislated",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْقِبْلَةَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The previous qiblah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلَّتِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Which",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "كُنتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Toward which you used to pray",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "عَلَيْهَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Namely Bayt al-Maqdis",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "إِلَّا",
+          "role": "Restriction / Exclusivity",
+          "focus": false,
+          "gloss": "Except for a profound wisdom, namely",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "لِنَعْلَمَ",
+          "role": "other",
+          "focus": true,
+          "simple": "So that it becomes manifest in reality upon which recompense is based.",
+          "deep": "A divine test so that Allah distinguishes the sincere follower of the Messenger from the wavering hypocrite who follows his whims.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "Like a surprise test to separate the sincerely devoted from the mere pretender.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إلا ليظهر ما علمناه في الأزل؛ علما يتعلق به الثواب والعقاب لنميز مَن يتبعك ويطيعك ويستقبل معك حيث توجهت، ومَن هو ضعيف الإيمان فينقلب مرتدًا عن دينه لشكه ونفاقه",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 21,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Which",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "يَتَّبِعُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Complies and obeys",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "ٱلرَّسُولَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The Prophet (peace and blessings be upon him)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "مِمَّن",
+          "role": "other",
+          "focus": false,
+          "gloss": "Than one who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "يَنقَلِبُ",
+          "role": "other",
+          "focus": true,
+          "simple": "Turns back and apostatizes from his religion out of doubt and hypocrisy.",
+          "deep": "A portrayal of the hypocrite's failure—collapsing at the very first change in devotional commands and turning back on his heels.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Like someone fleeing backward in retreat the moment the test intensifies.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إلا ليظهر ما علمناه في الأزل؛ علما يتعلق به الثواب والعقاب لنميز مَن يتبعك ويطيعك ويستقبل معك حيث توجهت، ومَن هو ضعيف الإيمان فينقلب مرتدًا عن دينه لشكه ونفاقه",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "عَلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Over",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "عَقِبَيْهِ ۚ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Upon the backs of his feet, in utter loss",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "وَإِن",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "And indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "كَانَتْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "This event and the change of qiblah was",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "لَكَبِيرَةً",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "Hard and heavy upon souls lacking certainty.",
+          "deep": "Changing the qiblah was very difficult for anyone whose heart lacked firm faith, whereas it was easy for the righteous.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": "Like a heavy load that only a person of solid strength can lift.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "وإن هذه الحال التي هي تحول المسلم في صلاته من استقبال بيت المقدس إلى استقبال الكعبة لثقيلة شاقة إلا على الذين هداهم الله ومنّ عليهم بالإيمان والتقوى",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 31,
+          "text": "إِلَّا",
+          "role": "Exception",
+          "focus": false,
+          "gloss": "Except",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 32,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Over",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 33,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The believers whom",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 34,
+          "text": "هَدَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "Guided and made steadfast",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 35,
+          "text": "ٱللَّهُ ۗ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; the Guide who makes steadfast the hearts of His allies.",
+          "deep": "Steadfastness during trials and complete guidance are a gift from Allah to whoever purifies his intention and complies with His law.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "وإن هذه الحال التي هي تحول المسلم في صلاته من استقبال بيت المقدس إلى استقبال الكعبة لثقيلة شاقة إلا على الذين هداهم الله ومنّ عليهم بالإيمان والتقوى",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 36,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "And they did not",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 37,
+          "text": "كَانَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "It would never be the way of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 38,
+          "text": "ٱللَّهُ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; the Appreciative who never wastes the reward of doers of good.",
+          "deep": "Part of His perfect justice and mercy is that He never wastes a righteous deed performed by a believer in compliance with His prior command.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 39,
+          "text": "لِيُضِيعَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "To invalidate or waste",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 40,
+          "text": "إِيمَـٰنَكُمْ ۚ",
+          "role": "Genitive construct (Idafah)",
+          "focus": true,
+          "simple": "Your previous prayers toward Bayt al-Maqdis before the change.",
+          "deep": "Prayer was called 'iman' (faith) because it is its greatest practical pillar; Allah reassured believers that their previous prayers are accepted with full reward.",
+          "interpretations": [
+            {
+              "view": "'Your faith' means your prayers toward Bayt al-Maqdis before that",
+              "scholar": "Ibn Kathir and a group of scholars",
+              "source_book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ],
+          "motif": "dua_hands_ascend",
+          "analogy": "Like a balance safely stored in a guaranteed vault from which not a single coin is lost.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 41,
+          "text": "إِنَّ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 42,
+          "text": "ٱللَّهَ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; Possessor of majesty, honor, and vast mercy.",
+          "deep": "Characterized by perfect kindness, mercy, and compassion toward His believing servants.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 43,
+          "text": "بِٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Toward all mankind",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 44,
+          "text": "لَرَءُوفٌۭ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "Intensely compassionate and tender—the most delicate form of mercy.",
+          "deep": "One of Allah's Beautiful Names; He wards off hardships from His servants and makes paths of worship and obedience easy for them.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 45,
+          "text": "رَّحِيمٌۭ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "Vastly Merciful toward the believers, rewarding them for their faith.",
+          "deep": "One of Allah's Beautiful Names; He pours His mercy upon His allies in this world and the Hereafter and guides them to the straightest path.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم",
+              "excerpt_translation": {
+                "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 144,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَدْ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Has indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "نَرَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "We know and see",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "تَقَلُّبَ",
+          "role": "other",
+          "focus": true,
+          "simple": "The frequent turning and gazing of your face toward the sky in longing for revelation.",
+          "deep": "The Prophet kept turning his face toward the sky awaiting Jibril's descent with the command to face the noble Ka'bah, the qiblah of Ibrahim.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "Like a longing lover gazing repeatedly toward the window of hope awaiting glad tidings.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:144",
+              "excerpt": "كثرة تردده في جميع جهاته, شوقا وانتظارا لنزول الوحي باستقبال الكعبة",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "وَجْهِكَ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Your noble face and gaze",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "In the directions of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلسَّمَآءِ ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The sky, the source from which revelation descends",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "فَلَنُوَلِّيَنَّكَ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "We will surely turn you decisively under Our care.",
+          "deep": "The lam and nun emphasize the divine promise—out of Allah's favor and honor for His Prophet by fulfilling his hope and answering his wish.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Like a generous response fulfilling the wish of a devoted son in the blink of an eye.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "قِبْلَةًۭ",
+          "role": "Indefiniteness for magnification",
+          "focus": false,
+          "gloss": "A noble, blessed qiblah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَرْضَىٰهَا ۚ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Which you love and desire—namely the Ka'bah, the qiblah of Ibrahim.",
+          "deep": "Divine honor for His Messenger (peace and blessings be upon him): Allah approved for him the qiblah he loved, for it is the oldest House and the qiblah of his forefather Al-Khalil.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "Like returning to the origin and the Ancient House for which souls yearn.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "فَوَلِّ",
+          "role": "Command (Imperative)",
+          "focus": true,
+          "simple": "A decisive command to turn the face toward the Ka'bah in prayer.",
+          "deep": "The fa' denotes prompt compliance: a binding command to the Messenger to turn immediately from Bayt al-Maqdis toward the Sacred Mosque.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "Like the signal to steer the helm straight toward the steady harbor.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَجْهَكَ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Your face",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "شَطْرَ",
+          "role": "Adverbial (time/place)",
+          "focus": true,
+          "simple": "Toward the direction and facing of the noble Ka'bah.",
+          "deep": "Shatr means direction and facing: whoever sees the Ka'bah directly faces its exact structure, and whoever is distant faces its direction.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "Like calibrating a compass needle accurately toward the true pole.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "ٱلْمَسْجِدِ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "The Mosque",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "ٱلْحَرَامِ ۚ",
+          "role": "Attribute / Adjective",
+          "focus": false,
+          "gloss": "The Sacred, in Makkah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَحَيْثُ",
+          "role": "Adverbial (time/place)",
+          "focus": false,
+          "gloss": "And in whatever place",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "What",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "كُنتُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "You may be—on land or sea, east or west",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "فَوَلُّوا۟",
+          "role": "Command (Imperative)",
+          "focus": false,
+          "gloss": "Then all of you turn",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "وُجُوهَكُمْ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Your faces in your prayers",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "شَطْرَهُۥ ۗ",
+          "role": "Adverbial (time/place)",
+          "focus": false,
+          "gloss": "Toward it, to unify the direction of the Ummah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَإِنَّ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "And indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The Jewish rabbis and Christian scholars who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "أُوتُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Were given knowledge of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The Torah and the Gospel",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "لَيَعْلَمُونَ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "Know with certainty from their scriptures that your change of qiblah is true.",
+          "deep": "Emphasized by the lam and nun of emphasis: the People of the Book know from the revelation they hold that the Final Prophet will turn to Ibrahim's qiblah.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "Like a notary holding in his hands the original registry that matches reality completely.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وإن الذين أعطاهم الله علم الكتاب من اليهود والنصارى لَيعلمون أن تحويلك إلى الكعبة هو الحق الثابت في كتبهم",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "أَنَّهُ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "That the turning toward the Ka'bah is",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "ٱلْحَقُّ",
+          "role": "Definiteness",
+          "focus": false,
+          "gloss": "The established truth",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "مِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "رَّبِّهِمْ ۗ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Their Creator and Legislator of their rulings",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "And they did not",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "ٱللَّهُ",
+          "role": "Name of Allah",
+          "focus": true,
+          "simple": "The Name of Majesty; the All-Knowing encompassing everything they do.",
+          "deep": "A warning and threat: Allah is fully aware of their scheming and false objections and will recompense them for it.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 32,
+          "text": "بِغَـٰفِلٍ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "Neither heedless nor unaware, but rather recording their deeds.",
+          "deep": "Emphasized by 'bi' to negate heedlessness from Allah, for He watches over their concealment of truth and evil intentions.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "Like a precision camera recording every movement without interruption.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك",
+              "excerpt_translation": {
+                "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 33,
+          "text": "عَمَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Of what",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 34,
+          "text": "يَعْمَلُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "What they do of sowing doubt and stubbornness",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 145,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَئِنْ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "And by Allah, even if",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "أَتَيْتَ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "You came with and presented",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Those who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أُوتُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "Were given",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The Torah and the Gospel",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "بِكُلِّ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Every",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ءَايَةٍۢ",
+          "role": "Indefiniteness for variety",
+          "focus": false,
+          "gloss": "Proof, evidence, and miracle",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "مَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "What",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَبِعُوا۟",
+          "role": "other",
+          "focus": true,
+          "simple": "They will never follow your qiblah out of stubbornness, arrogance, and obstinacy.",
+          "deep": "Clarifying the cause of their disbelief: their refusal is not due to any lack of proofs, but due to whims, stubbornness, and pride.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "Like someone deliberately shutting his eyes in broad daylight and denying the existence of the sun.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "ولئن جئتَ -أيها الرسول- الذين أُعطوا التوراة والإنجيل بكل حجة وبرهان على أن توجُّهك إلى الكعبة في الصلاة هو الحق من عند الله، ما تبعوا قبلتك عنادًا واستكبارًا",
+              "excerpt_translation": {
+                "text": "Even if you were to bring every proof to those who have been given the Scripture, they would not follow your prayer direction, nor would you follow their prayer direction; nor would any of them follow the prayer direction of the other. However, if you were to follow their desires after the knowledge that has come to you, then you would surely be among the wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "قِبْلَتَكَ ۚ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "The noble Ka'bah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَمَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "And they did not",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "أَنتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "You, O Prophet",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "بِتَابِعٍۢ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "Cutting off all false hopes: you will never follow their abrogated qiblah.",
+          "deep": "Settling clear distinction and cutting off the People of the Book's hopes that the Prophet would return to their qiblah after Allah finalized His command.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "Like an impregnable fortress that never lowers its banner no matter how other parties try.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وما أنت بتابع قبلتهم مرة أخرى، وما بعضهم بتابع قبلة بعض",
+              "excerpt_translation": {
+                "text": "Even if you were to bring every proof to those who have been given the Scripture, they would not follow your prayer direction, nor would you follow their prayer direction; nor would any of them follow the prayer direction of the other. However, if you were to follow their desires after the knowledge that has come to you, then you would surely be among the wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "قِبْلَتَهُمْ ۚ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "Their false qiblah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "And they did not",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "بَعْضُهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "Some of their factions, such as the division between Jews and Christians",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "بِتَابِعٍۢ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "A follower of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "قِبْلَةَ",
+          "role": "Genitive construct (Idafah)",
+          "focus": false,
+          "gloss": "The qiblah of",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "بَعْضٍۢ ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Another, due to their rivalry and conflicting whims",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "وَلَئِنِ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "And if indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "ٱتَّبَعْتَ",
+          "role": "Condition",
+          "focus": false,
+          "gloss": "You agreed with and walked behind",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "أَهْوَآءَهُم",
+          "role": "other",
+          "focus": true,
+          "simple": "Their false opinions born of whim rather than guidance.",
+          "deep": "He called them 'whims' (ahwa') because they are personal desires and sectarian fanaticism devoid of proof or divine revelation.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Like a deceptive mirage followed by a thirsty traveler in the desert that leads him to ruin.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام",
+              "excerpt_translation": {
+                "text": "Even if you were to bring every proof to those who have been given the Scripture, they would not follow your prayer direction, nor would you follow their prayer direction; nor would any of them follow the prayer direction of the other. However, if you were to follow their desires after the knowledge that has come to you, then you would surely be among the wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "مِّنۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "بَعْدِ",
+          "role": "Adverbial (time/place)",
+          "focus": false,
+          "gloss": "After",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "What",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "جَآءَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Has come to you",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "From",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "ٱلْعِلْمِ ۙ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Decisive revelation and certainty",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "إِنَّكَ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Indeed You",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "إِذًۭا",
+          "role": "other",
+          "focus": false,
+          "gloss": "In that case",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "لَّمِنَ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "Surely among",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 32,
+          "text": "ٱلظَّـٰلِمِينَ",
+          "role": "Attribute / Adjective",
+          "focus": true,
+          "simple": "Those who wrong themselves by abandoning truth and following whims.",
+          "deep": "A warning to the entire Ummah against going along with people of falsehood in their religion after proof has been established and truth made clear.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "Like someone leaving bright light to stumble in darkness, bringing harm upon himself.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام",
+              "excerpt_translation": {
+                "text": "Even if you were to bring every proof to those who have been given the Scripture, they would not follow your prayer direction, nor would you follow their prayer direction; nor would any of them follow the prayer direction of the other. However, if you were to follow their desires after the knowledge that has come to you, then you would surely be among the wrongdoers.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/145",
+                "level": "meanings"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 146,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Those who",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَـٰهُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "We gave them",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "The Torah and the Gospel, among their scholars",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يَعْرِفُونَهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "Recognize the Prophet and his truthfulness through his descriptions mentioned in their books.",
+          "deep": "Certain knowledge with no doubt: they recognize the Prophet by his traits, description, and place of emergence just as a man recognizes his own son among people.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "Like a genetic fingerprint that distinguishes a son from everyone else without the slightest confusion.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:146",
+              "excerpt": "الذين أعطيناهم التوراة والإنجيل من أحبار اليهود وعلماء النصارى يعرفون أنَّ محمدًا صلى الله عليه وسلم رسول الله بأوصافه المذكورة في كتبهم، مثل معرفتهم أبنائهم",
+              "excerpt_translation": {
+                "text": "Those to whom We gave the Scripture recognize him [i.e., the Prophet] as they recognize their own sons, yet a group of them conceals the truth knowingly[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/146",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "كَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "Just as",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَعْرِفُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "They recognize with certainty",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أَبْنَآءَهُمْ ۖ",
+          "role": "Genitive construct (Idafah)",
+          "focus": true,
+          "simple": "Just like their certainty and complete recognition of their own sons.",
+          "deep": "Giving an example of the strongest sensory and emotional recognition: a father never mistakes his own son among thousands of children due to the clarity of his features.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "Like someone spotting his son amid a massive crowd and recognizing him instantly without hesitation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:146",
+              "excerpt": "كما تيقنوا أبناءهم بحيث لا يشتبهون عليهم بغيرهم",
+              "excerpt_translation": {
+                "text": "Those to whom We gave the Scripture recognize him [i.e., the Prophet] as they recognize their own sons, yet a group of them conceals the truth knowingly[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/146",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَإِنَّ",
+          "role": "Emphasis",
+          "focus": false,
+          "gloss": "And indeed",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "فَرِيقًۭا",
+          "role": "Indefiniteness for variety",
+          "focus": false,
+          "gloss": "A large faction and group",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "Of their scholars",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "لَيَكْتُمُونَ",
+          "role": "Emphasis",
+          "focus": true,
+          "simple": "Deliberately conceal the testimony and the truth out of malice.",
+          "deep": "The crime of deliberate concealment despite decisive knowledge: they hid the Prophet's description and qiblah out of envy from within themselves.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "Like a witness hiding a document of acquittal while knowing with complete certainty that the wronged man is innocent.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:146",
+              "excerpt": "وإن فريقًا منهم ليكتمون الحق وهم يعلمون صِدْقه، وثبوت أوصافه",
+              "excerpt_translation": {
+                "text": "Those to whom We gave the Scripture recognize him [i.e., the Prophet] as they recognize their own sons, yet a group of them conceals the truth knowingly[1].",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/146",
+                "level": "meanings"
+              }
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَقَّ",
+          "role": "Definiteness",
+          "focus": false,
+          "gloss": "The matter of prophethood and the qiblah",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "وَهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "While they",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "يَعْلَمُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "While they know his truthfulness and the certainty of his prophethood",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "What is the great wisdom behind changing the qiblah to the Ka'bah, and how was the Muslim Ummah distinguished in this shift?",
+    "options": [
+      {
+        "text": "The change was merely a formal geographic shift with no trial or sifting of the believers' ranks.",
+        "correct": false
+      },
+      {
+        "text": "A test of the believers' obedience and steadfastness, and an honor for the Ummah by making it a middle, choicest, just nation—witnesses over all other nations.",
+        "correct": true
+      },
+      {
+        "text": "The change came to satisfy the wishes of the People of the Book and align with their qiblah in prayer.",
+        "correct": false
+      },
+      {
+        "text": "The Muslims' previous prayers toward Bayt al-Maqdis were invalid and their reward wasted.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "Inspect the verses to see the miraculous foretelling of the fools' objection, the crowning of the Ummah with balanced justice (wasatiyyah), and the People of the Book's complete recognition of the Prophet.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 142,
+        "word": "سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ",
+        "label": "Miraculously foretelling the objectors' doubt and the decisive reply that all dominion belongs to Allah.",
+        "motif": "justice_scale"
+      },
+      {
+        "position": 4,
+        "ayah": 143,
+        "word": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ وَسَطًۭا",
+        "label": "The greatest badge of honor for the Ummah: justice, excellence, and bearing witness over the nations.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 40,
+        "ayah": 143,
+        "word": "وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَـٰنَكُمْ",
+        "label": "Divine glad tidings preserving the reward of the believers' previous prayers toward Bayt al-Maqdis.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 4,
+        "ayah": 146,
+        "word": "يَعْرِفُونَهُۥ كَمَا يَعْرِفُونَ أَبْنَآءَهُمْ",
+        "label": "Exposing the People of the Book's certainty of Muhammad's prophethood (peace and blessings be upon him)—like their certainty of their own sons—despite concealing the truth.",
+        "motif": "allah_rope"
+      }
+    ],
+    "salvation": {
+      "action": "Total surrender to Allah's command and compliance with His law wherever He directs us, and taking pride in the balance and justice of this blessed Ummah.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "2:143",
+          "excerpt": "إنما حولناكم إلى قبلة إبراهيم ، عليه السلام ، واخترناها لكم لنجعلكم خيار الأمم ، لتكونوا يوم القيامة شهداء على الأمم",
+          "excerpt_translation": {
+            "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:142",
+          "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا",
+          "excerpt_translation": {
+            "text": "The foolish among the people will say, “What has turned them away from the prayer direction they used to face[1]?” Say, “To Allah belong the east and west. He guides whom He wills to a straight path.”",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/142",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "qiblah_pivot",
+      "trigger": "فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ",
+      "explanation": "Sensing the unity of direction and alignment of monotheists' hearts toward the Ka'bah in their prayers across the globe.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:144",
+          "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها",
+          "excerpt_translation": {
+            "text": "We see the turning of your face [O Prophet] towards heaven[1]; We will surely make you turn towards a prayer direction that will please you. So turn your face towards the Sacred Mosque [in Makkah], and wherever you are, turn your faces towards it. Those who were given the Scripture know well that this is the truth from their Lord, and Allah is not unaware of what they do.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/144",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "wasatiyyah_shield",
+      "trigger": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ",
+      "explanation": "Holding fast to the light of Islamic justice and balance (wasatiyyah) that saves from the peril of excess and negligence.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:143",
+          "excerpt": "أي: عدلا خيارا، وما عدا الوسط, فأطراف داخلة تحت الخطر، فجعل الله هذه الأمة, وسطا في كل أمور الدين",
+          "excerpt_translation": {
+            "text": "Thus We made you a balanced nation, so that you may be witnesses over mankind and the Messenger a witness over you. We did not change your former direction of prayer [to the Ka‘bah] except to distinguish those who would follow the Messenger from those who would turn back on their heels. It was surely burdensome except for those whom Allah guided. Allah would never let your [acts of] faith go to waste, for Allah is Most Gracious and Most Merciful to all people.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/143",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ]
+}

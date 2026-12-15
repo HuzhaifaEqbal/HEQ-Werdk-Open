@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "motifs_version": 1,
+  "updated_at": "2026-11-09T17:00:00Z",
+  "cdn_base_url": "",
+  "notes": "When uploading files to BunnyCDN, place the folder URL in cdn_base_url or in the HEQ_LENS_CDN_URL environment variable on Render, and increment the version number by 1 so the app downloads updates automatically."
+}

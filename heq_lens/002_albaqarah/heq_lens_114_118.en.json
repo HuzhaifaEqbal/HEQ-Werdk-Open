@@ -1,0 +1,2593 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "Al-Baqarah",
+  "range": "114-118",
+  "journey": {
+    "opening_question": "How did this passage combine protecting mosques, absolute transcendence of Allah, and refuting the doubts of the obstinate?",
+    "options": [
+      "By criminalizing barring people from mosques, declaring the vastness of Allah's dominion on earth, declaring Him free of having a son, affirming His absolute power through the word 'Be', and refuting the proposals of the ignorant.",
+      "By permitting polytheists to demolish mosques if it serves commercial peace.",
+      "By affirming that Allah has a son among the angels who helps Him manage the movement of the sun and moon.",
+      "By granting every miracle proposed by the obstinate to force them into belief."
+    ],
+    "correct_index": 0,
+    "glasses_line": "The lens shines a spotlight on the majesty of tawhid and the safeguarding of its rites: supreme condemnation of anyone who disables Allah's mosques, paired with affirming the vastness of Allah's bounty and dominion, declaring the Divine Essence transcendent above any son or partner, demonstrating absolute power through 'Be, and it is,' and exposing the similarity of deniers' hearts across history.",
+    "inspect": [
+      {
+        "point": "The Greatest Wrongdoing: Barring Allah's Mosques and Striving for Their Ruin",
+        "ayah_ref": "2:114",
+        "explanation": "Severe condemnation of whoever disables Allah's houses—physically through demolition or spiritually by preventing prayer—and declaring their recompense of worldly disgrace and tremendous punishment in the Hereafter.",
+        "motif": "four_pillars"
+      },
+      {
+        "point": "The Vastness of Allah's Dominion and the Comprehensiveness of the Qiblah",
+        "ayah_ref": "2:115",
+        "explanation": "The entire earth belongs to Allah, east and west; wherever the believer turns by Allah's command, there is His Face and pleasure, and Allah is All-Encompassing, All-Knowing of His servants and the ease of their law.",
+        "motif": "four_pillars"
+      },
+      {
+        "point": "Declaring Allah Transcendent Above Having a Son Through the Proof of Dominion and Submission",
+        "ayah_ref": "2:116",
+        "explanation": "Refuting the fabrication of taking a son through absolute glorification (tasbih); for all beings in the heavens and earth are owned servants devoutly obedient and subject to His mastery and governance.",
+        "motif": "four_pillars"
+      },
+      {
+        "point": "Originator of the Heavens and the Immediate Effect of 'كُن فَيَكُونُ'",
+        "ayah_ref": "2:117-118",
+        "explanation": "Originating the cosmos without any prior model, executing His will by the word of creation, and exposing the resemblance of obstinate hearts demanding impossibilities despite clear signs for those of certainty.",
+        "motif": "four_pillars"
+      }
+    ],
+    "salvation": {
+      "action": "Venerating Allah's mosques, populating them with His remembrance and protecting them, declaring Allah free of every imperfection and partner, having complete certainty in His absolute power, and submitting the heart to His clear signs.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:114",
+          "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+          "excerpt_translation": {
+            "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:117",
+          "excerpt": "ه قد أتقنهما وأحسنهما على غير مثال سبق. { وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ } فلا يستعصى عليه, ولا يمتنع منه.",
+          "excerpt_translation": {
+            "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "Criminalizing the Ruin of Mosques and Declaring Their Disgrace",
+      "trigger_text": "وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَـٰجِدَ ٱللَّهِ أَن يُذْكَرَ فِيهَا ٱسْمُهُۥ وَسَعَىٰ فِى خَرَابِهَآ",
+      "explanation": "Establishing that the gravest crime and ugliest wrongdoing is attacking Allah's houses through obstruction and ruin, and warning wrongdoers of humiliation and punishment.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:114",
+          "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+          "excerpt_translation": {
+            "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:114",
+          "excerpt": "لا أحد أظلم من الذين مَنَعُوا ذِكْرَ الله في المساجد من إقام الصلاة، وتلاوة القرآن، ونحو ذلك، وجدُّوا في تخريبها بالهدم أو",
+          "excerpt_translation": {
+            "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Affirming Allah's Ownership of All Directions and the Vastness of Facilitation",
+      "trigger_text": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌۭ",
+      "explanation": "Establishing that the east and west of the earth belong to Allah, and wherever a servant turns in his prayer by his Lord's command, he is connected to Allah's bounty and noble Face.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:115",
+          "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان مالكا لها, كان مالكا لكل الجه",
+          "excerpt_translation": {
+            "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:115",
+          "excerpt": "غروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الله لكم فإنكم مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعال",
+          "excerpt_translation": {
+            "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Declaring the Divine Essence Transcendent Above a Son Through Universal Ownership",
+      "trigger_text": "وَقَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًۭا ۗ سُبْحَـٰنَهُۥ ۖ بَل لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ كُلٌّۭ لَّهُۥ قَـٰنِتُونَ",
+      "explanation": "Invalidating the polytheistic claim of a son, and declaring Allah's absolute transcendence by the proof that everything in the cosmos consists of owned servants humbly submitted in servitude.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:116",
+          "excerpt": "هود والنصارى والمشركون, وكل من قال ذلك: { اتَّخَذَ اللَّهُ وَلَدًا } فنسبوه إلى ما لا يليق بجلاله, وأساءوا كل الإساءة, وظلموا أنفسهم. وهو - تعالى - صابر على ذلك منهم, قد حلم",
+          "excerpt_translation": {
+            "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:116",
+          "excerpt": "وقالت اليهود والنصارى والمشركون: اتخذ الله لنفسه ولدًا، تنزَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيد",
+          "excerpt_translation": {
+            "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "action": "Establishing Perfection of Origination and the Command 'كُن فَيَكُونُ'",
+      "trigger_text": "بَدِيعُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ وَإِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+      "explanation": "Demonstrating the absolute nature of divine power in originating creation and executing will by the complete word of creation without need for material causes.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:117",
+          "excerpt": "ثم قال: { بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ } أي: خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق. { وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُ",
+          "excerpt_translation": {
+            "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:117",
+          "excerpt": "و خالق السموات والأرض على غير مثال سبق. وإذا قدَّر أمرًا وأراد كونه فإنما يقول له: «كن» فيكون.",
+          "excerpt_translation": {
+            "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+            "source": "QuranEnc.com",
+            "work": "English Translation - Rowwad Translation Center",
+            "version": "1.0.22",
+            "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "ayah": 114,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَمَنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Rhetorical question of denial meaning 'no one'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَظْلَمُ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "book_guidance",
+          "simple": "No one is more unjust, criminal, or aggressive than one who dares to attack Allah's houses.",
+          "deep": "Superlative form indicating the utmost extreme of wrongdoing; preventing the worship of Allah in His houses is among the worst forms of barring from Allah's path and warring against Him.",
+          "gloss": null,
+          "analogy": "Like someone who cuts the pure drinking-water pipes to a besieged city to deprive everyone of life.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لا أحد أظلم من الذين مَنَعُوا ذِكْرَ الله في المساجد من إقام الصلاة، وتلاوة القرآن، ونحو ذلك، وجدُّوا في تخريبها بالهدم أو",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِمَّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Concerning what",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مَّنَعَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Barred, deprived, and obstructed",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "مَسَـٰجِدَ",
+          "focus": true,
+          "role": "other",
+          "motif": "prayer_prostration",
+          "simple": "Allah's houses built for establishing prayer, remembrance, and worship.",
+          "deep": "Mosques are the most beloved places on earth to Allah; attributing them to Him honors them and signals their immense sanctity and the gravity of assaulting them.",
+          "gloss": null,
+          "analogy": "Like safe oases dedicated to tranquility into which international law forbids bringing conflict.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لا أحد أظلم من الذين مَنَعُوا ذِكْرَ الله في المساجد من إقام الصلاة، وتلاوة القرآن، ونحو ذلك، وجدُّوا في تخريبها بالهدم أو",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, Lord of the worlds, to whom the mosques are attributed in honor and veneration.",
+          "deep": "Attributing mosques to Allah demands safeguarding, purifying, and populating them with His remembrance; assaulting them is assaulting His sanctuary.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لا أحد أظلم من الذين مَنَعُوا ذِكْرَ الله في المساجد من إقام الصلاة، وتلاوة القرآن، ونحو ذلك، وجدُّوا في تخريبها بالهدم أو",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The infinitival 'an'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "يُذْكَرَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Is worshiped, declared One, and glorified",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Inside the revered mosques",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱسْمُهُۥ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "prayer_prostration",
+          "simple": "Allah's great, blessed Name—the purpose of building mosques is to elevate His remembrance.",
+          "deep": "Mentioning Allah's Name encompasses tawhid, prayer, Quran recitation, and glorification—it is the soul of mosques and their true flourishing.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لا أحد أظلم من الذين مَنَعُوا ذِكْرَ الله في المساجد من إقام الصلاة، وتلاوة القرآن، ونحو ذلك، وجدُّوا في تخريبها بالهدم أو الإغلاق،",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَسَعَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Strove and exerted his effort",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "فِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In the matter and plotting of",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "خَرَابِهَآ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "prayer_prostration",
+          "simple": "Ruining them physically through demolition, or spiritually by barring worshipers and shutting them down.",
+          "deep": "Physical ruin is demolishing their structure, and spiritual ruin is disabling their function and barring those who remember Allah—both are the gravest corruption on earth.",
+          "gloss": null,
+          "analogy": "Like extinguishing or demolishing a coastal lighthouse so ships crash against the rocks and sink in darkness.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خَرَابِهَا } الحسي والمعنوي، فالخراب الحسي: هدمها وتخريبها, وتقذيرها، والخراب المعنوي: منع الذاكري",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "ن إقام الصلاة، وتلاوة القرآن، ونحو ذلك، وجدُّوا في تخريبها بالهدم أو الإغلاق، أو بمنع المؤمنين منها. أولئك الظالمون ما كان ينبغي لهم أن يدخل",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Demonstrative pronoun referring to these aggressors",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Particle of negation carrying the sense of prohibition",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "كَانَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A defective past-tense verb",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "It was not fitting nor appropriate for them",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The infinitival 'an'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "يَدْخُلُوهَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To enter those noble mosques",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "إِلَّا",
+          "focus": true,
+          "role": "Exception",
+          "motif": "exception_door",
+          "simple": "Restriction and exception establishing the awe due to mosques and the humiliation of aggressors.",
+          "deep": "Particle of restriction; requiring that aggressors do not enter mosques except humbled, fearful, and dreading the might and authority of the Muslims.",
+          "gloss": null,
+          "analogy": "Like a criminal who stands in a courtroom only with bowed head, trembling in awe of judicial authority.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لهدم أو الإغلاق، أو بمنع المؤمنين منها. أولئك الظالمون ما كان ينبغي لهم أن يدخلوا المساجد إلا على خوف وَوَجَلٍ من العقوبة، لهم بذلك صَغار وفضيحة في الدنيا، ولهم",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "خَآئِفِينَ ۚ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "heart_faith",
+          "simple": "Apprehensive and trembling from the strength of the believers and the punishment of Allah.",
+          "deep": "A prophetic glad tiding that mosques will be honored and their people victorious, so no aggressor will dare enter them except anxiously and in terror.",
+          "gloss": null,
+          "analogy": "Like a thief sneaking in while trembling with fear that his crime will be exposed at any moment.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لهدم أو الإغلاق، أو بمنع المؤمنين منها. أولئك الظالمون ما كان ينبغي لهم أن يدخلوا المساجد إلا على خوف وَوَجَلٍ من العقوبة، لهم بذلك صَغار وفضيحة في الدنيا، ولهم",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For these aggressive wrongdoers",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "فِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In the worldly life",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "ٱلدُّنْيَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The immediate abode of living",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "خِزْىٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "creation_many",
+          "simple": "Humiliation, exposure, belittlement, and disgrace that befalls them before creation.",
+          "deep": "Disgrace (khizy) is an immediate worldly punishment—through defeat, captivity, conquest, stripping their prestige, and breaking their power.",
+          "gloss": null,
+          "analogy": "Like public infamy that hounds a violator of sacred sites, casting him down in the eyes of all people.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لمساجد إلا على خوف وَوَجَلٍ من العقوبة، لهم بذلك صَغار وفضيحة في الدنيا، ولهم في الآخرة عذاب شديد.",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "وَلَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And stored up for them as a fitting recompense",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "فِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In the Abode of Return",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "ٱلْـَٔاخِرَةِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The Day of Reckoning and Great Recompense",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "عَذَابٌ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Lasting punishment and exemplary torment",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "عَظِيمٌۭ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "warning_flame",
+          "simple": "The tremendous torment of Hellfire that neither ceases nor is lightened for them.",
+          "deep": "The magnitude of the punishment matches the magnitude of the crime; whoever opposes Allah's houses will be made to taste tremendous, enduring torment in the Fire.",
+          "gloss": null,
+          "analogy": "Like a colossal raging blaze that spares nothing, leaves nothing, and whose flames never subside.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:114",
+              "excerpt": "لمساجد إلا على خوف وَوَجَلٍ من العقوبة، لهم بذلك صَغار وفضيحة في الدنيا، ولهم في الآخرة عذاب شديد.",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:114",
+              "excerpt": "أي: لا أحد أظلم وأشد جرما, ممن منع مساجد الله, عن ذكر الله فيها, وإقامة الصلاة وغيرها من الطاعات. { وَسَعَى } أي: اجتهد وبذل وسعه { فِي خ",
+              "excerpt_translation": {
+                "text": "Who does greater wrong than the one who prevents Allah’s name from being mentioned in His mosques and strives for their destruction? Such people do not deserve to enter them except in fear[1]. There is a disgrace for them in this world and a great punishment in the Hereafter.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/114",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 115,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلِلَّهِ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty; fronting the prepositional phrase conveys His exclusive ownership of all directions.",
+          "deep": "The Absolute Owner of the entire universe; no direction confines Him, and if aggressors block one mosque, the entire earth belongs to Allah as a place of prayer and purification.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "ولله جهتا شروق الشمس وغروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الل",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان مالكا لها, كان مالكا لكل الجه",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلْمَشْرِقُ",
+          "focus": true,
+          "role": "other",
+          "motif": "dawn_split",
+          "simple": "The direction of rising lights and the rising of the sun and celestial bodies.",
+          "deep": "Singling out the east and west because they are the horizons of signs and lights; their Owner owns every direction and all between them.",
+          "gloss": null,
+          "analogy": "Like the grand gateway of dawn that overflows with light, flooding the horizon with life and hope.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان مالكا لها, كان مالكا لكل الجه",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "ولله جهتا شروق الشمس وغروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الل",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "وَٱلْمَغْرِبُ ۚ",
+          "focus": true,
+          "role": "Conjunction",
+          "motif": "divine_name_glow",
+          "simple": "The direction of sunset, paired for contrast and to encompass all directions.",
+          "deep": "Cosmic encompassment; all directions are subjected to Him, so no believer is ever cramped for a place of prayer anywhere on the face of the earth.",
+          "gloss": null,
+          "analogy": "Like the western gateway that closes the cycle of day to begin the sign of night and serenity.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان مالكا لها, كان مالكا لكل الجه",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "ولله جهتا شروق الشمس وغروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الل",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "فَأَيْنَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Jussive conditional noun of place",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "تُوَلُّوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "prayer_prostration",
+          "simple": "You turn your faces in prayer by Allah's command and pleasure.",
+          "deep": "Facing in prayer—whether traveling on a mount, when the qiblah is unclear, or when it is changed by Allah's command.",
+          "gloss": null,
+          "analogy": "Like a passenger on a ship that turns wherever it sails while remaining connected to the beacon of safety.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "غروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الله لكم فإنكم مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعال",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فَثَمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Then there and in that direction",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "وَجْهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "kaaba_pillars",
+          "simple": "Allah's qiblah, His pleasure, and His noble Face as befits His Majesty.",
+          "deep": "Affirming the attribute of the Face for Allah the Exalted without likening or asking how, as well as His qiblah toward which He commanded turning in pursuit of His pleasure.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "غروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الله لكم فإنكم مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعال",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهِ ۚ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the One intended in worship and turned to in supplication.",
+          "deep": "Attributing the Face to Allah magnifies the goal; all prayers and acts of worship culminate in Him alone, with no partner.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "غروبها وما بينهما، فهو مالك الأرض كلها. فأي جهة توجهتم إليها في الصلاة بأمر الله لكم فإنكم مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعال",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "إِنَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Particle of emphasis and accusative governance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, Possessor of absolute vastness and universal mercy for His servants.",
+          "deep": "The Lord who made things easy for His allies, placing no hardship upon them in their religion, expanding for them their place of prayer and qiblah.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعالهم، لا يغيب عنه منها شيء.",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَٰسِعٌ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "repentance_dawn",
+          "simple": "One of the Names of Allah, Vast in bounty, mercy, forgiveness, and facilitation.",
+          "deep": "An attribute of all-encompassing divine vastness; He encompasses His creation with His giving and ease, never burdening them with what is unbearable.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعالهم، لا يغيب عنه منها شيء.",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلِيمٌۭ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "heart_seal_veil",
+          "simple": "One of the Names of Allah, All-Knowing of your prayers, intentions, and the orientations of your hearts.",
+          "deep": "An attribute of complete knowledge; He knows the sincerity of your turning and your striving to face His qiblah, and rewards you for your obedience and intention.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:115",
+              "excerpt": "مبتغون وجهه، لم تخرجوا عن ملكه وطاعته. إن الله واسع الرحمة بعباده، عليم بأفعالهم، لا يغيب عنه منها شيء.",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:115",
+              "excerpt": "أي: { وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ } خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان",
+              "excerpt_translation": {
+                "text": "To Allah belong the east and the west; wherever you turn, there is the Face of Allah[1]. For Allah is All-Encompassing, All-Knowing.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/115",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 116,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَقَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The polytheists, Jews, and Christians fabricated",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱتَّخَذَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "They claimed and falsely fabricated against Him",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the One, the Eternal Refuge, transcendent above having a child, a parent, or a partner.",
+          "deep": "The True Deity who has no likeness or peer; they attributed a son to Him in grave fabrication and slander—exalted is Allah far above that.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:116",
+              "excerpt": "هود والنصارى والمشركون, وكل من قال ذلك: { اتَّخَذَ اللَّهُ وَلَدًا } فنسبوه إلى ما لا يليق بجلاله, وأساءوا كل الإساءة, وظلموا أنفسهم. وهو - تعالى - صابر على ذلك منهم, قد حلم",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:116",
+              "excerpt": "وقالت اليهود والنصارى والمشركون: اتخذ الله لنفسه ولدًا، تنزَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيد",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "وَلَدًۭا ۗ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "A heinous fabrication attributing deficiency and offspring to Allah, the One, the Subduer.",
+          "deep": "Claiming a son is a deficiency, because a child is needed by the weak to continue his lineage or assist him, whereas Allah is the Absolutely Self-Sufficient, free of need of all creation.",
+          "gloss": null,
+          "analogy": "Like attributing to an absolute sovereign who owns all the earth's resources a need to borrow a small guard.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:116",
+              "excerpt": "هود والنصارى والمشركون, وكل من قال ذلك: { اتَّخَذَ اللَّهُ وَلَدًا } فنسبوه إلى ما لا يليق بجلاله, وأساءوا كل الإساءة, وظلموا أنفسهم. وهو - تعالى - صابر على ذلك منهم, قد حلم",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:116",
+              "excerpt": "وقالت اليهود والنصارى والمشركون: اتخذ الله لنفسه ولدًا، تنزَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيد",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "سُبْحَـٰنَهُۥ ۖ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "Absolute glorification and sanctification of Allah above every imperfection, partner, or child.",
+          "deep": "Tasbih is complete exoneration and intrinsic transcendence of Allah above everything unworthy of His perfection, majesty, and sovereignty.",
+          "gloss": null,
+          "analogy": "Like clearing pure, absolute light of any speck of dust or darkness that fabricators might falsely impute to it.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:116",
+              "excerpt": "عليهم, وعافاهم, ورزقهم مع تنقصهم إياه. { سُبْحَانَهُ } أي: تنزه وتقدس عن كل ما وصفه به المشركون والظالمون مما لا يليق بجلاله، فسبحان من له الكمال",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:116",
+              "excerpt": "نصارى والمشركون: اتخذ الله لنفسه ولدًا، تنزَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيد",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "بَل",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "A particle of digression to refute the fabrication of a son and affirm the perfection of His dominion.",
+          "deep": "Refutative digression: He has no son; rather, everyone in existence is His creation, servant, and possession, subject to His authority.",
+          "gloss": null,
+          "analogy": "Like the decisive retort: 'Rather, he owns the entire facility and all its workers—how could one of the laborers be his son?'",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:116",
+              "excerpt": "زَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيده، وهم جميعًا خاضعون له، مسخَّرون تحت تدبيره.",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:116",
+              "excerpt": "عليهم, وعافاهم, ورزقهم مع تنقصهم إياه. { سُبْحَانَهُ } أي: تنزه وتقدس عن كل ما وصفه به المشركون والظالمون مما لا يليق بجلاله، فسبحان من له الكمال",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "لَّهُۥ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To Him alone in ownership and governance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Everything in existence",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Throughout the expanses of the cosmos",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "The upper realms and their angels—all are honored servants to Him.",
+          "deep": "Comprehensiveness of ownership: the angels, Isa, Uzayr, and others are all owned by Allah and subject to His command—how could an owned servant be taken as a son?",
+          "gloss": null,
+          "analogy": "Like vast celestial spheres guided in exquisite order by their sole Maker and Governor.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:116",
+              "excerpt": "زَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيده، وهم جميعًا خاضعون له، مسخَّرون تحت تدبيره.",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:116",
+              "excerpt": "عليهم, وعافاهم, ورزقهم مع تنقصهم إياه. { سُبْحَانَهُ } أي: تنزه وتقدس عن كل ما وصفه به المشركون والظالمون مما لا يليق بجلاله، فسبحان من له الكمال",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَٱلْأَرْضِ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And all other creatures upon the earth",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "كُلٌّۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "All created beings without exception",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "لَّهُۥ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To Allah's majesty and sovereignty",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "قَـٰنِتُونَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "dua_hands_ascend",
+          "simple": "Submissive, humble, and subjected beneath His mastery and will.",
+          "deep": "Qunut is submission and humility; the entire cosmos is subject to His governance and cosmic will, and no one escapes His sovereignty.",
+          "gloss": null,
+          "analogy": "Like obedient soldiers who move only at the signal of their absolute commander.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:116",
+              "excerpt": "ل كل مَن في السموات والأرض ملكه وعبيده، وهم جميعًا خاضعون له، مسخَّرون تحت تدبيره.",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:116",
+              "excerpt": "عليهم, وعافاهم, ورزقهم مع تنقصهم إياه. { سُبْحَانَهُ } أي: تنزه وتقدس عن كل ما وصفه به المشركون والظالمون مما لا يليق بجلاله، فسبحان من له الكمال",
+              "excerpt_translation": {
+                "text": "They say, “Allah has taken a son.”[1] Glory be to Him! Rather, to Him belongs all that is in the heavens and earth – all are devoutly obedient to Him.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/116",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 117,
+      "words": [
+        {
+          "i": 1,
+          "text": "بَدِيعُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "One of the Names of Allah, Creator of the universes and their Originator without any prior model.",
+          "deep": "Origination (ibda') is creating something with perfection and precision without a precedent; whoever originated the heavens and the earth is free of any need for a son or partner.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:117",
+              "excerpt": "ثم قال: { بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ } أي: خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق. { وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُ",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:117",
+              "excerpt": "والله تعالى هو خالق السموات والأرض على غير مثال سبق. وإذا قدَّر أمرًا وأراد كونه فإنما يقول",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "The lofty heavens built with perfection and wondrous craftsmanship.",
+          "deep": "An eyewitness proof of perfect power: their construction without pillars and their adornment with stars proclaim the oneness of the Originator (glory be to Him).",
+          "gloss": null,
+          "analogy": "Like a colossal, masterfully crafted dome suspended in space with no columns holding it up.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:117",
+              "excerpt": "ثم قال: { بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ } أي: خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق. { وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُ",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:117",
+              "excerpt": "والله تعالى هو خالق السموات والأرض على غير مثال سبق. وإذا قدَّر أمرًا وأراد كونه فإنما يقول",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "وَٱلْأَرْضِ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "And the wonders of creation within it",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "وَإِذَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Conditional temporal adverb",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "قَضَىٰٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Willed, decreed, and ordained",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "أَمْرًۭا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Something of the affairs of His creation and origination",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَإِنَّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Restrictive particle 'innama' conveying exclusivity",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Commands with the word of creation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "لَهُۥ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "To that which is decreed to come into being",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "كُن",
+          "focus": true,
+          "role": "Command (Imperative)",
+          "motif": "repentance_dawn",
+          "simple": "The divine word of creation and bringing into existence, executed instantaneously.",
+          "deep": "Perfection of effective power: He needs no effort, struggle, or material means—merely by His will and His saying 'Be,' the intended comes to pass.",
+          "gloss": null,
+          "analogy": "Like pressing a cosmic control switch that illuminates an entire galaxy in the blink of an eye.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:117",
+              "excerpt": "ه قد أتقنهما وأحسنهما على غير مثال سبق. { وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ } فلا يستعصى عليه, ولا يمتنع منه.",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:117",
+              "excerpt": "و خالق السموات والأرض على غير مثال سبق. وإذا قدَّر أمرًا وأراد كونه فإنما يقول له: «كن» فيكون.",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "فَيَكُونُ",
+          "focus": true,
+          "role": "other",
+          "motif": "creation_many",
+          "simple": "And it immediately comes into existence and forms just as Allah willed and desired.",
+          "deep": "The fa' denotes immediate sequence—no delay and no resistance, for all beings are compliant with His extraordinary creative command.",
+          "gloss": null,
+          "analogy": "Like an instantaneous echo of an order translated into living reality with zero delay.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:117",
+              "excerpt": "ه قد أتقنهما وأحسنهما على غير مثال سبق. { وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ } فلا يستعصى عليه, ولا يمتنع منه.",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:117",
+              "excerpt": "و خالق السموات والأرض على غير مثال سبق. وإذا قدَّر أمرًا وأراد كونه فإنما يقول له: «كن» فيكون.",
+              "excerpt_translation": {
+                "text": "He is the Originator of the heavens and earth. When He decrees a matter, He only says to it, “Be,” and it is.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/117",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 118,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَقَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The obstinate said out of stubbornness",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Relative pronoun",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "A particle of negation",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "يَعْلَمُونَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "book_guidance",
+          "simple": "The ignorant among the Arab polytheists and People of the Book who demanded custom signs.",
+          "deep": "Describing them as ignorant reflects the deficiency of their intellects and their ill etiquette toward Lordship and prophethood in demanding miracles without insight.",
+          "gloss": null,
+          "analogy": "Like an ignorant person asking a doctor to dismantle an MRI machine to convince him that magnets exist.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "وقال الجهلة من أهل الكتاب وغيرهم لنبي الله ورسوله محمد صلى الله عليه وسلم على سبيل العناد: هلا يكلمنا الله مباشرة ليخبرنا أنك رسوله، أو تأتينا معجزة من ا",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:118",
+              "excerpt": "أي: قال الجهلة من أهل الكتاب وغيرهم: هلا يكلمنا, كما كلم الرسل، { أَوْ تَأْتِينَا آيَةٌ } يعنون آيات الاقتراح, التي يقترحونها بعقولهم الفاسدة, وآرائه",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَوْلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Particle of urging and obstinacy meaning 'why not'",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "يُكَلِّمُنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "dua_hands_ascend",
+          "simple": "They demanded that Allah speak to them directly, face to face, regarding Muhammad's prophethood.",
+          "deep": "An obstinate, arrogant demand: they ask for the rank of prophets in being spoken to by Allah out of pride and stubbornness—and even if He spoke to them, they would not believe due to their corrupt inner nature.",
+          "gloss": null,
+          "analogy": "Like a rebel who refuses to receive an official message from the ambassador and insists the king attend in person to convince him.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "وقال الجهلة من أهل الكتاب وغيرهم لنبي الله ورسوله محمد صلى الله عليه وسلم على سبيل العناد: هلا يكلمنا الله مباشرة ليخبرنا أنك رسوله، أو تأتينا معجزة من ا",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:118",
+              "excerpt": "أي: قال الجهلة من أهل الكتاب وغيرهم: هلا يكلمنا, كما كلم الرسل، { أَوْ تَأْتِينَا آيَةٌ } يعنون آيات ا",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "Name of Allah",
+          "motif": "divine_name_glow",
+          "simple": "The Name of Majesty, the Supreme who speaks directly only to those He chooses of His messengers.",
+          "deep": "Allah's majesty and greatness disdain responding to the folly of the obstinate; direct speech is an honor reserved exclusively for messengers and prophets.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "وقال الجهلة من أهل الكتاب وغيرهم لنبي الله ورسوله محمد صلى الله عليه وسلم على سبيل العناد: هلا يكلمنا الله مباشرة ليخبرنا أنك رسوله، أو تأتينا معجزة من ا",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:118",
+              "excerpt": "أي: قال الجهلة من أهل الكتاب وغيرهم: هلا يكلمنا, كما كلم الرسل، { أَوْ تَأْتِينَا آيَةٌ } يعنون آيات ا",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَوْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Conjunction for alternation (or)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "تَأْتِينَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Descends and is witnessed by our own eyes",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ءَايَةٌۭ ۗ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "An extraordinary miracle tailored to their whims and proposals.",
+          "deep": "Custom-demanded signs requested by the obstinate are not for seeking guidance but for trying to stump the Prophet; Allah has already established ample clear signs for those of certainty.",
+          "gloss": null,
+          "analogy": "Like a troublemaker demanding acrobatic shows in an exam hall instead of answering the questions.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:118",
+              "excerpt": "كتاب وغيرهم: هلا يكلمنا, كما كلم الرسل، { أَوْ تَأْتِينَا آيَةٌ } يعنون آيات الاقتراح, التي يقترحونها بعقولهم الفاسدة, وآرائهم الكاسدة, التي تجرأوا بها على الخالق, واستكبروا",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "ا يكلمنا الله مباشرة ليخبرنا أنك رسوله، أو تأتينا معجزة من الله تدل على صدقك. ومثل هذا القول قالته الأمم من قبلُ لرسل",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "كَذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The likeness of that corrupt statement",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Uttered and persisted in stubbornness",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "The previous nations",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Preposition",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "قَبْلِهِم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Of the disbelievers of past nations such as the people of Pharaoh and Thamud",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "مِّثْلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Counterpart and likeness",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "قَوْلِهِمْ ۘ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In stubbornness and demanding impossibilities",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "تَشَـٰبَهَتْ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Became alike in disbelief, stubbornness, and arrogance across the ages.",
+          "deep": "The unity of the psychological nature of disbelief: repeating the same doubts and obstinacy across eras—the defect lies in corrupt hearts, not in a shortage of signs.",
+          "gloss": null,
+          "analogy": "Like a hereditary disease recurring with the exact same symptoms across distant generations due to an identical structural defect.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:118",
+              "excerpt": "لك حتى نرى الله جهرة ) [ البقرة : 55 ] .وقوله : ( تشابهت قلوبهم ) أي : أشبهت قلوب مشركي العرب قلوب من تقدمهم في الكفر والعناد والعتو ، كما قال تعالى : ( كذلك ما أتى الذين م",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "ته الأمم من قبلُ لرسلها عنادًا ومكابرة; بسبب تشابه قلوب السابقين واللاحقين في الكفر والضَّلال، قد أوضحنا الآيات للذين يصدِّقون تصديقً",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "قُلُوبُهُمْ ۗ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "Their inner selves filled with ignorance, blindness, and pride.",
+          "deep": "Singling out hearts because they are the seat of perception and faith—or blindness; once sealed, they resemble one another in denying truth no matter how brightly it shines.",
+          "gloss": null,
+          "analogy": "Like rusted vessels that turn pure, sweet drink bitter no matter how clean it is.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:118",
+              "excerpt": "لك حتى نرى الله جهرة ) [ البقرة : 55 ] .وقوله : ( تشابهت قلوبهم ) أي : أشبهت قلوب مشركي العرب قلوب من تقدمهم في الكفر والعناد والعتو ، كما قال تعالى : ( كذلك ما أتى الذين م",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "ته الأمم من قبلُ لرسلها عنادًا ومكابرة; بسبب تشابه قلوب السابقين واللاحقين في الكفر والضَّلال، قد أوضحنا الآيات للذين يصدِّقون تصديقً",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "قَدْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Particle of certainty",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "بَيَّنَّا",
+          "focus": true,
+          "role": "other",
+          "motif": "dua_hands_ascend",
+          "simple": "We clarified and unveiled the luminous proofs with complete, healing clarity.",
+          "deep": "Divine clarification: Allah did not leave creation in confusion, but established miracles and signs by which every seeker of truth is guided.",
+          "gloss": null,
+          "analogy": "Like lighting up every runway lamp to guide an aircraft to a safe landing without the slightest ambiguity.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "السابقين واللاحقين في الكفر والضَّلال، قد أوضحنا الآيات للذين يصدِّقون تصديقًا جازمًا؛ لكونهم مؤمنين بالله تعالى، متَّبعين ما شرعه لهم.",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:118",
+              "excerpt": "لك حتى نرى الله جهرة ) [ البقرة : 55 ] .وقوله : ( تشابهت قلوبهم ) أي : أشبهت قلوب مشركي العرب قلوب من تقدمهم في الكفر والعناد والعتو ، كما قال تعالى : ( كذلك ما أتى الذين م",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "ٱلْـَٔايَـٰتِ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "The decisive Quranic proofs and prophetic miracles.",
+          "deep": "The signs of wise revelation—miraculous in their wording, meaning, and guidance, enduring across the ages.",
+          "gloss": null,
+          "analogy": "Like certified, high-precision geographical maps that guide the traveler step by step.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "السابقين واللاحقين في الكفر والضَّلال، قد أوضحنا الآيات للذين يصدِّقون تصديقًا جازمًا؛ لكونهم مؤمنين بالله تعالى، متَّبعين ما شرعه لهم.",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:118",
+              "excerpt": "لك حتى نرى الله جهرة ) [ البقرة : 55 ] .وقوله : ( تشابهت قلوبهم ) أي : أشبهت قلوب مشركي العرب قلوب من تقدمهم في الكفر والعناد والعتو ، كما قال تعالى : ( كذلك ما أتى الذين م",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "لِقَوْمٍۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "For people characterized by reason and impartiality",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "يُوقِنُونَ",
+          "focus": true,
+          "role": "Attribute / Adjective",
+          "motif": "hereafter_horizon",
+          "simple": "They seek truth with fair hearts in which certainty takes firm root.",
+          "deep": "Benefiting from the signs is conditioned upon seeking certainty and fairness; as for the obstinate, signs will never benefit them even if they see them with their own eyes.",
+          "gloss": null,
+          "analogy": "Like fertile, prepared soil that benefits from raindrops, stirring, swelling, and bringing forth lush vegetation.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:118",
+              "excerpt": "السابقين واللاحقين في الكفر والضَّلال، قد أوضحنا الآيات للذين يصدِّقون تصديقًا جازمًا؛ لكونهم مؤمنين بالله تعالى، متَّبعين ما شرعه لهم.",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:118",
+              "excerpt": "لك حتى نرى الله جهرة ) [ البقرة : 55 ] .وقوله : ( تشابهت قلوبهم ) أي : أشبهت قلوب مشركي العرب قلوب من تقدمهم في الكفر والعناد والعتو ، كما قال تعالى : ( كذلك ما أتى الذين م",
+              "excerpt_translation": {
+                "text": "Those who have no knowledge[1] say, “Why does Allah not speak to us, or why does a sign not come to us?” Those who came before them said similar words. Their hearts are all alike. We have made the signs clear to people who have sure faith.",
+                "source": "QuranEnc.com",
+                "work": "English Translation - Rowwad Translation Center",
+                "version": "1.0.22",
+                "url": "https://quranenc.com/en/browse/english_rwwad/2/118",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ]
+}

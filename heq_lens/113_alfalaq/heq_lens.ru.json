@@ -1,0 +1,2036 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 4 Argon (Medium)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/113?words=true&word_fields=text_uthmani&per_page=50",
+      "status": "ok",
+      "chars": 8706
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:1",
+      "status": "ok",
+      "chars": 15988
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:1",
+      "status": "ok",
+      "chars": 7937
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:1",
+      "status": "ok",
+      "chars": 501
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:1",
+      "status": "ok",
+      "chars": 262
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:1",
+      "status": "ok",
+      "chars": 7247
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:2",
+      "status": "ok",
+      "chars": 389
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:2",
+      "status": "ok",
+      "chars": 452
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:2",
+      "status": "ok",
+      "chars": 383
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:2",
+      "status": "ok",
+      "chars": 239
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:2",
+      "status": "ok",
+      "chars": 311
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:3",
+      "status": "ok",
+      "chars": 2615
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:3",
+      "status": "ok",
+      "chars": 6914
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:3",
+      "status": "ok",
+      "chars": 459
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:3",
+      "status": "ok",
+      "chars": 278
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:3",
+      "status": "ok",
+      "chars": 1875
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:4",
+      "status": "ok",
+      "chars": 6967
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:4",
+      "status": "ok",
+      "chars": 2463
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:4",
+      "status": "ok",
+      "chars": 400
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:4",
+      "status": "ok",
+      "chars": 271
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:4",
+      "status": "ok",
+      "chars": 2582
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/113:5",
+      "status": "ok",
+      "chars": 6967
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/113:5",
+      "status": "ok",
+      "chars": 2001
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/113:5",
+      "status": "ok",
+      "chars": 697
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:5",
+      "status": "ok",
+      "chars": 306
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/113:5",
+      "status": "ok",
+      "chars": 1924
+    }
+  ],
+  "sources_used": [
+    "Tafsir Ibn Kathir",
+    "Tafsir at-Tabari",
+    "Tafsir as-Sa'di",
+    "Al-Tafsir al-Muyassar",
+    "Tafsir al-Qurtubi"
+  ],
+  "surahs": [
+    {
+      "surah": 113,
+      "name": "Аль-Фаляк",
+      "journey": {
+        "opening_question": "В мире, полном опасностей, над которыми ты не властен, что вызывает у тебя наибольший страх?",
+        "options": [
+          "Мрак тёмной ночи и зло, распространяющееся в ней",
+          "Зависть и сглаз со стороны душ, ненавидящих чужое благо",
+          "Тайные козни или колдовство, направленное на причинение вреда",
+          "Зло вредоносных творений вокруг меня",
+          "Внезапные перемены в жизни, которые я не в силах отвести"
+        ],
+        "glasses_line": "Тот, Кто разрывает мрак ночи светом рассвета, один способен рассеять всякий мрак, козни и зависть вокруг тебя, если ты прибегнешь к Его защите.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 4,
+            "motif": "dawn_split"
+          },
+          {
+            "ayah": 2,
+            "word_i": 3,
+            "motif": "creation_many"
+          },
+          {
+            "ayah": 3,
+            "word_i": 3,
+            "motif": "night_falls"
+          },
+          {
+            "ayah": 3,
+            "word_i": 5,
+            "motif": "night_falls"
+          },
+          {
+            "ayah": 4,
+            "word_i": 3,
+            "motif": "knot_bind"
+          },
+          {
+            "ayah": 5,
+            "word_i": 3,
+            "motif": "envy_glance"
+          }
+        ],
+        "salvation": {
+          "text": "Постоянно прибегать к защите посредством двух сур «аль-Муаввизатайн» после каждого обязательного намаза, перед сном и при пробуждении, по три раза утром и вечером, а также при недуге — ведь никто не искал защиты словами, подобными им.",
+          "action": "Читай суры «аль-Фаляк», «ан-Нас» и «аль-Ихляс» по три раза утром и вечером, а также перед сном, при пробуждении и после каждого намаза.",
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "113:1",
+              "excerpt": "فقال : \" كيف رأيت يا عقيب ، اقرأ بهما كلما نمت وكلما قمت \" .",
+              "excerpt_translation": {
+                "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "113:1",
+              "excerpt": "عن عقبة بن عامر قال : أمرني رسول الله صلى الله عليه وسلم أن أقرأ بالمعوذات في دبر كل صلاة .",
+              "excerpt_translation": {
+                "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                "level": "mukhtasar"
+              }
+            },
+            {
+              "book": "Tafsir al-Qurtubi",
+              "tafsir_id": 90,
+              "ayah_ref": "113:1",
+              "excerpt": "قال : \" قل هو الله أحد والمعوذتين حين تمسي ، وحين تصبح ثلاثا ، يكفيك كل شيء \" .",
+              "excerpt_translation": {
+                "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                "source": "QuranEnc.com",
+                "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                "version": "1.0.0",
+                "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                "level": "mukhtasar"
+              }
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "Повеление искать защиты и укрытия у Господа рассвета — Раскалывающего утреннюю зарю и Творца всего сущего — от всех видов зла.",
+          "words": [
+            {
+              "i": 1,
+              "text": "قُلْ",
+              "focus": true,
+              "gloss": "скажи, прибегая к защите",
+              "role": "Повеление (императив)",
+              "simple": "Повеление Аллаха Своему Пророку ﷺ и каждому чтецу произносить эти слова обращения за защитой.",
+              "deep": "Пророк ﷺ сказал: «Мне было сказано: „Скажи“, — и я сказал; и мы говорим так же, как говорил Посланник Аллаха ﷺ». Сохранение слова «скажи» (قُلْ) в чтении напоминает, что это обращение за защитой — откровение и божественное наставление, произносимое именно так, как оно было ниспослано.",
+              "interpretations": [],
+              "analogy": "Подобно тому, как тебе вручают ключ безопасности и велят использовать его точно таким, какой он есть, без изменений.",
+              "analogy_editorial": true,
+              "motif": "say_command",
+              "sources": [
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "113:1",
+                  "excerpt": "فقال : إني سألت رسول الله صلى الله عليه وسلم ، فقال : \" قيل لي : قل ، فقلت \" . فنحن نقول كما قال رسول الله صلى الله عليه وسلم .",
+                  "excerpt_translation": {
+                    "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                    "level": "mukhtasar"
+                  }
+                },
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:1",
+                  "excerpt": "أي: { قل } متعوذًا { أَعُوذُ } أي: ألجأ وألوذ، وأعتصم",
+                  "excerpt_translation": {
+                    "text": "(1) Арабский глагол «фалака» ( «раскалывать» ) подчеркивает то, что именно Всевышний Господь рассекает ночной мрак, когда наступает рассвет, а также рассекает семена, когда они прорастают.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "أَعُوذُ",
+              "focus": true,
+              "gloss": "прибегаю, ищу убежища и укрываюсь",
+              "role": "Обращение за защитой",
+              "simple": "Прибегаю, ищу убежища и укрываюсь у одного лишь Аллаха, ведь никто не искал защиты словами, подобными двум сурам «аль-Муаввизатайн».",
+              "deep": "Провозглашение обращения за защитой и укрытием у Аллаха от всех видов зла — как в общем, так и в частности; Пророк ﷺ сообщил, что ищущие защиты никогда не прибегали к чему-либо подобному этим двум сурам.",
+              "interpretations": [],
+              "analogy": "Подобно укрытию за прочным щитом, отражающим стрелы со всех сторон.",
+              "analogy_editorial": true,
+              "motif": "refuge_shield",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:1",
+                  "excerpt": "أي: { قل } متعوذًا { أَعُوذُ } أي: ألجأ وألوذ، وأعتصم",
+                  "excerpt_translation": {
+                    "text": "(1) Арабский глагол «фалака» ( «раскалывать» ) подчеркивает то, что именно Всевышний Господь рассекает ночной мрак, когда наступает рассвет, а также рассекает семена, когда они прорастают.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                },
+                {
+                  "book": "Tafsir Ibn Kathir",
+                  "tafsir_id": 14,
+                  "ayah_ref": "113:1",
+                  "excerpt": "ثم قال رسول الله صلى الله عليه وسلم عند ذلك : \" ما سأل سائل بمثلهما ، ولا استعاذ مستعيذ بمثلهما \" .",
+                  "excerpt_translation": {
+                    "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِرَبِّ",
+              "focus": true,
+              "gloss": "Творец, Владыка и Раскалывающий",
+              "role": "Имя Аллаха",
+              "simple": "Обращение за защитой к Господу рассвета — Творцу всякой вещи, Раскалывающему зерно и косточку и Раскалывающему утреннюю зарю.",
+              "deep": "Обращение за защитой через господство Аллаха, Способного рассеять мрак и отвести беды: поскольку Аллах — Господь всего сотворённого, лишь Он один способен удержать зло творений от того, кто просит у Него защиты.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:1",
+                  "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+                  "excerpt_translation": {
+                    "text": "(1) Арабский глагол «фалака» ( «раскалывать» ) подчеркивает то, что именно Всевышний Господь рассекает ночной мрак, когда наступает рассвет, а также рассекает семена, когда они прорастают.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:1",
+                  "excerpt": "وكان الله تعالى ذكره ربّ كل ما خلق من شيء، وجب أن يكون معنيا به كل ما اسمه الفَلَق، إذ كان ربّ جميع ذلك.",
+                  "excerpt_translation": {
+                    "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "ٱلْفَلَقِ",
+              "focus": true,
+              "gloss": "рассекающий мрак рассвет, либо творения, либо всё, что раскалывается",
+              "role": "Идафа (притяжательная конструкция)",
+              "simple": "«Аль-Фаляк» по наиболее достоверному мнению — это рассвет, разрывающий тьму; также говорили, что это все творения или темница в Аду.",
+              "deep": "Толкователи разошлись во мнениях о значении слова «аль-фаляк»: самое известное — это утренняя заря (рассвет), как в словах «Раскалывающий утреннюю зарю», что признали наиболее достоверным Ibn Kathir и Al-Bukhari; тогда как At-Tabari и Al-Qurtubi предпочли общее значение, охватывающее всё, что называется «фаляк» или из чего что-либо раскрывается — рассвет, зерно, косточки и творения.",
+              "interpretations": [
+                {
+                  "meaning": "Рассвет, когда он разрывает тьму (мнение, которое признали наиболее достоверным Ibn Kathir и Al-Bukhari)",
+                  "by": [
+                    "Ibn Abbas",
+                    "Jabir ibn Abdullah",
+                    "Mujahid",
+                    "Sa'id ibn Jubayr",
+                    "Al-Hasan",
+                    "Qatadah",
+                    "Al-Qurazi",
+                    "Ibn Zayd",
+                    "Ibn Kathir (признал достоверным)",
+                    "Al-Bukhari (выбрал это мнение)",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال العوفي عن ابن عباس : ( الفلق ) الصبح . وروي عن مجاهد ، وسعيد بن جبير ، وعبد الله بن محمد بن عقيل ، والحسن ، وقتادة ، ومحمد بن كعب القرظي ، وابن زيد ، ومالك ، عن زيد بن أسلم ، مثل هذا .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "قال ابن جرير : والصواب القول الأول ، أنه فلق الصبح . وهذا هو الصحيح ، وهو اختيار البخاري رحمه الله ، في صحيحه .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Al-Tafsir al-Muyassar",
+                      "tafsir_id": 16,
+                      "ayah_ref": "113:1",
+                      "excerpt": "قل -أيها الرسول-: أعوذ وأعتصم برب الفلق، وهو الصبح.",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Все творения, либо всё, что раскалывается и раскрывается — живые существа, рассвет, зёрна, косточки, вода и горы (как в словах «Раскалывающий зерно и косточку» и «Раскалывающий утреннюю зарю»)",
+                  "by": [
+                    "Ibn Abbas (в передаче Ali ibn Abi Talhah)",
+                    "Ad-Dahhak",
+                    "Al-Hasan",
+                    "As-Sa'di",
+                    "Al-Qurtubi (подтвердил с точки зрения словообразования)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال علي بن أبي طلحة عن ابن عباس : ( الفلق ) الخلق . وكذا قال الضحاك : أمر الله نبيه أن يتعوذ من الخلق كله .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "113:1",
+                      "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+                      "excerpt_translation": {
+                        "text": "(1) Арабский глагол «фалака» ( «раскалывать» ) подчеркивает то, что именно Всевышний Господь рассекает ночной мрак, когда наступает рассвет, а также рассекает семена, когда они прорастают.",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                        "level": "same_book"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقيل : إنه كل ما انفلق عن جميع ما خلق من الحيوان والصبح والحب [ ص: 229 ] والنوى ، وكل شيء من نبات وغيره ؛ قاله الحسن وغيره .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:1",
+                      "excerpt": "قلت : هذا القول يشهد له الاشتقاق ؛ فإن الفلق الشق . فلقت الشيء فلقا أي شققته .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Темница, колодец, дом, долина или дерево в Аду, либо одно из названий Ада",
+                  "by": [
+                    "Передача от Ibn Abbas",
+                    "As-Suddi",
+                    "Ka'b al-Ahbar",
+                    "Abu Abd ar-Rahman al-Hubuli",
+                    "Al-Kalbi",
+                    "Abdullah ibn Umar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:1",
+                      "excerpt": "واختلف أهل التأويل في معنى ( الفلق ) فقال بعضهم: هو سجن في جهنم يسمى هذا الاسم.",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال أبو عبد الرحمن الحبلي : ( الفلق ) من أسماء جهنم .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وقال الكلبي : واد في جهنم . وقال عبد الله بن عمر : شجرة في النار . سعيد بن جبير : جب في النار .",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Общий смысл слова, охватывающий всё, что именуется «аль-фаляк» (рассвет и прочее), за отсутствием сужающего указания (предпочтение At-Tabari в его тексте)",
+                  "by": [
+                    "At-Tabari (предпочёл общее значение)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:1",
+                      "excerpt": "وإذا كان ذلك كذلك، ولم يكن جلّ ثناؤه وضعَ دلالة على أنه عُنِي بقوله: ( بِرَبِّ الْفَلَقِ ) بعض ما يُدْعَى الفلق دون بعض، وكان الله تعالى ذكره ربّ كل ما خلق من شيء، وجب أن يكون معنيا به كل ما اسمه الفَلَق، إذ كان ربّ جميع ذلك.",
+                      "excerpt_translation": {
+                        "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Подобно тому как кромешная тьма ночи рассекается светлой нитью зари, Аллах рассеивает беду того, кто ищет у Него защиты.",
+              "analogy_editorial": true,
+              "motif": "dawn_split",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:1",
+                  "excerpt": "والفلق في كلام العرب: فلق الصبح، تقول العرب: هو أبين من فَلَق الصُّبح، ومن فرق الصبح.",
+                  "excerpt_translation": {
+                    "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                    "level": "mukhtasar"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:1",
+                  "excerpt": "فكل ما انفلق عن شيء من حيوان وصبح وحب ونوى وماء فهو فلق",
+                  "excerpt_translation": {
+                    "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "Всеобъемлющее обращение за защитой от зла всех творений, в которых есть зло — из числа людей, джиннов, животных и прочих.",
+          "words": [
+            {
+              "i": 1,
+              "text": "مِن",
+              "focus": false,
+              "gloss": "предлог, указывающий на то, от чего ищут защиты",
+              "role": null,
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:2",
+                  "excerpt": "وقال جلّ ثناؤه: ( مِنْ شَرِّ مَا خَلَقَ ) لأنه أمر نبيه أن يستعيذ (من شرّ كل شيء)",
+                  "excerpt_translation": {
+                    "text": "2) от зла творений, причиняющих вред,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "вреда и зла",
+              "role": "Идафа (притяжательная конструкция)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:2",
+                  "excerpt": "من شر جميع المخلوقات وأذاها.",
+                  "excerpt_translation": {
+                    "text": "2) от зла творений, причиняющих вред,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "مَا",
+              "focus": true,
+              "gloss": "всего, что сотворил Аллах из носителей зла",
+              "role": "Идафа (притяжательная конструкция)",
+              "simple": "Общее выражение, охватывающее все творения — людей, джиннов и животных; также говорили, что речь об Иблисе, его потомстве и Аде.",
+              "deep": "Относительное местоимение «ما» («то, что») употреблено в общем смысле, поэтому обращение за защитой охватывает зло каждого творения, способного причинить вред: всё, кроме Аллаха, относится к сотворённому Им, и человек прибегает к Творцу от зла, таящегося в Его творениях.",
+              "interpretations": [
+                {
+                  "meaning": "Общий смысл в отношении всех творений, в которых есть зло — людей, джиннов, животных и прочих",
+                  "by": [
+                    "At-Tabari",
+                    "Ibn Kathir",
+                    "As-Sa'di",
+                    "Al-Tafsir al-Muyassar",
+                    "Приводится со словами «было сказано» у Al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:2",
+                      "excerpt": "وقوله تعالى \"من شر ما خلق\" أي من شر جميع المخلوقات",
+                      "excerpt_translation": {
+                        "text": "2) от зла творений, причиняющих вред,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:2",
+                      "excerpt": "لأنه أمر نبيه أن يستعيذ (من شرّ كل شيء)، إذ كان كلّ ما سواه، فهو ما خَلَق.",
+                      "excerpt_translation": {
+                        "text": "2) от зла творений, причиняющих вред,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "113:2",
+                      "excerpt": "{ مِنْ شَرِّ مَا خَلَقَ } وهذا يشمل جميع ما خلق الله، من إنس، وجن، وحيوانات، فيستعاذ بخالقها، من الشر الذي فيها،",
+                      "excerpt_translation": {
+                        "text": "(2) Только Он может защитить Своих рабов от зла людей, бесов, животных и всех остальных творений.",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                        "level": "same_book"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Ад, Иблис и его потомство из числа сотворённого",
+                  "by": [
+                    "Thabit al-Bunani",
+                    "Al-Hasan al-Basri"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:2",
+                      "excerpt": "وقال ثابت البناني والحسن البصري جهنم وإبليس وذريته مما خلق.",
+                      "excerpt_translation": {
+                        "text": "2) от зла творений, причиняющих вред,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:2",
+                      "excerpt": "قيل : هو إبليس وذريته .وقيل جهنم .وقيل : هو عام ; أي من شر كل ذي شر خلقه الله عز وجل .",
+                      "excerpt_translation": {
+                        "text": "2) от зла творений, причиняющих вред,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Подобно просьбе о всеобъемлющей гарантии у самого Создателя, защищающей тебя от любого вреда, который может исходить от любого творения во вселенной.",
+              "analogy_editorial": true,
+              "motif": "creation_many",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:2",
+                  "excerpt": "فيستعاذ بخالقها، من الشر الذي فيها،",
+                  "excerpt_translation": {
+                    "text": "(2) Только Он может защитить Своих рабов от зла людей, бесов, животных и всех остальных творений.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:2",
+                  "excerpt": "إذ كان كلّ ما سواه، فهو ما خَلَق.",
+                  "excerpt_translation": {
+                    "text": "2) от зла творений, причиняющих вред,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "خَلَقَ",
+              "focus": false,
+              "gloss": "создал и сотворил",
+              "role": null,
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:2",
+                  "excerpt": "أي من شر كل ذي شر خلقه الله عز وجل .",
+                  "excerpt_translation": {
+                    "text": "2) от зла творений, причиняющих вред,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/2",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "Особое обращение за защитой от зла тёмной ночи и луны, когда она наступает и погружается во мрак, и от зла, распространяющегося в это время.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِن",
+              "focus": false,
+              "gloss": "соединительный союз и уточнение",
+              "role": "Соединение (союз)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:3",
+                  "excerpt": "ثم خص بعد ما عم، فقال: { وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ }",
+                  "excerpt_translation": {
+                    "text": "(3) Всевышний подчеркнул, что некоторые творения приносят много зла. Ночью людей обуревает дремота, а по земле бродят злые духи и вредные твари.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "вреда и вредоносных вещей",
+              "role": "Идафа (притяжательная конструкция)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:3",
+                  "excerpt": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+                  "excerpt_translation": {
+                    "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "غَاسِقٍ",
+              "focus": true,
+              "gloss": "тёмная ночь, либо луна, либо звезда",
+              "role": "Неопределённость для возвеличивания",
+              "simple": "«Аль-гасик» — это тёмный, мрачный; его толковали как ночь, когда она наступает со своей тьмой, как луну (согласно хадису Aishah), а также как звезду.",
+              "deep": "Мрак ночи выделен отдельно после общего упоминания, потому что с наступлением ночи распространяются злые духи, ядовитые твари и хищники, и выходят злодеи; At-Tabari и сторонники первого мнения объединили толкование о ночи и толкование о луне тем, что луна — знамение ночи, и оба входят в значение «гасик».",
+              "interpretations": [
+                {
+                  "meaning": "Ночь, когда она темнеет и наступает со своим мраком (либо заход солнца при наступлении ночи, либо потому, что она холоднее дня)",
+                  "by": [
+                    "Ibn Abbas",
+                    "Mujahid",
+                    "Al-Hasan",
+                    "Qatadah",
+                    "Muhammad ibn Ka'b al-Qurazi",
+                    "Ad-Dahhak",
+                    "Khusayf",
+                    "Az-Zuhri",
+                    "Az-Zajjaj",
+                    "As-Sa'di",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال مجاهد : غاسق الليل إذا وقب : غروب الشمس . حكاه البخاري عنه . ورواه ابن أبي نجيح ، عنه . وكذا قال ابن عباس ، ومحمد بن كعب القرظي ، والضحاك ، وخصيف ، والحسن ، وقتادة : إنه الليل إذا أقبل بظلامه .",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وقال الزجاج : قيل الليل غاسق لأنه أبرد من النهار . والغاسق : البارد . والغسق : البرد ؛ ولأن في الليل تخرج السباع من آجامها ، والهوام من أماكنها ، وينبعث أهل الشر على العبث والفساد .",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Луна (в довод привели хадис Aishah о том, что Пророк ﷺ указал ей на луну и сказал: «Прибегай к защите Аллаха от зла этого — мрака, когда он наступает»)",
+                  "by": [
+                    "Возведённый к Пророку хадис Aishah у Ahmad, At-Tirmidhi и An-Nasa'i",
+                    "Al-Qutabi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال ابن جرير : وقال آخرون : هو القمر .قلت : وعمدة أصحاب هذا القول ما رواه الإمام أحمد :حدثنا أبو داود الحفري ، عن ابن أبي ذئب ، عن الحارث ، عن أبي سلمة قال : قالت عائشة رضي الله عنها : أخذ رسول الله صلى الله عليه وسلم بيدي ، فأراني القمر حين يطلع ، وقال : \" تعوذي بالله من شر هذا الغاسق إذا وقب \" .",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال أصحاب القول الأول وهو أنه الليل إذا ولج - : هذا لا ينافي قولنا ; لأن القمر آية الليل ، ولا يوجد له سلطان إلا فيه",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Планета, мрачная звезда или закат Плеяд (когда учащались болезни)",
+                  "by": [
+                    "Abu al-Muhazzim от Abu Hurayrah",
+                    "Ibn Zayd"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وقال أبو المهزم : عن أبي هريرة : ( ومن شر غاسق إذا وقب ) كوكب . وقال ابن زيد : كانت العرب تقول : الغاسق : سقوط الثريا ، وكان الأسقام والطواعين تكثر عند وقوعها ، وترتفع عند طلوعها .",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Общий смысл всякого мрачного явления, входящего в свою тьму: ночи, заходящей звезды и луны, когда она погружается во мрак (предпочтение At-Tabari)",
+                  "by": [
+                    "At-Tabari (предпочёл общее значение)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وأولى الأقوال في ذلك عندي بالصواب، أن يقال: إن الله أمر نبيه صلى الله عليه وسلم أن يستعيذ ( وَمِنْ شَرِّ غَاسِقٍ ) وهو الذي يُظْلم، يقال: قد غَسَق الليل يَغُسْق غسوقا: إذا أظلم ( إِذَا وَقَبَ ) يعني: إذا دخل في ظلامه؛ والليل إذا دخل في ظلامه غاسق، والنجم إذا أفل غاسق، والقمر غاسق إذا وقب، ولم يخصص بعض ذلك بل عمّ الأمر بذلك",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Змея, когда она жалит и из её клыка стекает яд, либо всякий нападающий вредитель",
+                  "by": [
+                    "Мнения, приведённые со словами «было сказано» у Al-Qurtubi"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وقيل : الغاسق : الحية إذا لدغت . وكأن الغاسق نابها ؛ لأن السم يغسق منه ؛ أي يسيل . ووقب نابها : إذا دخل في اللديغ . وقيل : الغاسق : كل هاجم يضر ، كائنا ما كان",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": "Подобно наступлению тьмы, когда гаснут огни, активизируются злоумышленники и вредоносные твари, и человек нуждается в бдительной охране.",
+              "analogy_editorial": true,
+              "motif": "night_falls",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:3",
+                  "excerpt": "أي: من شر ما يكون في الليل، حين يغشى الناس، وتنتشر فيه كثير من الأرواح الشريرة، والحيوانات المؤذية.",
+                  "excerpt_translation": {
+                    "text": "(3) Всевышний подчеркнул, что некоторые творения приносят много зла. Ночью людей обуревает дремота, а по земле бродят злые духи и вредные твари.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:3",
+                  "excerpt": "يقول: ومن شرّ مظلم إذا دخل، وهجم علينا بظلامه.",
+                  "excerpt_translation": {
+                    "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "إِذَا",
+              "focus": false,
+              "gloss": "когда и в тот час, как",
+              "role": "Обстоятельство (времени/места)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:3",
+                  "excerpt": "أي: من شر ما يكون في الليل، حين يغشى الناس",
+                  "excerpt_translation": {
+                    "text": "(3) Всевышний подчеркнул, что некоторые творения приносят много зла. Ночью людей обуревает дремота, а по земле бродят злые духи и вредные твари.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "وَقَبَ",
+              "focus": true,
+              "gloss": "вошёл и наступил со своей тьмой, либо скрылся и подвергся затмению",
+              "role": "Обстоятельство (времени/места)",
+              "simple": "«Вакаба» означает: вошёл, наступил и окутал своей тьмой; также говорили: ушёл и скрылся; а применительно к луне — вошла в затмение.",
+              "deep": "Обращение за защитой ограничено временем наступления («вукуб»), поскольку зло усиливается именно тогда, когда ночь сгущается и охватывает всё мраком, или когда луна скрывается и входит в затмение, чем пользуются злоумышленники и сеятели порчи.",
+              "interpretations": [
+                {
+                  "meaning": "Вошёл, наступил, стемнел и опустился (наиболее известное значение в речи арабов согласно At-Tabari)",
+                  "by": [
+                    "Ibn Abbas",
+                    "Mujahid",
+                    "Al-Hasan",
+                    "Ad-Dahhak",
+                    "At-Tabari (предпочёл с языковой точки зрения)",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:3",
+                      "excerpt": "بل المعروف من كلامها من معنى وقب: دخل.",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "و وقب على هذا التفسير : أظلم ؛ قاله ابن عباس . والضحاك : دخل . قتادة : ذهب . يمان بن رئاب : سكن . وقيل : نزل",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Ушёл и скрылся, либо луна вошла в свою тень при затмении (это признал более достоверным Al-Qurtubi, следуя хадису о луне)",
+                  "by": [
+                    "Qatadah",
+                    "Atiyyah",
+                    "Al-Qutabi",
+                    "Al-Qurtubi (сказал о словах Qatadah: «Это более достоверно»)"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:3",
+                      "excerpt": "وعن عطية وقتادة : إذا وقب الليل : إذا ذهب .",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir al-Qurtubi",
+                      "tafsir_id": 90,
+                      "ayah_ref": "113:3",
+                      "excerpt": "قال القتبي : إذا وقب القمر : إذا دخل في ساهوره ، وهو كالغلاف له ، وذلك إذا خسف به . وكل شيء أسود فهو غسق . وقال قتادة : إذا وقب إذا غاب . وهو أصح",
+                      "excerpt_translation": {
+                        "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "night_falls",
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:3",
+                  "excerpt": "يقول: ومن شرّ مظلم إذا دخل، وهجم علينا بظلامه.",
+                  "excerpt_translation": {
+                    "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                    "level": "mukhtasar"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:3",
+                  "excerpt": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+                  "excerpt_translation": {
+                    "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "Обращение к Аллаху за защитой от зла колдуний, поплевывающих (дующих) на узлы нитей при произнесении колдовских заклинаний.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِن",
+              "focus": false,
+              "gloss": "соединительный союз и уточнение",
+              "role": "Соединение (союз)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:4",
+                  "excerpt": "وقوله: ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) يقول: ومن شرّ السواحر",
+                  "excerpt_translation": {
+                    "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "вреда, козней и колдовства",
+              "role": "Идафа (притяжательная конструкция)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:5",
+                  "excerpt": "ودلت على أن السحر له حقيقة يخشى من ضرره، ويستعاذ بالله منه [ومن أهله].",
+                  "excerpt_translation": {
+                    "text": "(5) А завистники желают, чтобы люди лишились благ, и даже прикладывают для этого усилия. Защитить людей от зла нечестивцев и разрушить их козни может только Аллах, и поэтому каждый человек обязан прибегать к Его защите. К завистникам также относятся люди с дурным глазом, потому что сглазить может только завистливый человек со скверной натурой и порочной душой. Таким образом, эта сура учит мусульман искать у Аллаха убежища и спасения от зла в целом и некоторых его проявлений в частности. Она также служит доказательством того, что колдовство действительно имеет место и что его вреда следует опасаться, прибегая к защите Аллаха от козней колдуний и колдунов.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "ٱلنَّفَّـٰثَـٰتِ",
+              "focus": true,
+              "gloss": "колдуний, дующих на узлы",
+              "role": "Качество / определение",
+              "simple": "Колдуньи, которые совершают лёгкое дуновение без слюны на узлы нитей, произнося над ними колдовские заговоры.",
+              "deep": "Толкователи в рассмотренных источниках единодушны в том, что под «ан-наффасат» подразумеваются колдуньи (или злые души и колдовские заклинания), прибегающие в своём колдовстве к дуновению на узлы; аят указывает на то, что колдовство реально и способно причинять вред, отвести который может лишь Аллах.",
+              "interpretations": [
+                {
+                  "meaning": "Колдуньи и колдуны, дующие на узлы нити при произнесении заклинаний",
+                  "by": [
+                    "Mujahid",
+                    "Ikrimah",
+                    "Al-Hasan",
+                    "Qatadah",
+                    "Ad-Dahhak",
+                    "Ibn Zayd",
+                    "At-Tabari",
+                    "Ibn Kathir",
+                    "As-Sa'di",
+                    "Al-Qurtubi",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir Ibn Kathir",
+                      "tafsir_id": 14,
+                      "ayah_ref": "113:4",
+                      "excerpt": "وقوله : ( ومن شر النفاثات في العقد ) قال مجاهد ، وعكرمة ، والحسن ، وقتادة ، والضحاك : يعني : السواحر - قال مجاهد : إذا رقين ونفثن في العقد .",
+                      "excerpt_translation": {
+                        "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:4",
+                      "excerpt": "وقوله: ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) يقول: ومن شرّ السواحر الّلاتي ينفُثن في عُقَد الخيط، حين يَرْقِين عليها.",
+                      "excerpt_translation": {
+                        "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Заклинания и обряды с завязыванием узлов на нити, сопряжённые с колдовством",
+                  "by": [
+                    "Ibn Abbas",
+                    "Qatadah",
+                    "Mujahid",
+                    "Ikrimah"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:4",
+                      "excerpt": "عن ابن عباس (7) ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) قال: ما خالط السِّحر من الرُّقَي .",
+                      "excerpt_translation": {
+                        "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:4",
+                      "excerpt": "قال مجاهد: الرُّقَى في عقد الخيط، وقال عكرِمة: الأخذ في عقد الخيط .",
+                      "excerpt_translation": {
+                        "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "knot_bind",
+              "sources": [
+                {
+                  "book": "Tafsir as-Sa'di",
+                  "tafsir_id": 91,
+                  "ayah_ref": "113:4",
+                  "excerpt": "{ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ } أي: ومن شر السواحر، اللاتي يستعن على سحرهن بالنفث في العقد، التي يعقدنها على السحر.",
+                  "excerpt_translation": {
+                    "text": "(4) Колдуньи дуют на узлы для того, чтобы навести на людей порчу.",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                    "level": "same_book"
+                  }
+                },
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:1",
+                  "excerpt": "النفث : النفخ ليس معه ريق .",
+                  "excerpt_translation": {
+                    "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "فِى",
+              "focus": false,
+              "gloss": "на и внутрь",
+              "role": "Обстоятельство (времени/места)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:4",
+                  "excerpt": "ينفُثن في عُقَد الخيط",
+                  "excerpt_translation": {
+                    "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "ٱلْعُقَدِ",
+              "focus": true,
+              "gloss": "узлы нитей, которые завязывают колдуны",
+              "role": "Обстоятельство (времени/места)",
+              "simple": "Узлы нитей, которые они завязывают для колдовства и на которые дуют ради причинения вреда.",
+              "deep": "Дуновение на узлы выделено особо, поскольку оно используется для вредоносного колдовства, поражающего души, в отличие от дозволенного шариатом лечения чтением сур «аль-Муаввизатайн» без узлов, которое служит исцелению тел; а через обращение за защитой к Аллаху развязываются узлы козней и разрушается колдовство.",
+              "interpretations": [],
+              "analogy": "Подобно тугому узлу на верёвке, которым обидчик пытается связать другого, но свет обращения за защитой к Аллаху развязывает его и сводит его действие на нет.",
+              "analogy_editorial": true,
+              "motif": "knot_bind",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:4",
+                  "excerpt": "ولأن النفث في العقد إنما أريد به السحر المضر بالأرواح ، وهذا النفث لاستصلاح الأبدان ، فلا يقاس ما ينفع بما يضر .",
+                  "excerpt_translation": {
+                    "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                    "level": "mukhtasar"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:4",
+                  "excerpt": "ومن شر الساحرات اللاتي ينفخن فيما يعقدن من عُقَد بقصد السحر.",
+                  "excerpt_translation": {
+                    "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "Завершение обращения за защитой — от зла завистника и обладателя дурного глаза, когда он проявляет свою зависть и стремится сглазом или вредом лишить человека блага.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَمِن",
+              "focus": false,
+              "gloss": "соединительный союз и уточнение",
+              "role": "Соединение (союз)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:5",
+                  "excerpt": "وقوله: ( وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ )",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "شَرِّ",
+              "focus": false,
+              "gloss": "вреда, козней и сглаза",
+              "role": "Идафа (притяжательная конструкция)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:5",
+                  "excerpt": "أن يستعيذ من شرّ عينه ونفسه.",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "حَاسِدٍ",
+              "focus": true,
+              "gloss": "того, кто желает исчезновения блага у того, кому завидует",
+              "role": "Неопределённость для указания на многообразие",
+              "simple": "Тот, кто ненавидит милость Аллаха к другому и желает её утраты; сюда же входит сглазивший, причиняющий вред своим взглядом.",
+              "deep": "Слово «завистник» (حاسدٍ) приведено в неопределённой форме, чтобы охватить всякого завистника: завистник — это тот, кто желает исчезновения блага у другого и стремится к этому; сюда входит и сглазивший, ведь сглаз исходит лишь от завистника, в отличие от похвальной белой зависти (гибта) — желания обрести подобное благо без его утраты у другого.",
+              "interpretations": [
+                {
+                  "meaning": "Общий смысл в отношении всякого завистника, от зла взгляда, души и враждебности которого ищут защиты (предпочтение At-Tabari в пользу общности)",
+                  "by": [
+                    "Qatadah",
+                    "Ata al-Khurasani",
+                    "At-Tabari (предпочёл общее значение)",
+                    "As-Sa'di",
+                    "Al-Qurtubi",
+                    "Al-Tafsir al-Muyassar"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:5",
+                      "excerpt": "فقال بعضهم: ذلك كلّ حاسد أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ عينه ونفسه.",
+                      "excerpt_translation": {
+                        "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:5",
+                      "excerpt": "وأولى القولين بالصواب في ذلك، قول من قال: أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ كلّ حاسد إذا حسد، فعابه أو سحره، أو بغاه سوءًا.",
+                      "excerpt_translation": {
+                        "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                        "level": "mukhtasar"
+                      }
+                    },
+                    {
+                      "book": "Tafsir as-Sa'di",
+                      "tafsir_id": 91,
+                      "ayah_ref": "113:5",
+                      "excerpt": "والحاسد، هو الذي يحب زوال النعمة عن المحسود فيسعى في زوالها بما يقدر عليه من الأسباب، فاحتيج إلى الاستعاذة بالله من شره، وإبطال كيده، ويدخل في الحاسد العاين",
+                      "excerpt_translation": {
+                        "text": "(5) А завистники желают, чтобы люди лишились благ, и даже прикладывают для этого усилия. Защитить людей от зла нечестивцев и разрушить их козни может только Аллах, и поэтому каждый человек обязан прибегать к Его защите. К завистникам также относятся люди с дурным глазом, потому что сглазить может только завистливый человек со скверной натурой и порочной душой. Таким образом, эта сура учит мусульман искать у Аллаха убежища и спасения от зла в целом и некоторых его проявлений в частности. Она также служит доказательством того, что колдовство действительно имеет место и что его вреда следует опасаться, прибегая к защите Аллаха от козней колдуний и колдунов.",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_saadi/113",
+                        "level": "same_book"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "meaning": "Иудеи, завидовавшие Пророку ﷺ",
+                  "by": [
+                    "Ibn Zayd"
+                  ],
+                  "sources": [
+                    {
+                      "book": "Tafsir at-Tabari",
+                      "tafsir_id": 15,
+                      "ayah_ref": "113:5",
+                      "excerpt": "قال ابن زيد، في قوله: ( وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ ) قال: يهود، لم يمنعهم أن يؤمنوا به إلا حسدهم .",
+                      "excerpt_translation": {
+                        "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                        "source": "QuranEnc.com",
+                        "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                        "version": "1.0.0",
+                        "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                        "level": "mukhtasar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "envy_glance",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:5",
+                  "excerpt": "معنى الحسد ، وأنه تمني زوال نعمة المحسود وإن لم يصر للحاسد مثلها . والمنافسة هي تمني مثلها وإن لم تزل . فالحسد شر مذموم . والمنافسة مباحة وهي الغبطة .",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                },
+                {
+                  "book": "Al-Tafsir al-Muyassar",
+                  "tafsir_id": 16,
+                  "ayah_ref": "113:5",
+                  "excerpt": "ومن شر حاسد مبغض للناس إذا حسدهم على ما وهبهم الله من نعم، وأراد زوالها عنهم، وإيقاع الأذى بهم.",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "إِذَا",
+              "focus": false,
+              "gloss": "когда и в тот час, как",
+              "role": "Обстоятельство (времени/места)",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:5",
+                  "excerpt": "الحاسد لا يضر إلا إذا ظهر حسده بفعل أو قول",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "حَسَدَ",
+              "focus": true,
+              "gloss": "проявил свою зависть и стал вредить действием или сглазом",
+              "role": "Условие",
+              "simple": "Когда зависть выходит из его сердца наружу — в дело, слово или завистливый взгляд — чтобы причинить вред тому, кому он завидует.",
+              "deep": "Учёные сказали: завистник не причиняет вреда тому, кому завидует, пока его зависть не проявится в деле, слове или взгляде, когда она подталкивает его к враждебности, причинению зла или выискиванию промахов; именно тогда прибегают к защите Аллаха, чтобы разрушить его козни.",
+              "interpretations": [],
+              "analogy": "Подобно холодному лучу, вырывающемуся из глаз завистника, когда его зависть устремляется к чужому благу, но щит защиты Аллаха отражает его.",
+              "analogy_editorial": true,
+              "motif": "envy_glance",
+              "sources": [
+                {
+                  "book": "Tafsir al-Qurtubi",
+                  "tafsir_id": 90,
+                  "ayah_ref": "113:5",
+                  "excerpt": "قلت : قال العلماء : الحاسد لا يضر إلا إذا ظهر حسده بفعل أو قول ، وذلك بأن يحمله الحسد على إيقاع الشر بالمحسود ، فيتبع مساوئه ، ويطلب عثراته .",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                },
+                {
+                  "book": "Tafsir at-Tabari",
+                  "tafsir_id": 15,
+                  "ayah_ref": "113:5",
+                  "excerpt": "أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ كلّ حاسد إذا حسد، فعابه أو سحره، أو بغاه سوءًا.",
+                  "excerpt_translation": {
+                    "text": "5) и я прибегаю к Его защите от зла завистника, когда он поступает в соответствии со своей завистью».",
+                    "source": "QuranEnc.com",
+                    "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+                    "version": "1.0.0",
+                    "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/5",
+                    "level": "mukhtasar"
+                  }
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "dawn_sky",
+      "label_ar": "Небо на заре и наступление рассвета",
+      "opens": {
+        "surah": 113,
+        "ayah": 1
+      },
+      "why": "«Аль-Фаляк» по наиболее достоверному мнению толкователей — это рассвет, разрывающий тьму; созерцание его напоминает об обращении за защитой к Господу рассвета, Раскалывающему утреннюю зарю.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:1",
+          "excerpt": "قال ابن جرير : والصواب القول الأول ، أنه فلق الصبح . وهذا هو الصحيح ، وهو اختيار البخاري رحمه الله ، في صحيحه .",
+          "excerpt_translation": {
+            "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "113:1",
+          "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+          "excerpt_translation": {
+            "text": "(1) Арабский глагол «фалака» ( «раскалывать» ) подчеркивает то, что именно Всевышний Господь рассекает ночной мрак, когда наступает рассвет, а также рассекает семена, когда они прорастают.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/113",
+            "level": "same_book"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "seed_or_plant_sprout",
+      "label_ar": "Семя или росток, пробивающийся из земли",
+      "opens": {
+        "surah": 113,
+        "ayah": 1
+      },
+      "why": "«Аль-Фаляк» также толковали как всё, что Аллах раскрывает и раскалывает — зёрна, косточки и растения, как сказали As-Sa'di, Al-Qurtubi и Al-Qurazi («Раскалывающий зерно и косточку»).",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "113:1",
+          "excerpt": "{ بِرَبِّ الْفَلَقِ } أي: فالق الحب والنوى، وفالق الإصباح.",
+          "excerpt_translation": {
+            "text": "(1) Арабский глагол «фалака» ( «раскалывать» ) подчеркивает то, что именно Всевышний Господь рассекает ночной мрак, когда наступает рассвет, а также рассекает семена, когда они прорастают.",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Tafsir as-Sa'di (Taysir al-Karim ar-Rahman)",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_saadi/113",
+            "level": "same_book"
+          }
+        },
+        {
+          "book": "Tafsir al-Qurtubi",
+          "tafsir_id": 90,
+          "ayah_ref": "113:1",
+          "excerpt": "فكل ما انفلق عن شيء من حيوان وصبح وحب ونوى وماء فهو فلق ؛ قال الله تعالى : فالق الإصباح قال : فالق الحب والنوى .",
+          "excerpt_translation": {
+            "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+            "level": "mukhtasar"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "night_sky_or_moon",
+      "label_ar": "Тёмное ночное небо или луна",
+      "opens": {
+        "surah": 113,
+        "ayah": 3
+      },
+      "why": "Слова «мрак, когда он наступает» толковали как ночь, когда она сгущается во тьме, и как луну — согласно хадису Aishah (да будет доволен ею Аллах), когда Пророк ﷺ указал ей на луну и велел прибегнуть к защите.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:3",
+          "excerpt": "قالت عائشة رضي الله عنها : أخذ رسول الله صلى الله عليه وسلم بيدي ، فأراني القمر حين يطلع ، وقال : \" تعوذي بالله من شر هذا الغاسق إذا وقب \" .",
+          "excerpt_translation": {
+            "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "113:3",
+          "excerpt": "ومن شر ليل شديد الظلمة إذا دخل وتغلغل، وما فيه من الشرور والمؤذيات.",
+          "excerpt_translation": {
+            "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+            "level": "mukhtasar"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "sunset_horizon",
+      "label_ar": "Заход солнца и наступление темноты",
+      "opens": {
+        "surah": 113,
+        "ayah": 3
+      },
+      "why": "Mujahid, Az-Zuhri и Muhammad ibn Ka'b al-Qurazi толковали слова «мрак, когда он наступает» как заход солнца, когда приходит и наступает ночь.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:3",
+          "excerpt": "قال مجاهد : غاسق الليل إذا وقب : غروب الشمس . حكاه البخاري عنه .",
+          "excerpt_translation": {
+            "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+            "level": "mukhtasar"
+          }
+        },
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "113:3",
+          "excerpt": "عن محمد بن كعب ( وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ) قال: هو غروب الشمس إذا جاء الليل، إذا وقب .",
+          "excerpt_translation": {
+            "text": "3) и прибегаю к защите Аллаха от зла, которое проявляется ночью от животных и воров,",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/3",
+            "level": "mukhtasar"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "knotted_rope_or_thread",
+      "label_ar": "Завязанная в узел нить или верёвка",
+      "opens": {
+        "surah": 113,
+        "ayah": 4
+      },
+      "why": "Напоминание об обращении к Аллаху за защитой от зла дующих на узлы — колдуний, поплевывающих на узлы нитей; ввиду связи с темой колдовства помечено как требующее проверки.",
+      "sources": [
+        {
+          "book": "Tafsir at-Tabari",
+          "tafsir_id": 15,
+          "ayah_ref": "113:4",
+          "excerpt": "وقوله: ( وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ) يقول: ومن شرّ السواحر الّلاتي ينفُثن في عُقَد الخيط، حين يَرْقِين عليها.",
+          "excerpt_translation": {
+            "text": "4) и я прибегаю к Его защите от зла колдунов, поплевывающих на узлы,",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/4",
+            "level": "mukhtasar"
+          }
+        }
+      ],
+      "sensitivity": "review_required"
+    },
+    {
+      "object": "palm_hands_before_sleep",
+      "label_ar": "Ладони перед сном или при чтении рукьи",
+      "opens": {
+        "surah": 113,
+        "ayah": 1
+      },
+      "why": "В хадисе Aishah достоверно передано, что Пророк ﷺ читал две суры «аль-Муаввизатайн», слегка дул в свои ладони и обтирал ими голову, лицо и переднюю часть тела.",
+      "sources": [
+        {
+          "book": "Tafsir Ibn Kathir",
+          "tafsir_id": 14,
+          "ayah_ref": "113:1",
+          "excerpt": "وتقدم حديث عائشة أن رسول الله صلى الله عليه وسلم كان يقرأ بهن ، وينفث في كفيه ، ويمسح بهما رأسه ووجهه ، وما أقبل من جسده .",
+          "excerpt_translation": {
+            "text": "1) Скажи, о Посланник: «Прибегаю к защите Господа утра, и прошу у Него убежища",
+            "source": "QuranEnc.com",
+            "work": "Russian Translation - Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+            "version": "1.0.0",
+            "url": "https://quranenc.com/en/browse/russian_mokhtasar/113/1",
+            "level": "mukhtasar"
+          }
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "В суре «ан-Нас» (114:2, 3, 6) интерфейс api.quran.com повторил тот же текст тафсира, что и для аята (114:1) или (114:5), в ряде тафсиров (например, у Ibn Kathir, As-Sa'di и At-Tabari в 114:6), поскольку толкователь объединил разбор смежных аятов в одном месте; мы придерживались указания ayah_ref, соответствующего тому аяту, из которого текст был фактически извлечён.",
+    "В суре «аль-Фаляк» (113:5) интерфейс api.quran.com в тафсире Ibn Kathir (tafsir_id=14) вернул тот же текст, что и для предыдущего аята (113:4), без отдельного разбора слов «и от зла завистника, когда он завидует», помимо упомянутого в хадисе о рукье Джибриля («и от зла всякого завистника и сглаза»); поэтому при детальном разборе «завистника, когда он завидует» мы опирались на тексты At-Tabari, As-Sa'di, Al-Qurtubi и At-Tafsir al-Muyassar, извлечённые для аята (113:5).",
+    "Ibn Kathir и Al-Qurtubi в (113:1, 113:4 и 114:4) привели некоторые сообщения, на слабость или странность которых они сами же указали в том же тексте (например, предание от Wahb ibn Munabbih об «аль-ханнас», о котором Al-Qurtubi сказал: «Не думаю, что оно достоверно», возведённый хадис о том, что «аль-фаляк» — колодец в Аду, о котором Ibn Kathir сказал: «Его иснад странен и возведение его к Пророку недостоверно», и изложение Ath-Tha'labi без иснада); поэтому мы не опирались на эти отвергаемые сообщения в разъяснении."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

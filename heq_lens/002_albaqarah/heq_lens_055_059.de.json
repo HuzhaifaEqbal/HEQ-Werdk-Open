@@ -1,0 +1,2163 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "al-Baqara",
+  "ayah_range": "55-59",
+  "verses": [
+    {
+      "ayah": 55,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلْتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihr spracht zu Moses voller Schroffheit und Auflehnung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "يَـٰمُوسَىٰ",
+          "focus": false,
+          "role": "Anrede (Vokativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "O Moses",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Das verneinende „lan“ als vermeintlich endgültige Ablehnung ihrerseits",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "نُّؤْمِنَ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "Wir werden dir nicht glauben, dass die Tora das Wort Allahs ist, bis wir Ihn mit eigenen Augen sehen.",
+          "deep": "Abscheuliche Sturheit und Halsstarrigkeit: Sie stellten als Bedingung für den Glauben, das Wesen Allahs offen mit ihren schwachen Augen zu sehen, die dies im Diesseits gar nicht ertragen können.",
+          "gloss": null,
+          "analogy": "Wie ein Kranker, der verlangt, mikroskopische Keime mit bloßem Auge zu sehen, bevor er die Krankheit anerkennt und die Medizin einnimmt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:55",
+              "excerpt": "واذكروا إذ قلتم: يا موسى لن نصدقك في أن الكلام الذي نسمعه منك هو كلام الله، حتى نرى الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعي",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:55",
+              "excerpt": "َهَ جَهْرَةً } وهذا غاية الظلم والجراءة على الله وعلى رسوله، { فَأَخَذَتْكُمُ الصَّاعِقَةُ } إما الموت أو الغشية العظيمة، { وَأ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Dir in dem, womit du gekommen bist",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "حَتَّىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Bis",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "نَرَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wir mit unseren Augen erblicken",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "Name Allahs",
+          "motif": "divine_name_glow",
+          "simple": "Allah – erhaben sei Seine Majestät –, den Großen, den die Blicke im Diesseits nicht erfassen können.",
+          "deep": "Majestät des Wesens Allahs: Sie verlangten aus Hochmut, Allah offen zu sehen, doch Allah – erhaben ist Er – wird im vergänglichen Diesseits aufgrund Seiner Größe und Majestät von keinem Blick erfasst.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:55",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في بعثي لكم بعد الصعق ، إذ سألتم رؤيتي جهرة عيانا ، مما لا يستطاع لكم ولا لأمثالكم ،",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:55",
+              "excerpt": "َهَ جَهْرَةً } وهذا غاية الظلم والجراءة على الله وعلى رسوله، { فَأَخَذَتْكُمُ الصَّاعِقَةُ } إما الموت أو الغشية العظيمة، { وَأ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "جَهْرَةًۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "Offen und unverhüllt mit bloßem Auge ohne Schleier.",
+          "deep": "Augenscheinliche Schau: Sie verlangten aus Hochmut und Starrsinn eine offene Schau, was für Menschen im Diesseits unmöglich ist, da ihre Kräfte das Licht der Größe des Schöpfers nicht ertragen.",
+          "gloss": null,
+          "analogy": "Wie jemand, der ohne Schutzbrille direkt in die brennende Sonnenscheibe starrt, sodass seine Augen sofort verbrennen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:55",
+              "excerpt": "كم بعد الصعق ، إذ سألتم رؤيتي جهرة عيانا ، مما لا يستطاع لكم ولا لأمثالكم ، كما قال ابن جريج ، قال ابن عباس",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:55",
+              "excerpt": "هو كلام الله، حتى نرى الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعي",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "فَأَخَذَتْكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Da raffte euch plötzlich dahin",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلصَّـٰعِقَةُ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "ascension_light",
+          "simple": "Ein vernichtendes Feuer und ein gewaltiger Donnerschlag kamen vom Himmel herab und töteten euch wegen eurer Vermessenheit.",
+          "deep": "Die Strafe des Blitzschlags: Ein verbrennender himmlischer Blitzschlag kam auf sie herab, sodass sie tot niederstürzten wegen ihres Starrsinns, ihres Unrechts und ihrer ungeziemenden Forderung.",
+          "gloss": null,
+          "analogy": "Wie ein tödlicher Stromschlag, der durch den Körper eines Vermessenen fährt, sodass er auf der Stelle leblos zu Boden fällt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:55",
+              "excerpt": "الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:55",
+              "excerpt": "له وعلى رسوله، { فَأَخَذَتْكُمُ الصَّاعِقَةُ } إما الموت أو الغشية العظيمة، { وَأَنْتُمْ تَنْظُرُونَ } وقوع ذ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Während ihr",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "تَنظُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "allah_rope",
+          "simple": "Während ihr das Herabfahren des Blitzschlags und den Tod der anderen mit eigenen Augen mitansaht.",
+          "deep": "Miterleben der Strafe: Sie sahen das Feuer auf sich herabstürzen und beobachteten den Untergang der anderen, damit dies noch tieferen Schmerz und Einsicht in die Abscheulichkeit ihrer Vermessenheit bewirke.",
+          "gloss": null,
+          "analogy": "Wie das Beobachten von Explosionssplittern, die auf dich zufliegen, ohne dass du ihnen entkommen kannst.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:55",
+              "excerpt": "الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:55",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في بعثي لكم بعد الصعق ، إذ سألتم رؤيتي جهرة عيانا ، مما لا يستطاع لكم ولا لأمثالكم ،",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 56,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "„Thumma“ zur zeitlichen Folge nach dem Tod",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "بَعَثْنَـٰكُم",
+          "focus": true,
+          "role": "other",
+          "motif": "seven_ears",
+          "simple": "Wir machten euch wieder lebendig und gaben euch eure Seelen nach eurem Tod durch den Blitzschlag zurück.",
+          "deep": "Das Wunder der Wiederbelebung: Allah erweckte sie nach ihrem Tod auf das Bittgebet Moses' hin wieder zum Leben, damit sie ihre Lebensfrist vollenden – als lebendiger Zeuge für Auferstehung und Wiederbelebung nach dem Vergehen.",
+          "gloss": null,
+          "analogy": "Wie das vollständige Wiederaufladen einer völlig entleerten Batterie und die Rückkehr des Pulsschlags in einen Körper, dessen Herz stillstand.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:56",
+              "excerpt": "ثم أحييناكم مِن بعد موتكم بالصاعقة; لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+              "excerpt_translation": {
+                "text": "Hierauf erweckten Wir euch nach eurem Tod (erneut zum Leben), auf dass ihr dankbar sein möget.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/56",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:56",
+              "excerpt": "لربيع بن أنس : كان موتهم عقوبة لهم ، فبعثوا من بعد الموت ليستوفوا آجالهم . وكذا قال قتادة .وقال ابن جرير : حدثنا محمد بن حميد",
+              "excerpt_translation": {
+                "text": "Hierauf erweckten Wir euch nach eurem Tod (erneut zum Leben), auf dass ihr dankbar sein möget.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/56",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Nach dem Eintreten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "مَوْتِكُمْ",
+          "focus": true,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": "patience_mountain",
+          "simple": "Ein wirklicher Tod durch den Blitzschlag, der Strafe und Vergeltung für eure Vermessenheit war.",
+          "deep": "Wirklichkeit des Todes: Ihre Seelen verließen sie in einem echten Tod als gerechte Vergeltung; danach war ihre Rückkehr ins Leben eine Wohltat Allahs, die Demut und Dankbarkeit erforderte.",
+          "gloss": null,
+          "analogy": "Wie jemand, der aus der Tiefe des Grabes herausgezogen wird, um eine unersetzliche zweite Chance auf Leben zu erhalten.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:56",
+              "excerpt": "ثم أحييناكم مِن بعد موتكم بالصاعقة; لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم ال",
+              "excerpt_translation": {
+                "text": "Hierauf erweckten Wir euch nach eurem Tod (erneut zum Leben), auf dass ihr dankbar sein möget.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/56",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:56",
+              "excerpt": "لربيع بن أنس : كان موتهم عقوبة لهم ، فبعثوا من بعد الموت ليستوفوا آجالهم . وكذا قال قتادة .وقال ابن جرير : حدثنا محمد بن حميد",
+              "excerpt_translation": {
+                "text": "Hierauf erweckten Wir euch nach eurem Tod (erneut zum Leben), auf dass ihr dankbar sein möget.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/56",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "In der Hoffnung, dass",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "تَشْكُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "Damit ihr für die Gnade der Wiederbelebung dankt und im Glauben und in rechtschaffenen Taten standhaft bleibt.",
+          "deep": "Sinn des Aufschubs: Die Erneuerung des Lebens ist eine Gelegenheit, Versäumtes nachzuholen und dem Wohltäter mit Zunge, Herz und Befolgung des Gesetzes zu danken.",
+          "gloss": null,
+          "analogy": "Wie jemand, der einen schrecklichen Unfall überlebt und den Rest seines Lebens dem Guten und der Dankbarkeit widmet.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:56",
+              "excerpt": "وتكم بالصاعقة; لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+              "excerpt_translation": {
+                "text": "Hierauf erweckten Wir euch nach eurem Tod (erneut zum Leben), auf dass ihr dankbar sein möget.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/56",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:56",
+              "excerpt": "لربيع بن أنس : كان موتهم عقوبة لهم ، فبعثوا من بعد الموت ليستوفوا آجالهم . وكذا قال قتادة .وقال ابن جرير : حدثنا محمد بن حميد",
+              "excerpt_translation": {
+                "text": "Hierauf erweckten Wir euch nach eurem Tod (erneut zum Leben), auf dass ihr dankbar sein möget.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/56",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 57,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَظَلَّلْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "time_oath",
+          "simple": "Wir machten die zarten weißen Wolken dienstbar, damit sie euch vor der Hitze der Sonne in der Wüste der Irrfahrt beschatteten.",
+          "deep": "Allahs Fürsorge in der Irrfahrt: Allah machte ihnen die Wolken dienstbar, die sie in der kargen Sinai-Wüste ohne Bäume und Dach vor der sengenden Sonnenglut schützten.",
+          "gloss": null,
+          "analogy": "Wie ein riesiger Sonnenschirm, der dich überall in der Wüste begleitet, um dich vor der glühenden Mittagshitze zu schützen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "واذكروا نعمتنا عليكم حين كنتم تتيهون في الأرض; إذ جعلنا السحاب مظللا عليكم من حَرِّ الشمس، وأنزلنا عليكم المنَّ، وهو شيء يشب",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:57",
+              "excerpt": "ثم ذكر نعمته عليكم في التيه والبرية الخالية من الظلال وسعة الأرزاق، فقال: { وَظَلَّلْنَا عَلَيْكُمُ ا",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "عَلَيْكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über euch auf eurem Zug",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلْغَمَامَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "blessing_rain",
+          "simple": "Die kühlen weißen Wolken, die den Himmel bedecken und vor Hitze schützen.",
+          "deep": "Die schützenden Wolken: Kühle Wolken, „Ghamam“ genannt, weil sie den Himmel bedecken und verhüllen – so waren sie eine von Allah geschenkte Kühlung auf ihrem Weg durch die Irrfahrt.",
+          "gloss": null,
+          "analogy": "Wie ein wanderndes Wolkenzelt, das die Karawane vor Durst und Hitzeerschöpfung bewahrt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:57",
+              "excerpt": "لما ذكر تعالى ما دفعه عنهم من النقم ، شرع يذكرهم - أيضا - بما أسبغ عليهم من النعم ، فقال : ( وظللنا عليكم الغمام ) وهو جمع غمامة ، سمي بذلك لأنه يغم",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "يهون في الأرض; إذ جعلنا السحاب مظللا عليكم من حَرِّ الشمس، وأنزلنا عليكم المنَّ، وهو شيء يشب",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "وَأَنزَلْنَا",
+          "focus": false,
+          "role": "Verknüpfung (Konjunktion)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und Wir sandten herab als Ehrung und Wohltat",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "عَلَيْكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Auf euch ohne Mühsal",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱلْمَنَّ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "blessing_rain",
+          "simple": "Eine süße Substanz wie Honig, die auf den Bäumen niederging und die sie ohne Mühe einsammelten.",
+          "deep": "Die wohltuende Versorgung: „Al-Mann“ ist ein Sammelbegriff für jede süße Gabe, die wie Honig oder Baumharz ohne Aussaat, Mühe oder Pflügen vom Himmel herabkommt.",
+          "gloss": null,
+          "analogy": "Wie süßer Morgentau, der als köstlichste, nahrhafte und reine Speise auf die Blätter der Bäume fällt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:57",
+              "excerpt": "ُمُ الْمَنَّ } وهو اسم جامع لكل رزق حسن يحصل بلا تعب، ومنه الزنجبيل والكمأة والخبز وغير ذلك. { وَالسَّلْوَى }",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "ن حَرِّ الشمس، وأنزلنا عليكم المنَّ، وهو شيء يشبه الصَّمغ طعمه كالعسل، وأنزلنا عليكم السَّلوى وهو طير يش",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "وَٱلسَّلْوَىٰ ۖ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "blessing_rain",
+          "simple": "Die köstliche Wachtel, die in Scharen zu ihnen kam, sodass sie sie mühelos fingen.",
+          "deep": "Das zarte, köstliche Fleisch: „As-Salwa“ ist ein guter, fetter Vogel, den Allah ihnen in der Wüste zutrieb, sodass sie ohne mühsame Jagd genug davon fingen.",
+          "gloss": null,
+          "analogy": "Wie eine erlesene, frische Fleischmahlzeit, die dir fertig gereicht wird ohne die Mühe der Jagd.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "غ طعمه كالعسل، وأنزلنا عليكم السَّلوى وهو طير يشبه السُّمانَى، وقلنا لكم: كلوا من طيِّبات ما رزق",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:57",
+              "excerpt": "ُمُ الْمَنَّ } وهو اسم جامع لكل رزق حسن يحصل بلا تعب، ومنه الزنجبيل والكمأة والخبز وغير ذلك. { وَالسَّلْوَى }",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "كُلُوا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "blessing_rain",
+          "simple": "Ein Gebot der Erlaubnis, Wohltat und Großzügigkeit, die köstlichen guten Gaben zu essen.",
+          "deep": "Erlaubnis zum Genuss: Allah erlaubte ihnen das wohltuende Essen ohne Mühe, und es wurde ihnen verboten, Vorräte anzuhäufen aus Undankbarkeit gegenüber der Gnade oder Zweifel an der Versorgung des nächsten Tages.",
+          "gloss": null,
+          "analogy": "Wie eine vom Himmel gedeckte Tafel, zu deren Gästen gesagt wird: Genießt und dankt dem Wohltäter.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "غ طعمه كالعسل، وأنزلنا عليكم السَّلوى وهو طير يشبه السُّمانَى، وقلنا لكم: كلوا من طيِّبات ما رزق",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:57",
+              "excerpt": "لما ذكر تعالى ما دفعه عنهم من النقم ، شرع يذكرهم - أيضا - بما أسبغ عليهم من النعم ، فقال : ( وظللنا عليكم الغمام ) و",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "طَيِّبَـٰتِ",
+          "focus": true,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": "repentance_dawn",
+          "simple": "Die besten und köstlichsten Gaben aus dem, womit Wir euch in der kargen Wüste versorgt haben.",
+          "deep": "Die erlaubten guten Dinge: Er vereinte für sie die Süße des Mannas, den Wohlgeschmack des Wachtelfleisches, die Brise der Wolken und das Wasser aus dem Felsen und vervollkommnete so ihren Wohlstand in der Einöde.",
+          "gloss": null,
+          "analogy": "Wie die erlesensten Speisen und Getränke, die in den Palästen von Königen und Vornehmen gereicht werden.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:57",
+              "excerpt": "ثم ذكر نعمته عليكم في التيه والبرية الخالية من الظلال وسعة الأرزاق، فقال: { وَظَلَّلْنَا عَلَيْكُمُ ا",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "ن حَرِّ الشمس، وأنزلنا عليكم المنَّ، وهو شيء يشبه الصَّمغ طعمه كالعسل، وأنزلنا عليكم السَّلوى وهو طير يش",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Welche",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "رَزَقْنَـٰكُمْ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wir haben euch geschenkt und reichlich gewährt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und das verneinende „ma“",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "ظَلَمُونَا",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Sie minderten Allahs Herrschaft durch ihren Ungehorsam und ihre Undankbarkeit gegenüber Seinen Gaben in nichts.",
+          "deep": "Allahs absolute Unbedürftigkeit: Allah – gepriesen sei Er – ist auf die Welten nicht angewiesen; weder nützt Ihm der Gehorsam der Gehorsamen noch schadet Ihm der Ungehorsam der Ungehorsamen, sodass Undankbarkeit gegenüber Gaben nur dem Undankbaren selbst schadet.",
+          "gloss": null,
+          "analogy": "Wie jemand, der einen Stein gegen die Sonne wirft: Sie erleidet nicht den geringsten Schaden, und nichts von ihrem Licht wird gemindert.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:57",
+              "excerpt": "لما ذكر تعالى ما دفعه عنهم من النقم ، شرع يذكرهم - أيضا - بما أسبغ عليهم من النعم ، فقال : ( وظللنا عليكم الغمام ) و",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:57",
+              "excerpt": "ثم ذكر نعمته عليكم في التيه والبرية الخالية من الظلال وسعة الأرزاق، فقال: { وَظَلَّلْنَا عَلَيْكُمُ ا",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "وَلَـٰكِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sondern (zur Berichtigung)",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "كَانُوٓا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie pflegten fortwährend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أَنفُسَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Gerade sich selbst",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "يَظْلِمُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Sie taten sich selbst Unrecht, indem sie sich der Fortdauer der Gnade beraubten und sich der Strafe aussetzten.",
+          "deep": "Folge des Unrechts und der Auflehnung: Sie fügten allein sich selbst Unrecht zu, indem sie die Gnade mit Undank vergalten und Allahs Geboten widersprachen, sodass sie Strafe und Umherirren in der Wüste über sich selbst brachten.",
+          "gloss": null,
+          "analogy": "Wie jemand, der mit eigener Hand sein eigenes Lebensmittellager niederbrennt und dann hungrig und gequält übernachtet, ohne jemand anderen als sich selbst tadeln zu können.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:57",
+              "excerpt": "ثم ذكر نعمته عليكم في التيه والبرية الخالية من الظلال وسعة الأرزاق، فقال: { وَظَلَّلْنَا عَلَيْكُمُ ا",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:57",
+              "excerpt": "واذكروا نعمتنا عليكم حين كنتم تتيهون في الأرض; إذ جعلنا السحاب مظللا عليكم من حَ",
+              "excerpt_translation": {
+                "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 58,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und gedenkt, als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Allah sprach befehlend und anleitend",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱدْخُلُوا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "creation_many",
+          "simple": "Betretet das Heilige Land, damit es euch Ehre, Heimat und sichere Wohnstatt sei.",
+          "deep": "Gebot zum Einzug und zur Niederlassung: Nach den Jahren der Irrfahrt befahl Allah ihnen, das gesegnete Land zu betreten, um es in Wohlstand zu ihrer Heimat und bleibenden Wohnstatt zu machen.",
+          "gloss": null,
+          "analogy": "Wie das Öffnen der Tore einer befestigten Stadt für Heimatlose, damit sie darin Zuflucht finden und in Würde leben.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "وهذا أيضا من نعمته عليهم بعد معصيتهم إياه, فأمرهم بدخول قرية تكون لهم عزا ووطنا ومسكنا, ويحصل لهم فيها الرزق الرغد، وأن ي",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "واذكروا نعمتنا عليكم حين قلنا: ادخلوا مدينة «بيت المقدس» فكلوا من طيباتها في أي مكان منها أكلا هنيئًا، وكونو",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "هَـٰذِهِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Diese bestimmte gesegnete Stadt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ٱلْقَرْيَةَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "pure_olive_branch",
+          "simple": "Jerusalem oder Jericho im gesegneten Heiligen Land.",
+          "deep": "Die gesegnete Ortschaft: Eine Stadt im Heiligen Land voller Güter und Wasser, mit der Er sie nach der Irrfahrt belohnte und sie zu einem Prüfstein ihres Gehorsams machte.",
+          "gloss": null,
+          "analogy": "Wie eine blühende, weite Oase mitten in einer kargen Wüste, die Karawanen mit Früchten und Schatten empfängt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "ليكم حين قلنا: ادخلوا مدينة «بيت المقدس» فكلوا من طيباتها في أي مكان منها أكلا هنيئًا، وكونوا في دخولكم خاضعين لله، ذليل",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:58",
+              "excerpt": "يقول تعالى لائما لهم على نكولهم عن الجهاد ودخول الأرض المقدسة ، لما قدموا من بلاد مصر صحبة موسى",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فَكُلُوا۟",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "So esst – als Erlaubnis und Großzügigkeit",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مِنْهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von ihren Früchten und Erträgen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "حَيْثُ",
+          "focus": false,
+          "role": "Umstandsbestimmung (Zeit/Ort)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "An jedem beliebigen Ort und Platz",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "شِئْتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihr wollt und wünscht",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "رَغَدًۭا",
+          "focus": true,
+          "role": "Eigenschaft / Attribut",
+          "motif": "patience_mountain",
+          "simple": "Ein reichliches, unbeschwertes Essen ohne Enge und ohne Mühsal.",
+          "deep": "Fülle der Versorgung: Ein behagliches, reichliches Leben, das überall in der Stadt zugänglich ist, damit sie Allahs Großzügigkeit ihnen gegenüber nach der Entbehrung und Mühsal der Irrfahrt erkennen.",
+          "gloss": null,
+          "analogy": "Wie jemand, der von erzwungener Wasserrationierung in Gärten gelangt, unter denen Flüsse strömen.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "ووطنا ومسكنا, ويحصل لهم فيها الرزق الرغد، وأن يكون دخولهم على وجه خاضعين لله فيه بالفعل, وهو دخول الباب { سجدا } أي",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "ة «بيت المقدس» فكلوا من طيباتها في أي مكان منها أكلا هنيئًا، وكونوا في دخولكم خاضعين لله، ذليل",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَٱدْخُلُوا۟",
+          "focus": false,
+          "role": "Befehl (Imperativ)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und betretet es im Zustand der Demut",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْبَابَ",
+          "focus": false,
+          "role": "Bestimmtheit",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Das Stadttor oder das Tor der Gebetsstätte",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "سُجَّدًۭا",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "Demütig und ergeben vor Allah, sich verneigend und niederwerfend aus Dankbarkeit für Eroberung und Festigung.",
+          "deep": "Haltung des siegreichen Einzugs: Ihnen wurde befohlen, sich verneigend und gebeugt einzutreten in Demut vor Allah und Anerkennung Seiner Huld – nicht hochmütig und prahlerisch, wie es Tyrannen tun.",
+          "gloss": null,
+          "analogy": "Wie ein siegreicher Feldherr, der gesenkten Hauptes in Demut vor Allah eine Stadt betritt und anerkennt, dass der Sieg allein von Ihm kommt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "له فيه بالفعل, وهو دخول الباب { سجدا } أي: خاضعين ذليلين، وبالقول وهو أن يقولوا: { حِطَّةٌ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "ا أكلا هنيئًا، وكونوا في دخولكم خاضعين لله، ذليلين له، وقولوا: ربَّنا ضَعْ عنَّا ذنوبنا،",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَقُولُوا۟",
+          "focus": true,
+          "role": "Befehl (Imperativ)",
+          "motif": "dua_hands_ascend",
+          "simple": "Sprecht mit euren Zungen das Bittgebet um Vergebung und die Bitte um Tilgung der Sünden.",
+          "deep": "Verbindung von Wort und Tat: Das Zusammenspiel der Demut der Glieder durch die Niederwerfung mit dem Flehen der Zunge um Vergebung der Sünden und Nachsicht für Versäumnisse.",
+          "gloss": null,
+          "analogy": "Wie das Aussprechen eines Wortes der Vergebungsbitte durch einen um Gnade Flehenden, während er sich vor dem Herrn der Gaben verneigt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "خاضعين ذليلين، وبالقول وهو أن يقولوا: { حِطَّةٌ } أي أن يحط عنهم خطاياهم بسؤالهم إياه مغفرته. { نَغْفِرْ لَ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "له، ذليلين له، وقولوا: ربَّنا ضَعْ عنَّا ذنوبنا، نستجب لكم ونعف عنكم ونسترها عليكم، وسنزيد ال",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "حِطَّةٌۭ",
+          "focus": true,
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "motif": "victory_crown",
+          "simple": "Unsere Bitte, o unser Herr, ist, dass Du unsere früheren Lasten und Sünden von uns nimmst.",
+          "deep": "Bitte um Tilgung der Sünden: Ein Wort der Vergebungsbitte, das Sünden abnimmt und auslöscht; Allah machte es zum Schlüssel der Vergebung, Barmherzigkeit und zum Beginn einer neuen Seite der Reinheit.",
+          "gloss": null,
+          "analogy": "Wie die Bitte um Aufhebung früherer Fesseln und Strafen durch ein offizielles Begnadigungswort des Herrschers.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "خاضعين ذليلين، وبالقول وهو أن يقولوا: { حِطَّةٌ } أي أن يحط عنهم خطاياهم بسؤالهم إياه مغفرته. { نَغْفِرْ لَ",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "له، ذليلين له، وقولوا: ربَّنا ضَعْ عنَّا ذنوبنا، نستجب لكم ونعف عنكم ونسترها عليكم، وسنزيد ال",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "نَّغْفِرْ",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "Wir werden euch belohnen durch das Auslöschen der Sünden, das Bedecken der Verfehlungen und die Annahme der Reue.",
+          "deep": "Antwort auf das Gebot mit edlem Versprechen: Der Lohn für Unterwerfung und Vergebungsbitte ist die vollständige Vergebung ihrer früheren Sünden aus Güte und Großmut Allahs.",
+          "gloss": null,
+          "analogy": "Wie ein umfassender Freispruch vor Gericht, der alle Anklagen sofort nach Bekundung der Reue fallen lässt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "له، ذليلين له، وقولوا: ربَّنا ضَعْ عنَّا ذنوبنا، نستجب لكم ونعف عنكم ونسترها عليكم، وسنزيد المحسنين بأع",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "م إياه مغفرته. { نَغْفِرْ لَكُمْ خَطَايَاكُمْ } بسؤالكم المغفرة، { وَسَنَزِيدُ الْمُحْسِنِينَ } بأع",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "لَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Euch",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "خَطَـٰيَـٰكُمْ ۚ",
+          "focus": false,
+          "role": "Genitivverbindung (Idāfa)",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Eure Sünden und früheren Vergehen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَسَنَزِيدُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Und Wir werden an Huld und Lohn noch mehren",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "ٱلْمُحْسِنِينَ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "pure_olive_branch",
+          "simple": "Denjenigen, die ihre Taten vorzüglich verrichten und in ihrer Reue aufrichtig sind, an Gutem und vielfachem Lohn.",
+          "deep": "Vervielfachung des Lohns: Die Vergeltung beschränkt sich nicht auf das Auslöschen schlechter Taten, sondern Er mehrt den Rechtschaffenen Huld im Diesseits und hohe Rangstufen im Jenseits als Lohn für ihre Güte.",
+          "gloss": null,
+          "analogy": "Wie jemand, der über das Streichen eines alten Fehlers hinaus mit einer doppelten Beförderung und einem außergewöhnlichen Gehalt belohnt wird.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:58",
+              "excerpt": "ونسترها عليكم، وسنزيد المحسنين بأعمالهم خيرًا وثوابًا.",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:58",
+              "excerpt": "وهذا أيضا من نعمته عليهم بعد معصيتهم إياه, فأمرهم بدخول قرية تكون لهم عزا وو",
+              "excerpt_translation": {
+                "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 59,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَبَدَّلَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "Die Ungerechten änderten und verdrehten Wort und Tat aus Spott und Hohn über den Befehl Allahs.",
+          "deep": "Abänderung und Verdrehung: Sie verdrehten das Wort und sagten aus Spott statt 'حطة' vielmehr 'حبة في حنطة', und sie verdrehten die Tat, indem sie hochmütig auf ihren Gesäßen hineinkrochen.",
+          "gloss": null,
+          "analogy": "Wie jemand, der einen ernsten militärischen Befehl verspottet und das Losungswort in ein höhnisches Spottwort abändert.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:59",
+              "excerpt": "فبدَّل الجائرون الضالون من بني إسرائيل قول الله، وحرَّفوا القول والفعل جميعًا، إذ دخلوا يزحفون على أستاههم وقالو",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:59",
+              "excerpt": "قالوا بدل حطة: حبة في حنطة، استهانة بأمر الله, واستهزاء وإذا بدلوا القول مع خفته فتبديلهم",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die Gruppe der aufrührerischen Frevler",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ظَلَمُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "Sie überschritten die Grenzen und taten sich selbst Unrecht, indem sie dem Befehl ihres Herrn widersprachen und ihn verspotteten.",
+          "deep": "Hervorhebung der Ungerechten: Die Nennung des ausdrücklichen Begriffs 'الذين ظلموا' anstelle eines Pronomens hält ihre Eigenschaft des Unrechts und schändlichen Aufruhrs fest.",
+          "gloss": null,
+          "analogy": "Wie ein Rebell, der durch seine Dreistigkeit die Friedensbedingungen zerstört und dadurch das Verderben über sich selbst bringt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:59",
+              "excerpt": "{ فَبَدَّلَ الَّذِينَ ظَلَمُوا } منهم, ولم يقل فبدلوا لأنهم لم يكونوا كلهم بدلوا { قَوْلًا غَيْرَ الَّذِي قِيلَ لَه",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:59",
+              "excerpt": "فبدَّل الجائرون الضالون من بني إسرائيل قول الله، وحرَّفوا القول والفعل جميعًا، إذ",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "قَوْلًا",
+          "focus": true,
+          "role": "Unbestimmtheit zur Vielfalt",
+          "motif": "seven_ears",
+          "simple": "Ein selbst erfundenes, verdrehtes Wort, nämlich ihr Ausspruch 'حبة في شعرة' oder 'حنطة'.",
+          "deep": "Das verdrehte Wort: Die Unbestimmtheit von 'قولاً' deutet auf seine Verächtlichkeit und Hässlichkeit hin; sie ersetzten die Bitte um Vergebung aus Spott über Allahs Befehl durch die Bitte um irdische Nahrung.",
+          "gloss": null,
+          "analogy": "Wie das Ersetzen eines demütigen Wortes der Vergebungsbitte durch eine geschmacklose Posse vor dem Richter.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:59",
+              "excerpt": "على استاههم ، فبدلوا وقالوا : حطة : حبة في شعرة .ورواه النسائي ، عن محمد بن إسماعيل",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:59",
+              "excerpt": "قالوا بدل حطة: حبة في حنطة، استهانة بأمر الله, واستهزاء وإذا بدلوا القول مع خفته فتبديلهم",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "غَيْرَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Entgegengesetzt und anders als",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱلَّذِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Für das, was",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "قِيلَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Was ihnen befohlen worden war",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Ihnen in der Offenbarung",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فَأَنزَلْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Da sandte Allah Strafe und Pein herab",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "عَلَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Über",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Diejenigen, die",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ظَلَمُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Die durch Verdrehung und Spott Unrecht taten",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "رِجْزًۭا",
+          "focus": true,
+          "role": "Unbestimmtheit zur Hervorhebung der Größe",
+          "motif": "warning_flame",
+          "simple": "Eine schwere Strafe und vernichtende Plage, nämlich die tödliche Pest.",
+          "deep": "„Ridschz“ ist schmerzhafte Strafe: Allah sandte eine tödliche Pest über sie, die Zehntausende von ihnen in einer einzigen Stunde dahinraffte, als Vergeltung für ihre Geringschätzung des Gesetzes Allahs.",
+          "gloss": null,
+          "analogy": "Wie eine plötzliche Seuche, die ein Heer dahinrafft, das gegen seinen Befehlshaber rebellierte und die Sicherheitsbedingungen missachtete.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:59",
+              "excerpt": "ءوا بدين الله. فأنزل الله عليهم عذابًا من السماء; بسبب تمردهم وخروجهم عن طاعة الله.",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:59",
+              "excerpt": "قالوا بدل حطة: حبة في حنطة، استهانة بأمر الله, واستهزاء وإذا بدلوا القول مع خفته فتبديلهم",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "مِّنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Von",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "ٱلسَّمَآءِ",
+          "focus": true,
+          "role": "Bestimmtheit",
+          "motif": "warning_flame",
+          "simple": "Eine aus der Höhe herabkommende Strafe, die niemand abzuwehren oder zurückzuweisen vermag.",
+          "deep": "Quelle der Strafe: Das Herabkommen der Strafe vom Himmel zeigt, dass es ein überwältigender Befehl Allahs ist, dem man durch keine irdische List oder Medizin entkommt.",
+          "gloss": null,
+          "analogy": "Wie ein durchdringender Meteor, der aus der Mitte des Himmels herabstürzt und sein Ziel mit unerbittlicher Genauigkeit verbrennt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:59",
+              "excerpt": "ءوا بدين الله. فأنزل الله عليهم عذابًا من السماء; بسبب تمردهم وخروجهم عن طاعة الله.",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir Ibn Kathir",
+              "tafsir_id": 14,
+              "ayah_ref": "2:59",
+              "excerpt": "على استاههم ، فبدلوا وقالوا : حطة : حبة في شعرة .ورواه النسائي ، عن محمد بن إسماعيل",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "بِمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Wegen",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "كَانُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "Sie pflegten fortwährend und wiederholt",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "يَفْسُقُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "four_pillars",
+          "simple": "Aus dem Gehorsam gegenüber Allah auszutreten und gegen Seine Gebote und Verbote zu rebellieren.",
+          "deep": "Ursache der Strafe: „Fisq“ ist das Verlassen des Gehorsams gegenüber Allah; die Strafe kam also nicht zu Unrecht über sie, sondern als gerechte Vergeltung für ihre Dreistigkeit gegenüber Allahs Verboten und ihren Spott über Seine Zeichen.",
+          "gloss": null,
+          "analogy": "Wie der verriegelte Riegel der Strafe, der sich über demjenigen schließt, der beharrlich das Gesetz bricht und die Ordnung verhöhnt.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "Al-Tafsir al-Muyassar",
+              "tafsir_id": 16,
+              "ayah_ref": "2:59",
+              "excerpt": "بًا من السماء; بسبب تمردهم وخروجهم عن طاعة الله.",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            },
+            {
+              "book": "Tafsir as-Sa'di",
+              "tafsir_id": 91,
+              "ayah_ref": "2:59",
+              "excerpt": "قالوا بدل حطة: حبة في حنطة، استهانة بأمر الله, واستهزاء وإذا بدلوا القول مع خفته فتبديلهم",
+              "excerpt_translation": {
+                "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+                "source": "QuranEnc.com",
+                "work": "German Translation - Rowwad Translation Center",
+                "version": "1.0.16",
+                "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+                "level": "meanings"
+              }
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "Wie bestrafte Allah die Kinder Israels, als sie verlangten, Ihn offen zu sehen, und wie verwandelte sich ihr Spott über das Wort der Vergebung in die Strafe der Pest?",
+    "options": [
+      "Sie sahen Allah offen und wurden mit dem Verbleib in der Irrfahrt ohne Abrechnung belohnt",
+      "Der Blitzschlag traf sie für ihre Vermessenheit, dann belebte Allah sie wieder; und als sie Allahs Befehl verspotteten und das Wort 'حطة' zu 'حنطة' verdrehten, sandte Er die Plage vom Himmel über sie",
+      "Sie betraten die Stadt in Niederwerfung und erlangten völlige Bevorzugung ohne jede Strafe",
+      "Allah sandte Manna und Wachteln als Strafe für ihre Abänderung des Wortes auf sie herab"
+    ],
+    "glasses_line": "Betrachte die Stationen der Kinder Israels in der Irrfahrt: Bedenke, wie die Vermessenheit, Allah sehen zu wollen, sie durch den Blitzschlag traf, wie Wolken der Barmherzigkeit sie mit Manna und Wachteln überschatteten, und dann die Schande ihres Spottes über das heilige Wort, wofür sie mit der Plage bestraft wurden.",
+    "inspect": [
+      {
+        "ayah": 55,
+        "title": "Der Blitzschlag des Starrsinns und der Vermessenheit",
+        "text": "Sie verlangten nach dem Hören der Tora aus Trotz, Allah offen mit eigenen Augen zu sehen, da ergriff sie der verbrennende Blitzschlag, während sie ihren Untergang mit eigenen Augen mitansahen.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 56,
+        "title": "Die Wiederbelebung nach dem Tod und der Dank für die Gnade",
+        "text": "Allah erweckte sie nach ihrem Tod auf Moses' Bittgebet hin wieder zum Leben, damit sie ihre Lebensfristen vollenden und das Wunder der Wiederbelebung ein Anlass zu Reue und reinem Dank sei.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 57,
+        "title": "Die Wolken und die Tafel von Manna und Wachteln",
+        "text": "Allah umsorgte sie in der Wüste der Irrfahrt durch den Schatten der Wolken und die Herabsendung des köstlichen Mannas und der Wachteln, damit sich Seine Barmherzigkeit gegenüber Seinen Dienern an den kargsten Orten zeige.",
+        "motif": "time_oath"
+      },
+      {
+        "ayah": 59,
+        "title": "Die Verdrehung und die himmlische Plage",
+        "text": "Ihnen wurde befohlen, in Niederwerfung einzutreten und 'حطة' zu sagen, doch sie krochen auf ihren Gesäßen hinein und sagten aus Spott 'حبة في حنطة', sodass die Strafe der Pest vom Himmel über sie herabkam.",
+        "motif": "blessing_rain"
+      }
+    ],
+    "salvation": {
+      "action": "Ehre die Heiligtümer und Worte Allahs, verlange nicht aus Leugnung, was dein menschliches Fassungsvermögen übersteigt, und wahre den Anstand gegenüber den Worten des Gesetzes, indem du sie weder verdrehst noch verspottest, damit nicht der Zorn des Allmächtigen über dich kommt.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:55",
+          "excerpt": "الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:59",
+          "excerpt": "قالوا بدل حطة: حبة في حنطة، استهانة بأمر الله, واستهزاء وإذا بدلوا القول مع خفته فتبديلهم",
+          "excerpt_translation": {
+            "text": "Doch da tauschten diejenigen, die Unrecht taten, das Wort gegen ein anderes aus, das ihnen nicht gesagt worden war. Da sandten Wir auf diejenigen, die Unrecht taten, eine Strafe vom Himmel hinab dafür, dass sie zu freveln pflegten.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/59",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "lightning",
+      "title": "Der Blitz und der abschreckende Donnerschlag",
+      "ayah_ref": "2:55",
+      "explanation": "Wenn du das Aufleuchten des Blitzes siehst und das Grollen des Donners hörst, erinnere dich an den Blitzschlag der Kinder Israels 'فأخذتكم الصاعقة' und vergegenwärtige dir die Ehrfurcht vor dem Schöpfer und die Größe Seiner Majestät.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:55",
+          "excerpt": "الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:55",
+          "excerpt": "َهَ جَهْرَةً } وهذا غاية الظلم والجراءة على الله وعلى رسوله، { فَأَخَذَتْكُمُ الصَّاعِقَةُ } إما الموت أو الغشية العظيمة، { وَأ",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als ihr sagtet: „O Musa, wir werden dir nicht eher glauben, bis wir Allah unverhüllt sehen!“ Da überkam euch der Donnerschlag, während ihr zuschautet.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/55",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "cloud",
+      "title": "Die Wolken und die Schatten der Barmherzigkeit in der Mittagshitze",
+      "ayah_ref": "2:57",
+      "explanation": "Wenn du an einem heißen Tag im Schatten einer Wolke Zuflucht findest, erinnere dich an Allahs Huld 'وظللنا عليكم الغمام' und spüre Allahs Güte gegenüber Seinen Dienern und Seine Fürsorge für ihre Versorgung.",
+      "sources": [
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:57",
+          "excerpt": "واذكروا نعمتنا عليكم حين كنتم تتيهون في الأرض; إذ جعلنا السحاب مظللا عليكم من حَرِّ الشمس، وأنزلنا عليكم المنَّ، وهو شيء يشب",
+          "excerpt_translation": {
+            "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:57",
+          "excerpt": "ثم ذكر نعمته عليكم في التيه والبرية الخالية من الظلال وسعة الأرزاق، فقال: { وَظَلَّلْنَا عَلَيْكُمُ ا",
+          "excerpt_translation": {
+            "text": "Und Wir ließen die Wolken euch überschatten und sandten das Manna und die Wachteln auf euch herab: „Esst von den guten Dingen, mit denen Wir euch versorgt haben.“ Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/57",
+            "level": "meanings"
+          }
+        }
+      ]
+    },
+    {
+      "trigger": "gate",
+      "title": "Das Tor und die Demut beim Sieg",
+      "ayah_ref": "2:58",
+      "explanation": "Wenn du ein Tor durchschreitest oder einen Erfolg erringst, erinnere dich an Allahs Gebot 'وادخلوا الباب سجداً', damit Demut und Vergebungsbitte deine Haltung sind – nicht Hochmut und Verdrehung.",
+      "sources": [
+        {
+          "book": "Tafsir as-Sa'di",
+          "tafsir_id": 91,
+          "ayah_ref": "2:58",
+          "excerpt": "له فيه بالفعل, وهو دخول الباب { سجدا } أي: خاضعين ذليلين، وبالقول وهو أن يقولوا: { حِطَّةٌ",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+            "level": "meanings"
+          }
+        },
+        {
+          "book": "Al-Tafsir al-Muyassar",
+          "tafsir_id": 16,
+          "ayah_ref": "2:58",
+          "excerpt": "ا أكلا هنيئًا، وكونوا في دخولكم خاضعين لله، ذليلين له، وقولوا: ربَّنا ضَعْ عنَّا ذنوبنا، نستجب لكم ونعف عنكم ونسترها عليكم، وسنزيد ال",
+          "excerpt_translation": {
+            "text": "Und (gedenkt,) als Wir sagten: „Tretet ein in diese Ortschaft und dann esst, wo immer ihr wollt, reichlich von (dem, was in) ihr (ist). Und tretet, euch niederwerfend, durch das Tor ein und sagt: ‚Hittah‘ (‚Vergebung‘), so vergeben Wir euch eure Verfehlungen. Und Wir werden den Gutes Tuenden noch mehr erweisen.“",
+            "source": "QuranEnc.com",
+            "work": "German Translation - Rowwad Translation Center",
+            "version": "1.0.16",
+            "url": "https://quranenc.com/en/browse/german_rwwad/2/58",
+            "level": "meanings"
+          }
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}
