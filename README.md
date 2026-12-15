@@ -47,6 +47,89 @@ Developers can consume these datasets directly in mobile and web applications vi
 
 ---
 
+## 🤝 الشراكات | Partnerships
+
+### 🇸🇦 بالعربية
+**مبادرة HEQ غير تجارية.** نبني البنية التقنية والأدوات، ومستعدون للعمل مع منظمات ومبادرات ومدرّسين موثوقين يملكون العلم والمحتوى ولا يملكون تطبيقاً أو بنية تقنية، حتى يصل التعليم الإسلامي إلى مجتمعات مسلمة أكثر، في أي مكان من العالم.
+
+**📄 الملف التعريفي**
+- [الشراكة التعليمية](partnerships/HEQ_Werdk_International_Educational_Partnership_AR.pdf)
+- [النسخة الإنجليزية – HEQ Werdk International Educational Partnership (PDF)](partnerships/HEQ_Werdk_International_Educational_Partnership_EN.pdf)
+
+**شريكنا: [IslamHouse.com](https://islamhouse.com)**
+
+بادرت IslamHouse.com بمراسلتنا في 9 ديسمبر 2026 ودعتنا إلى الانضمام إلى شركائها، فأرسلنا أسئلتنا عن شروط استخدام محتواها، وجاء ردّها:
+> «جزاكم الله خيرًا على رسالتكم الطيّبة، ويسعدنا أن يكون HEQ Werdk من شركاء IslamHouse.com. ولا مانع من استعمال ترجمات QuranEnc»
+> — IslamHouse.com، 11 ديسمبر 2026
+
+**📨 المراسلة كاملة:** رسالتنا وردّهم وشروطهم وكيف التزمنا بكل شرط، منشورة في [partnerships/islamhouse.md](partnerships/islamhouse.md).
+
+**ما نستخدمه من بياناتهم بالضبط:**
+
+| البيانات | المصدر | النسخة |
+| --- | --- | --- |
+| ترجمة معاني القرآن الكريم بالإنجليزية (Saheeh International) | [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh) | v1.1.2 |
+| 75 حديثاً مع شرحها بالإنجليزية | [HadeethEnc.com](https://hadeethenc.com/en/home) | رابط كل حديث داخل ملفه |
+| 75 حديثاً مع شرحها بالروسية | [HadeethEnc.com](https://hadeethenc.com/ru/home) | رابط كل حديث داخل ملفه |
+
+**كيف نتعامل مع محتواهم:**
+- **منسوب إليهم لا إلينا:** يظهر المصدر واسم الترجمة ونسختها بجانب كل نص، داخل التطبيق وهنا في المستودع.
+- **كما هو حرفياً:** لا نعدّل نصوصهم، ولا يترجمها الذكاء الاصطناعي أو يلخّصها أو يعيد صياغتها.
+- **دورنا التوزيع فقط:** نوصل نصوصهم إلى مستخدمي HEQ Werdk باللغات المدعومة حالياً (الإنجليزية والروسية)، ونحدّث النسخة مع كل إصدار.
+- **نسخة مستقلة يمكنك فحصها:** [`sources/islamhouse/`](sources/islamhouse/)، منفصلة عن ترجماتنا نحن، وتبقى تحت شروط IslamHouse لا تحت رخصة هذا المستودع.
+
+**وهكذا سنتعامل مع محتوى أي منظمة شريكة:**
+- محتوى المنظمة ملكها، ولا يُعرض إلا باتفاق واضح معها.
+- يُنسب إليها عند كل نص، ولا يعدّله الذكاء الاصطناعي.
+- يُحذف عند طلبها.
+- HEQ تملك البنية التقنية فقط، والعمل كله غير تجاري.
+
+**تحقّق بنفسك:**
+- [تطبيق HEQ Werdk على Google Play](https://play.google.com/store/apps/details?id=com.heqwerdk.app)
+- [تطبيق الويب](https://heqwerdk.com/app/)
+- [الإصدارات المرقّمة](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open/releases)
+- [سجل التغييرات](CHANGELOG.md)
+- [تقارير مراجعة الترجمة](reviews/)
+
+**للتواصل:** [info@heqwerdk.com](mailto:info@heqwerdk.com) · [heqwerdk.com](https://heqwerdk.com)
+
+### 🇬🇧 In English
+**HEQ is a non-commercial initiative.** We build the technical infrastructure and tools, and we are ready to work with organizations, local initiatives and trusted teachers who hold knowledge and content but have no app or real technical platform, so that Islamic learning reaches more Muslim communities, anywhere in the world.
+
+**📄 Partnership profile:** [English PDF](partnerships/HEQ_Werdk_International_Educational_Partnership_EN.pdf) · [Arabic PDF](partnerships/HEQ_Werdk_International_Educational_Partnership_AR.pdf)
+
+**Our partner: [IslamHouse.com](https://islamhouse.com)**
+
+IslamHouse.com wrote to us first on 9 December 2026 and invited HEQ Werdk to join its partners. We replied with our questions about using their content, and they answered:
+> "May Allah reward you for your kind message. We are pleased to have HEQ Werdk among the partners of IslamHouse.com, and there is no objection to using the QuranEnc translations."
+> — IslamHouse.com, 11 December 2026 (our translation of their Arabic reply, quoted above)
+
+**📨 Full correspondence:** our message, their reply, their conditions and how we follow each one: [partnerships/islamhouse.md](partnerships/islamhouse.md).
+
+**What we use:**
+- The Saheeh International English translation of the meanings of the Quran (QuranEnc, v1.1.2).
+- 75 hadiths with explanations in English and Russian (HadeethEnc).
+
+The full list with links is in the table above.
+
+**How we handle it:**
+- Every text is credited to its source, with the translation name and version, next to the text.
+- It is shown word for word, and never translated, summarized or rewritten by AI.
+- Our role is distribution only, to HEQ Werdk users in the languages we currently support (English and Russian).
+- The verbatim copy lives in [`sources/islamhouse/`](sources/islamhouse/) under IslamHouse's terms, not this repository's license.
+
+**The same applies to any partner organization:**
+- Its content stays its own and is shown only under a clear agreement.
+- It is credited at every text and never rewritten by AI.
+- It is removed on request.
+- HEQ owns only the technology, and the work is non-commercial.
+
+**Verify for yourself:** [Google Play](https://play.google.com/store/apps/details?id=com.heqwerdk.app) · [Web app](https://heqwerdk.com/app/) · [Releases](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open/releases) · [Changelog](CHANGELOG.md) · [Translation reviews](reviews/)
+
+**Contact:** [info@heqwerdk.com](mailto:info@heqwerdk.com) · [heqwerdk.com](https://heqwerdk.com)
+
+---
+
 ## 🗂️ خريطة المناهج والبيانات المتاحة | Curriculum Catalog
 
 | المسار (Path) | الوصف بالعربية | English Description | رابط الفهرس (Manifest) | الدليل الكامل (Guide) |
