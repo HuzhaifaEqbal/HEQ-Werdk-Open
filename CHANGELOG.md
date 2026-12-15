@@ -4,14 +4,42 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.0.0` | 2026-12-14 |
-| English | `translation-en-v1.0.0` | 2026-12-14 |
+| Arabic data | `data-v1.1.0` | 2026-12-15 |
+| English | `translation-en-v1.1.0` | 2026-12-15 |
 | German | `translation-de-v1.0.0` | 2026-12-14 |
 | Russian | `translation-ru-v1.0.0` | 2026-12-14 |
+| HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
+
+**Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
 
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.1.0 — 2026-12-15
+
+New Arabic datasets, exactly as the HEQ Werdk server serves them (no existing file changed):
+
+- `aqeedah_oasis/`: 25 Aqeedah paths, with `STRUCTURE_MAP_AQEEDAH.md`.
+- `hadith_oasis/`: the hadith oasis in three levels (Nawawi 40, manners, rulings), with narrator, references and vocabulary, and `STRUCTURE_MAP_HADITH.md`. Hadith texts are quoted, never machine-translated.
+- `heq_lens/`: HEQ Lens, the Quran word by word with verbatim tafsir excerpts (Al-Fatiha, Al-Baqarah, Al-Imran to 3:92, Al-Falaq, An-Nas; 91 files), with `README.md` explaining how it works and its review status (`draft`).
+- `fiqh/03_Zakah/`: the Zakah lessons.
+- `AlSera_Alnabaoia/sira_asstes/`: the Seerah audio episodes data.
+- `library_books/matn_wasitiyyah.json`.
+- `age-interfaces/`: why the app has three age-based interfaces, why it asks for the birth year, and who is responsible for the declared age.
+- README: catalog rows for the new folders, a Contribute section with a prefilled email, and "every upload is a release".
+
+## translation-en-v1.1.0 — 2026-12-15
+
+- 169 new English files next to their Arabic originals: Aqeedah (25), Hadith (114) and Seerah episodes (30). In the hadith files the hadith text itself is left empty in English (never machine-translated); the Arabic text is quoted.
+
+## lens-translations-v1.0.0 — 2026-12-15
+
+- `heq_lens/*.en.json`, `*.de.json`, `*.ru.json`: 273 files with exactly the structure of the Arabic ones.
+- Never translated or changed: the Quran words (25,323) and the Arabic tafsir excerpts (12,714), machine-checked identical in every file.
+- Excerpt translations quoted verbatim from QuranEnc.com with source, URL, version and match level: English and German at the translation-of-meanings level (Rowwad Translation Center); Russian from Tafsir as-Sa'di (1,017, same book) and Al-Mukhtasar (3,221).
+- Explanations, analogies and journeys translated with AI assistance (review status `draft`). Report in `heq_lens/TRANSLATION_REPORT.md`.
+- In the app the Lens is shown in Arabic only for now; these translations reach the app after testing.
 
 ## data-v1.0.0 — 2026-12-14
 

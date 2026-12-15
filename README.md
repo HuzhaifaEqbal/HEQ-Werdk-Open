@@ -22,12 +22,16 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.0.0` | 2026-12-14 | all Arabic datasets |
-| English (`translation-en`) | `translation-en-v1.0.0` | 2026-12-14 | 1301 files + `ui_strings/ar-en.json` (3791 strings) |
+| Arabic data (`data`) | `data-v1.1.0` | 2026-12-15 | all Arabic datasets, now with Aqeedah, Hadith (3 levels), HEQ Lens, Zakah and Seerah episodes |
+| English (`translation-en`) | `translation-en-v1.1.0` | 2026-12-15 | 1470 files + `ui_strings/ar-en.json` (3791 strings) |
 | German (`translation-de`) | `translation-de-v1.0.0` | 2026-12-14 | 1301 files |
 | Russian (`translation-ru`) | `translation-ru-v1.0.0` | 2026-12-14 | 1301 files + `ui_strings/ar-ru.json` (3777 strings) |
+| HEQ Lens (`lens-translations`) | `lens-translations-v1.0.0` | 2026-12-15 | 273 files: [`heq_lens/`](heq_lens/) in English, German and Russian |
 
-Every release is a GitHub Release with its notes and a zip to download. Any later correction raises the version number. See [`CHANGELOG.md`](CHANGELOG.md).
+Every release is a GitHub Release with its notes and a zip to download. **Every upload to this repository is a new release**, so any mistake can be traced to the version that brought it. See [`CHANGELOG.md`](CHANGELOG.md).
+
+> 🛠️ **جارٍ العمل على بقية الأجزاء** (بقية سور النظارة، وترجمات العقيدة والحديث، ومراجعة الشروح). إن كانت عندك مهارة تقدّمها أو ترى أنك تستطيع مساعدتنا، [تواصل معنا](#-ساهم-معنا--contribute).
+> **Work on the remaining parts is in progress** (more Lens surahs, Aqeedah and Hadith translations, review of the explanations). If you have a skill to offer, [get in touch](#-ساهم-معنا--contribute).
 
 > Quran verses and hadith texts are never machine-translated here. Wherever a meaning in another language is needed, it is quoted from a published source with its version (see **Sources** below).
 
@@ -71,11 +75,12 @@ Developers can consume these datasets directly in mobile and web applications vi
 | ترجمة معاني القرآن الكريم بالإنجليزية (Saheeh International) | [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh) | v1.1.2 |
 | 75 حديثاً مع شرحها بالإنجليزية | [HadeethEnc.com](https://hadeethenc.com/en/home) | رابط كل حديث داخل ملفه |
 | 75 حديثاً مع شرحها بالروسية | [HadeethEnc.com](https://hadeethenc.com/ru/home) | رابط كل حديث داخل ملفه |
+| ترجمات شواهد [النظارة](heq_lens/): ترجمة المعاني بالإنجليزية والألمانية (مركز رواد الترجمة)، وتفسير السعدي والمختصر في التفسير بالروسية | [QuranEnc.com](https://quranenc.com) | النسخة ورابطها داخل كل شاهد |
 
 **كيف نتعامل مع محتواهم:**
 - **منسوب إليهم لا إلينا:** يظهر المصدر واسم الترجمة ونسختها بجانب كل نص، داخل التطبيق وهنا في المستودع.
 - **كما هو حرفياً:** لا نعدّل نصوصهم، ولا يترجمها الذكاء الاصطناعي أو يلخّصها أو يعيد صياغتها.
-- **دورنا التوزيع فقط:** نوصل نصوصهم إلى مستخدمي HEQ Werdk باللغات المدعومة حالياً (الإنجليزية والروسية)، ونحدّث النسخة مع كل إصدار.
+- **دورنا التوزيع فقط:** نوصل نصوصهم إلى مستخدمي HEQ Werdk باللغات المدعومة حالياً (الإنجليزية والروسية، والألمانية في بيانات النظارة)، ونحدّث النسخة مع كل إصدار.
 - **نسخة مستقلة يمكنك فحصها:** [`sources/islamhouse/`](sources/islamhouse/)، منفصلة عن ترجماتنا نحن، وتبقى تحت شروط IslamHouse لا تحت رخصة هذا المستودع.
 
 **وهكذا سنتعامل مع محتوى أي منظمة شريكة:**
@@ -109,13 +114,14 @@ IslamHouse.com wrote to us first on 9 December 2026 and invited HEQ Werdk to joi
 **What we use:**
 - The Saheeh International English translation of the meanings of the Quran (QuranEnc, v1.1.2).
 - 75 hadiths with explanations in English and Russian (HadeethEnc).
+- For the [HEQ Lens](heq_lens/) excerpts: QuranEnc's English and German translations of the meanings (Rowwad Translation Center), and Tafsir as-Sa'di and Al-Mukhtasar in Russian, each with its version and link.
 
 The full list with links is in the table above.
 
 **How we handle it:**
 - Every text is credited to its source, with the translation name and version, next to the text.
 - It is shown word for word, and never translated, summarized or rewritten by AI.
-- Our role is distribution only, to HEQ Werdk users in the languages we currently support (English and Russian).
+- Our role is distribution only, to HEQ Werdk users in the languages we currently support (English and Russian, plus German in the Lens data).
 - The verbatim copy lives in [`sources/islamhouse/`](sources/islamhouse/) under IslamHouse's terms, not this repository's license.
 
 **The same applies to any partner organization:**
@@ -130,18 +136,58 @@ The full list with links is in the table above.
 
 ---
 
+## 🛠️ ساهم معنا | Contribute
+
+### 🇸🇦 بالعربية
+**جارٍ العمل على بقية الأجزاء:** بقية سور [النظارة](heq_lens/)، وترجمات العقيدة والحديث إلى الألمانية والروسية، والمراجعة العلمية للشروح المبسّطة. إن كانت عندك مهارة تقدّمها، أو ترى أنك تستطيع مساعدتنا في المراجعة العلمية أو الترجمة أو التصميم أو البرمجة، فراسلنا.
+
+**[✉️ اضغط هنا لفتح رسالة جاهزة](mailto:info@heqwerdk.com?subject=%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9%20%D9%81%D9%8A%20HEQ%20Werdk%20Open%20%7C%20Contribution&body=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%0A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%0A%D8%A7%D9%84%D8%A8%D9%84%D8%AF%3A%0A%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%A3%D9%82%D8%AF%D9%91%D9%85%D9%87%D8%A7%20(%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%2F%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%2F%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%2F%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%2F%20%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D8%B5%D9%88%D8%AA%D9%8A%20%2F%20%D8%BA%D9%8A%D8%B1%20%D8%B0%D9%84%D9%83)%3A%0A%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%A3%D8%AA%D9%82%D9%86%D9%87%D8%A7%3A%0A%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%D9%87%20(%D9%85%D8%AB%D9%84%D8%A7%D9%8B%3A%20%D8%B3%D9%88%D8%B1%20%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D8%B1%D8%A9%D8%8C%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%AD)%3A%0A%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%D9%87%3A%0A%D8%B1%D8%A7%D8%A8%D8%B7%20%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%B3%D8%A7%D8%A8%D9%82%D8%A9%20(%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D9%8A)%3A%0A%0A---%0AName%3A%0ACountry%3A%0ASkill%20I%20can%20offer%20(scholarly%20review%20%2F%20translation%20%2F%20design%20%2F%20programming%20%2F%20audio%20%2F%20other)%3A%0ALanguages%3A%0APart%20I%20would%20like%20to%20help%20with%3A%0ATime%20I%20can%20give%3A%0ALink%20to%20previous%20work%20(optional)%3A)** أو انسخ القالب وأرسله إلى **info@heqwerdk.com**:
+
+```text
+الموضوع: مساهمة في HEQ Werdk Open | Contribution
+
+السلام عليكم ورحمة الله،
+
+الاسم:
+البلد:
+المهارة التي أقدّمها (مراجعة علمية / ترجمة / تصميم / برمجة / تسجيل صوتي / غير ذلك):
+اللغات التي أتقنها:
+الجزء الذي أريد المساعدة فيه (مثلاً: سور النظارة، ترجمة العقيدة، مراجعة الشروح):
+الوقت الذي أستطيع تقديمه:
+رابط لأعمال سابقة (اختياري):
+
+---
+Name:
+Country:
+Skill I can offer (scholarly review / translation / design / programming / audio / other):
+Languages:
+Part I would like to help with:
+Time I can give:
+Link to previous work (optional):
+```
+
+### 🇬🇧 In English
+**Work on the remaining parts is in progress:** more [HEQ Lens](heq_lens/) surahs, German and Russian translations of Aqeedah and Hadith, and scholarly review of the simplified explanations. If you can help with scholarly review, translation, design or programming, write to us: **[open a prefilled email](mailto:info@heqwerdk.com?subject=%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9%20%D9%81%D9%8A%20HEQ%20Werdk%20Open%20%7C%20Contribution&body=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%0A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%0A%D8%A7%D9%84%D8%A8%D9%84%D8%AF%3A%0A%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%A3%D9%82%D8%AF%D9%91%D9%85%D9%87%D8%A7%20(%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%2F%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%2F%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%2F%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%2F%20%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D8%B5%D9%88%D8%AA%D9%8A%20%2F%20%D8%BA%D9%8A%D8%B1%20%D8%B0%D9%84%D9%83)%3A%0A%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%A3%D8%AA%D9%82%D9%86%D9%87%D8%A7%3A%0A%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%D9%87%20(%D9%85%D8%AB%D9%84%D8%A7%D9%8B%3A%20%D8%B3%D9%88%D8%B1%20%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D8%B1%D8%A9%D8%8C%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%AD)%3A%0A%D8%A7%D9%84%D9%88%D9%82%D8%AA%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%D9%87%3A%0A%D8%B1%D8%A7%D8%A8%D8%B7%20%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%B3%D8%A7%D8%A8%D9%82%D8%A9%20(%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D9%8A)%3A%0A%0A---%0AName%3A%0ACountry%3A%0ASkill%20I%20can%20offer%20(scholarly%20review%20%2F%20translation%20%2F%20design%20%2F%20programming%20%2F%20audio%20%2F%20other)%3A%0ALanguages%3A%0APart%20I%20would%20like%20to%20help%20with%3A%0ATime%20I%20can%20give%3A%0ALink%20to%20previous%20work%20(optional)%3A)**, or send the template above to **info@heqwerdk.com**.
+
+---
+
 ## 🗂️ خريطة المناهج والبيانات المتاحة | Curriculum Catalog
 
 | المسار (Path) | الوصف بالعربية | English Description | رابط الفهرس (Manifest) | الدليل الكامل (Guide) |
 |---|---|---|---|---|
 | [`/tajweed`](./tajweed/) | **10 أبواب و 50 ملف JSON** لأحكام ومخارج وصفات التجويد | 10 modules (50 files) covering phonetics, makharij, and rules | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/manifest.json) | [دليل التجويد](./tajweed/README.md) |
-| [`/fiqh`](./fiqh/) | **أحكام الطهارة والصلاة والصيام** (معتمدة على المذهب الشافعي حالياً) | Fiqh dataset covering Taharah, Salah, and Sawm (Shafi'i madhhab) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json) | [دليل الفقه](./fiqh/README.md) |
+| [`/fiqh`](./fiqh/) | **أحكام الطهارة والصلاة والزكاة والصيام** (معتمدة على المذهب الشافعي حالياً) | Fiqh dataset covering Taharah, Salah, Zakah and Sawm (Shafi'i madhhab) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json) | [دليل الفقه](./fiqh/README.md) |
 | [/quran_oasis](./quran_oasis/) | **عقد قرآنية للحفظ المصغر** بالرسم العثماني (30 جزءاً، 114 سورة كاملة) | Complete 30-Juz bite-sized Quran memorization nodes | [manifest.json](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json) | [دليل القرآن](./quran_oasis/README.md) |
 | [`/quran/hafs`](./quran/hafs/) | **القرآن كاملاً برواية حفص عن عاصم** (نصوص، مضلعات إحداثيات 604 صفحة) | Complete Quran text & 604 page coordinate polygons (Hafs) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran/hafs/manifest.json) | [دليل المصحف](./quran/README.md) |
 | [`/quran/warsh`](./quran/warsh/) | **القرآن كاملاً برواية ورش عن نافع** (نصوص، مضلعات إحداثيات 604 صفحة) | Complete Quran text & 604 page coordinate polygons (Warsh) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran/warsh/manifest.json) | [دليل المصحف](./quran/README.md) |
 | [`/AlSera_Alnabaoia`](./AlSera_Alnabaoia/) | **8 أبواب زمنية تضم 59 درساً** لأحداث السيرة النبوية مرتبة تاريخياً | Chronological Seerah curriculum containing 59 interactive lessons | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/manifest.json) | [دليل السيرة](./AlSera_Alnabaoia/README.md) |
 | [`/ALnawoi`](./ALnawoi/) | **أحاديث الأربعين النووية** مع سلاسل الأسانيد والفوائد الفقهية والتخريج | Imam Al-Nawawi's Hadiths with transmission chains & Fiqh points | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/manifest.json) | [دليل الحديث](./ALnawoi/README.md) |
 | [`/seerah_map`](./seerah_map/) | **خريطة السيرة النبوية الجغرافية** مع إحداثيات GPS والربط القرآني | Geospatial Prophetic Seerah map with GPS coordinates | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/manifest.json) | [دليل الخريطة](./seerah_map/README.md) |
+| [`/aqeedah_oasis`](./aqeedah_oasis/) | **25 مساراً في العقيدة** (التوحيد، أركان الإيمان، المراقبة، القدر…) بدروس تفاعلية | 25 Aqeedah paths (tawhid, pillars of faith, muraqaba, qadar…) | — | [خريطة البنية](./aqeedah_oasis/STRUCTURE_MAP_AQEEDAH.md) |
+| [`/hadith_oasis`](./hadith_oasis/) | **واحة الحديث بثلاثة مستويات** (الأربعون النووية، الآداب، أحاديث الأحكام) مع الراوي والتخريج والمفردات | Hadith oasis in three levels (Nawawi 40, manners, rulings), with narrator, references and vocabulary | — | [خريطة البنية](./hadith_oasis/STRUCTURE_MAP_HADITH.md) |
+| [`/heq_lens`](./heq_lens/) | **نظارة القرآن:** القرآن كلمة كلمة مع شواهد تفسيرية حرفية (الفاتحة، البقرة، آل عمران حتى 92، المعوذتان) + ترجمات EN/DE/RU | HEQ Lens: the Quran word by word with verbatim tafsir excerpts, plus EN/DE/RU | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/heq_lens/manifest.json) | [دليل النظارة](./heq_lens/README.md) |
+| [`/library_books`](./library_books/) | **متون المكتبة** (العقيدة الواسطية) | Library texts (Al-Aqeedah al-Wasitiyyah) | — | — |
+| [`/age-interfaces`](./age-interfaces/) | **ثلاث واجهات حسب العمر** في التطبيق: لماذا، ولماذا نسأل عن العمر، والمسؤولية | The app's three age-based interfaces: why, the birth year, responsibility | — | [الصفحة](./age-interfaces/README.md) |
 
 ---
 
