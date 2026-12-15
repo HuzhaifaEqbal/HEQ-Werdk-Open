@@ -62,7 +62,7 @@ Developers can consume these datasets directly in mobile and web applications vi
 > «جزاكم الله خيرًا على رسالتكم الطيّبة، ويسعدنا أن يكون HEQ Werdk من شركاء IslamHouse.com. ولا مانع من استعمال ترجمات QuranEnc»
 > — IslamHouse.com، 11 ديسمبر 2026
 
-**📨 المراسلة كاملة:** رسالتنا وردّهم وشروطهم وكيف التزمنا بكل شرط، منشورة في [partnerships/islamhouse.md](partnerships/islamhouse.md).
+**📨 المراسلة كاملة:** ردّنا على دعوتهم، وجوابهم وشروطهم، وكيف التزمنا بكل شرط، منشورة في [partnerships/islamhouse.md](partnerships/islamhouse.md).
 
 **ما نستخدمه من بياناتهم بالضبط:**
 
@@ -104,7 +104,7 @@ IslamHouse.com wrote to us first on 9 December 2026 and invited HEQ Werdk to joi
 > "May Allah reward you for your kind message. We are pleased to have HEQ Werdk among the partners of IslamHouse.com, and there is no objection to using the QuranEnc translations."
 > — IslamHouse.com, 11 December 2026 (our translation of their Arabic reply, quoted above)
 
-**📨 Full correspondence:** our message, their reply, their conditions and how we follow each one: [partnerships/islamhouse.md](partnerships/islamhouse.md).
+**📨 Full correspondence:** our reply to their invitation, their answer and conditions, and how we follow each one: [partnerships/islamhouse.md](partnerships/islamhouse.md).
 
 **What we use:**
 - The Saheeh International English translation of the meanings of the Quran (QuranEnc, v1.1.2).
