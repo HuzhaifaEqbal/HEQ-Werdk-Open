@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "motifs_version": 1,
+  "updated_at": "2026-11-09T17:00:00Z",
+  "cdn_base_url": "",
+  "notes": "عند رفع الملفات على BunnyCDN ضع رابط المجلد في cdn_base_url أو في متغير البيئة HEQ_LENS_CDN_URL على Render، وارفع رقم version بمقدار 1 ليقوم التطبيق بتحميل التحديثات تلقائياً."
+}

@@ -1,0 +1,2827 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "البقرة",
+  "ayah_range": "60-64",
+  "verses": [
+    {
+      "ayah": 60,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ وَإِذِ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱسْتَسْقَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "طلب السقيا ودعا ربه بضراعة أن ينزل الماء لقومه العطاش.",
+          "deep": "التوسل بالدعاء؛ فزع كليم الله موسى إلى ربه سائلاً الماء بعد أن اشتد العطش بقومه في صحراء التيه القاحلة.",
+          "gloss": null,
+          "analogy": "كقائد مخلص يتوسل للجهات العليا لإنقاذ فريقه من الهلاك عطشاً في الصحراء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "واذكروا نعمتنا عليكم -وأنتم عطاش في التِّيْه- حين دعانا موسى -بضراعة- أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فا"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:60",
+              "excerpt": "استسقى, أي: طلب لهم ماء يشربون منه. { فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ } إما حجر مخصوص معلوم عنده, وإما اسم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "موسى عليه السلام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِقَوْمِهِۦ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لبني إسرائيل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَقُلْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فقال الله مجيباً دعاء نبيه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱضْرِب",
+          "focus": true,
+          "role": "أمر",
+          "motif": "divine_name_glow",
+          "simple": "أمر بضرب الحجر بالعصا لتتفجر منه عيون الماء الخارقة.",
+          "deep": "اقتران السبب بالقدرة؛ أمر موسى بضرب الحجر الأصم بعصاه، ليظهر أن مسبب الأسباب هو الله، فيخرج الماء الزلال من الصخر الصلد.",
+          "gloss": null,
+          "analogy": "كضغط زر تشغيل يفتح صمامات شبكة مياه عملاقة كانت مغلقة تحت الأرض.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:60",
+              "excerpt": "استسقى, أي: طلب لهم ماء يشربون منه. { فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ } إما حجر مخصوص معلوم عنده, وإما اسم"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة ب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِّعَصَاكَ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بعصاك التي ضربت بها البحر",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْحَجَرَ ۖ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "heart_seal_veil",
+          "simple": "حجر أصم معلوم كان يحمله موسى معه في التيه.",
+          "deep": "خارقة الصخر؛ صخرة صلدة لا ماء فيها بطبيعتها، جعلها الله نبعاً عذباً متدفقاً بضربة عصا واحدة، دلالة على كمال القدرة الربانية.",
+          "gloss": null,
+          "analogy": "كنبع ماء بارد يتفجر فجأة من كتلة خرسانية مصمتة لا أثر للرطوبة فيها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:60",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في إجابتي لنبيكم موسى ، عليه السلام ، حين استسقاني لكم ، وتيسيري لكم الماء ، وإخراجه لكم من حجر يحمل معكم ، وتفجيري الماء لكم منه من ثنتي عش"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:60",
+              "excerpt": "كَ الْحَجَرَ } إما حجر مخصوص معلوم عنده, وإما اسم جنس، { فَانْفَجَرَتْ مِنْهُ اثْنَتَا ع"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فَٱنفَجَرَتْ",
+          "focus": true,
+          "role": "other",
+          "motif": "rock_springs",
+          "simple": "فانشقت وتدفقت منه المياه العذبة بغزارة وقوة.",
+          "deep": "الفاء تفيد المبادرة؛ فور ملامسة العصا للحجر انشقت اثنتا عشرة عيناً تفيض بالماء العذب لتروي مئات الآلاف من العطاش.",
+          "gloss": null,
+          "analogy": "كانفجار نبع ارتوازي قوي يندفع من باطن الأرض ليروي الواحة العطشى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة ب"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:60",
+              "excerpt": "جر يحمل معكم ، وتفجيري الماء لكم منه من ثنتي عشرة عينا لكل سبط من أسباطكم عين قد عرفوها ،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "مِنْهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من ذلك الحجر",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱثْنَتَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "اثنتا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَشْرَةَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عشرة بعدد أسباط بني إسرائيل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "عَيْنًۭا ۖ",
+          "focus": true,
+          "role": "تنكير للتنويع",
+          "motif": "rock_springs",
+          "simple": "اثنتا عشرة عيناً جارية بعدد قبائلهم منعاً للنزاع والخصام.",
+          "deep": "تنظيم الموارد؛ فجر الله لكل سبط من أسباطهم الاثني عشر عيناً خاصة، ليعلم كل قوم موردهم فلا يقع بينهم تزاحم ولا قتال.",
+          "gloss": null,
+          "analogy": "كتوزيع منافذ توزيع الماء بالتساوي على أحياء المدينة منعاً للتدافع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:60",
+              "excerpt": "رَةَ عَيْنًا } وقبائل بني إسرائيل اثنتا عشرة قبيلة، { قَدْ عَلِمَ كُلُّ أُنَاسٍ } منه"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "ك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة بها حتى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "قَدْ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قد التحقيقية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "عَلِمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عرف واستيقن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "كُلُّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كل سبط وفريق",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أُنَاسٍۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قبيلة من أسباطهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "مَّشْرَبَهُمْ ۖ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "divine_name_glow",
+          "simple": "عينهم ومحل وردهم المخصص لهم فلا يعتدي أحد على غيره.",
+          "deep": "إقرار النظام والعدل؛ تعيين موضع الشراب لكل سبط يحقق السكينة والألفة، ويقطع دابر الفتن والنزاعات على الموارد.",
+          "gloss": null,
+          "analogy": "كخط سير مخصص لكل مسافر في المطار يضمن انسيابية الدخول بلا فوضى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:60",
+              "excerpt": "أُنَاسٍ } منهم { مَشْرَبَهُمْ } أي: محلهم الذي يشربون عليه من هذه الأعين, فلا يزاحم بعضهم بعضا, بل يشربونه متهنئين لا متكدرين, ول"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة بها حتى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق الل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "كُلُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "blessing_rain",
+          "simple": "كلوا من المن والسلوى اللذيذ واشربوا من الماء العذب.",
+          "deep": "سعة الإباحة والامتنان؛ أباح الله لهم طيبات الطعام والشراب في البيداء بلا مشقة زرع ولا سقي، تذكيراً بعظيم نعمته.",
+          "gloss": null,
+          "analogy": "كضيافة كريمة تجمع ألذ المأكولات وأعذب المشروبات بلا مقابل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "ى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق الله، ولا تسعوا في الأرض مفسدين."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:60",
+              "excerpt": "استسقاني لكم ، وتيسيري لكم الماء ، وإخراجه لكم من حجر يحمل معكم ، وتفجيري الماء لكم منه من ثنتي عش"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "وَٱشْرَبُوا۟",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واشربوا هنيئاً مريئاً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "مِن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "رِّزْقِ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عطاء وإنعام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "الله الرزاق المنعم المتفضل بالخيرات على عباده.",
+          "deep": "إضافة الرزق لله؛ تذكير بأن هذا العيش الرغيد في الصحراء المقفرة عطاء رباني خالص يستوجب دوام الحمد والخضوع.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "ى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق الله، ولا تسعوا في الأرض مفسدين."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:60",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في إجابتي لنبيكم موسى ، عليه السلام ، حين استسقاني لكم ، وتيسيري لكم الماء ، وإخراجه لكم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لا الناهية الجازمة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "تَعْثَوْا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "pure_olive_branch",
+          "simple": "لا تفسدوا في الأرض بالمعاصي والظلم بعد إصلاحها.",
+          "deep": "النهي عن العيث؛ العيث أشد الإفساد؛ نهوا عن التمرد والظلم والاعتداء على الشريعة بعد أن أسبغ الله عليهم نعمه الظاهرة والباطنة.",
+          "gloss": null,
+          "analogy": "كمن يعبث بمرافق حديقة غناء ويحطم أزهارها بعد أن أُذن له بالتنزه فيها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "ا من رزق الله، ولا تسعوا في الأرض مفسدين."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:60",
+              "excerpt": "اء يشربون منه. { فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ } إما حجر مخصوص معلوم عنده, وإما اسم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "فِى",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "ٱلْأَرْضِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الأرض المباركة ومواطن الحياة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "مُفْسِدِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "pure_olive_branch",
+          "simple": "ساعين بالشر والفتنة ونقض العهود والتمرد.",
+          "deep": "حال مؤكدة؛ قيد النهي بحال الإفساد تنبيهاً على أن كفران النعم يولد الفساد في الأرض ويجلب سخط الجبار وزوال العافية.",
+          "gloss": null,
+          "analogy": "كقفل يصد المخربين عن تلويث مياه الآبار العذبة الصالحة للشرب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:60",
+              "excerpt": "ا من رزق الله، ولا تسعوا في الأرض مفسدين."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:60",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في إجابتي لنبيكم موسى ، عليه السلام ، حين استسقاني لكم ،"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 61,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلْتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قلتم ضجراً وتمللاً من النعمة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "يَـٰمُوسَىٰ",
+          "focus": false,
+          "role": "نداء",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يا موسى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لن النافية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "نَّصْبِرَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "ضاقت صدورنا ومللنا من أكل المن والسلوى كل يوم.",
+          "deep": "بطر النعمة والتبرم؛ سئموا من أكل المن والسلوى الهنيء الذي ينزل بلا كد، وطلبوا ما تشتهيه شهواتهم الأرضية الدنية.",
+          "gloss": null,
+          "analogy": "كمن يمل من مائدة فاخرة متكررة فيشتهي أطعمة السوق الرخيصة المليئة بالزيوت.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:61",
+              "excerpt": "أي: واذكروا, إذ قلتم لموسى, على وجه التملل لنعم الله والاحتقار لها، { لَنْ نَصْبِرَ عَلَى طَعَامٍ وَاحِدٍ } أي: جنس من الطعام, وإن كان كما تقد"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "والطير الشهي، فبطِرتم النعمة كعادتكم، وأصابكم الضيق والملل، فقلتم: يا موسى لن نصبر على طعام ثابت لا يتغير مع الأيام، فادع لنا ربك يخرج لنا من نبات الأ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "على",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "طَعَامٍۢ",
+          "focus": false,
+          "role": "تنكير للتنويع",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "طعام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَٰحِدٍۢ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "blessing_rain",
+          "simple": "نمط طعام ثابت لا يتغير صنفاه وهو المن والسلوى.",
+          "deep": "وصف الطعام بالواحد لثباته وعدم تنوعه بحسب أهوائهم، مع أنه كان أرفع الأطعمة قدراً وأطيبها غذاءً.",
+          "gloss": null,
+          "analogy": "كوجبة صحية راقية تكرر يومياً فيملها المعتاد على الأطعمة المتنوعة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:61",
+              "excerpt": "َامٍ وَاحِدٍ } أي: جنس من الطعام, وإن كان كما تقدم أنواعا, لكنها لا تتغير، { فَادْعُ لَنَا رَبَّكَ يُخْرِجْ"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "ا موسى لن نصبر على طعام ثابت لا يتغير مع الأيام، فادع لنا ربك يخرج لنا من نبات الأ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فَٱدْعُ",
+          "focus": false,
+          "role": "أمر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فاسأل وتضرع",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لأجلنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ربك الذي رعاك وكلمك، وفيه جفاء في التعبير.",
+          "deep": "جفاء الأدب مع الأنبياء؛ قالوا 'ربك' بدلاً من 'ربنا'، وهو أسلوب يدل على قسوة القلوب وضعف استشعار الربوبية في نفوسهم.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "الضيق والملل، فقلتم: يا موسى لن نصبر على طعام ثابت لا يتغير مع الأيام، فادع لنا ربك يخرج لنا من نبات الأرض طعامًا من ا"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:61",
+              "excerpt": "أي: واذكروا, إذ قلتم لموسى, على وجه التملل لنعم الله والاحتقار لها، { لَنْ نَصْبِرَ عَلَى طَعَامٍ وَا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "يُخْرِجْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ينبت ويخرج لنا من الأرض",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "مِمَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "تُنۢبِتُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "تخرجه الأرض من زرعها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ٱلْأَرْضُ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الأرض",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "بَقْلِهَا",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "say_command",
+          "simple": "نباتها وخضارها التي ترعاها الماشية ويأكلها الناس.",
+          "deep": "طلب الأطعمة الدنية؛ اشتهوا البقول والقثاء والبصل، واستبدلوا بها مائدة السماء الكريمة التي تأتيهم بلا تعب.",
+          "gloss": null,
+          "analogy": "كطلب الخضراوات البرية العادية وترك الفاكهة واللحم الطري.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "ركم مما رزقتكم وسؤالكم موسى استبدال ذلك بالأطعمة الدنية من البقول ونحوها مما سألتم . وقال الحسن البصري رحمه"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "غير مع الأيام، فادع لنا ربك يخرج لنا من نبات الأرض طعامًا من البقول والخُضَر، والقثاء"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَقِثَّآئِهَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والخيار والفقوس",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "وَفُومِهَا",
+          "focus": true,
+          "role": "عطف",
+          "motif": "pure_olive_branch",
+          "simple": "والثوم أو الحنطة (القمح) على اختلاف أقوال المفسرين.",
+          "deep": "اختلاف في الفوم؛ قال ابن عباس والجمهور هو الثوم، وقال مجاهد وعطاء هو الحنطة والخبز، وكلاهما مما تنبته الأرض بعناء.",
+          "gloss": null,
+          "analogy": "كحبوب القمح أو فصوص الثوم التي تستخرج من باطن التراب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "ركم مما رزقتكم وسؤالكم موسى استبدال ذلك بالأطعمة الدنية من البقول ونحوها مما سألتم . وقال الحسن البصري رحمه"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "، فادع لنا ربك يخرج لنا من نبات الأرض طعامًا من البقول والخُضَر، والقثاء والحبوب التي تؤكل، والعدس، والبصل. قال موسى -مستنكرًا عليهم-: أتطلبو"
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "meaning": "الثوم",
+              "excerpt": "يخرج لنا من نبات الأرض طعامًا من البقول والخُضَر، والقثاء والحبوب التي تؤكل، والعدس، والبصل"
+            },
+            {
+              "source": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "meaning": "الحنطة والخبز أو الثوم",
+              "excerpt": "وسؤالكم موسى استبدال ذلك بالأطعمة الدنية من البقول ونحوها"
+            }
+          ]
+        },
+        {
+          "i": 21,
+          "text": "وَعَدَسِهَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وحبوب العدس المعروفة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "وَبَصَلِهَا ۖ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والبصل ذي الرائحة النفاذة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال موسى موبخاً ومستنكراً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "أَتَسْتَبْدِلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "استفهام إنكاري وتوبيخي يقبح مقايضتهم الخاسرة.",
+          "deep": "الإنكار على استبدال النعمة؛ كيف ترغبون عن الرزق الشريف النازل من السماء لتطلبوا طعاماً أرضياً حقيراً يحتاج كدحاً وعناء؟",
+          "gloss": null,
+          "analogy": "كمن يبيع سيارة فاخرة حديثة ليشتري بها دراجة متهالكة معطوبة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "ركم مما رزقتكم وسؤالكم موسى استبدال ذلك بالأطعمة الدنية من البقول ونحوها مما سألتم . وقال الحسن البصري رحمه"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "العدس، والبصل. قال موسى -مستنكرًا عليهم-: أتطلبون هذه الأطعمة التي هي أقل قدرًا، وتتركون هذا الرزق النافع الذي اختاره الله لكم؟ اهبطوا من هذه البادية إلى أي مدين"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلَّذِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "هُوَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "هو في ذاته",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "أَدْنَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "أقل قيمة وخيراً ومنفعة من نبات الأرض وبقولها.",
+          "deep": "الخسة والدناءة؛ وصف ما طلبوه بأنه 'أدنى' أي أحقر قدراً وأقل فائدة، ولا يليق بمن أكرمه الله بمائدة السماء أن يهوي إليه.",
+          "gloss": null,
+          "analogy": "كطعام السوق البخس في مقابل ضيافة القصور الملكية الفارهة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "تنكرًا عليهم-: أتطلبون هذه الأطعمة التي هي أقل قدرًا، وتتركون هذا الرزق النافع الذي اختاره الله لكم؟ اهبطوا من هذه البادية إلى أي مدين"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "م وسؤالكم موسى استبدال ذلك بالأطعمة الدنية من البقول ونحوها مما سألتم . وقال الحسن البصري رحمه"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "بِٱلَّذِى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بالذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "هُوَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "هو",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "خَيْرٌ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "أفضل وأشرف وأنفع بدناً وروحاً وهو المن والسلوى.",
+          "deep": "كمال النعمة الربانية؛ رزق المن والسلوى رزق سماوي طيب هنيء لا كد فيه ولا دنس، فكان استبداله انتكاسة في الذوق والعقل.",
+          "gloss": null,
+          "analogy": "كطعام ملائكي نقي يتركه صاحبه ليركض خلف أطعمة الزيت والدخان.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "هي أقل قدرًا، وتتركون هذا الرزق النافع الذي اختاره الله لكم؟ اهبطوا من هذه البادية إلى أي مدينة"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "المن والسلوى ، طعاما طيبا نافعا هنيئا سهلا واذكروا دبركم وضجركم مما رزقتكم وس"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 31,
+          "text": "ٱهْبِطُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "ascension_light",
+          "simple": "انزلوا من التيه إلى أي مصر ومدينة من الأمصار تجدوا ما سألتم.",
+          "deep": "أمر تعجيز وإهانة؛ اتركوا هذا الموطن الشريف وانزلوا إلى أي قرية أو مدينة، فستجدون ما طلبتم مبذولاً بالأسواق بعد الكدح والزراعة.",
+          "gloss": null,
+          "analogy": "كمن يطرد من منتجع راقٍ ويقال له: اذهب إلى سوق العامة لتشتري الخضار بعرق جبينك.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "تاره الله لكم؟ اهبطوا من هذه البادية إلى أي مدينة، تجدوا ما اشتهيتم كثيرًا في الحقول والأسواق. ولما هب"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "افع .وقوله : ( اهبطوا مصرا ) هكذا هو منون مصروف مكتوب بالألف"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 32,
+          "text": "مِصْرًۭا",
+          "focus": true,
+          "role": "تنكير للتنويع",
+          "motif": "prayer_prostration",
+          "simple": "بلداً ومصراً من الأمصار والقرى، وليس مصر فرعون بعينها.",
+          "deep": "تنكير مصر؛ جاءت منونة 'مصراً' لتدل على أي مدينة من المدن، فهذه البقول ليست معجزة خاصة بل طعام عام في كل بلدة.",
+          "gloss": null,
+          "analogy": "كأي سوق عام تجد فيه الخضراوات مكدسة على الأرصفة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "تاره الله لكم؟ اهبطوا من هذه البادية إلى أي مدينة، تجدوا ما اشتهيتم كثيرًا في الحقول والأسواق. ولما هبطوا تبيَّن لهم أنهم يُقَدّ"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "افع .وقوله : ( اهبطوا مصرا ) هكذا هو منون مصروف مكتوب بالألف"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 33,
+          "text": "فَإِنَّ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فإن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 34,
+          "text": "لَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لكم هناك",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 35,
+          "text": "مَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 36,
+          "text": "سَأَلْتُمْ ۗ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "طلبتم من البقول والبصل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 37,
+          "text": "وَضُرِبَتْ",
+          "focus": true,
+          "role": "other",
+          "motif": "divine_name_glow",
+          "simple": "أُلزمت وأحيطت بهم الذلة والمسكنة كالقبة المضروبة على صاحبها.",
+          "deep": "الإلزام التام بالهوان؛ ضرب الذلة عليهم كضرب القبة أو العملة، فلا تفارقهم صفة الصغار والفقر القلبي أينما حلوا لعصيانهم.",
+          "gloss": null,
+          "analogy": "كطابع عار وسم به الجاني على جبينه فلا يستطيع إخفاءه عن أعين الناس.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "تاره الله لهم; لذلك لزمتهم صِفَةُ الذل وفقر النفوس، وانصرفوا ورجعوا بغضب من الله; لإعراضهم عن دين الله، ولأنهم كانو"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "ذلة والمسكنة ) أي : وضعت عليهم وألزموا بها شرعا وقدرا ، أي : لا يزالون مستذلين ، من وجده"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 38,
+          "text": "عَلَيْهِمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عليهم على الدوام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 39,
+          "text": "ٱلذِّلَّةُ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "victory_crown",
+          "simple": "الهوان والصغار وأداء الجزية وخضوع الرقاب لغيرهم.",
+          "deep": "الذلة النفسية والسياسية؛ حكم الله عليهم بالصغار والهوان فلا تقوم لهم دولة مستقلة إلا بحبل من الله وحبل من الناس.",
+          "gloss": null,
+          "analogy": "كسجين ذليل يقضي عقوبته خافض الرأس لا يملك لنفسه نصرة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "تاره الله لهم; لذلك لزمتهم صِفَةُ الذل وفقر النفوس، وانصرفوا ورجعوا بغضب من الله; لإع"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "ذلة والمسكنة ) أي : وضعت عليهم وألزموا بها شرعا وقدرا ، أي : لا يزالون مستذلين ، من وجده"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 40,
+          "text": "وَٱلْمَسْكَنَةُ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "hereafter_horizon",
+          "simple": "فقر النفوس والهلع والجشع الدائم ولو ملكوا القناطير.",
+          "deep": "المسكنة القلبية؛ فقر ملازم للنفوس فلا يشبعون أبداً، يعيشون في رعب وجشع دائم كالمساكين حرصاً على حطام الدنيا.",
+          "gloss": null,
+          "analogy": "كثري بخيل يبيت جائعاً في قصره خوفاً من أن تنقص أمواله فلساً واحداً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "تاره الله لهم; لذلك لزمتهم صِفَةُ الذل وفقر النفوس، وانصرفوا ورجعوا بغضب من الله; لإع"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "يقول تعالى : ( وضربت عليهم الذلة والمسكنة ) أي : وضعت عليهم وألزموا بها شرعا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 41,
+          "text": "وَبَآءُو",
+          "focus": true,
+          "role": "other",
+          "motif": "diverging_paths",
+          "simple": "رجعوا وانقلبوا محملين بسخط الله وغضبه العظيم.",
+          "deep": "الرجوع بالخسران؛ باءوا أي احتملوا ورجعوا بغضب شديد من الله مستحقين للعذاب الأليم في الدنيا والآخرة.",
+          "gloss": null,
+          "analogy": "كتاجر خاسر يعود من رحلته بديون متراكمة وسخط الشركاء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "ل وفقر النفوس، وانصرفوا ورجعوا بغضب من الله; لإعراضهم عن دين الله، ولأنهم كانو"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": ") قال الضحاك : استحقوا الغضب من الله ، وقال الربيع بن أنس : فحدث عليهم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 42,
+          "text": "بِغَضَبٍۢ",
+          "focus": true,
+          "role": "تنكير للتعظيم",
+          "motif": "diverging_paths",
+          "simple": "غضب هائل شديد من الله يحل على من كفر بآياته.",
+          "deep": "عظمة السخط الإلهي؛ تنكير الغضب للتهويل؛ سخط مستحق يوجب الخزي واللعنة والطرد من رحمته.",
+          "gloss": null,
+          "analogy": "كصاعقة غضب مدمرة تقتلع كل أسباب الرضا والأمان.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "ل وفقر النفوس، وانصرفوا ورجعوا بغضب من الله; لإعراضهم عن دين الله، ولأنهم كانو"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "قوله تعالى : ( وباءوا بغضب من الله ) قال الضحاك : استحقوا الغضب من ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 43,
+          "text": "مِّنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من لدن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 44,
+          "text": "ٱللَّهِ ۗ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "الله الجبار المنتقم العادل الذي لا يظلم الناس شيئاً.",
+          "deep": "غضب الإله الحق؛ من حل عليه غضب الله فقد هوى وخسر خسراناً مبيناً لا ينفعه معه مال ولا بنون.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "ل وفقر النفوس، وانصرفوا ورجعوا بغضب من الله; لإعراضهم عن دين الله، ولأنهم كانو"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": ") قال الضحاك : استحقوا الغضب من الله ، وقال الربيع بن أنس : فحدث عليهم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 45,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ذلك الجزاء والخزي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 46,
+          "text": "بِأَنَّهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بسبب أنهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 47,
+          "text": "كَانُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كان ديدنهم ومسلكهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 48,
+          "text": "يَكْفُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "يجحدون بآيات الله ويكذبون بحججه وبراهينه ومعجزاته.",
+          "deep": "علة الغضب الأولى؛ الكفر المستمر بالآيات الإلهية والتعنت مع الأنبياء وجحود ما جاءوا به من التوحيد والهدى.",
+          "gloss": null,
+          "analogy": "كمن يطفئ مصابيح الطريق عمداً في منتصف الليل ليسقط في الهاوية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "م عن دين الله، ولأنهم كانوا يكفرون بآيات الله ويقتلون النبيين ظلمًا وعدوانًا; وذلك بسبب عصيانهم وتجاوزهم حدود ر"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "قوله تعالى : ( ذلك بأنهم كانوا يكفرون بآيات الله ويقتلون النبيين بغير الحق ) يقول تعالى :هذا الذي جازيناهم من"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 49,
+          "text": "بِـَٔايَـٰتِ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بحجج وبينات",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 50,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "الله ذو الآيات الباهرة والبراهين القاطعة.",
+          "deep": "إضافة الآيات لله تشريفاً وإعظاماً؛ رد آيات الله هو استكبار على الخالق سبحانه ومحاربة لدينه القويم.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "م عن دين الله، ولأنهم كانوا يكفرون بآيات الله ويقتلون النبيين ظلمًا وعدوانًا; وذلك بسبب عصيانهم وتجاوزهم حدود ر"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "قوله تعالى : ( ذلك بأنهم كانوا يكفرون بآيات الله ويقتلون النبيين بغير الحق ) يقول ت"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 51,
+          "text": "وَيَقْتُلُونَ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "hereafter_horizon",
+          "simple": "يقتلون أنبياء الله ورسله اعتداءً وجرأةً على الدماء المعصومة.",
+          "deep": "أشنع الجرائم؛ سفكوا دماء الأنبياء المصلحين كيحيى وزكريا عليهما السلام بغير حق، تجبراً وتكبراً على الحق.",
+          "gloss": null,
+          "analogy": "كمن يقتل الطبيب المعالج الذي جاء لإنقاذ حياته من الوباء القاتل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "رون بآيات الله ويقتلون النبيين ظلمًا وعدوانًا; وذلك بسبب عصيانهم وتجاوزهم حدود ر"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "رون بآيات الله ويقتلون النبيين بغير الحق ) يقول تعالى :هذا الذي جازيناهم من"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 52,
+          "text": "ٱلنَّبِيِّـۧنَ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "صفوة خلق الله ورسله",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 53,
+          "text": "بِغَيْرِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بغير",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 54,
+          "text": "ٱلْحَقِّ ۗ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "sirat_path",
+          "simple": "ظلماً واعتداءً محضاً، إذ لا يكون قتل النبي بحق قط.",
+          "deep": "تأكيد فظاعة الجرم؛ قتل النبي لا يكون بحق أبداً، فذكر 'بغير الحق' لتسجيل اعتدائهم الصارخ وتجردهم من كل مبرر شرعي أو عقلي.",
+          "gloss": null,
+          "analogy": "كإعدام رجل العدالة النزيه بتهمة أنه يدعو لتطبيق القانون.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "رون بآيات الله ويقتلون النبيين ظلمًا وعدوانًا; وذلك بسبب عصيانهم وتجاوزهم حدود ر"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "رون بآيات الله ويقتلون النبيين بغير الحق ) يقول تعالى :هذا الذي جازيناهم من"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 55,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ذلك الهلاك وسفك الدماء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 56,
+          "text": "بِمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بسبب ما",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 57,
+          "text": "عَصَوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "تمردوا على أوامر الله وارتكبوا الموبقات ونواهيه.",
+          "deep": "التدرج في الانحدار؛ عصيان الأوامر الصغيرة يجر إلى المعاصي الكبيرة، حتى أفضى بهم تساهلهم في المعاصي إلى الكفر وقتل الأنبياء.",
+          "gloss": null,
+          "analogy": "كشروخ صغيرة في جدار السد تُهمل حتى ينهار السد كله في طوفان جارف.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "لمًا وعدوانًا; وذلك بسبب عصيانهم وتجاوزهم حدود ربهم."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "قوله تعالى : ( ذلك بما عصوا وكانوا يعتدون ) وهذه علة أخرى في مجازاتهم بما جوزوا به ، أنهم كانوا يعصون وي"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 58,
+          "text": "وَّكَانُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وكان دأبهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 59,
+          "text": "يَعْتَدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "يتجاوزون حدود الله ويظلمون عباده باستمرار.",
+          "deep": "العدوان المزمن؛ استمراء الاعتداء ومجاوزة الحلال إلى الحرام، فأحاطت بهم خطيئاتهم حتى باءوا بالخسران واللعنة الأبدية.",
+          "gloss": null,
+          "analogy": "كقفل العقوبة الصارم الذي يطبق على من تمرس على كسر حواجز النظام والقانون.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:61",
+              "excerpt": "لمًا وعدوانًا; وذلك بسبب عصيانهم وتجاوزهم حدود ربهم."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:61",
+              "excerpt": "قوله تعالى : ( ذلك بما عصوا وكانوا يعتدون ) وهذه علة أخرى في مجازاتهم بما جو"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 62,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِنَّ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن المؤكدة لحكم الله العادل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ءَامَنُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_faith",
+          "simple": "المؤمنون من هذه الأمة الذين صدقوا بمحمد ﷺ وبما أنزل إليه.",
+          "deep": "أمة الإجابة؛ المصدقون برسالة النبي الخاتم ﷺ، ومن آمن من الأمم السابقة بنبيه في زمانه قبل التحريف والنسخ.",
+          "gloss": null,
+          "analogy": "كأعضاء الهيئة الرسمية المستمسكين بالقانون الجديد الصادر من القيادة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "إن المؤمنين من هذه الأمة، الذين صدَّقوا بالله ورسله، وعملوا بشرعه، والذين كانوا قبل بعثة محمد صلى الله عليه وسلم من الأمم السالفة من اليهود، والنصارى، والصابئين -وه"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:62",
+              "excerpt": "قيام الساعة ؛ كل من اتبع الرسول النبي الأمي فله السعادة الأبدية ، ولا خوف عليهم فيما يستقبلونه ، ولا هم يحزنون على ما يتركونه ويخلفونه ، كما قال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "وَٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والذين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "هَادُوا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "اليهود الذين تمسكوا بالتوراة وشريعة موسى قبل النسخ والتبديل.",
+          "deep": "أتباع موسى الصادقون؛ من استقام على شريعة التوراة في زمان موسى إلى بعثة عيسى ومحمد عليهما السلام فمات على التوحيد فله أجره.",
+          "gloss": null,
+          "analogy": "كموظف قديم أدى خدمته بأمانة تامة في عهد القانون السابق قبل تعديله.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "وعملوا بشرعه، والذين كانوا قبل بعثة محمد صلى الله عليه وسلم من الأمم السالفة من اليهود، والنصارى، والصابئين -وهم قوم باقو"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "ثم قال تعالى حاكما بين الفرق الكتابية: { إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَى وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَٱلنَّصَـٰرَىٰ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "victory_crown",
+          "simple": "النصارى أتباع المسيح عيسى عليه السلام الذين وحدوا الله في زمانهم.",
+          "deep": "الحواريون والموحدون؛ من آمن بالإنجيل وتبع المسيح على التوحيد قبل بعثة محمد ﷺ فله ثوابه وجنته عند ربه.",
+          "gloss": null,
+          "analogy": "كفرقة من الجند أطاعت القائد الثاني في زمانه قبل استلام القائد العام زمام المعركة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "لفة من اليهود، والنصارى، والصابئين -وهم قوم باقون على فطرتهم، ولا دين مقرر لهم يتبعونه- هؤلاء جميعًا إذا صدَّقوا بالله تصد"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "ثم قال تعالى حاكما بين الفرق الكتابية: { إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَى وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "وَٱلصَّـٰبِـِٔينَ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "pure_olive_branch",
+          "simple": "قوم بقوا على الفطرة التوحيدية السليمة ولم يتبعوا ديناً محرَّفاً.",
+          "deep": "أهل الفطرة الأولى؛ قوم لم تبلغهم شريعة مفصلة فبقوا على توحيد الله ونبذ الأوثان، أو أتباع ملة باقية على الحق في زمانهم.",
+          "gloss": null,
+          "analogy": "كشخص في عزلة اهتدى بعقله وفطرته إلى وجود الصانع ووحدانيته دون معونة مرشد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "هود، والنصارى، والصابئين -وهم قوم باقون على فطرتهم، ولا دين مقرر لهم يتبعونه- هؤلاء جميعًا إذا صدَّقوا بالله تصد"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "ثم قال تعالى حاكما بين الفرق الكتابية: { إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَى وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مَنْ",
+          "focus": false,
+          "role": "شرط",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من شرطية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ءَامَنَ",
+          "focus": true,
+          "role": "other",
+          "motif": "patience_mountain",
+          "simple": "آمن إيماناً صحيحاً بالتوحيد ونبوة رسول زمانه وبمحمد ﷺ بعد بعثته.",
+          "deep": "المعيار الحقيقي للنجاة؛ النجاة معلقة بصحة الإيمان والعمل لا بالدعاوى والانتساب بالأسماء كـ'يهود' أو 'نصارى'.",
+          "gloss": null,
+          "analogy": "كاجتياز اختبار الكفاءة العملي الفعلي بدلاً من الاكتفاء بإبراز الشهادات العائلية القديمة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "رى، فأخبر الله أن المؤمنين من هذه الأمة, واليهود والنصارى, والصابئين من آمن بالله واليوم الآخر, وصدقوا رسلهم, فإن لهم الأجر العظيم والأمن, ولا خوف عليهم ولا هم يحزنون، وأما"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:62",
+              "excerpt": "قيام الساعة ؛ كل من اتبع الرسول النبي الأمي فله السعادة الأبدية ، ولا خوف عليهم فيما يستقبلونه ، و"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بِٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "بالله وحده لا شريك له رباً وإلهاً ومعبوداً بحق.",
+          "deep": "أصل الأصول؛ إفراد الله بالعبودية ونفي الشريك والولد والند، وتجريد الإخلاص له في كل حركة وسكنة.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "ارى, والصابئين من آمن بالله واليوم الآخر, وصدقوا رسلهم, فإن لهم الأجر العظيم والأمن, ولا"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:62",
+              "excerpt": "قيام الساعة ؛ كل من اتبع الرسول النبي الأمي فله السعادة الأبدية ، ولا خوف عليهم فيما يستقبلونه ، و"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَٱلْيَوْمِ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واليوم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْـَٔاخِرِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يوم البعث والجزاء والحساب",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَعَمِلَ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وقرن إيمانه بالعمل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "صَـٰلِحًۭا",
+          "focus": true,
+          "role": "صفة",
+          "motif": "pure_olive_branch",
+          "simple": "عملاً موافقاً لشرع الله خالصاً لوجهه الكريم.",
+          "deep": "تلازم الإيمان والعمل؛ الإيمان شجرة ثمرتها العمل الصالح؛ فمن ادعى الإيمان وتجرد من العمل والانقياد لم يغن عنه ادعاؤه شيئاً.",
+          "gloss": null,
+          "analogy": "كغرس طيب لا بد أن تظهر عليه الأوراق الخضراء والثمار الناضجة ليثبت نباته.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "لفرق الكتابية: { إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَى وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ } وهذا الحكم على أهل الكتاب خاصة, لأ"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "ا بالله ورسله، وعملوا بشرعه، والذين كانوا قبل بعثة محمد صلى الله عليه وسلم من الأمم السالفة من اليهود، والنصا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَلَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فلأولئك المؤمنين الصالحين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "أَجْرُهُمْ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "paradise_rivers",
+          "simple": "ثوابهم العظيم ومنازلهم العالية في جنات النعيم.",
+          "deep": "ضمان الجزاء الأوفى؛ وعد صادق بحفظ أجورهم كاملة غير منقوصة عند ربهم، تكريماً لصدق إيمانهم وثباتهم على الهدى.",
+          "gloss": null,
+          "analogy": "كمكافأة استحقاق كبرى مدخرة في حساب محصن لا يمكن أن تنقص أو تضيع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "وصدقوا رسلهم, فإن لهم الأجر العظيم والأمن, ولا خوف عليهم ولا هم يحزنون، وأما من كفر منهم بالله ورسله والي"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "ضيًا عند الله، فثوابهم ثابت لهم عند ربهم، ولا خوف عليهم فيما يستقبلونه من أ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "عِندَ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في رعاية وخزائن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "رَبِّهِمْ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ربهم الكريم الذي تولاهم بلطفه وأعد لهم النعيم المقيم.",
+          "deep": "إضافة الرب لضمير المؤمنين؛ تشريف وتعظيم لهم، وإيذان بأن ثوابهم مكفول بجود الرب الكريم الذي لا يضيع أجر المحسنين.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "ضيًا عند الله، فثوابهم ثابت لهم عند ربهم، ولا خوف عليهم فيما يستقبلونه من أمر الآخرة، ولا هم يحزنون على ما فاتهم من أمو"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:62",
+              "excerpt": "لفرق الكتابية: { إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَى وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ } وهذا الحكم على أهل الكتاب خاصة, لأ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ولا النافية للأهوال",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "خَوْفٌ",
+          "focus": true,
+          "role": "other",
+          "motif": "hereafter_horizon",
+          "simple": "أمان وسكينة مطلقة فلا فزع يلحقهم في أهوال الآخرة.",
+          "deep": "انتفاء الخوف المستقبلي؛ يعيشون في أمن تام في عرصات القيامة وعند الصراط وحين تطاير الصحف، فلا خوف يروعهم.",
+          "gloss": null,
+          "analogy": "كدرع طمأنينة يحمي صاحبه من الرعب والهلع المحيط بالناس في الكوارث.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:62",
+              "excerpt": "عادة الأبدية ، ولا خوف عليهم فيما يستقبلونه ، ولا هم يحزنون على ما يتركونه ويخلفونه ، كما قال تعالى : ( ألا إن أولياء"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "لهم عند ربهم، ولا خوف عليهم فيما يستقبلونه من أمر الآخرة، ولا هم يحزنون على ما فاتهم من أمو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "عَلَيْهِمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عليهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ولا النافية المؤكدة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "هُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "هم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "يَحْزَنُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "time_oath",
+          "simple": "لا أسى ولا حزن على ما خلفوا وراءهم من حظوظ الدنيا.",
+          "deep": "كمال السعادة والرضوان؛ ما يجدونه من النعيم ولقاء الرحمن يمحو كل أثر للحزن والأسى على ما فاتهم من دنياهم الفانية.",
+          "gloss": null,
+          "analogy": "كمن يربح ملكاً عظيماً خالداً فينسى كل قطرة تعب تجرعها في مسيره.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:62",
+              "excerpt": "عادة الأبدية ، ولا خوف عليهم فيما يستقبلونه ، ولا هم يحزنون على ما يتركونه ويخلفونه ، كما قال تعالى : ( ألا إن أولياء"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:62",
+              "excerpt": "من أمر الآخرة، ولا هم يحزنون على ما فاتهم من أمور الدنيا. وأما بعد بعثة محمد صلى الله عليه و"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 63,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَخَذْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أخذنا عليكم بالإلزام والتوكيد",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِيثَـٰقَكُمْ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "book_guidance",
+          "simple": "العهد الغليظ المؤكد بالعمل بما في التوراة وطاعة الرسل.",
+          "deep": "الميثاق الثقيل؛ عهد مؤكد بالإيمان بالله وحده وإفراده بالعبادة والتمسك بهدي التوراة دون تحريف أو تبديل.",
+          "gloss": null,
+          "analogy": "كميثاق تأسيسي ملزم وقّع عليه قادة الأمة تحت القسم المغلظ.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:63",
+              "excerpt": "مِيثَاقَكُمْ } وهو العهد الثقيل المؤكد بالتخويف لهم, برفع الطور فوقهم وقيل لهم: { خُذُوا مَا آتَيْنَاكُمْ } من التوراة { بِقُوَّةٍ } أي: بجد واجتهاد, وصبر على أوامر ال"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا العهد المؤكَّد منكم بالإيمان بالله وإفراده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطين"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "وَرَفَعْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "patience_mountain",
+          "simple": "قلعنا جبل الطور ورفعناه في الهواء كالمظلة فوق رؤوسكم إرهاباً.",
+          "deep": "آية التخويف والإلزام؛ رفع الله الجبل فوق رؤوسهم كأنه ظلة وظنوا أنه واقع بهم، ليقروا بما عوهدوا عليه ويأخذوه بجزم وائتمار.",
+          "gloss": null,
+          "analogy": "كسقف صخري عملاق معلق في الهواء فوق الرؤوس يوشك أن يسقط إن لم يُحفظ العهد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:63",
+              "excerpt": "واتباع رسله ، وأخبر تعالى أنه لما أخذ عليهم الميثاق رفع الجبل على رؤوسهم ليقروا بما عوهدوا عليه ، ويأخذوه بقوة وحزم وهمة وامتثال ك"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "راده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي ت"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَوْقَكُمُ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فوق هاماتكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱلطُّورَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "patience_mountain",
+          "simple": "جبل الطور في سيناء الذي كلم الله عليه نبيه موسى.",
+          "deep": "جبل الميثاق؛ جبل عظيم اقتلعه الله من أصله وأظله فوقهم شاهداً حياً على إعجاز الله وقدرته القاهرة على إلزام خلقه.",
+          "gloss": null,
+          "analogy": "كطود شاهق انتزع من قاعدته وحُمل كالمظلة بقوة خارقة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "راده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل،"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:63",
+              "excerpt": "بالتخويف لهم, برفع الطور فوقهم وقيل لهم: { خُذُوا مَا آتَيْنَاكُمْ } من التوراة { بِقُوَّةٍ } أي: بجد واجتهاد, وصبر على أوامر ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "خُذُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "book_guidance",
+          "simple": "اقبلوا التوراة وتمسكوا بشرائعها بجد وعزيمة وائتمار.",
+          "deep": "أمر التكليف والالتزام؛ تلقي أوامر الله بحزم ورغبة صادقة لا بكسل وتوانٍ، ليكون منهاج حياة حاكماً لكل أفعالهم.",
+          "gloss": null,
+          "analogy": "كتسلم وثيقة قيادة الجيش بقبضة محكمة واستعداد كامل لتنفيذ التعليمات.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:63",
+              "excerpt": "فع الطور فوقهم وقيل لهم: { خُذُوا مَا آتَيْنَاكُمْ } من التوراة { بِقُوَّةٍ } أي: بجد واجتهاد, وصبر على أوامر الله، { وَاذْكُرُوا مَا فِيهِ } أي: ما"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "كم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "ءَاتَيْنَـٰكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أنزلنا إليكم من التوراة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بِقُوَّةٍۢ",
+          "focus": true,
+          "role": "تنكير للتعظيم",
+          "motif": "dua_hands_ascend",
+          "simple": "بجد وعزيمة حازمة واجتهاد وصبر على طاعة الله.",
+          "deep": "الأخذ بالقوة؛ لا يحفظ الدين بالتخاذل والتسويف، بل بعزيمة صادقة وقوة روحية وعملية تقهر وساوس النفس ودواعي الكسل.",
+          "gloss": null,
+          "analogy": "كإمساك الرياضي المحترف بأدواته بقوة وثبات ليحقق النصر في البطولة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:63",
+              "excerpt": "ْ } من التوراة { بِقُوَّةٍ } أي: بجد واجتهاد, وصبر على أوامر الله، { وَاذْكُرُوا مَا فِيهِ } أي: ما"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَٱذْكُرُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "dua_hands_ascend",
+          "simple": "ادرسوا ما فيه من الأحكام والمواعظ وتذكروها للعمل بها.",
+          "deep": "استدامة المدارسة؛ الحث على قراءة الكتاب وتدبر معانيه واستحضار حدوده ووعيده، حتى لا يقعوا في الغفلة والنسيان.",
+          "gloss": null,
+          "analogy": "كمراجعة دورية لقواعد السلامة الصناعية لتجنب الحوادث الجسيمة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "ا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي تتقوني وتخافوا عقابي."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:63",
+              "excerpt": "واتباع رسله ، وأخبر تعالى أنه لما أخذ عليهم الميثاق رفع الجبل على رؤوسهم ليقروا بما عوهدوا عليه ، ويأخذوه بقوة وحزم وهمة وامتثال كما قال تعالى :"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "فِيهِ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فيه من الأوامر والزواجر",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "رجاء أن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "تَتَّقُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "تتقون عذاب الله وسخطه وتصونون أنفسكم من الهلاك.",
+          "deep": "غاية الالتزام بالميثاق؛ ثمرة دراسة الوحي والعمل به هي تحصيل التقوى الواقية من عذاب الدنيا وجحيم الآخرة.",
+          "gloss": null,
+          "analogy": "كدرع أمان متكامل يصنعه التدريب الصارم ليحمي المقاتل في الميدان.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:63",
+              "excerpt": "ا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي تتقوني وتخافوا عقابي."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:63",
+              "excerpt": "بالتخويف لهم, برفع الطور فوقهم وقيل لهم: { خُذُوا مَا آتَيْنَاكُمْ } من التوراة { بِقُوَّةٍ } أي: بجد واجتهاد, وصبر على أوامر ال"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 64,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ثم للتراخي والإشعار بقبح النكوص",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "تَوَلَّيْتُم",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "أعرضتم ونقضتم العهد المؤكد وخالفتم أمر ربكم مرة أخرى.",
+          "deep": "نكث العهود المتكرر؛ بعد كل هذه الآيات العظام ورفع الطور فوقهم، أعرضوا عن الشريعة ونكثوا الميثاق كديدنهم الدائم.",
+          "gloss": null,
+          "analogy": "كمن يوقع معاهدة سلام تحت تهديد السلاح ثم يخرق بنودها فور زوال الخطر المباشر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:64",
+              "excerpt": "فبعد هذا التأكيد البليغ { تَوَلَّيْتُمْ } وأعرضتم, وكان ذلك موجبا لأن يحل بكم أعظم العقوبات، ولكن { لَوْلَا فَضْلُ اللَّهِ عَل"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:64",
+              "excerpt": ") يقول تعالى : ثم بعد هذا الميثاق المؤكد العظيم توليتم عنه وانثنيتم ونقضتموه ( فلولا فضل الله عليكم ورحمته ) أي"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بعد إبرام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ذَٰلِكَ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ذلك الميثاق العظيم والآية الباهرة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فَلَوْلَا",
+          "focus": false,
+          "role": "شرط",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لولا الامتناعية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَضْلُ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "repentance_dawn",
+          "simple": "تفضل الله بفتح باب التوبة وتأخير العقوبة وإرسال الرسل.",
+          "deep": "فضل الله المنجي؛ لولا منة الله بتأخير العذاب وقبول التوبة وإرسال الأنبياء لإرشادهم، لاستأصلهم العذاب واستحقوا الهلاك التام.",
+          "gloss": null,
+          "analogy": "كعفو ملكي استثنائي يوقف تنفيذ حكم الإعدام في اللحظة الأخيرة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:64",
+              "excerpt": "يتم ونقضتموه ( فلولا فضل الله عليكم ورحمته ) أي : توبته عليكم وإرساله النبيين والمرسلين إليكم ( لكنتم من الخاسرين ) بنقضكم ذلك ا"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:64",
+              "excerpt": "كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "الله ذو الفضل العظيم والرحمة الواسعة بعباده.",
+          "deep": "سعة الجود الإلهي؛ فضل الله أسبق من غضبه، فلولا حلمه وإمهاله لكانت معاصيهم كافية لإطباق الأرض عليهم.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:64",
+              "excerpt": "كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخ"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:64",
+              "excerpt": "يتم ونقضتموه ( فلولا فضل الله عليكم ورحمته ) أي : توبته عليكم وإرساله النبيين والمرسلين إليكم ( لكنتم من الخاسرين ) بنقضكم ذلك ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "عَلَيْكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عليكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَرَحْمَتُهُۥ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "covenant_scroll",
+          "simple": "رحمته وحلمه وتجاوزه عن سالف خطاياكم وجرأتكم.",
+          "deep": "الرحمة الحابسة للنقم؛ رحمته هي التي حالت بينهم وبين الاستئصال بالعذاب، فأمهلهم ليتوبوا ويصلحوا مسارهم.",
+          "gloss": null,
+          "analogy": "كجدار صد رحيم يمنع انهيار الصخور على القافلة العاصية في الوادي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:64",
+              "excerpt": "كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:64",
+              "excerpt": "أعظم العقوبات، ولكن { لَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَكُنْتُمْ مِنَ الْخَاسِرِينَ }"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "لَكُنتُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لصرتم حتماً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مِّنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من زمرة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْخَـٰسِرِينَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "hereafter_horizon",
+          "simple": "الهالكين المحرومين من خير الدنيا والآخرة وعذاب النار.",
+          "deep": "الخسارة المطلقة؛ لولا فضل الله لخاب سعيهم وهلكوا في الدنيا بالعقوبات العاجلة واستحقوا الخلود في نار جهنم.",
+          "gloss": null,
+          "analogy": "كإفلاس نهائي يغلق كل أبواب التجارة ويقود صاحبه إلى السجن المؤبد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:64",
+              "excerpt": "وز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:64",
+              "excerpt": "أعظم العقوبات، ولكن { لَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَكُنْتُمْ مِنَ الْخَاسِرِينَ }"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "لماذا تبرم بنو إسرائيل من طعام المن والسلوى، وكيف أخذ الله ميثاقهم برفع جبل الطور كالمظلة؟",
+    "options": [
+      "طلبوا البقول والبصل لعدم كفاية المن والسلوى، فرفع الجبل تكريماً لطاعتهم",
+      "بطروا النعمة وسئموا الطعام السماوي فطلبوا الأدنى من نبات الأرض، ورُفع الجبل إرهاباً وتأكيداً لأخذ الميثاق بقوة",
+      "عجزوا عن شرب الماء من الحجر فطلبوا الهبوط إلى مصر",
+      "دخلوا قرية بيت المقدس طائعين سجداً فنالوا الجزاء بلا أي ذلة"
+    ],
+    "glasses_line": "تفحص أسرار الآيات العظام؛ من تفجر اثنتي عشرة عيناً من الحجر الأصم، إلى بطر النعمة بطلب الثوم والبصل، ورفع جبل الطور فوق الهامات ميثاقاً مغلظاً لأخذ الكتاب بقوة.",
+    "inspect": [
+      {
+        "ayah": 60,
+        "title": "معجزة انفجار العيون الاثنتي عشرة",
+        "text": "ضرب موسى الحجر بعصاه فانفجرت اثنتا عشرة عيناً، لكل سبط مشربهم الخاص تنظيماً للموارد وقطعاً لأسباب النزاع.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 61,
+        "title": "بطر النعمة واستبدال الأدنى بالخير",
+        "text": "سئموا مائدة المن والسلوى السماوية وطلبوا البقول والبصل والثوم، فأنكر عليهم موسى استبدال الخسيس بالنفيس وضربت عليهم الذلة والمسكنة.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 62,
+        "title": "قانون النجاة العادل لكل الأمم",
+        "text": "أرسى القرآن ميزان العدالة: النجاة والأجر عند الله معلقان بالإيمان الصالح والعمل الحق لا بالدعاوى العرقية أو المسميات الجوفاء.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 63,
+        "title": "ميثاق الطور والأخذ بقوة",
+        "text": "رفع الله جبل الطور فوق رؤوسهم كالمظلة إلزاماً بأخذ التوراة بجد وعزيمة وائتمار، ليكون الدين منهاج حياة لا ترخصاً وتسويفاً.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "اشكر نعم الله ولا تبطرها بطلب الشهوات الدنية، وخذ دينك بقوة وعزيمة وائتمار، واعلم أن فضل الله ورحمته هما طوق النجاة من الخسران المبين.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:63",
+          "excerpt": "كم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي ت"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:64",
+          "excerpt": "أعظم العقوبات، ولكن { لَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَكُنْتُمْ مِنَ الْخَاسِرِينَ }"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "stone",
+      "title": "الحجر الأصم وتفجر ينابيع الرحمة",
+      "ayah_ref": "2:60",
+      "explanation": "عندما تشاهد صخرة صلبة، تذكر قوله 'فانفجرت منه اثنتا عشرة عيناً' واستشعر قدرة الله على إخراج الفرج والمدد من أصلب المضائق.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:60",
+          "excerpt": "أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة ب"
+        },
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:60",
+          "excerpt": "استسقاني لكم ، وتيسيري لكم الماء ، وإخراجه لكم من حجر يحمل معكم ، وتفجيري الماء لكم منه من ثنتي عشرة عينا لكل سبط من أسباط"
+        }
+      ]
+    },
+    {
+      "trigger": "onion",
+      "title": "البصل والأطعمة الدنية وبطر النعمة",
+      "ayah_ref": "2:61",
+      "explanation": "عندما ترى البقول والبصل، احذر من بطر النعم والتطلع إلى سفاسف الأمور الدنية على حساب المبادئ والقيم الروحية السامية.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:61",
+          "excerpt": "العدس، والبصل. قال موسى -مستنكرًا عليهم-: أتطلبون هذه الأطعمة التي هي أقل قدرًا، وتتركون هذا الرزق النافع الذي اختاره الله لكم؟ اهبطوا من هذه البادية إلى أي مدين"
+        },
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:61",
+          "excerpt": "م وسؤالكم موسى استبدال ذلك بالأطعمة الدنية من البقول ونحوها مما سألتم . وقال الحسن البصري رحمه"
+        }
+      ]
+    },
+    {
+      "trigger": "mountain",
+      "title": "الجبل وعظمة ميثاق الطور",
+      "ayah_ref": "2:63",
+      "explanation": "عندما ترى قمة جبل شاهق، تذكر رفع جبل الطور فوق بني إسرائيل واستشعر وجوب أخذ أوامر الله بقوة وعزيمة لا بتهاون وتفريط.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:63",
+          "excerpt": "بالتخويف لهم, برفع الطور فوقهم وقيل لهم: { خُذُوا مَا آتَيْنَاكُمْ } من التوراة { بِقُوَّةٍ } أي: بجد واجتهاد, وصبر على أوامر الله، { وَاذْكُرُو"
+        },
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:63",
+          "excerpt": "راده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل،"
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

@@ -1,0 +1,1650 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:17",
+      "status": "ok",
+      "chars": 3823
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:17",
+      "status": "ok",
+      "chars": 26577
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:17",
+      "status": "ok",
+      "chars": 1266
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:17",
+      "status": "ok",
+      "chars": 556
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:17",
+      "status": "ok",
+      "chars": 3484
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:18",
+      "status": "ok",
+      "chars": 5931
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:18",
+      "status": "ok",
+      "chars": 10626
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:18",
+      "status": "ok",
+      "chars": 667
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:18",
+      "status": "ok",
+      "chars": 358
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:18",
+      "status": "ok",
+      "chars": 2075
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:19",
+      "status": "ok",
+      "chars": 2391
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:19",
+      "status": "ok",
+      "chars": 32457
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:19",
+      "status": "ok",
+      "chars": 812
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:19",
+      "status": "ok",
+      "chars": 528
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:19",
+      "status": "ok",
+      "chars": 8577
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:20",
+      "status": "ok",
+      "chars": 11038
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:20",
+      "status": "ok",
+      "chars": 14353
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:20",
+      "status": "ok",
+      "chars": 1587
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:20",
+      "status": "ok",
+      "chars": 431
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:20",
+      "status": "ok",
+      "chars": 5475
+    }
+  ],
+  "sources_used": [
+    "ابن كثير",
+    "الطبري",
+    "السعدي",
+    "التفسير الميسر",
+    "القرطبي"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "البقرة",
+      "journey": {
+        "opening_question": "حين يضرب القرآن مثلين للمنافقين: مثلاً نارياً تنطفئ شعلته، ومثلاً مائياً ترتعد منه الفرائص، كيف تكشف أمثال القرآن خبيئة النفس وتقلباتها؟",
+        "options": [
+          "أتدبر شؤم انطفاء نور الإيمان بعد معرفته والاستضاءة به",
+          "أحذر من مسلك النفعية: المشي مع الحق في الرخاء والنكوص عند الشدة",
+          "أوقن بأن محاولة الهرب من أوامر الله كفرار السالك من صواعق السماء",
+          "أعلم أن الله محيط بالكافرين وأن إمهاله لهم ليس إهمالاً بل استدراج",
+          "أسأل الله الثبات على الهداية حتى لا تذهب البصيرة وينقطع النور"
+        ],
+        "glasses_line": "مثل المنافقين حيرة متراكبة: استضاؤوا بالنار فلما سلبوا نورها بقوا في ظلمة، وسلكوا في الصيب ففزعوا من صواعقه ونكصوا عند شدائده.",
+        "inspect": [
+          "المثل الناري يكشف حال من استضاء بظاهر الإسلام ثم انطفأ نوره بتماديه في النفاق فبقي في ظلمات لا يبصر",
+          "الصمم والبكم والعمى أوصاف لازمة لمن ترك الحق بعد معرفته فلا يرجى رجوعه",
+          "المثل المائي يصور اضطراب المنافقين وفزعهم من زواجر القرآن وتكاليفه كفزع السائر في المطر والصواعق",
+          "تقلب المنافقين بالمشي عند وميض الرخاء والوقوف عند إظلام الشدائد دليل على خلو قلوبهم من صدق التوكل"
+        ],
+        "salvation": {
+          "action": "الاعتصام بنور الإيمان الثابت، والصدق في مواجهة تكاليف الدين في السراء والضراء، واليقين بأن قدرة الله محيطة بكل كائد.",
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:17",
+              "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:17",
+              "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:20",
+              "excerpt": "وأما المنافقون فأنى لهم السلامة, وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا"
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 17,
+          "words": [
+            {
+              "i": 1,
+              "text": "مَثَلُهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "four_pillars",
+              "simple": "شأنهم وصفتهم العجيبة المطابقة لحالهم في التردد والنفاق.",
+              "deep": "المثل هو القصة والحال العجيبة الشأن؛ ضرب الله لهم مثلاً نارياً يوضح حقيقة صيرورتهم إلى الحيرة بعد الهدى.",
+              "gloss": null,
+              "analogy": "كلوحة تصويرية بارعة تكشف ما يخفيه الممثل وراء ثيابه الزاهية.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "أي: مثلهم المطابق لما كانوا عليه كمثل الذي استوقد نارا، أي: كان في ظلمة عظيمة,"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كَمَثَلِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "كشبه وحال وقصة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "تعريف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "اسم موصول يراد به الواحد أو الجمع كقولك الذين استوقدوا",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱسْتَوْقَدَ",
+              "focus": true,
+              "role": "other",
+              "motif": "fire_parable",
+              "simple": "أوقد ناراً وطلب اشتعالها في ليل مظلم موحش ليلتمس نورها ودفأها.",
+              "deep": "السين والتاء للطلب؛ التمس ناراً يستضيء بها ليدفع المخاوف، كمنافق دخل في حمى الإسلام فحقن دمه وسلم ماله.",
+              "gloss": null,
+              "analogy": "كمسافر في قفر موحش يفرك حجرين ليشعل قبساً ينجيه من وحوش الظلام.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "كان في ظلمة عظيمة, وحاجة إلى النار شديدة فاستوقدها من غيره, ولم تكن عنده معدة,"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "نَارًۭا",
+              "focus": true,
+              "role": "تنكير للتعظيم",
+              "motif": "allah_rope",
+              "simple": "ناراً عظيمة تضيء الدرب وتدفع الظلمة والوحشة.",
+              "deep": "تنكير النار لتعظيم نفعها وعظم شعلتها في تلك الليلة المظلمة، لبيان شدة الحاجة لضيائها.",
+              "gloss": null,
+              "analogy": "كشعلة متقدة تنير أرجاء المخيم وتمنح الأمان لجميع ركابه.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما أضاءت النار ما حوله, ونظر المحل الذي هو فيه, وما فيه من المخاوف وأمنها,"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَلَمَّآ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "فلما الحينية الرابطة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "أَضَآءَتْ",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "أنارت وسطعت وكشفت ما يحيط به من أمان ومخاوف وطمأنينة.",
+              "deep": "الإضاءة انتشار النور وسطوعه؛ فلما استنار وتبين موضع قدمه واطمأن إلى أمنه ونفعه فجأه زوال الضوء.",
+              "gloss": null,
+              "analogy": "ككشاف سيارة ساطع أضاء المنعطف الحرج ثم انطفأ فجأة عند حافة الهاوية.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما أضاءت النار ما حوله, ونظر المحل الذي هو فيه, وما فيه من المخاوف وأمنها,"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فلما سطعت النار وأنارت ما حوله، انطفأت وأعتمت، فصار أصحابها في ظلمات لا يرون"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "اسم موصول بمعنى المكان الذي حوله",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "حَوْلَهُۥ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "ظرف مكان للمحيط به",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ذَهَبَ",
+              "focus": true,
+              "role": "other",
+              "motif": "loss_state",
+              "simple": "أزال الله نورها وأطفأه فجأة فسلبهم النفع وبقيت حسرة الإحراق.",
+              "deep": "الذهاب بالنور إعدامه؛ أذهب الله الضياء والإشراق وبقي عليهم ما يضرهم من لهب النار ودخانها وظلمتها.",
+              "gloss": null,
+              "analogy": "كمصباح سقط في ماء بارد فانطفأ ضوؤه وبقي سلكه حارقاً ملوثاً بالدخان.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وهو النور ، وأبقى لهم ما يضرهم ، وهو الإحراق والدخان ( وتركهم في ظلمات ) وهو ما"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله القاهر العادل، أذهب نورهم جزاء وفاقاً على نفاقهم وخداعهم.",
+              "deep": "لفظ الجلالة؛ نسب الإذهاب إليه سبحانه لأنه الحاكم العدل الذي سلبهم الهداية حين كفروا عن عمد واستكبار.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "بِنُورِهِمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "fire_parable",
+              "simple": "بضوئهم وبصيرتهم وما استضاؤوا به مؤقتاً من معالم الإسلام.",
+              "deep": "قال بنورهم ولم يقل بنارهم؛ لأن النار فيها نور وإحراق، فسلب النور النافع وأبقى الإحراق الضار.",
+              "gloss": null,
+              "analogy": "كشمس غابت واحتجب دفؤها ونورها وحلت مكانها ريح صرصر عاتية.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "ذهب ما فيها من الإشراق, وبقي ما فيها من الإحراق، فبقي في ظلمات متعددة: ظلمة"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وهو النور ، وأبقى لهم ما يضرهم ، وهو الإحراق والدخان ( وتركهم في ظلمات ) وهو ما"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "وَتَرَكَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أبقاهم وتخلى عنهم بحكمته وعدله",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "فِى",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف جر للظرفية المكانية المعنوية",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "ظُلُمَـٰتٍۢ",
+              "focus": true,
+              "role": "تنكير للتنويع",
+              "motif": "warning_flame",
+              "simple": "ظلمات متراكمة؛ ظلمة الليل والكفر والشك والنفاق وعذاب القبر والنار.",
+              "deep": "جمع الظلمات للدلالة على تراكبها؛ ظلمة الطبع، وظلمة الريبة، وظلمة خيبة الأمل، وظلمة الجزاء الأليم.",
+              "gloss": null,
+              "analogy": "كغائص في أعماق محيط سحيق فوقه موج من فوقه موج من فوقه سحاب.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:17",
+                  "excerpt": "وتركهم في ظلمات ) وهو ما هم فيه من الشك والكفر والنفاق ، ( لا يبصرون ) لا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها،"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "لَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف نفي",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "يُبْصِرُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "لا يهتدون إلى سبيل نجاة ولا يبصرون مخرجاً من هول الحيرة والضياع.",
+              "deep": "نفي الرؤية والبصيرة؛ تحيروا وعميت قلوبهم فلا يجدون طريقاً يسلكونه ولا يرجون خروجاً من عمايتهم.",
+              "gloss": null,
+              "analogy": "كتائه في قاع بئر مظلمة انقطع عنه الحبل والنور فلا يرى كفه.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها،"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:17",
+                  "excerpt": "فسلبهم الانتفاع بذلك النور, وحصل لهم كل هم وغم وعذاب, وحصل لهم ظلمة القبر,"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 18,
+          "words": [
+            {
+              "i": 1,
+              "text": "صُمٌّۢ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "صمٌّ عن سماع الحق والخير سماع قبول وتدبر واستجابة.",
+              "deep": "الصمم المعنوي؛ سُدّت أسماعهم عن الانتفاع بالوحي والموعظة، فصارت كآذان الصم لا تعقل شيئاً.",
+              "gloss": null,
+              "analogy": "كأذن صماء لا تسمع أعذب الألحان ولا أشد النذر هولاً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "{ صُمٌّ } أي: عن سماع الخير، { بُكْمٌ } [أي]: عن النطق به، { عُمْيٌ } عن رؤية"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية;"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "بُكْمٌ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "خرس عن النطق بالحق وقول الصدق، فلا ينطقون به ولا يقرون به.",
+              "deep": "البَكَم خرس اللسان عن الشهادة بالحق والاعتراف بالإيمان، وإن تكلموا بالباطل وجادلوا بالزور.",
+              "gloss": null,
+              "analogy": "كأبكم عاجز عن إطلاق صيحة نجاة لتحذير رفاقه من الخطر.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "بُكْم عن النطق به، عُمْي عن إبصار نور الهداية; لذلك لا يستطيعون الرجوع إلى"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "بكم ) لا يتكلمون بما ينفعهم ( عمي ) في ضلالة وعماية البصيرة ، كما قال تعالى : ("
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عُمْىٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_seal_veil",
+              "simple": "عميت بصائرهم عن رؤية الحق ونور الهداية ودلائل الإيمان.",
+              "deep": "العمى عمى القلوب؛ لا يبصرون رشد أنفسهم ولا يميزون بين الحق والباطل، كالأعمى في ظلمة حالكة.",
+              "gloss": null,
+              "analogy": "كفاقد البصر في ليل بهيم لا يفرق بين الدرب المستقيم والهاوية.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "{ عُمْيٌ } عن رؤية الحق، { فَهُمْ لَا يَرْجِعُونَ } لأنهم تركوا الحق بعد أن"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "عمي ) في ضلالة وعماية البصيرة ، كما قال تعالى : ( فإنها لا تعمى الأبصار ولكن"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "فَهُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "فاء التفريع مع ضمير المبتدأ",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف نفي",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَرْجِعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "لا يرجعون إلى الهدى والإيمان بعد أن تركوه عن علم وعناد.",
+              "deep": "انقطاع أمل رجوعهم لأنهم تركوا الحق بعد معرفته وباعوا الهدى بالضلالة، فاستحكمت شقوتهم.",
+              "gloss": null,
+              "analogy": "كسهم انطلق من القوس بسرعة هائلة وتجاوز الهدف فلا يعود إلى وتره أبداً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:18",
+                  "excerpt": "لأنهم تركوا الحق بعد أن عرفوه, فلا يرجعون إليه، بخلاف من ترك الحق عن جهل وضلال,"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:18",
+                  "excerpt": "فلهذا لا يرجعون إلى ما كانوا عليه من الهداية التي باعوها بالضلالة .ذكر أقوال"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:18",
+                  "excerpt": "لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 19,
+          "words": [
+            {
+              "i": 1,
+              "text": "أَوْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف عطف للتنويع والتقسيم لضرب مثل آخر",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "كَصَيِّبٍۢ",
+              "focus": true,
+              "role": "تنكير للتنويع",
+              "motif": "rain_lightning",
+              "simple": "كمطر شديد غزير ينصبّ وينحدر من السماء بكثرة وتتابع.",
+              "deep": "الصيّب من صاب يصوب إذا نزل وانحدر؛ شبه القرآن بالمطر الغزير لما فيه من حياة القلوب والشرائع.",
+              "gloss": null,
+              "analogy": "كأمطار استوائية غزيرة تنهمر في ليلة عاصفة فتبعث الحياة وترعب السائرين.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "وهو المطر الذي يصوب, أي: ينزل بكثرة، { فِيهِ ظُلُمَاتٌ } ظلمة الليل, وظلمة"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب : المطر ، قاله ابن مسعود ، وابن عباس ، وناس من الصحابة ، وأبو العالية ،"
+                },
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب الفعيل , من قولك : صاب المطر يصوب صوبا : إذا انحدر ونزل , كما قال الشاعر"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "مِّنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف جر لابتداء الغاية",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "السحاب في العلو",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "فِيهِ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "في هذا السحاب والمطر المنهمر",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "ظُلُمَـٰتٌۭ",
+              "focus": true,
+              "role": "تنكير للتنويع",
+              "motif": "blessing_rain",
+              "simple": "ظلمات متراكبة من ظلمة الليل وسواد السحاب وكثافة المطر المنصب.",
+              "deep": "شبه ما يعتري قلوب المنافقين من الشكوك والشبهات بالظلمات المتراكبة التي تحجب الرؤية في المطر.",
+              "gloss": null,
+              "analogy": "كطبقات من الغيوم السوداء الكثيفة تحجب ضوء القمر والنجوم تماماً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "ظلمة الليل, وظلمة السحاب, وظلمات المطر، { وَرَعْدٌ } وهو الصوت الذي يسمع من"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "وَرَعْدٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "صوت السحاب المدوّي، وهو مثل زواجر القرآن ونذره وتخويفه.",
+              "deep": "الرعد الصوت الهائل؛ شبه به زواجر القرآن وقوارعه التي تزعج المنافقين وترعد منها قلوبهم فزعاً.",
+              "gloss": null,
+              "analogy": "كدوي مدافع ضخمة تهتز لها الأرض وتفزع منها القلوب الوجلة.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "{ وَرَعْدٌ } وهو الصوت الذي يسمع من السحاب، { وَبَرْقٌ } وهو الضوء [اللامع]"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَبَرْقٌۭ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "الضوء اللامع الخاطف في السحاب، وهو مثل بوارق حجج القرآن الباهرة.",
+              "deep": "البرق وميض النور الساطع؛ مثل لما يلمع في عقولهم أحياناً من صحة أدلة الإسلام وحججه التي تبهرهم.",
+              "gloss": null,
+              "analogy": "كوميض برق خاطف يضيء الأفق الشاسع في جزء من الثانية ثم يختفي.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:19",
+                  "excerpt": "{ وَبَرْقٌ } وهو الضوء [اللامع] المشاهد مع"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "يَجْعَلُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "يضعون ويدخلون في آذانهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "أَصَـٰبِعَهُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "أطراف أناملهم يسدون بها مسامعهم هلعاً وفراراً من سماع النذير.",
+              "deep": "عبّر بالأصابع مبالغة في سد الآذان لشدة الرعب والهلع؛ يفرون من سماع آيات القرآن خشية أن تفضحهم أو تلزمهم بالتكاليف.",
+              "gloss": null,
+              "analogy": "كمن يضع يديه بكل قواه على أذنيه فراراً من دوي انفجار مروع.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "تجعلهم من شدة الهول يضعون أصابعهم في آذانهم; خوفًا من الهلاك. والله تعالى محيط"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "جعلوا أصابعهم في آذانهم, وأعرضوا عن أمره ونهيه ووعده ووعيده, فيروعهم وعيده"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "فِىٓ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "في",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ءَاذَانِهِم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "مواضع السمع عندهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "مِّنَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "السببية، أي من أجل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "ٱلصَّوَٰعِقِ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "نيران السماء وقواصفها المهلكة، كمحكمات الآيات الزاجرة لهم.",
+              "deep": "الصواعق جمع صاعقة؛ وهي القطعة الحارقة من نار السماء، شبه بها نذر القرآن وقوارعه وأوامر الجهاد التي يكرهونها.",
+              "gloss": null,
+              "analogy": "كشهب محرقة تنقض من السماء على المعتدين فتهلكهم.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم; خوفًا من"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "كراهة صاحب الصيب الذي يسمع الرعد, ويجعل أصابعه في أذنيه خشية الموت, فهذا تمكن"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "حَذَرَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "مفعول لأجله، أي خشية وخوفاً",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱلْمَوْتِ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "loss_state",
+              "simple": "خشية الهلاك والموت من شدة القواصف، ولا ينجيهم الحذر من قدر الله.",
+              "deep": "حرص المنافقين على الحياة الدنيوية وفرارهم من الجهاد والموت في سبيل الله، وما علموا أن حذرهم لا يغني عنهم شيئاً.",
+              "gloss": null,
+              "analogy": "كهارب من زلزال يختبئ تحت جدار متداعٍ آيل للسقوط.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "يضعون أصابعهم في آذانهم; خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ويجعل أصابعه في أذنيه خشية الموت, فهذا تمكن له السلامة. وأما المنافقون فأنى لهم"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "وَٱللَّهُ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله العظيم القادر، محيط بهم وبأعمالهم فلا يفوتونه ولا يعجزونه.",
+              "deep": "لفظ الجلالة؛ جملة حالية تقرر أن فرارهم وسدهم لآذانهم عبث باطل، لأن الله مطلع عليهم ومحكم قبضته فوقهم.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وأما المنافقون فأنى لهم السلامة, وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "مُحِيطٌۢ",
+              "focus": true,
+              "role": "صفة",
+              "motif": "loss_state",
+              "simple": "عالم بهم وجامع لهم وقادر على إهلاكهم بسلطانه الشامل.",
+              "deep": "الإحاطة قدرة وعلماً وقهراً؛ فلا يخرجون عن مشيئته ولا ينجيهم كيدهم، بل هم في قبضته وسيجازيهم بعدله.",
+              "gloss": null,
+              "analogy": "كشباك صيد محكمة أحاطت بالسمك في قاع النهر فلا يجد منفذاً للهرب.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وهو تعالى محيط بهم, قدرة وعلما فلا يفوتونه ولا يعجزونه, بل يحفظ عليهم أعمالهم,"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "بِٱلْكَـٰفِرِينَ",
+              "focus": true,
+              "role": "تعريف",
+              "motif": "blessing_rain",
+              "simple": "الجاحدين المعاندين المنكرين لرسالة الحق.",
+              "deep": "وضع الظاهر موضع المضمر تسجيلاً للكفر عليهم، وإشعاراً بأن نفاقهم هو كفر بواح يستوجب الدرك الأسفل من النار.",
+              "gloss": null,
+              "analogy": "كختم السجل الجنائي بوصف الإدانة الكاملة بدل الاسم المجرد.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والله تعالى محيط بالكافرين لا يفوتونه ولا"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:19",
+                  "excerpt": "والصيب : المطر ، قاله ابن مسعود ، وابن عباس ، وناس من الصحابة ، وأبو العالية ،"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 20,
+          "words": [
+            {
+              "i": 1,
+              "text": "يَكَادُ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "فعل مقاربة يفيد دنو وقوع الفعل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلْبَرْقُ",
+              "focus": true,
+              "role": "تعريف",
+              "motif": "book_guidance",
+              "simple": "نور الحجج القرآنية الباهرة لشدة سطوعه وقوة ظهوره.",
+              "deep": "البرق استعارة لقوة براهين القرآن ودلائل صدق الرسول، تبهر المنافقين وتكشف عوار باطلهم.",
+              "gloss": null,
+              "analogy": "كضوء باهر يسطع في وجه من اعتاد العيش في الكهوف المظلمة.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:20",
+                  "excerpt": "أي : لشدته وقوته في نفسه ، وضعف بصائرهم ، وعدم ثباتها للإيمان .وقال علي بن أبي"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "يَخْطَفُ",
+              "focus": true,
+              "role": "other",
+              "motif": "seven_ears",
+              "simple": "يسلب وينتزع أبصارهم انتزاعاً سريعاً لشدة لمعانه وضعف أعينهم.",
+              "deep": "الخطف هو الأخذ بسرعة؛ تكاد آيات القرآن تفضح نفاقهم وتسلبهم ما تظاهروا به من البصيرة لعجزهم عن الثبات.",
+              "gloss": null,
+              "analogy": "كطائر جارح ينقض بسرعة البرق ليخطف صيداً من على الأرض.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:20",
+                  "excerpt": "أي : لشدته وقوته في نفسه ، وضعف بصائرهم ، وعدم ثباتها للإيمان .وقال علي بن أبي"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "أَبْصَـٰرَهُمْ ۖ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أعينهم وبصائرهم الضعيفة الحائرة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "كُلَّمَآ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أداة شرط تفيد التكرار كلما تكرر الشرط",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "أَضَآءَ",
+              "focus": true,
+              "role": "other",
+              "motif": "dawn_split",
+              "simple": "لمع لهم النور وانكشف الطريق بنصر أو رخاء وغنيمة وعافية.",
+              "deep": "إضاءة البرق تمثل فترات الرخاء والعافية والغنيمة؛ إذا وافق الإسلام أهواءهم ومصالحهم الدنيوية أقبلوا واستبشروا.",
+              "gloss": null,
+              "analogy": "كوميض عارض ينير الدرب لخطوات معدودة وسط الليل البهيم.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "لَهُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "لهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَّشَوْا۟",
+              "focus": true,
+              "role": "other",
+              "motif": "repentance_dawn",
+              "simple": "ساروا في ضوئه واطمأنوا وتابعوا المسير ريثما يدوم النور.",
+              "deep": "مشي المنافقين مع الإسلام مسلك مصلحي نفعي؛ يثبتون في الرخاء ويشاركون في المغانم طلباً للدنيا.",
+              "gloss": null,
+              "analogy": "كمسافر نفعي لا يتحرك إلا إذا أُمّنت له الراحة التامة في طريقه.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "فِيهِ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "في ضوء البرق والرخاء",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "وَإِذَآ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "وإذا الشرطية الحينية",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "أَظْلَمَ",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "انقطع الضوء وخيّم الظلام بنزول شدة أو تكليف شاق.",
+              "deep": "إظلام الطريق يمثل نزول المحن والابتلاءات وأوامر الجهاد والإنفاق؛ فتثقل عليهم وتظلم في وجوههم السبل.",
+              "gloss": null,
+              "analogy": "كانطفاء مفاجئ للأنوار يترك السائر حائراً وسط ركام وعقبات.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "عَلَيْهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "عليهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "قَامُوا۟ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "patience_mountain",
+              "simple": "وقفوا وثبتوا حائرين مبهوتين لا يقدمون ولا يؤخرون خطوة.",
+              "deep": "القيام هنا بمعنى التوقف والجمود؛ يترددون وينقطعون عن نصرة الدين عند الشدائد، لعدم رسوخ الإيمان في قلوبهم.",
+              "gloss": null,
+              "analogy": "كجندي جبان يتسمر في مكانه من الفزع عند أول طلقة مدفع.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "وَلَوْ",
+              "focus": false,
+              "role": "شرط",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف شرط امتناع لامتناع",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "شَآءَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أراد وقضى بحكمته البالغة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله ذو الجلال والإكرام، القادر على تعجيل العقوبة وسلب أسماعهم وأبصارهم.",
+              "deep": "لفظ الجلالة؛ إظهار لسطوته وقدرته على سلب حواسهم الحسية كما سلبوا البصيرة الإيمانية، لكنه يمهلهم بحكمته.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "قال تعالى: { وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ } أي:"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "لَذَهَبَ",
+              "focus": true,
+              "role": "other",
+              "motif": "rain_lightning",
+              "simple": "لسلب وأفنى وأذهب أسماعهم بالصواعق وأبصارهم بالبرق الخاطف.",
+              "deep": "اللام واقعة في جواب لو؛ تهديد جازم بإهلاك جوارحهم الظاهرة جزاء استهزائهم ونفاقهم.",
+              "gloss": null,
+              "analogy": "كصاعقة تبتر الأسلاك وتدمر أجهزة الاستقبال في لمح البصر.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "قال تعالى: { وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ } أي:"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "بِسَمْعِهِمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بأسماعهم الظاهرة بقوة قصف الرعد",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "وَأَبْصَـٰرِهِمْ ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "وبأبصارهم الظاهرة بقوة سطوع البرق",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "إِنَّ",
+              "focus": false,
+              "role": "توكيد",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف توكيد مشبه بالفعل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله العظيم القادر، لا يعجزه مطلوب ولا يفوته هارب في كونه.",
+              "deep": "لفظ الجلالة؛ توكيد لكمال ألوهيته وتصرفه المطلق في جميع الكائنات بقدرته وحكمته.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ } فلا يعجزه شيء، ومن قدرته أنه إذا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "إنه على كل شيء قدير."
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "عَلَىٰ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "على",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "كُلِّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "لفظ عموم وشمول لكل الممكنات",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "شَىْءٍۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "شيء من المخلوقات والمقدورات",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "قَدِيرٌۭ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "people_many",
+              "simple": "اسم من أسماء الله الحسنى، بالغ القدرة التامة التي لا يعجزها شيء أبداً.",
+              "deep": "القدير صيغة مبالغة؛ تام القدرة التي لا يمتنع عليها مراد، ومن قدرته إمهال المنافقين ومجازاتهم بعدله.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:20",
+                  "excerpt": "{ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ } فلا يعجزه شيء، ومن قدرته أنه إذا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:20",
+                  "excerpt": "إنه على كل شيء قدير."
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "campfire_or_extinguished_torch",
+      "label_ar": "النار الموقدة أو الشعلة المنطفئة",
+      "opens": {
+        "surah": 2,
+        "ayah": 17
+      },
+      "why": "المثل الناري للمنافق الذي استوقد ناراً فاستضاء بها حيناً ثم أذهب الله نوره وتركه في الظلمات.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:17",
+          "excerpt": "كان في ظلمة عظيمة, وحاجة إلى النار شديدة فاستوقدها من غيره, ولم تكن عنده معدة,"
+        },
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:17",
+          "excerpt": "شبههم في اشترائهم الضلالة بالهدى ، وصيرورتهم بعد التبصرة إلى العمى ، بمن استوقد"
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "thunderstorm_rain_cloud",
+      "label_ar": "السحاب الممطر أو سماء الرعد والبرق",
+      "opens": {
+        "surah": 2,
+        "ayah": 19
+      },
+      "why": "المثل المائي لصاحب الصيب المحاط بالظلمات والرعد والبرق والصواعق الهائلة.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:19",
+          "excerpt": "وهو المطر الذي يصوب, أي: ينزل بكثرة، { فِيهِ ظُلُمَاتٌ } ظلمة الليل, وظلمة"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:19",
+          "excerpt": "فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق،"
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "flashing_lightning_or_strobe",
+      "label_ar": "البرق الخاطف أو الوميض الساطع المفاجئ",
+      "opens": {
+        "surah": 2,
+        "ayah": 20
+      },
+      "why": "البرق يكاد يخطف أبصارهم، يمشون في ضوئه العارض فإذا أظلم عليهم قاموا وثبتوا في حيرة.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:20",
+          "excerpt": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:20",
+          "excerpt": "{ كُلَّمَا أَضَاءَ لَهُمْ } البرق في تلك الظلمات { مَشَوْا فِيهِ وَإِذَا"
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "في الآيتين 2:17 و2:19 ضرب الله مثلين للمنافقين: مثلاً نارياً لمن استضاء ثم أذهب الله نوره، ومثلاً مائياً للمترددين بين وميض الحجج وصواعق الوعيد.",
+    "في الآية 2:20 تم توثيق كمال قدرة الله تعالى على سلب حواسهم، وأن إمهاله لهم إنما هو لحكمة واستدراج."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

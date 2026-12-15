@@ -1,0 +1,1951 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "142-146"
+  },
+  "verses": [
+    {
+      "ayah": 142,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ سَيَقُولُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "سينطق قريباً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱلسُّفَهَآءُ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "الجهال وضعاف العقول من المعترضين على شرع الله.",
+          "deep": "السفهاء هم الذين لا يعرفون مصالح أنفسهم ويبيعونها بأبخس ثمن، من اليهود ومشركي العرب والمنافقين.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "كالمجادل بجهل الذي يعترض على نظام السير دون علم بقواعده.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:142",
+              "excerpt": "وهم الذين لا يعرفون مصالح أنفسهم, بل يضيعونها ويبيعونها بأبخس ثمن, وهم اليهود والنصارى, ومَنْ أَشبههم من المعترضين على أحكام الله وشرائعه"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الناس",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "أي شيء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَلَّىٰهُمْ",
+          "role": "other",
+          "focus": true,
+          "simple": "صرفهم وحول وجوههم في الصلاة.",
+          "deep": "سؤال سخرية واعتراض على تحويل القبلة من بيت المقدس إلى الكعبة المشرفة بمكة المكرمة.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "سيقول الجهال وضعاف العقول من اليهود وأمثالهم، في سخرية واعتراض: ما الذي صرف هؤلاء المسلمين عن قبلتهم التي كانوا يُصَلُّون إلى جهتها أول الإسلام"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "عن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "قِبْلَتِهِمُ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "وجهتهم في الصلاة (بيت المقدس)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلَّتِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "التي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "كَانُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "كانوا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "عَلَيْهَا ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يستقبلونها في صلاتهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "قُل",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر بالرد الحاسم: المشرق والمغرب ملك لله.",
+          "deep": "أمر إلهي بإسكات شبهتهم؛ فالجهات كلها ملك لله، حيثما أمر بالتوجه توجهنا امتثالاً وطاعة.",
+          "interpretations": [],
+          "motif": "dawn_split",
+          "analogy": "كإعلان الملك أن جميع أرجاء مملكته طوع أمره يتصرف فيها كيف يشاء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "قل لهم -أيها الرسول-: المشرق والمغرب وما بينهما ملك لله، فليست جهة من الجهات خارجة عن ملكه"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "لِّلَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ المالك لكل الجهات والأقطار.",
+          "deep": "تقرير الملكية المطلقة لله سبحانه؛ فلا قدسية ذاتية لجهة بذاتها إلا بما شرعه وأمر به.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "قل لهم -أيها الرسول-: المشرق والمغرب وما بينهما ملك لله، فليست جهة من الجهات خارجة عن ملكه"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "ٱلْمَشْرِقُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "جهة شروق الشمس",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَٱلْمَغْرِبُ ۚ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وجهة غروبها وسائر الجهات",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "يَهْدِى",
+          "role": "other",
+          "focus": true,
+          "simple": "يوفق ويدل بلطفه وحكمته من يشاء.",
+          "deep": "الهداية فضل إلهي يختص به من أقبل بقلبه مستسلماً لأمر ربه دون عناد أو مكابرة.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كالنور الذي يضيء الدرب للمسافر المسترشد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "يَشَآءُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "تقتضي حكمته هدايته",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "إِلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "صِرَٰطٍۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "طريق ودين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "مُّسْتَقِيمٍۢ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "صراط قويم معتدل لا اعوجاج فيه وهو الإسلام.",
+          "deep": "دين الإسلام وقبلة إبراهيم هي الصراط الموصل إلى رضوان الله وجنته دون انحراف.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "كالخط المستقيم الذي هو أقصر وأوضح طريق بين نقطتين.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:142",
+              "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 143,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَكَذَٰلِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "وكما هديناكم لأشرف القبل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "جَعَلْنَـٰكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "صيرناكم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "أُمَّةًۭ",
+          "role": "تنكير للتعظيم",
+          "focus": false,
+          "gloss": "أمة جليلة الشأن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "وَسَطًۭا",
+          "role": "صفة",
+          "focus": true,
+          "simple": "خياراً عدولاً معتدلين بين الإفراط والتفريط.",
+          "deep": "الوسط هو الخيار الأجود والعدل؛ وسطاً في العقائد والأخلاق والشرائع، بلا غلو النصارى ولا جفاء اليهود.",
+          "interpretations": [
+            {
+              "view": "الوسط في كلام العرب هم الخيار والأجود",
+              "scholar": "الطبري وابن كثير",
+              "source_book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "والوسط هاهنا : الخيار والأجود"
+            },
+            {
+              "view": "العدول الخيار وما عدا الوسط أطراف تحت الخطر",
+              "scholar": "السعدي",
+              "source_book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:143",
+              "excerpt": "أي: عدلا خيارا، وما عدا الوسط, فأطراف داخلة تحت الخطر، فجعل الله هذه الأمة, وسطا في كل أمور الدين"
+            }
+          ],
+          "motif": "praise_gratitude",
+          "analogy": "كنقطة المركز في الدائرة التي تتوازن عندها كل الأطراف بأمان.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "والوسط هاهنا : الخيار والأجود"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لِّتَكُونُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "لكي تكونوا يوم القيامة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "شُهَدَآءَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "تشهدون على الأمم أن رسلهم بلغتهم الرسالة.",
+          "deep": "شرف عظيم للأمة المحمدية؛ إذ تستشهدها الأمم والرسل يوم القيامة لعدالتها وصدق كتابها.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "كالشهود العدول الموثوقين في المحكمة العليا الذين تُقبل شهادتهم لسلامة نزاهتهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "إنما حولناكم إلى قبلة إبراهيم ، عليه السلام ، واخترناها لكم لنجعلكم خيار الأمم ، لتكونوا يوم القيامة شهداء على الأمم"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "على",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "سائر الأمم السابقة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَيَكُونَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ويكون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "ٱلرَّسُولُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "محمد صلى الله عليه وسلم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "عَلَيْكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عليكم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "شَهِيدًۭا ۗ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "يشهد عليكم النبي بأنه بلغكم ورباكم.",
+          "deep": "شهادة تزكية وبلاغ؛ يشهد النبي على أمته بتبليغ الرسالة واستقامتهم عليها.",
+          "interpretations": [],
+          "motif": "balance_to_zero",
+          "analogy": "كالمرشد الذي يزكي طلابه المتفوقين في يوم التكريم المشهود.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "ويكون الرسول في الآخرة -كذلك- شهيدًا عليكم أنَّه بلَّغكم رسالة ربه"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "وما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "جَعَلْنَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "شرعنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْقِبْلَةَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "القبلة السابقة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلَّتِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "التي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "كُنتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "كنت تصلي إليها",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "عَلَيْهَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "وهي بيت المقدس",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "إِلَّا",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "إلا لحكمة بالغة وهي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "لِنَعْلَمَ",
+          "role": "other",
+          "focus": true,
+          "simple": "ليظهر علماً واقعاً يترتب عليه الجزاء.",
+          "deep": "امتحان إلهي؛ ليميز الله الصادق في اتباعه للرسول من المنافق المتردد الذي يدور مع هواه.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "كالاختبار المفاجئ لكشف المتفاني الصادق من المدعي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إلا ليظهر ما علمناه في الأزل؛ علما يتعلق به الثواب والعقاب لنميز مَن يتبعك ويطيعك ويستقبل معك حيث توجهت، ومَن هو ضعيف الإيمان فينقلب مرتدًا عن دينه لشكه ونفاقه"
+            }
+          ]
+        },
+        {
+          "i": 21,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "يَتَّبِعُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ينقاد ويطيع",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "ٱلرَّسُولَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "النبي صلى الله عليه وسلم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "مِمَّن",
+          "role": "other",
+          "focus": false,
+          "gloss": "ممن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "يَنقَلِبُ",
+          "role": "other",
+          "focus": true,
+          "simple": "يرتد ويرجع عن دينه شكاً ونفاقاً.",
+          "deep": "تصوير لخيبة المنافق الذي يسقط عند أول تغيير في الأوامر التعبدية فيرتد على عقبيه.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "كمن يفر هارباً متراجعاً إلى الوراء عند اشتداد الامتحان.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إلا ليظهر ما علمناه في الأزل؛ علما يتعلق به الثواب والعقاب لنميز مَن يتبعك ويطيعك ويستقبل معك حيث توجهت، ومَن هو ضعيف الإيمان فينقلب مرتدًا عن دينه لشكه ونفاقه"
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "عَلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "على",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "عَقِبَيْهِ ۚ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "مؤخر قدميه خاسراً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "وَإِن",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "وإن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "كَانَتْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "كانت هذه الحادثة وتحويل القبلة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "لَكَبِيرَةً",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "شاقة وثقيلة على النفوس غير الموقنة.",
+          "deep": "تغيير القبلة كان شاقاً جداً على من لم يرسخ الإيمان في قلبه، بينما كان سهلاً على المتقين.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": "كالحمل الثقيل الذي لا ينهض به إلا قوي البنية الصلب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "وإن هذه الحال التي هي تحول المسلم في صلاته من استقبال بيت المقدس إلى استقبال الكعبة لثقيلة شاقة إلا على الذين هداهم الله ومنّ عليهم بالإيمان والتقوى"
+            }
+          ]
+        },
+        {
+          "i": 31,
+          "text": "إِلَّا",
+          "role": "استثناء",
+          "focus": false,
+          "gloss": "إلا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 32,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "على",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 33,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "المؤمنين الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 34,
+          "text": "هَدَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "وفقهم وثبتهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 35,
+          "text": "ٱللَّهُ ۗ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الهادي المثبت لقلوب أوليائه.",
+          "deep": "التثبيت عند الفتن والهداية التامة منحة من الله لمن أخلص نيته وانقاد لشرعه.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "وإن هذه الحال التي هي تحول المسلم في صلاته من استقبال بيت المقدس إلى استقبال الكعبة لثقيلة شاقة إلا على الذين هداهم الله ومنّ عليهم بالإيمان والتقوى"
+            }
+          ]
+        },
+        {
+          "i": 36,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "وما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 37,
+          "text": "كَانَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "كان من شأن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 38,
+          "text": "ٱللَّهُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الشكور الذي لا يضيع أجر المحسنين.",
+          "deep": "من تمام عدله ورحمته أنه لا يضيع عملاً صالحاً عمله المؤمن امتثالاً لأمره السابق.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله"
+            }
+          ]
+        },
+        {
+          "i": 39,
+          "text": "لِيُضِيعَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ليبطل ويهدر",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 40,
+          "text": "إِيمَـٰنَكُمْ ۚ",
+          "role": "إضافة",
+          "focus": true,
+          "simple": "صلاتكم السابقة إلى بيت المقدس قبل التحويل.",
+          "deep": "سُميت الصلاة إيماناً لأنها أعظم أركانه العملية؛ فطمأن الله المؤمنين بأن صلاتهم السابقة مقبولة موفورة الأجر.",
+          "interpretations": [
+            {
+              "view": "إيمانكم أي صلاتكم إلى بيت المقدس قبل ذلك",
+              "scholar": "ابن كثير وجماعة",
+              "source_book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله"
+            }
+          ],
+          "motif": "dua_hands_ascend",
+          "analogy": "كرصيد محفوظ بأمان في خزينة مضمونة لا ينقص منه فلس واحد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:143",
+              "excerpt": "أي : صلاتكم إلى بيت المقدس قبل ذلك لا يضيع ثوابها عند الله"
+            }
+          ]
+        },
+        {
+          "i": 41,
+          "text": "إِنَّ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 42,
+          "text": "ٱللَّهَ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ ذو الجلال والإكرام والرحمة الواسعة.",
+          "deep": "المتصف بكمال اللطف والرحمة والرأفة بعباده المؤمنين.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم"
+            }
+          ]
+        },
+        {
+          "i": 43,
+          "text": "بِٱلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بالبشر جميعاً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 44,
+          "text": "لَرَءُوفٌۭ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "شديد الرأفة والعطف وهو أرق الرحمة.",
+          "deep": "اسم من أسماء الله الحسنى؛ يدفع عن عباده المكاره وييسر لهم سبل العبادة والطاعة.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم"
+            }
+          ]
+        },
+        {
+          "i": 45,
+          "text": "رَّحِيمٌۭ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "الواسع الرحمة بالمؤمنين يثيبهم على إيمانهم.",
+          "deep": "اسم من أسماء الله الحسنى؛ يفيض برحمته على أوليائه في الدنيا والآخرة ويهديهم لأقوم طريق.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:143",
+              "excerpt": "إنه سبحانه وتعالى بالناس لرءوف رحيم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 144,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَدْ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "قد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "نَرَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "نعلم ونبصر",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "تَقَلُّبَ",
+          "role": "other",
+          "focus": true,
+          "simple": "كثرة تردد وتطلع وجهك نحو السماء شوقاً للوحي.",
+          "deep": "كان النبي يقلب وجهه في السماء انتظاراً لنزول جبريل بأمر التوجه إلى الكعبة المشرفة قبلة إبراهيم.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "كتطلع المشتاق المحب إلى نافذة الأمل مراراً لورود البشرى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:144",
+              "excerpt": "كثرة تردده في جميع جهاته, شوقا وانتظارا لنزول الوحي باستقبال الكعبة"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "وَجْهِكَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "وجهك الشريف وبصرك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "في جهات",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلسَّمَآءِ ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "السماء موضع تنزل الوحي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "فَلَنُوَلِّيَنَّكَ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "فلنوجهنك توجيهاً مؤكداً برعايتنا.",
+          "deep": "اللام والنون لتوكيد الوعد الإلهي؛ تفضلاً من الله وإكراماً لنبيه بتحقيق رجائه واستجابة رغبته.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "كاستجابة كريمة تحقق أمنية الابن البار في لمح البصر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "قِبْلَةًۭ",
+          "role": "تنكير للتعظيم",
+          "focus": false,
+          "gloss": "قبلة شريفة مباركة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَرْضَىٰهَا ۚ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "تحبها وتهواها وهي الكعبة قبلة إبراهيم.",
+          "deep": "إكرام إلهي لرسوله ﷺ؛ رضي الله له القبلة التي يحبها لأنها أقدم البيوت وقبلة أبيه الخليل.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "كالعودة إلى الأصل والبيت العتيق الذي تشتاق إليه الأرواح.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "فَوَلِّ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر حاسم بتحويل الوجه نحو الكعبة في الصلاة.",
+          "deep": "الفاء لسرعة الامتثال؛ أمر جازم للرسول بالتحول الفوري من بيت المقدس نحو المسجد الحرام.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "كإشارة تحويل الدفة مباشرة نحو الميناء المستقر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها"
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَجْهَكَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "وجهك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "شَطْرَ",
+          "role": "ظرفية",
+          "focus": true,
+          "simple": "نحو وجهة وتجاه الكعبة المشرفة.",
+          "deep": "الشطر يعني الجهة والتلقاء؛ فمن كان عياناً استقبل عين الكعبة، ومن بعد استقبل جهتها.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "كضبط اتجاه البوصلة نحو القطب الصحيح بدقة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "ٱلْمَسْجِدِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "المسجد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "ٱلْحَرَامِ ۚ",
+          "role": "صفة",
+          "focus": false,
+          "gloss": "الحرام بمكة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَحَيْثُ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "وفي أي مكان",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "ما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "كُنتُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "كنتم في بر أو بحر أو شرق أو غرب",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "فَوَلُّوا۟",
+          "role": "أمر",
+          "focus": false,
+          "gloss": "فتوجهوا جميعاً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "وُجُوهَكُمْ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "وجوهكم في صلواتكم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "شَطْرَهُۥ ۗ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "نحوه وتجاهه لتوحيد وجهة الأمة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَإِنَّ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "وإن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أحبار اليهود وعلماء النصارى الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "أُوتُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "أُعطوا علم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "التوراة والإنجيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "لَيَعْلَمُونَ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "يعلمون يقيناً في كتبهم أن تحويلك للقبلة حق.",
+          "deep": "توكيد باللام ونون التوكيد؛ يعلم أهل الكتاب بما عندهم من الوحي أن النبي الخاتم سيتحول إلى قبلة إبراهيم.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "كالموثق الذي يحمل بين يديه السجل الأصلي المطابق للواقع تماماً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وإن الذين أعطاهم الله علم الكتاب من اليهود والنصارى لَيعلمون أن تحويلك إلى الكعبة هو الحق الثابت في كتبهم"
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "أَنَّهُ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "أن التحويل للكعبة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "ٱلْحَقُّ",
+          "role": "تعريف",
+          "focus": false,
+          "gloss": "الحق الثابت",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "مِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "رَّبِّهِمْ ۗ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "خالقهم ومشرع أحكامهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "وما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "ٱللَّهُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ العليم المحيط بكل ما يعملون.",
+          "deep": "تحذير ووعيد؛ الله مطلع على مكرهم واعتراضاتهم الباطلة وسيجازيهم عليها.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك"
+            }
+          ]
+        },
+        {
+          "i": 32,
+          "text": "بِغَـٰفِلٍ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "ليس بساهٍ ولا غافل بل محصٍ لأعمالهم.",
+          "deep": "توكيد بالباء لنفي الغفلة عن الله؛ فهو رقيب على كتمانهم للحق وسوء نواياهم.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "كالكاميرا الدقيقة التي تسجل كل حركة دون انقطاع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:144",
+              "excerpt": "وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك"
+            }
+          ]
+        },
+        {
+          "i": 33,
+          "text": "عَمَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "عن الذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 34,
+          "text": "يَعْمَلُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يفعلونه من تشكيك وعناد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 145,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَئِنْ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "والله لئن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "أَتَيْتَ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "جئت وقدمت",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أُوتُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "أُعطوا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "التوراة والإنجيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "بِكُلِّ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بكل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ءَايَةٍۢ",
+          "role": "تنكير للتنويع",
+          "focus": false,
+          "gloss": "حجة وبرهان ومعجزة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "مَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "ما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَبِعُوا۟",
+          "role": "other",
+          "focus": true,
+          "simple": "لن يتبعوا قبلتك عناداً واستكباراً ومكابرة.",
+          "deep": "بيان علة كفرهم؛ فامتناعهم ليس لقصور في الأدلة بل لهوى النفس والعناد والاستكبار.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "كمن يغمض عينيه عمداً في وضح النهار وينكر وجود الشمس.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "ولئن جئتَ -أيها الرسول- الذين أُعطوا التوراة والإنجيل بكل حجة وبرهان على أن توجُّهك إلى الكعبة في الصلاة هو الحق من عند الله، ما تبعوا قبلتك عنادًا واستكبارًا"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "قِبْلَتَكَ ۚ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "الكعبة المشرفة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَمَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "وما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "أَنتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أنت أيها النبي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "بِتَابِعٍۢ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "قاطع للأطماع؛ فلن تتبع قبلتهم المنسوخة أبداً.",
+          "deep": "حسم للمفاصلة وقطع لأطماع أهل الكتاب في رجوع النبي إلى قبلتهم بعد أن أحكم الله أمره.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "كالحصن المنيع الذي لا يتنازل عن رايته مهما حاولت الأطراف الأخرى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وما أنت بتابع قبلتهم مرة أخرى، وما بعضهم بتابع قبلة بعض"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "قِبْلَتَهُمْ ۚ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "قبلتهم الباطلة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "وما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "بَعْضُهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "بعض فرقهم كالشتات بين اليهود والنصارى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "بِتَابِعٍۢ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "بتابع",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "قِبْلَةَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "قبلة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "بَعْضٍۢ ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بعض لتناحرهم واختلاف أهوائهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "وَلَئِنِ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "ولئن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "ٱتَّبَعْتَ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "وافقت وسرت خلف",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "أَهْوَآءَهُم",
+          "role": "other",
+          "focus": true,
+          "simple": "آراءهم الباطلة الناشئة عن الهوى لا عن هدى.",
+          "deep": "سماها أهواء لأنها رغبات ذاتية وتعصب مذهبي تجرد عن الدليل والوحي الرباني.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كالسراب الخادع الذي يتبعه الظمآن في الصحراء فيرديه مهلكة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام"
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "مِّنۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "بَعْدِ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "بعد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "ما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "جَآءَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أتاك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "ٱلْعِلْمِ ۙ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الوحي القاطع واليقين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "إِنَّكَ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إنك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "إِذًۭا",
+          "role": "other",
+          "focus": false,
+          "gloss": "حينئذ",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "لَّمِنَ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "لمن جملة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 32,
+          "text": "ٱلظَّـٰلِمِينَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "الظالمين لأنفسهم بترك الحق واتباع الهوى.",
+          "deep": "تحذير للأمة جمعاء من مسايرة أهل الباطل في دينهم بعد قيام الحجة وظهور الحق.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "كمن يترك النور الساطع ويختار التخبط في الظلام فيجني على نفسه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:145",
+              "excerpt": "وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 146,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَـٰهُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أعطيناهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "التوراة والإنجيل من أحبارهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يَعْرِفُونَهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "يعرفون النبي وصدقه بأوصافه المذكورة في كتبهم.",
+          "deep": "معرفة يقينية لا ريب فيها؛ يعرفون النبي بصفاته ونعته ومخرجه كما يعرف أحدهم ولده بين الناس.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كالبصمة الوراثية التي تميز الابن عن غيره بلا أدنى اشتباه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:146",
+              "excerpt": "الذين أعطيناهم التوراة والإنجيل من أحبار اليهود وعلماء النصارى يعرفون أنَّ محمدًا صلى الله عليه وسلم رسول الله بأوصافه المذكورة في كتبهم، مثل معرفتهم أبنائهم"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "كَمَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "مثلما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَعْرِفُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يتحققون من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أَبْنَآءَهُمْ ۖ",
+          "role": "إضافة",
+          "focus": true,
+          "simple": "مثل تيقنهم ومعرفتهم التامة بأولادهم.",
+          "deep": "ضرب مثل بأقوى المعارف الحسية والوجدانية؛ فالأب لا يشتبه عليه ولده بين ألوف الأطفال لوضوح ملامحه.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "كمن يرى ابنه وسط جمع غفير فيتعرف عليه للتو دون تردد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:146",
+              "excerpt": "كما تيقنوا أبناءهم بحيث لا يشتبهون عليهم بغيرهم"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَإِنَّ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "وإن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "فَرِيقًۭا",
+          "role": "تنكير للتنويع",
+          "focus": false,
+          "gloss": "طائفة وجماعة كبرى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من أحبارهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "لَيَكْتُمُونَ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "يخفون الشهادة والحق عمداً وبغياً.",
+          "deep": "جناية الكتمان العمدي مع قيام العلم القاطع؛ كتموا صفة النبي وقبلته حسداً من عند أنفسهم.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "كإخفاء الشاهد لوثيقة البراءة وهو يعلم براءة المظلوم تماماً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:146",
+              "excerpt": "وإن فريقًا منهم ليكتمون الحق وهم يعلمون صِدْقه، وثبوت أوصافه"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَقَّ",
+          "role": "تعريف",
+          "focus": false,
+          "gloss": "أمر النبوة والقبلة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "وَهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "والحال أنهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "يَعْلَمُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يعلمون صدقه وثبوت نبوته",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "ما هي الحكمة الكبرى من تحويل القبلة إلى الكعبة، وبماذا تميزت الأمة الإسلامية في هذا التحول؟",
+    "options": [
+      {
+        "text": "التحويل كان مجرد تغيير جغرافي شكلي بلا ابتلاء ولا تمييز لصفوف المؤمنين.",
+        "correct": false
+      },
+      {
+        "text": "امتحان لطاعة المؤمنين وثباتهم، وتشريف للأمة بجعلها أمة وسطاً خياراً عدولاً شهداء على سائر الأمم.",
+        "correct": true
+      },
+      {
+        "text": "التحويل جاء لإرضاء رغبات أهل الكتاب وموافقة قبلتهم في الصلاة.",
+        "correct": false
+      },
+      {
+        "text": "صلوات المسلمين السابقة نحو بيت المقدس كانت باطلة مهدرة الأجر.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "افحص الآيات لترى معجزة الإخبار باعتراض السفهاء مسبقاً، وتتويج الأمة بالوسطية، وكمال معرفة أهل الكتاب بالنبي.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 142,
+        "word": "سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ",
+        "label": "الإخبار المعجز بشبهة المعترضين والرد الحاسم بأن الملك كله لله.",
+        "motif": "justice_scale"
+      },
+      {
+        "position": 4,
+        "ayah": 143,
+        "word": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ وَسَطًۭا",
+        "label": "أعظم وسام تشريفي للأمة: العدالة والخيرية والشهادة على الأمم.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 40,
+        "ayah": 143,
+        "word": "وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَـٰنَكُمْ",
+        "label": "بشارة إلهية بحفظ ثواب صلوات المؤمنين السابقة إلى بيت المقدس.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 4,
+        "ayah": 146,
+        "word": "يَعْرِفُونَهُۥ كَمَا يَعْرِفُونَ أَبْنَآءَهُمْ",
+        "label": "كشف يقين أهل الكتاب بنبوة محمد ﷺ كيقينهم بأبنائهم مع كتمانهم للحق.",
+        "motif": "allah_rope"
+      }
+    ],
+    "salvation": {
+      "action": "الاستسلام المطلق لأمر الله والانقياد لشرعه حيثما وجّهنا، والاعتزاز بوسطية وعدالة هذه الأمة المباركة.",
+      "sources": [
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:143",
+          "excerpt": "إنما حولناكم إلى قبلة إبراهيم ، عليه السلام ، واخترناها لكم لنجعلكم خيار الأمم ، لتكونوا يوم القيامة شهداء على الأمم"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:142",
+          "excerpt": "يهدي مَن يشاء من عباده إلى طريق الهداية القويم. وفي هذا إشعار بأن الشأن كله لله في امتثال أوامره، فحيثما وَجَّهَنا تَوَجَّهْنا"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "qiblah_pivot",
+      "trigger": "فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ",
+      "explanation": "استشعار وحدة الوجهة وتطابق قلوب الموحدين نحو الكعبة في صلواتهم عبر العالم.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:144",
+          "excerpt": "فلنصرفنك عن «بيت المقدس» إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ «مكة» ، فولِّ وجهك إليها"
+        }
+      ]
+    },
+    {
+      "action": "wasatiyyah_shield",
+      "trigger": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ",
+      "explanation": "الاستمساك بنور العدل والوسطية الإسلامية التي تنجي من خطر الإفراط والتفريط.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:143",
+          "excerpt": "أي: عدلا خيارا، وما عدا الوسط, فأطراف داخلة تحت الخطر، فجعل الله هذه الأمة, وسطا في كل أمور الدين"
+        }
+      ]
+    }
+  ]
+}

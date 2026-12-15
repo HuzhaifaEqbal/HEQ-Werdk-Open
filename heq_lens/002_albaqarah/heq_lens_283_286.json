@@ -1,0 +1,2082 @@
+{
+  "dataset": "heq_lens",
+  "surah": 2,
+  "surah_name": "البقرة",
+  "range": "283-286",
+  "verses": [
+    {
+      "verse_number": 283,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ وَإِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وإن الشرطية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 2,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "كنتم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "على",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "سَفَرٍۢ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "سفر وحال تنقل",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "وَلَمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ولم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "تَجِدُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تجدوا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "كَاتِبًۭا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "كاتباً يدوّن الدين",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "فَرِهَـٰنٌۭ",
+          "focus": true,
+          "role": "بدل",
+          "motif": "justice_scale",
+          "gloss": "فتوثيق برهان",
+          "simple": "بديل التوثيق بالكتابة عند السفر هو دفع رهن ضماناً للحق.",
+          "deep": "تشريع الرهن لحفظ حق الدائن حين يتعذر وجود كاتب.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "فادفعوا إلى صاحب الحق شيئًا يكون عنده ضمانًا لحقِّه"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مَّقْبُوضَةٌۭ ۖ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "patience_mountain",
+          "gloss": "مقبوضة بيد صاحب الحق",
+          "simple": "قبض الرهن وحيازته بيد المرتهن شرط لتمام التوثق.",
+          "deep": "القبض يحقق عين الضمان؛ فالرهن غير المقبوض لا يحصل به تمام الاستيثاق.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:283",
+              "excerpt": "يقبضها صاحب الحق وتكون وثيقة عنده"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "فَإِنْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "فإن الشرطية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "أَمِنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ائتمن ووثق",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 12,
+          "text": "بَعْضُكُم",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "بعضكم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "بَعْضًۭا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ببعض",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "فَلْيُؤَدِّ",
+          "focus": true,
+          "role": "أمر",
+          "motif": "victory_crown",
+          "gloss": "فليؤدِّ الدين كاملاً",
+          "simple": "أمر للمدين بأداء الدين تاماً دون خيانة لمن ائتمنه.",
+          "deep": "الثقة بين المتعاملين لا تسقط وجوب الأداء، بل توجب رعاية الأمانة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "ويبقى الدَّين أمانة في ذمَّة المدين، عليه أداؤه"
+            }
+          ]
+        },
+        {
+          "i": 15,
+          "text": "ٱلَّذِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الذي",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 16,
+          "text": "ٱؤْتُمِنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ائتُمن على المال",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 17,
+          "text": "أَمَـٰنَتَهُۥ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أمانته ودينه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "وَلْيَتَّقِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وليتقِ وليخف",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "الله الرقيب",
+          "simple": "اسم الجلالة؛ الرقيب الذي يجب تقواه فلا يخون المؤتمن صاحبه.",
+          "deep": "تذكير الغارم بمراقبة الله لئلا يستغل غياب البينة في جحود الدين.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "وعليه أن يراقب الله فلا يخون صاحبه"
+            }
+          ]
+        },
+        {
+          "i": 20,
+          "text": "رَبَّهُۥ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ربه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ولا الناهية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "تَكْتُمُوا۟",
+          "focus": true,
+          "role": "بيان",
+          "motif": "time_oath",
+          "gloss": "تكتموا وتخفوا",
+          "simple": "نهي جازم عن كتمان الشهادة عند الحاجة إليها.",
+          "deep": "كتمان الشهادة ضياع لحقوق الناس ومعاونة على الباطل.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "فعليه أن يظهر شهادته"
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "ٱلشَّهَـٰدَةَ ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الشهادة عند الحاجة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 24,
+          "text": "وَمَن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ومن",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 25,
+          "text": "يَكْتُمْهَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يكتمها",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 26,
+          "text": "فَإِنَّهُۥٓ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "فإنه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "ءَاثِمٌۭ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "book_guidance",
+          "gloss": "آثم فاجر",
+          "simple": "وصف كاتم الشهادة بأنه صاحب قلب فاجر متحمل للإثم العظيم.",
+          "deep": "إسناد الإثم إلى القلب لأن الكتمان عمل باطني متعمد يفسد السريرة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "فهو صاحب قلب غادر فاجر"
+            }
+          ]
+        },
+        {
+          "i": 28,
+          "text": "قَلْبُهُۥ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "قلبه وباطنه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 29,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "والله المطلع",
+          "simple": "اسم الجلالة؛ المطلع على السرائر وما تخفي الصدور.",
+          "deep": "التذكير بعلم الله يردع الشاهد عن إخفاء الحق ولو غاب عن أعين الخلق.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "والله المُطَّلِع على السرائر"
+            }
+          ]
+        },
+        {
+          "i": 30,
+          "text": "بِمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "بما",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 31,
+          "text": "تَعْمَلُونَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تعملون",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 32,
+          "text": "عَلِيمٌۭ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "prayer_prostration",
+          "gloss": "عليم لا تخفى عليه خافية",
+          "simple": "من أسماء الله الحسنى؛ المحيط علمه بكل أعمال العباد.",
+          "deep": "ختم الآية باسم العليم تأكيد لجزاء من أدى الأمانة وعقاب من كتم الشهادة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:283",
+              "excerpt": "المحيط علمه بكل أموركم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 284,
+      "words": [
+        {
+          "i": 1,
+          "text": "لِّلَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "لله وحده",
+          "simple": "لله الملك التام والتصرف المطلق في السماوات والأرض.",
+          "deep": "تقديم الجار والمجرور يفيد الاختصاص والحصر؛ فالخلق كلهم عبيده وملكه.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "لله ملك السماوات والأرض وما فيهما ملكًا وتدبيرًا وإحاطة"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "جميع ما",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "فِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "في",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "السماوات",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "وَمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وما",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "فِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "في",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلْأَرْضِ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الأرض ملكاً وتدبيراً",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "وَإِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وإن الشرطية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "تُبْدُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تظهروا وتعلنوا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الذي",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "فِىٓ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "في",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 12,
+          "text": "أَنفُسِكُمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أنفسكم من النوايا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "أَوْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أو للتنويع",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "تُخْفُوهُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تسروه وتكتموه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "يُحَاسِبْكُم",
+          "focus": true,
+          "role": "بيان",
+          "motif": "heart_seal_veil",
+          "gloss": "يحاسبكم عليه",
+          "simple": "محاسبة الله للخلائق على ما أظهروا وما أخفوا في صدورهم.",
+          "deep": "شمول الحساب الإلهي لبواطن النفوس؛ ثم خفف الله عن الأمة فعفا عن حديث النفس.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "فإن الله يعلمه، وسيحاسبكم به"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "بِهِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "به",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 17,
+          "text": "ٱللَّهُ ۖ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "الله العليم",
+          "simple": "اسم الجلالة؛ الحاكم العدل الذي يحاسب عباده بعلمه التام.",
+          "deep": "انفراد الله بالقضاء والحساب؛ فلا معقب لحكمه ولا راد لقضائه.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "فإن الله يعلمه"
+            }
+          ]
+        },
+        {
+          "i": 18,
+          "text": "فَيَغْفِرُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "فيغفر بفضله",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "لِمَن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لمن",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 20,
+          "text": "يَشَآءُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يشاء مغفرته",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَيُعَذِّبُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ويعذب بعدله",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "مَن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "من",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 23,
+          "text": "يَشَآءُ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يشاء تعذيبه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 24,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "والله",
+          "simple": "اسم الجلالة؛ صاحب القدرة الشاملة على كل ممكن.",
+          "deep": "تعلق قدرة الله بالمغفرة والعذاب والبعث والجزاء.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "والله قادر على كل شيء"
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "عَلَىٰ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "على",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 26,
+          "text": "كُلِّ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "كل",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "شَىْءٍۢ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "شيء",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 28,
+          "text": "قَدِيرٌ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "ascension_light",
+          "gloss": "قدير تام القدرة",
+          "simple": "من أسماء الله الحسنى؛ تام القدرة لا يعجزه شيء في الأرض ولا في السماء.",
+          "deep": "كمال القدرة الإلهية يوجب الخوف من عقابه والطمع في مغفرته ورحمته.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:284",
+              "excerpt": "قادر على كل شيء"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 285,
+      "words": [
+        {
+          "i": 1,
+          "text": "ءَامَنَ",
+          "focus": true,
+          "role": "توكيد",
+          "motif": "time_oath",
+          "gloss": "صدّق وأيقن",
+          "simple": "تصديق جازم وإيقان تام من النبي صلى الله عليه وسلم بما أُنزل إليه.",
+          "deep": "تصدير الآية بإيمان الرسول تعظيم لمقامه وإقدامه قدوةً للأمة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "صدَّق وأيقن رسول الله محمد صلى الله عليه وسلم بما أوحي إليه من ربه"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "ٱلرَّسُولُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الرسول محمد صلى الله عليه وسلم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "بِمَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "بالذي",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "أُنزِلَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أُنزل من الوحي",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "إِلَيْهِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "إليه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "مِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "من",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "رَّبِّهِۦ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "ربه وخالقه",
+          "simple": "الرب الخالق المربي لرسوله بالوحي والعصمة والتأييد.",
+          "deep": "إضافة الربوبية إلى ضمير الرسول تشريف خاص وبيان لعناية الله به.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "من ربه وحُقَّ له أن يُوقن"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَٱلْمُؤْمِنُونَ ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "والمؤمنون كذلك",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "كُلٌّ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "كل منهم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "ءَامَنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "آمن وصدّق",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "بِٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "بالله رباً وإلهاً",
+          "simple": "اسم الجلالة؛ المعبود بحق، أصل الإيمان ورأس العقيدة.",
+          "deep": "الإيمان بالله رباً وإلهاً متصفاً بصفات الجلال والكمال أساس النجاة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "صدَّق بالله رباً وإلهًا متصفًا بصفات الجلال والكمال"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَمَلَـٰٓئِكَتِهِۦ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وبملائكته الكرام",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "وَكُتُبِهِۦ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وكتبه المنزلة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "وَرُسُلِهِۦ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ورسله أجمعين",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لا النافية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 16,
+          "text": "نُفَرِّقُ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "victory_crown",
+          "gloss": "نميز فنؤمن ببعض ونكفر ببعض",
+          "simple": "نفي التفريق بين رسل الله؛ فنؤمن بهم جميعاً دون استثناء.",
+          "deep": "المؤمنون يصدقون بجميع الأنبياء خلافاً لأهل الكتاب الذين آمنوا ببعض وكفروا ببعض.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "لا نؤمن -نحن المؤمنين- ببعضهم وننكر بعضهم"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "بين",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "أَحَدٍۢ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أحد",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "مِّن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "من",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 20,
+          "text": "رُّسُلِهِۦ ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "رسله",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَقَالُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وقالوا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "سَمِعْنَا",
+          "focus": true,
+          "role": "بيان",
+          "motif": "praise_gratitude",
+          "gloss": "سمعنا قولك ووحيك",
+          "simple": "سماع قبول وإذعان لما أنزل الله من الآيات والأحكام.",
+          "deep": "شعار أهل الإيمان السمع والطاعة بخلاف من قالوا سمعنا وعصينا.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "سمعنا يا ربنا ما أوحيت به"
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "وَأَطَعْنَا ۖ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "guidance_beacon",
+          "gloss": "وأطعنا أمرك",
+          "simple": "الانقياد التام بالعمل وامتثال كل ما أمر الله به ونهى عنه.",
+          "deep": "اقتران الطاعة بالسمع يدل على أن الإيمان قول وعمل وتسليم مطلق.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "وأطعنا في كل ذلك"
+            }
+          ]
+        },
+        {
+          "i": 24,
+          "text": "غُفْرَانَكَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "نسألك مغفرتك وعفوك",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 25,
+          "text": "رَبَّنَا",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "يا ربنا",
+          "simple": "نداء التضرع للرب المنعم طلباً للعفو والمغفرة.",
+          "deep": "التوسل بالربوبية بعد تقرير الطاعة هو أدب الأنبياء والصالحين في الدعاء.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "فأنت الذي ربَّيتنا بما أنعمت به علينا"
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "وَإِلَيْكَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وإليك وحدك",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "ٱلْمَصِيرُ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "hereafter_horizon",
+          "gloss": "المرجع والمآل للحساب",
+          "simple": "المرجع والمآل الحتمي إلى الله وحده للحساب والجزاء.",
+          "deep": "الإقرار بأن مصير الخلائق إلى الله يبعث على الاستقامة وترك التمادي في الذنوب.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:285",
+              "excerpt": "وإليك -وحدك- مرجعنا ومصيرنا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 286,
+      "words": [
+        {
+          "i": 1,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لا النافية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 2,
+          "text": "يُكَلِّفُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يلزم ويطلب",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "الله الرحيم",
+          "simple": "اسم الجلالة؛ الرحيم اللطيف بعباده الذي شرع لهم دين اليسر.",
+          "deep": "رحمة الله بالخلق تقتضي رفع الحرج وعدم تكليفهم ما يعجزون عنه.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "دين الله يسر لا مشقة فيه، فلا يطلب الله مِن عباده ما لا يطيقونه"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "نَفْسًا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "نفساً مكلفة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "إِلَّا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "إلا الاستثنائية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "وُسْعَهَا ۚ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "seven_ears",
+          "gloss": "ما تستطيعه وتطيقه",
+          "simple": "ما تطيقه النفس وتقدر عليه من غير حرج ولا مشقة.",
+          "deep": "قاعدة تشريعية كلية تقرر أن أحكام الإسلام مبنية على اليسر وطاقة المكلف.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "فلا يطلب الله مِن عباده ما لا يطيقونه"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "لَهَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لها ثواب",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ما",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "كَسَبَتْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "عملت من الخير",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "وَعَلَيْهَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وعليها وزر",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ما",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 12,
+          "text": "ٱكْتَسَبَتْ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "جنت من الشر والإثم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "رَبَّنَا",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "يا ربنا",
+          "simple": "نداء التضرع للخالق الرحيم الذي يستجيب دعاء عباده.",
+          "deep": "استفتاح أدعية ختام البقرة باسم الرب استجلاباً لعطفه ورأفته بالمؤمنين.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "ربنا لا تعاقبنا إن نسينا شيئًا مما افترضته علينا"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لا الدعائية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "تُؤَاخِذْنَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تعاقبنا بذنوبنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 16,
+          "text": "إِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "إن الشرطية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 17,
+          "text": "نَّسِينَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ذهلنا ونسينا الأمر",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "أَوْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أو للتنويع",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 19,
+          "text": "أَخْطَأْنَا ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "فعلنا الذنب خطأً بلا قصد",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 20,
+          "text": "رَبَّنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يا ربنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 21,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ولا الدعائية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 22,
+          "text": "تَحْمِلْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تكلفنا وتلزمنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 23,
+          "text": "عَلَيْنَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "علينا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 24,
+          "text": "إِصْرًۭا",
+          "focus": true,
+          "role": "تنكير للتهويل",
+          "motif": "lock",
+          "gloss": "عبئاً وتكليفاً شاقاً",
+          "simple": "التكليف الشاق والعهد الثقيل الذي كان على الأمم السابقة.",
+          "deep": "دعاء بأن يديم الله على أمة الإسلام نعمة التيسير ووضع الآصار.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "ربَّنا ولا تكلفنا من الأعمال الشاقة ما كلفته مَن قبلنا"
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "كَمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "مثلما",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 26,
+          "text": "حَمَلْتَهُۥ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ألزمته عقوبةً",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 27,
+          "text": "عَلَى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "على",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 28,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الأمم السابقة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 29,
+          "text": "مِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "من",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 30,
+          "text": "قَبْلِنَا ۚ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "قبلنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 31,
+          "text": "رَبَّنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يا ربنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 32,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ولا الدعائية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 33,
+          "text": "تُحَمِّلْنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "تُحمِّلنا من المصائب والتكاليف",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 34,
+          "text": "مَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الذي",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 35,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 36,
+          "text": "طَاقَةَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "قدرة وطاقة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 37,
+          "text": "لَنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 38,
+          "text": "بِهِۦ ۖ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "به لضعفنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 39,
+          "text": "وَٱعْفُ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "blessing_rain",
+          "gloss": "وامحُ ذنوبنا",
+          "simple": "طلب محو الذنوب والتجاوز عن التقصير في حق الله.",
+          "deep": "العفو إسقاط العقوبة ومحو أثر الذنب من صحائف الأعمال.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "وامح ذنوبنا"
+            }
+          ]
+        },
+        {
+          "i": 40,
+          "text": "عَنَّا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "عنا بعفوك",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 41,
+          "text": "وَٱغْفِرْ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "praise_gratitude",
+          "gloss": "واستر عيوبنا بمغفرتك",
+          "simple": "طلب ستر العيوب والذنوب فلا يفضح الله صاحبها بين الخلائق.",
+          "deep": "المغفرة وقاية من شر الذنوب وسترها في الدنيا والآخرة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "واستر عيوبنا"
+            }
+          ]
+        },
+        {
+          "i": 42,
+          "text": "لَنَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لنا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 43,
+          "text": "وَٱرْحَمْنَآ ۚ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "seven_ears",
+          "gloss": "وأحسن إلينا برحمتك",
+          "simple": "طلب الرحمة والإحسان بالتوفيق للطاعات ونيل الجنات.",
+          "deep": "الترقي في الدعاء: محو الذنب بالعفو، ثم ستره بالمغفرة، ثم إسباغ الفضل بالرحمة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "وأحسن إلينا"
+            }
+          ]
+        },
+        {
+          "i": 44,
+          "text": "أَنتَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "أنت وحدك",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 45,
+          "text": "مَوْلَىٰنَا",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "justice_scale",
+          "gloss": "ولينا ومالك أمرنا وناصرنا",
+          "simple": "مالك أمرنا ومدبره وولينا الذي نتولاه ونتوكل عليه.",
+          "deep": "الولاية الإلهية الخاصة للمؤمنين تقتضي النصرة والتأييد على الأعداء.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "أنت مالك أمرنا ومدبره"
+            }
+          ]
+        },
+        {
+          "i": 46,
+          "text": "فَٱنصُرْنَا",
+          "focus": true,
+          "role": "بيان",
+          "motif": "patience_mountain",
+          "gloss": "فانصرنا وثبت أقدامنا",
+          "simple": "دعاء بطلب النصر والظفر على أعداء الدين الكافرين.",
+          "deep": "ختام سورة البقرة بطلب النصر يربط بين ترسيخ الإيمان والاستجابة وبين تحقيق التمكين في الأرض.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:286",
+              "excerpt": "فانصرنا على مَن جحدوا دينك"
+            }
+          ]
+        },
+        {
+          "i": 47,
+          "text": "عَلَى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "على",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 48,
+          "text": "ٱلْقَوْمِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "القوم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 49,
+          "text": "ٱلْكَـٰفِرِينَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الجاحدين لدينك ووحدانيتك",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "بماذا اختتمت سورة البقرة في خواتيمها التي ورد أن من قرأها في ليلته كفتاه؟",
+    "options": [
+      "بتقرير أركان الإيمان والسمع والطاعة، ورفع الحرج، وأعظم دعاء جامع للعفو والمغفرة والنصر",
+      "ببيان أحكام الميراث وتوزيع التركات",
+      "بذكر قصص الأمم السابقة مع أنبيائهم",
+      "بأحكام الصيام والاعتكاف وليلة القدر"
+    ],
+    "correct_option_index": 0,
+    "glasses_line": "ختام سورة البقرة: التوثيق بالرهن، وملك الله وحسابه، وخواتيم البقرة المنجية.",
+    "inspect": [
+      {
+        "ayah": "2:283",
+        "title": "تشريع الرهان وأداء الأمانة",
+        "text": "جواز الاستيثاق بالرهان المقبوضة عند تعذر الكتابة مع حرمة كتمان الشهادة.",
+        "motif": "book_guidance"
+      },
+      {
+        "ayah": "2:284",
+        "title": "ملك الله وإحاطة علمه",
+        "text": "الإخبار بأن لله ما في السماوات والأرض وأنه يحاسب على ما في النفوس ثم عفا عن خطرات القلب.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": "2:285",
+        "title": "إيمان الرسول والمؤمنين والسمع والطاعة",
+        "text": "تقرير أركان الإيمان بالله وملائكته وكتبه ورسله بلا تفريق، وإعلان السمع والطاعة.",
+        "motif": "time_oath"
+      },
+      {
+        "ayah": "2:286",
+        "title": "رفع الحرج وأعظم دعاء في ختام السورة",
+        "text": "بيان يسر الشريعة وأن الله لا يكلف نفساً إلا وسعها، مع التضرع بطلب العفو والمغفرة والنصر.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "ملازمة تلاوة خواتيم سورة البقرة كل ليلة، وتحقيق السمع والطاعة لأوامر الله، واللهج بأدعيتها المباركة.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:285",
+          "excerpt": "أن من قرأ هاتين الآيتين في ليلته كفتاه"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "تحقيق الإيمان الشامل والاستسلام بالسمع والطاعة",
+      "trigger_text": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ",
+      "explanation": "من قرأ خواتيم سورة البقرة في ليلته كفتاه من كل سوء؛ لما اشتملت عليه من جوامع الإيمان والانقياد.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:285",
+          "excerpt": "أن من قرأ هاتين الآيتين في ليلته كفتاه"
+        }
+      ]
+    },
+    {
+      "action": "تقرير يسر الشريعة والتضرع بجوامع الدعاء",
+      "trigger_text": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ",
+      "explanation": "دين الله يسر لا مشقة فيه، فلا يكلف الله نفساً إلا ما تطيقه رحمةً وفضلاً.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:286",
+          "excerpt": "دين الله يسر لا مشقة فيه"
+        }
+      ]
+    }
+  ]
+}

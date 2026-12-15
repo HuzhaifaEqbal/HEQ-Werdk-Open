@@ -1,0 +1,1760 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "البقرة",
+  "ayah_range": "49-54",
+  "verses": [
+    {
+      "ayah": 49,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "نَجَّيْنَـٰكُم",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "أنقذناكم وخلصناكم برحمتنا من استعباد وقهر فرعون وقومه.",
+          "deep": "نعمة التحرير والإنجاء؛ خلصهم الله بصحبة نبيه موسى من أيدي الطغاة بعد عقود من الذل والاستعباد والمظالم.",
+          "gloss": null,
+          "analogy": "ككسر قيود سجين مقهور وفتح أبواب معتقله المظلم إلى شمس الحرية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:49",
+              "excerpt": "كم من آل فرعون أي :خلصتكم منهم وأنقذتكم من أيديهم صحبة موسى ، عليه السلام ، وقد كانوا يسومونكم ، أي : يوردونكم ويذيقونكم ويولونكم سوء العذاب . وذلك أن فرعو"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويست"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِّنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من قبضة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ءَالِ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "sirat_path",
+          "simple": "أتباع فرعون وملئه وجنده وحاشيته الظالمة.",
+          "deep": "شمول البطش الفرعوني؛ نُسب العذاب لآل فرعون لأنهم كانوا أدوات التنفيذ لقوانينه الجائرة وبطشه السافر.",
+          "gloss": null,
+          "analogy": "كأجهزة بطش نظام استبدادي تتناوب على قمع الضعفاء وتجريدهم من حقوقهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "التفصيل فقال: { وَإِذْ نَجَّيْنَاكُمْ مِنْ آلِ فِرْعَوْنَ } أي: من فرعون وملئه وجنوده وكانوا قبل ذلك { يَسُومُونَكُمْ }"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكث"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فِرْعَوْنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "طاغية مصر المتكبر الذي ادعى الربوبية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "يَسُومُونَكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "يذيقونكم ويولونكم ويكلفونكم أشق الأعمال مع الإهانة.",
+          "deep": "الإدامة على الإذلال؛ يسومونكم أي يوردونكم ويذيقونكم العذاب الدائم المستمر في المهن الشاقة والأشغال المهينة.",
+          "gloss": null,
+          "analogy": "كسخرة جائرة تجبر العمال على حمل الصخور تحت لهيب السياط بلا راحة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:49",
+              "excerpt": "عليه السلام ، وقد كانوا يسومونكم ، أي : يوردونكم ويذيقونكم ويولونكم سوء العذاب . وذلك أن فرعون - لعنه"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ن وملئه وجنوده وكانوا قبل ذلك { يَسُومُونَكُمْ } أي: يولونهم ويستعملونهم، { سُوءَ الْعَذَابِ } أي: أشده بأن"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "سُوٓءَ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "warning_flame",
+          "simple": "أشد العذاب وأقبحه وأشنعه أثراً.",
+          "deep": "تغليظ العذاب؛ سوء العذاب هو أفظعه وأشده نكالاً، حيث جمع لهم بين قتل الأبناء وإهانة النساء وإذلال الرجال.",
+          "gloss": null,
+          "analogy": "كعاصفة مدمرة تجمع بين حريق الأرض وانهيار الأسقف على رؤوس أصحابها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "م ويستعملونهم، { سُوءَ الْعَذَابِ } أي: أشده بأن كانوا { يُذَبِّحُونَ أَبْنَاءَكُمْ } خشية نموكم، { وَيَسْتَحْيُونَ نِسَ"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْعَذَابِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "النكال والقهر والقتل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "يُذَبِّحُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "يذبحون المواليد الذكور بوحشية خشية زوال ملك فرعون.",
+          "deep": "القتل المنهجي المنظم؛ ذبح مستمر للمواليد الذكور لخوف فرعون من نبوءة زوال ملكه على يد رجل من بني إسرائيل.",
+          "gloss": null,
+          "analogy": "كقطع الأغصان الفتية فور بزوغها خشية أن تثمر شجرة قوية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "أشده بأن كانوا { يُذَبِّحُونَ أَبْنَاءَكُمْ } خشية نموكم، { وَيَسْتَحْيُونَ نِسَاءَكُمْ } أ"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إن"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَبْنَآءَكُمْ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أطفالكم الذكور الرضع",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَيَسْتَحْيُونَ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "hereafter_horizon",
+          "simple": "يبقون البنات أحياء للخدمة والامتهان والاستذلال.",
+          "deep": "الاستحياء هنا الاستبقاء للإهانة؛ ترك الإناث أحياء ليمتهنَّ في الخدمة والاسترقاق، وهو وجه آخر للعذاب النفسي والاجتماعي.",
+          "gloss": null,
+          "analogy": "كأسر طائر جميل وحبسه في قفص ضيق لتسخيره في خدمة آسره قسراً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "} خشية نموكم، { وَيَسْتَحْيُونَ نِسَاءَكُمْ } أي: فلا يقتلونهن، فأنتم بين قتيل ومذلل بالأعمال الشاقة، مستحيًى على وجه المنة عليه والاست"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "ذَبْح أبنائكم، ويستبقون نساءكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إن"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "نِسَآءَكُمْ ۚ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بناتكم ونكاءكم للخدمة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "وَفِى",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وفي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "ذَٰلِكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في ذلك العذاب أو في الإنجاء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "بَلَآءٌۭ",
+          "focus": true,
+          "role": "تنكير للتنويع",
+          "motif": "warning_flame",
+          "simple": "امتحان ومحنة شديدة في العذاب، أو إنعام وإحسان عظيم في الإنجاء.",
+          "deep": "احتمال المعنيين؛ البلاء يطلق على المحنة الشديدة بالعذاب، ويطلق على النعمة العظيمة بالإنجاء، وكلاهما اختبار للشكر والصبر.",
+          "gloss": null,
+          "analogy": "كذهب يُصلى بالنار لتمييز نقائه ثم يُصاغ تاجاً باهراً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ية الإهانة.... { وَفِي ذَلِكم } أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "دمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوج"
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "meaning": "إحسان ونعمة عظيمة في الإنجاء",
+              "excerpt": "{ وَفِي ذَلِكم } أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر"
+            },
+            {
+              "source": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "meaning": "اختبار ومحنة في العذاب الشديد",
+              "excerpt": "وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم."
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من لدن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "رَّبِّكُمْ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ربكم الذي يربيكم بنعمه ويبتليكم بحكمته.",
+          "deep": "ربوبية الابتلاء والرحمة؛ يدبر أمور عباده بالشدة تارة وبالرخاء أخرى ليصقل إيمانهم ويقودهم إلى التضرع والشكر.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "ءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام بأوامره."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "دمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوج"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "عَظِيمٌۭ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "blessing_rain",
+          "simple": "بالغ الغاية في عظم المحنة والنعمة على السواء.",
+          "deep": "عظمة الحدث؛ اختبار كبير لا يقدر على كشف كربه إلا الله، ونعمة كبرى توجب دوام الشكر على تعاقب الأجيال.",
+          "gloss": null,
+          "analogy": "كزلزال هائل يعقبه هدوء تام وبناء مدينة جديدة آمنة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:49",
+              "excerpt": "} أي: الإنجاء { بَلَاءٌ } أي: إحسان { مِنْ رَبِّكُمْ عَظِيمٌ } فهذا مما يوجب عليكم الشكر والقيام بأوامره."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:49",
+              "excerpt": "ر لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم."
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 50,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "فَرَقْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "فلقنا وشققنا البحر بسببكم وجعلنا فيه مسالك يابسة آمنة.",
+          "deep": "المعجزة الخارقة؛ ضرب موسى البحر بعصاه فانفلق فكان كل فرق كالطود العظيم، فصار قاع البحر طريقاً يبساً لا يخافون دركاً ولا يخشون.",
+          "gloss": null,
+          "analogy": "كانفتاح جدار مائي شاهق كأنه صخر صلب ليصنع ممراً جافاً وسط اللجة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرع"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "عليه السلام ، خرج فرعون في طلبكم ، ففرقنا بكم البحر ، كما أخبر تعالى عن ذلك مفصلا كما"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "بِكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بسببكم ولنجاتكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْبَحْرَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "sea_split",
+          "simple": "بحر القلزم (البحر الأحمر) موضع المعجزة الكبرى.",
+          "deep": "تسخير الجماد؛ سخر الله مياه البحر المتلاطمة فجعلها أسواراً حامية للمؤمنين، ثم أطبقها على رؤوس الكافرين في لحظة واحدة.",
+          "gloss": null,
+          "analogy": "كستار مائي عملاق يُفتح لمرور الموكب الملكي ثم يغلق ليهلك المطاردين.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "عليه السلام ، خرج فرعون في طلبكم ، ففرقنا بكم البحر ، كما أخبر تعالى عن ذلك مفصلا كما سيأتي في مواضعه ومن أبسطها في"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَأَنجَيْنَـٰكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "أخرجناكم سالمين إلى الشاطئ الآخر دون أن يصيبكم أذى.",
+          "deep": "الفاء تفيد التعقيب المباشر؛ أتم الله نجاتهم عبر الممر اليابس قبل أن تبتلع الأمواج جيش فرعون المطبق خلفهم.",
+          "gloss": null,
+          "analogy": "كخروج المسافرين إلى بر الأمان لحظة انهيار الجسر خلف آخر عابر فيه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "ابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكنا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَأَغْرَقْنَآ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "sea_split",
+          "simple": "أطبقنا البحر على فرعون وجنوده فهلكوا جميعاً عن آخرهم.",
+          "deep": "العدل الإلهي؛ نفس العنصر المائي الذي كان نجاة للمؤمنين انقلب سلاح دمار شامل أهلك الطغاة وجعلهم عبرة للعالمين.",
+          "gloss": null,
+          "analogy": "كانهيار سد مائي هائل يبتلع جيش الغزاة المعتدين في رمشة عين.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:50",
+              "excerpt": "هلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكناهم في الماء أمام أعينكم."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ءَالَ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فرعون وجنوده وأتباعه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فِرْعَوْنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فرعون الطاغية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والحال أنكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "تَنظُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "loss_state",
+          "simple": "تشاهدون هلاك عدوكم بأعينكم لتقر نفوسكم وتزول مخاوفكم.",
+          "deep": "الرؤية العيانية الشافية؛ أراهم الله هلاك عدوهم عياناً لتقر أعينهم، وينقطع أي شك في موت فرعون، ويتم اليقين بنصر الله.",
+          "gloss": null,
+          "analogy": "كمشاهدة المحاصرين انهيار قلعة المعتدي أمام أعينهم فيتحول خوفهم إلى فرح نصر مؤزر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:50",
+              "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:50",
+              "excerpt": "أغرقناهم وأنتم تنظرون ؛ ليكون ذلك أشفى لصدوركم ، وأبلغ في إهانة عدوكم .قال عبد الرزاق : أنبأنا معمر ، عن أ"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 51,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "وَٰعَدْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "واعدنا كليم الله موسى لميقات مناجاة ربه وإنزال التوراة.",
+          "deep": "الميقات المبارك؛ واعد الله موسى ثلاثين ليلة ثم أتمها بعشر فتَمَّ ميقات ربه أربعين ليلة ليتسلم ألواح التوراة هداية لقومه.",
+          "gloss": null,
+          "analogy": "كموعد تسلم الدستور الأعلى للأمة من قمة جبل الصدق والعدل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "ثم ذكر منته عليهم بوعده لموسى أربعين ليلة لينزل عليهم التوراة المتضمنة للنعم العظيمة والمصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الم"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "نعمتنا عليكم: حين واعدنا موسى أربعين ليلة لإنزال التوراة هدايةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كليم الرحمن ونبيهم وقائدهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "أَرْبَعِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "divine_name_glow",
+          "simple": "مدة محددة هي أربعون ليلة لمناجاة الله وتلقي الشريعة.",
+          "deep": "الميقات المحدد؛ مدة يسيرة لم يصبروا عليها، فانتهز السامري غياب موسى لصناعة الفتنة، فكشفت سرعة انتكاسهم وضعف يقينهم.",
+          "gloss": null,
+          "analogy": "كفترة اختبار قصيرة يعلنها المعلم فيغادر القاعة فإذا بالطلاب يتخلون عن كل قواعد الانضباط.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "ةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَيْلَةًۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ليلة بأيامها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ثم للتراخي واستبعاد هذا الفعل الشنيع",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱتَّخَذْتُمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "جعلتم العجل إلهاً معبوداً تصرفون له العبادة من دون الله.",
+          "deep": "أشنع الردة؛ صنعوا من حلي الذهب عجلاً جسداً له خوار وعبدوه، في انتكاسة عقدية مدمرة بعد رؤيتهم انفلاق البحر بأعينهم.",
+          "gloss": null,
+          "analogy": "كمن يرمي جوهرة حية ثمينة ليسجد لتمثال من طين صنعه بيده.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْعِجْلَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "book_guidance",
+          "simple": "تمثال عجل مصوغ من الذهب صنعه السامري لفتنتهم.",
+          "deep": "رمز الوثنية؛ تمثال لا ينطق ولا ينفع ولا يضر، انخدعوا بخواره وعبدوه، مظهرين ضحالة تفكير وانحرافاً سحيقاً عن التوحيد.",
+          "gloss": null,
+          "analogy": "كدُمية صامتة يلبسها المخدوع ثياب التعظيم ويتوسل إليها بالشفاعة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بَعْدِهِۦ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بعد ذهابه لميقات ربه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والحال أنكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ظَـٰلِمُونَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "justice_scale",
+          "simple": "ظالمون معتدون بوضع العبادة لجماد حقير بدلاً من الخالق.",
+          "deep": "الشرك أظلم الظلم؛ وضع الشيء في غير موضعه بعبادة مخلوق مصنوع، وأنتم تعلمون أنه لا إله إلا الله، فكان ظلماً فادحاً للأنفس.",
+          "gloss": null,
+          "analogy": "كمن يضع التاج الملكي على رأس بهيمة ويخلع طاعة السلطان الحق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:51",
+              "excerpt": "كم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالمون باتخاذكم العجل إلهًا."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:51",
+              "excerpt": "ده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون بظلمكم, قد قامت عليكم الحجة, فهو أعظم جرما وأكبر إثما."
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 52,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ثم للتراخي والإشعار بعظم الفضل بعد الجرم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "عَفَوْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "تجاوزنا عن ردتكم وقبلنا توبتكم بعد عودة موسى بحلمنا وفضلنا.",
+          "deep": "سعة المغفرة الإلهية؛ مع عظم جرم عبادة العجل، فتح الله باب التوبة وعفا عنهم بفضله ورحمته لئلا ييأسوا من مغفرته.",
+          "gloss": null,
+          "analogy": "كصفح حاكم كريم عن تمرد خطير ومحوه لسجلات العقوبة فور إعلان الخضوع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:52",
+              "excerpt": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى; رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:51",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في عفوي عنكم ، لما عبدتم العجل بعد ذهاب موسى لميقات ربه ، عند انقضاء أمد المواعدة ، وكانت"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "عَنكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عنكم معشر بني إسرائيل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "مِّنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "بَعْدِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بعد ارتكاب",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ذلك الجرم الفظيع",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "رجاء أن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تَشْكُرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "praise_gratitude",
+          "simple": "لتشكروا الله على نعمة العفو والصفح بالاستقامة والطاعة.",
+          "deep": "غاية العفو؛ شكر النعمة بالثبات على التوحيد، وملازمة أوامر الله، وعدم التمادي في الكفران والزيغ بعد المعافاة.",
+          "gloss": null,
+          "analogy": "كمن نجا من حبل المشنقة بعفو استثنائي فيقضي عمره وفياً لمن أعتقه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:52",
+              "excerpt": "بعد عودة موسى; رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:51",
+              "excerpt": "يقول تعالى : واذكروا نعمتي عليكم في عفوي عنكم ، لما عبدتم العجل بعد ذهاب موسى لميقات ربه ، عند انقضاء أمد المواعدة ، وكانت"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 53,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "أنزلنا وأعطينا كليمنا موسى التوراة العظيمة لهدايتكم.",
+          "deep": "إنزال الشريعة؛ إيتاء التوراة المشتملة على النور والفرقان والمعالم الهادية لبني إسرائيل بعد خروجهم من البحر.",
+          "gloss": null,
+          "analogy": "كتسليم وثيقة الدستور المكتوبة بوضوح لتنظيم شؤون الشعب بعد تحريره.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "واذكروا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "موسى عليه السلام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْكِتَـٰبَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "book_guidance",
+          "simple": "التوراة المنزلة في الألواح متضمنة لأحكام الله وهديه.",
+          "deep": "الكتاب الجامع؛ كتاب سماوي يشتمل على الحلال والحرام، والمواعظ، والأحكام التفصيلية لإقامة المجتمع المسلم على التوحيد.",
+          "gloss": null,
+          "analogy": "كمدونة تشريعية كاملة تنير دروب القضاء وتنظم معايش الرعية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "ا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "وَٱلْفُرْقَانَ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "diverging_paths",
+          "simple": "الفارق بين الحق والباطل، والهدى والضلال، والحلال والحرام.",
+          "deep": "عطف صفة على موصوف لبيان كماله؛ فالكتاب فرقان يميز بين سبل الرشاد والغي، ويفصل بين الحجة الباطلة والحق المبين.",
+          "gloss": null,
+          "analogy": "كمنخل دقيق يعزل الحبات الصافية عن الشوائب والحصى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "ين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَعَلَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لكي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "تَهْتَدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "تسترشدون به وتنجون من ظلمات الحيرة والضلال.",
+          "deep": "غاية إنزال الوحي؛ الهداية إلى صراط الله المستقيم والعمل بأحكامه، لتتحقق النجاة والسعادة في الدارين.",
+          "gloss": null,
+          "analogy": "كبوصلة دقيقة تقود ركاب السفينة في بحر لجي مظلم نحو الميناء الآمن.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:53",
+              "excerpt": "-وهو التوراة-; لكي تهتدوا من الضلالة."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:53",
+              "excerpt": "موسى الكتاب ) يعني : التوراة ( والفرقان ) وهو ما يفرق بين الحق والباطل ، والهدى والضلال ( لعلكم تهتدون ) وكان ذلك - أيضا -"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 54,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال موسى منادياً وموبخاً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "موسى عليه السلام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِقَوْمِهِۦ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لقومه بني إسرائيل الذين عبدوا العجل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يَـٰقَوْمِ",
+          "focus": true,
+          "role": "نداء",
+          "motif": "repentance_dawn",
+          "simple": "نداء تلطف وتذكير بالقرابة والرابطة لإيقاظ ضمائرهم للتوبة.",
+          "deep": "نداء مشفق ومحذر؛ خاطبهم بـ'يا قوم' لاستثارة حميتهم وتذكيرهم بأخوتهم في الدين والنسب للإقلاع عن ردتهم والتوبة لخالقهم.",
+          "gloss": null,
+          "analogy": "كطبيب مخلص ينادي أهله وأقاربه محذراً إياهم من شرب السم القاتل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "واذكروا نعمتنا عليكم حين قال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعض"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "إِنَّكُمْ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إنكم توكيداً للجرم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ظَلَمْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "جنيتم على أنفسكم أعظم جناية بعبادة عجل مصوغ لا يملك ضراً ولا نفعاً.",
+          "deep": "الاعتداء على النفس؛ الشرك أعظم الظلم لأن المشرك أورد نفسه موارد الهلاك وسخط الجبار بعبادة غير المستحق للألوهية.",
+          "gloss": null,
+          "analogy": "كمن يصب الزيت الحار على جسده متوهماً أنه يتبرد به في الهجير.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعض"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَنفُسَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أنفسكم بالتعرض لسخط الله",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "بِٱتِّخَاذِكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بسبب اتخاذكم وجعلكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْعِجْلَ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "العجل الذهبي معبوداً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "فَتُوبُوٓا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "say_command",
+          "simple": "ارجعوا إلى خالقكم بالندم والإقلاع والانقياد التام لأمره.",
+          "deep": "الفاء للتعقيب والمبادرة؛ سارعوا إلى الإنابة والتوبة لربكم الذي أوجدكم من العدم، مكفرين عن هذه السقطة الشنيعة.",
+          "gloss": null,
+          "analogy": "كمتمرد يلقي سلاحه فوراً ويركع طالباً الصفح والعفو من وليه الحق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِلَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إلى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَارِئِكُمْ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "justice_scale",
+          "simple": "خالقكم الذي أوجدكم وصوركم في أحسن تقويم.",
+          "deep": "البارئ الخالق المميز؛ تخصيص هذا الاسم للتذكير بأن الذي خلق صوركم قادر على إفنائكم وإعادتكم، والرجوع إليه وحده فريضة.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلت"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "فَٱقْتُلُوٓا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "repentance_dawn",
+          "simple": "ليقتل البريء منكم من عبد العجل حداً وتطهيراً وتوبة.",
+          "deep": "توبة شاقة وتكفير استثنائي؛ أمر من لم يعبد العجل أن يقتل من عبده حداً، فامتثلوا صابرين استجابة لأمر بارئهم حتى رفع الله عنهم السيف وعفا.",
+          "gloss": null,
+          "analogy": "كجراحة استئصال عضو فاسد مسموم لإنقاذ حياة الجسد كله من الهلاك التام.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "وا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "أَنفُسَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ليقتل بعضكم بعضاً لكونكم أمة واحدة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ذَٰلِكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ذلك الامتثال الشاق في التوبة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "خَيْرٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "خير لكم من الخلود في عذاب النار الأبدي وسخط الجبار.",
+          "deep": "موازنة العقوبة؛ مشقة القتل العاجل في الدنيا أهون بآلاف المرات من عذاب جهنم المقيم، فكان هذا التكليف رحمة بمآلهم الأخروي.",
+          "gloss": null,
+          "analogy": "كتجرع دواء مر المذاق مؤلم لإنقاذ المريض من سكرات الموت المحقق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "لَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لكم في عاقبة أمركم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "عِندَ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في حكم وميزان",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بَارِئِكُمْ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "book_guidance",
+          "simple": "خالقكم الذي يملك أنفسكم وحياتكم وموتكم.",
+          "deep": "تكرير اسم البارئ؛ تكرير الوصف لتأكيد أن الأنفس ملك لبارئها، فإذا أمر ببذلها طاعة وتكفيراً كان ذلك محض العدل ومفتاح النجاة.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَتَابَ",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "قبل توبتكم وعفا عنكم ورفع عنكم السيف بفضله ورحمته.",
+          "deep": "ثمرة الامتثال؛ لما رأى الله صدقهم في الاستسلام لأمره وعزمهم على تنفيذ القتل، غفر لهم وتجاوز عن خطيئتهم وتلقاهم بالرضا.",
+          "gloss": null,
+          "analogy": "كصفح ملك عظيم وإصداره مرسوم العفو الشامل فور رؤية انقياد التائبين الصادق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "تل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "أبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "عَلَيْكُمْ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عليكم برحمته وعفوه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن مع هاء الغيبة سبحانه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "هُوَ",
+          "focus": false,
+          "role": "حصر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ضمير فصل يفيد الحصر والكمال",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلتَّوَّابُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "repentance_dawn",
+          "simple": "الكثير التوبة والمغفرة لمن تاب وأناب من عباده.",
+          "deep": "التواب على الإطلاق؛ يقبل توبة التائبين مهما عظمت ذنوبهم حتى لو بلغت حد الشرك وعبادة العجل، إذا صدقوا في إنابتهم.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:54",
+              "excerpt": "هذه صفة توبته تعالى على بني إسرائيل من عبادة العجل ، قال الحسن البصري ، رحمه الله ، ف"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "ٱلرَّحِيمُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "الواسع الرحمة الذي يقيل العثرات ويبدل السيئات حسنات.",
+          "deep": "الرحمة الواسعة؛ من رحمته بهم أن شرع لهم كفارة تطهرهم من رجس الشرك، وعفا عن باقيهم وأعادهم إلى حياض التوحيد والكرامة.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:54",
+              "excerpt": "بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:54",
+              "excerpt": "تل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "كيف انقلبت معجزة انفلاق البحر إلى نعمة عظمى، وما الدرس القاسي الذي تلقاه بنو إسرائيل بعد فتنة العجل؟",
+    "options": [
+      "نجا بنو إسرائيل بالسفن البحرية، وقبل الله عبادتهم للعجل دون توبة",
+      "فلق الله البحر ممراً يابساً لنجاتهم وأغرق فرعون وهم ينظرون، ثم أوجب توبة شاقة بامتثال القتل للتطهر من ردة العجل",
+      "رفض بنو إسرائيل التوراة فأغرقهم الله مع فرعون في البحر",
+      "صنع موسى العجل لقومه ليعلمهم الصبر أثناء غيابه أربعين ليلة"
+    ],
+    "glasses_line": "تفحص ملاحم بني إسرائيل الكبرى؛ من مذلة بطش فرعون إلى انفلاق البحر الشاهق، ثم فتنة العجل التي لم تطهرها إلا التوبة الصادقة أمام البارئ سبحانه.",
+    "inspect": [
+      {
+        "ayah": 49,
+        "title": "أغلال الفرعونية وبطش الطغاة",
+        "text": "أنقذ الله بني إسرائيل من استعباد فرعون وآله، الذين كانوا يذبحون أبناءهم ويستحيون نساءهم في محنة بالغة الشدة.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 50,
+        "title": "معجزة انفلاق البحر وهلاك العدو",
+        "text": "فلق الله البحر أطواداً شامخة فعبروا بسلام، وأغرق فرعون وجنوده عياناً أمام أبصارهم لتطمئن قلوبهم.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 51,
+        "title": "ردة العجل وانكشاف النكوص",
+        "text": "في غياب موسى لميقات الأربعين ليلة، سارعوا إلى عبادة تمثال عجل مصوغ، في انتكاسة مشينة بعد كل الآيات الباهرة.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 54,
+        "title": "التطهير الصارم وتوبة البارئ",
+        "text": "أمرهم البارئ بتوبة شاقة بامتثال قتل المفتونين لأنفسهم، فلما استسلموا صابرين تاب الله عليهم وهو التواب الرحيم.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "اشكر نعم الله بالتوحيد الخالص، ولا تقع في فتن العجول المعاصرة من أهواء وماديات بعد وضوح الدلائل، وافزع إلى التوبة الصادقة لبارئك عند كل كبوة.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:54",
+          "excerpt": "م العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:50",
+          "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم."
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "sea",
+      "title": "البحر ومسارات النجاة الخارقة",
+      "ayah_ref": "2:50",
+      "explanation": "عندما تقف أمام أمواج البحر المتلاطمة، تذكر معجزة 'وإذ فرقنا بكم البحر' واستشعر قدرة الله على شق طريق الأمان وسط أعتى الشدائد.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:50",
+          "excerpt": "نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرع"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:50",
+          "excerpt": "... مَنَّ اللهُ عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم."
+        }
+      ]
+    },
+    {
+      "trigger": "gold",
+      "title": "الذهب وفتنة العجل المعبود",
+      "ayah_ref": "2:51",
+      "explanation": "عندما ترى بريق الذهب وحلي الدنيا، احذر أن تفتنك الماديات الزائفة وتذكر كيف أردى العجل الذهبي أصحابه في ظلمات الشرك.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:51",
+          "excerpt": "المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله -وهذا أشنع الكفر بالله- وأنتم ظالم"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:51",
+          "excerpt": "مصالح العميمة، ثم إنهم لم يصبروا قبل استكمال الميعاد حتى عبدوا العجل من بعده, أي: ذهابه. { وَأَنْتُمْ ظَالِمُونَ } عالمون ب"
+        }
+      ]
+    },
+    {
+      "trigger": "sword",
+      "title": "السيف وتطهير النفس بالتوبة",
+      "ayah_ref": "2:54",
+      "explanation": "عندما تتذكر القضاء الصارم، استشعر أمر التوبة الشاقة 'فاقتلوا أنفسكم' واعلم أن فطام النفس عن الهوى خير من الخسران الأبدي.",
+      "sources": [
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:54",
+          "excerpt": "ل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بق"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:54",
+          "excerpt": "نْفُسَكُمْ...} ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك."
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

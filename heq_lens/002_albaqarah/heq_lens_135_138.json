@@ -1,0 +1,1110 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "135-138"
+  },
+  "verses": [
+    {
+      "ayah": 135,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَقَالُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "وقالت اليهود والنصارى للمسلمين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "كُونُوا۟",
+          "role": "أمر",
+          "focus": false,
+          "gloss": "صيروا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "هُودًا",
+          "role": "other",
+          "focus": false,
+          "gloss": "على دين اليهودية",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أَوْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أو",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "نَصَـٰرَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "على دين النصرانية",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "تَهْتَدُوا۟ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "تجدوا الهداية بزعمهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "قُلْ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر بمجادلتهم بالحق ودحض ادعائهم الباطل.",
+          "deep": "أمر إلهي بإعلان الرد المفحم؛ فالهداية ليست بالتعصب المذهبي بل باتباع ملة إبراهيم الجامعة.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "كإعلان المبدأ الثابت في مواجهة الدعايات الفئوية الضيقة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:135",
+              "excerpt": "احتج الله لنبيه محمد صلى الله عليه وسلم أبلغ حجة وأوجزها وأكملها, وعلمها محمدا نبيه صلى الله عليه وسلم"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "بَلْ",
+          "role": "other",
+          "focus": true,
+          "simple": "إضراب وإبطال لباطلهم؛ بل نتبع ملة التوحيد.",
+          "deep": "حرف إضراب وإبطال لدعواهم الحصرية؛ فالهداية التامة في اتباع ملة إبراهيم الحنيفية التي اتفق الجميع على فضلها.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "كقطع طريق الخطأ للعودة إلى الصراط المستقيم الأصيل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:135",
+              "excerpt": "أي: مقبلا على الله, معرضا عما سواه, قائما بالتوحيد, تاركا للشرك والتنديد"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مِلَّةَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "دين وشريعة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "بيان",
+          "focus": false,
+          "gloss": "الخليل عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "حَنِيفًۭا ۖ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "مائلاً عن كل باطل وشرك مقبلاً على التوحيد.",
+          "deep": "الحنيف هو المائل عن الأديان الباطلة كلها إلى دين الحق، القائم بالتوحيد الخالص لله وحده.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "كالمسافر الذي يتجاوز كل الدروب المعوجة ليلزم الطريق الأقوم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:135",
+              "excerpt": "الذي مال عن كل دين باطل إلى دين الحق، وما كان من المشركين بالله تعالى"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَمَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "كَانَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "كان إبراهيم قط",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من جملة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْمُشْرِكِينَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "تبرئة لإبراهيم من شرك المشركين ودعاوى المبدلين.",
+          "deep": "نفي قاطع للشرك عن الخليل؛ رداً على المشركين واليهود والنصارى الذين خلطوا دينهم بالشرك والتنديد.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "كتبرئة النبع الصافي من كل الشوائب التي أحدثها المتأخرون.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:135",
+              "excerpt": "أي: مقبلا على الله, معرضا عما سواه, قائما بالتوحيد, تاركا للشرك والتنديد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 136,
+      "words": [
+        {
+          "i": 1,
+          "text": "قُولُوٓا۟",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر للمؤمنين بإعلان عقيدة التوحيد الشاملة للرسل.",
+          "deep": "خطاب جامع للأمة بإعلان الإيمان الكامل بكل ما أنزل الله على سائر الأنبياء دون تفريق ولا تعصب.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": "كإعلان دستور الإيمان العالمي الجامع لكافة كتب ورسل السماء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:136",
+              "excerpt": "هذه الآية الكريمة, قد اشتملت على جميع ما يجب الإيمان به"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "ءَامَنَّا",
+          "role": "other",
+          "focus": true,
+          "simple": "صدقنا وأقررنا بالقلب واللسان والجوارح.",
+          "deep": "إقرار عقائدي جازم يجمع بين تصديق القلب التام والانقياد العملي لأوامر الله وشرعه.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "كالتوقيع الرسمي على ميثاق الوفاء والانتماء الخالص.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "قولوا -أيها المؤمنون- لهؤلاء اليهود والنَّصارى: صدَّقنا بالله الواحد المعبود بحق، وبما أنزل إلينا من القرآن"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "بِٱللَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الإله الواحد المعبود بحق.",
+          "deep": "أصل الإيمان والأساس الذي تنبثق منه كل الشرائع والكتب والنبوات.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "قولوا -أيها المؤمنون- لهؤلاء اليهود والنَّصارى: صدَّقنا بالله الواحد المعبود بحق، وبما أنزل إلينا من القرآن"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "وَمَآ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وبالذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "أُنزِلَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أُوحي وأُنزل من الوحي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِلَيْنَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلينا وهو القرآن العظيم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "وَمَآ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وبالذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "أُنزِلَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أُنزل من الصحف والوحي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "إِلَىٰٓ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إبراهيم الخليل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَإِسْمَـٰعِيلَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وإسماعيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "وَإِسْحَـٰقَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وإسحاق",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "وَيَعْقُوبَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ويعقوب",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "وَٱلْأَسْبَاطِ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "الأنبياء من ذرية يعقوب في قبائل بني إسرائيل.",
+          "deep": "الأسباط هم الأنبياء الذين بعثهم الله في بطون وقبائل بني إسرائيل الاثنتي عشرة من ولد يعقوب.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "كفروع الشجرة المباركة التي أثمرت هداية ونوراً لأقوامهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "وهم الأنبياء مِن ولد يعقوب الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة"
+            }
+          ]
+        },
+        {
+          "i": 15,
+          "text": "وَمَآ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وبالذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "أُوتِىَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أُعطي من الآيات والكتب",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "مُوسَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "موسى وهو التوراة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "وَعِيسَىٰ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وعيسى وهو الإنجيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "وَمَآ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وبالذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "أُوتِىَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أُعطي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "ٱلنَّبِيُّونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "سائر الأنبياء عليهم السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "مِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "رَّبِّهِمْ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "خالقهم ومربيهم بالوحي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "لَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "لا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "نُفَرِّقُ",
+          "role": "other",
+          "focus": true,
+          "simple": "لا نؤمن ببعض الرسل ونكفر ببعض كما فعل أهل الكتاب.",
+          "deep": "أصل عقائدي فارق؛ نؤمن بجميع أنبياء الله ورسله وكتبهم ولا نفرق بين أحد منهم في أصل الإيمان.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "كمن يقبل كل وثائق المحكمة الصادرة من نفس المرجع الأعلى بلا استنساب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "لا نفرق بين أحد منهم في الإيمان، ونحن خاضعون لله بالطاعة والعبادة"
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "بَيْنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "أَحَدٍۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أي واحد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "منهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ونحن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "لله وحده",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "مُسْلِمُونَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "منقادون خاضعون بالطاعة والعبادة والتوحيد.",
+          "deep": "خاتمة جامعة تؤكد أن الإسلام هو دين جميع الأنبياء؛ الاستسلام لله والانقياد لأمره دون معاندة.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "كالراية البيضاء التي ترمز للاستسلام الكامل لإرادة الإله الحق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:136",
+              "excerpt": "لا نفرق بين أحد منهم في الإيمان، ونحن خاضعون لله بالطاعة والعبادة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 137,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَإِنْ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "فإن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَامَنُوا۟",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "صدق أهل الكتاب والمشركون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "بِمِثْلِ",
+          "role": "other",
+          "focus": true,
+          "simple": "بمثل إيمانكم الشامل بكل الرسل والكتب.",
+          "deep": "المعيار الرباني للهداية؛ الإيمان بما آمن به المسلمون من التوحيد وتصديق كافة الأنبياء دون تحريف.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "كالنسخة المطابقة للأصل التي لا تقبل أي تحريف في البنود.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فإنْ آمن الكفار من اليهود والنصارى وغيرهم بمثل الذي آمنتم به، مما جاء به الرسول، فقد اهتدوا إلى الحق"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "مَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ءَامَنتُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "صدقتم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "بِهِۦ",
+          "role": "other",
+          "focus": false,
+          "gloss": "به",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "فَقَدِ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "فحينئذ قد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱهْتَدَوا۟ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "نالوا الهداية التامة وسلكوا الصراط المستقيم.",
+          "deep": "جواب الشرط؛ ثبوت الهداية لهم إن آمنوا بهذا الإيمان الشامل، وبطلان دعواهم أنهم مهتدون دونه.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "كالوصول إلى النور الحقيقي بعد التيه في ظلمات التعصب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فإنْ آمن الكفار من اليهود والنصارى وغيرهم بمثل الذي آمنتم به، مما جاء به الرسول، فقد اهتدوا إلى الحق"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "وَّإِن",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "وإن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "تَوَلَّوْا۟",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "أعرضوا واستكبروا عن الحق",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "فَإِنَّمَا",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "فإنما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "هُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "هم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "في",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "شِقَاقٍۢ ۖ",
+          "role": "تنكير للتنويع",
+          "focus": true,
+          "simple": "خلاف وعداوة ومحادة بالغة لله ورسوله.",
+          "deep": "المشاق هو من كان في شق والله ورسوله في شق آخر؛ عداوة قائمة على العناد والتعصب لا على طلب الحق.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "كالوقوف في الخندق المعادي عمداً ومحاربة معسكر السلام.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:137",
+              "excerpt": "فالمشاق: هو الذي يكون في شق والله ورسوله في شق، ويلزم من المشاقة المحادة, والعداوة"
+            }
+          ]
+        },
+        {
+          "i": 15,
+          "text": "فَسَيَكْفِيكَهُمُ",
+          "role": "other",
+          "focus": true,
+          "simple": "سيكفيك الله شرهم وكيدهم وينصرك عليهم.",
+          "deep": "وعد إلهي قاطع بالنصر والحفظ؛ كفى الله نبيه شرورهم بإجلائهم وقتلهم وإعزاز دينه.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "كدرع حصين يصد كل سهام الكيد والعدوان قبل أن تصيبك.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "ٱللَّهُ ۚ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الناصر المعين الكافي لعباده.",
+          "deep": "تطمين للنبي بأن الله القادر هو متولي حمايته ودفع كيد أعدائه.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "وَهُوَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وهو سبحانه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "ٱلسَّمِيعُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "السميع لأقوالهم ودعوات عباده.",
+          "deep": "اسم من أسماء الله الحسنى؛ يسمع ما يقوله المعاندون وما يبثه النبي من تضرع.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم"
+            }
+          ]
+        },
+        {
+          "i": 19,
+          "text": "ٱلْعَلِيمُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "العليم بنياتهم وأفعالهم ومآلهم.",
+          "deep": "اسم من أسماء الله الحسنى؛ يعلم ما تكنه صدورهم من حسد ومكر ويجازيهم عليه.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:137",
+              "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 138,
+      "words": [
+        {
+          "i": 1,
+          "text": "صِبْغَةَ",
+          "role": "other",
+          "focus": true,
+          "simple": "الزموا دين الله وفطرته النقية التي صبغكم بها.",
+          "deep": "منصوب على الإغراء (الزموا صبغة الله)؛ وهو دينه القويم وفطرته التي تصبغ المؤمن بحلي الإيمان والتوحيد.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كاللون الأصيل الثابت الذي يتشرب به النسيج فلا يزول ولا يبهت أبداً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:138",
+              "excerpt": "وانتصاب ( صبغة الله ) إما على الإغراء كقوله ( فطرة الله ) [ الروم : 30 ] أي : الزموا ذلك عليكموه"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "ٱللَّهِ ۖ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ فاطر السماوات والأرض وشارع الدين.",
+          "deep": "إضافة الصبغة إلى الله تشريف وتأكيد على أنها التطهير الحقيقي للنفس، بخلاف تعميد البشر.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا صبغة الله, وهو دينه, وقوموا به قياما تاما, بجميع أعماله الظاهرة والباطنة"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "وَمَنْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ولا أحد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "أَحْسَنُ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "لا أحد أحسن ولا أكمل من دين وفطرة الله.",
+          "deep": "استفهام إنكاري يفيد نفي أن يوجد دين أو منهاج أحسن من دين الله المشتمل على مكارم الأخلاق والتوحيد.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": "كجمال خلقة الطبيعة البكر التي تعلو على كل تصنع بشري.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ أحسن الخالقين ومصدر كل كمال.",
+          "deep": "كمال الصبغة مشتق من كمال الله جل جلاله في حكمته ورحمته وشرعه.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "صِبْغَةًۭ ۖ",
+          "role": "بيان",
+          "focus": true,
+          "simple": "ديناً وتطهيراً وتجميلاً للنفوس.",
+          "deep": "تمييز يوضح وجه الحسن؛ فلا صبغة ولا طهارة أزكى من تطهير القلب بالتوحيد والعمل الصالح.",
+          "interpretations": [],
+          "motif": "allah_rope",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ونحن المؤمنون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "له سبحانه وحده",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "عَـٰبِدُونَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "مخلصون خاضعون مطيعون لربنا في اتباع ملة إبراهيم.",
+          "deep": "إعلان العبودية الخالصة لله؛ فالصبغة تثمر عبادة مستمرة واستسلاماً تاماً لشرعه دون شريك.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "كالولاء المطلق والخدمة المتفانية من العبد لسيده الكريم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:138",
+              "excerpt": "الزموا دين الله الذي فطركم عليه، فليس هناك أحسنُ مِن فطرة الله التي فطر الناس عليها"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "ما هو ميزان الهداية الحقة في مواجهة دعاوى الاحتكار الديني لليهود والنصارى؟",
+    "options": [
+      {
+        "text": "الهداية محصورة في الانتماء القومي لليهود أو النصارى بغض النظر عن عقيدة التوحيد.",
+        "correct": false
+      },
+      {
+        "text": "ميزان الهداية هو اتباع ملة إبراهيم حنيفاً، والإيمان الشامل بجميع رسل الله، والتزام صبغة الله الفطرية.",
+        "correct": true
+      },
+      {
+        "text": "الإيمان يقتضي تفريق الرسل وتقديم بعضهم على بعض في أصل التصديق والاتباع.",
+        "correct": false
+      },
+      {
+        "text": "صبغة الله تعني طقساً مادياً يُمارس بصبغ الأبدان بالماء الملون.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "افحص الآيات لترى إعلان ميثاق الإيمان العالمي، ودحض العصبية الحزبية، وجمال صبغة الفطرة الإلهية.",
+    "inspect": [
+      {
+        "position": 7,
+        "ayah": 135,
+        "word": "قُلْ بَلْ مِلَّةَ إِبْرَٰهِـۧمَ حَنِيفًۭا",
+        "label": "رد دعوى الحصرية المذهبية بإعلان الحنيفية السمحة المائلة عن كل باطل.",
+        "motif": "prayer_prostration"
+      },
+      {
+        "position": 1,
+        "ayah": 136,
+        "word": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا",
+        "label": "الإعلان العقائدي الشامل للتصديق بجميع كتب ورسل السماء بلا تفريق.",
+        "motif": "heart_faith"
+      },
+      {
+        "position": 3,
+        "ayah": 137,
+        "word": "فَإِنْ ءَامَنُوا۟ بِمِثْلِ مَآ ءَامَنتُم بِهِۦ فَقَدِ ٱهْتَدَوا۟",
+        "label": "ميزان الحق الإلهي: الإيمان التام الجامع كإيمان الصحابة هو شرط الهداية.",
+        "motif": "ascension_light"
+      },
+      {
+        "position": 1,
+        "ayah": 138,
+        "word": "صِبْغَةَ ٱللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ ٱللَّهِ صِبْغَةًۭ",
+        "label": "صبغة التوحيد والفطرة النقية التي تصبغ كيان المؤمن بالطهر والاستقامة.",
+        "motif": "guidance_beacon"
+      }
+    ],
+    "salvation": {
+      "action": "التزام التوحيد الخالص لملة إبراهيم، والإيمان بجميع الأنبياء، والتخلق بصبغة الله في العقيدة والعمل.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:136",
+          "excerpt": "هذه الآية الكريمة, قد اشتملت على جميع ما يجب الإيمان به"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:138",
+          "excerpt": "الزموا صبغة الله, وهو دينه, وقوموا به قياما تاما, بجميع أعماله الظاهرة والباطنة"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "universal_faith",
+      "trigger": "لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+      "explanation": "استشعار شمولية ورقي العقيدة الإسلامية الحاضنة لكل نبوات السماء.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:136",
+          "excerpt": "لا نفرق بين أحد منهم في الإيمان، ونحن خاضعون لله بالطاعة والعبادة"
+        }
+      ]
+    },
+    {
+      "action": "divine_protection",
+      "trigger": "فَسَيَكْفِيكَهُمُ ٱللَّهُ ۚ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "explanation": "اليقين بكفاية الله وحمايته لحملة رسالته أمام كل شقاق وعداوة.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:137",
+          "excerpt": "فسيكفيك الله -أيها الرسول- شرَّهم وينصرك عليهم، وهو السميع لأقوالكم، العليم بأحوالكم"
+        }
+      ]
+    }
+  ]
+}

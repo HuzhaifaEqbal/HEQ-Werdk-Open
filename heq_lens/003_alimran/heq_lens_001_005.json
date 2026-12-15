@@ -1,0 +1,818 @@
+{
+  "dataset": "heq_lens",
+  "surah": 3,
+  "surah_name": "آل عمران",
+  "range": "1-5",
+  "verses": [
+    {
+      "verse_number": 1,
+      "words": [
+        {
+          "i": 1,
+          "text": "الٓمٓ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "miracle_letters",
+          "gloss": "حروف مقطعة للتحدي والإعجاز",
+          "simple": "حروف مقطعة في افتتاح السورة لبيان إعجاز القرآن.",
+          "deep": "الاستفتاح بالحروف المقطعة تنبيه على أن القرآن مركب من جنس حروف كلام العرب وعجزوا عن معارضته.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:1",
+              "excerpt": "سبق الكلام عليها في أول سورة البقرة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 2,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "الله المعبود بحق",
+          "simple": "اسم الجلالة؛ الإله الحق الذي لا يستحق العبادة إلا هو.",
+          "deep": "افتتاح السورة بتقرير الألوهية رداً على دعاوى النصارى في عيسى عليه السلام.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:2",
+              "excerpt": "هو الله، لا معبود بحق إلا هو"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "لَآ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لا النافية للجنس",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "إِلَـٰهَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "معبود بحق",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "إِلَّا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "إلا أداة الحصر",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "هُوَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "هو سبحانه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "ٱلْحَىُّ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "kursi_throne",
+          "gloss": "الحي الحياة الكاملة",
+          "simple": "من أسماء الله الحسنى؛ المتصف بالحياة الكاملة الأزلية الأبدية.",
+          "deep": "الحياة المطلقة التي لا يعتريها موت ولا فناء؛ بخلاف المخلوقين الذين عُبدوا من دونه.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:2",
+              "excerpt": "المتصف بالحياة الكاملة كما يليق بجلاله"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "ٱلْقَيُّومُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "kursi_throne",
+          "gloss": "القائم بنفسه المقيم لخلقه",
+          "simple": "من أسماء الله الحسنى؛ القائم على تدبير خلقه وحفظ الكون.",
+          "deep": "القيومية تجمع كمال غناه سبحانه عن خلقه وكمال حاجة الخلق إليه في كل لحظة.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:2",
+              "excerpt": "القائم على كل شيء"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse_number": 3,
+      "words": [
+        {
+          "i": 1,
+          "text": "نَزَّلَ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "ascension_light",
+          "gloss": "أنزل مفرَّقاً بحسب الوقائع",
+          "simple": "إنزال القرآن منجماً مفرقاً بحسب الوقائع تثبيتاً للفؤاد.",
+          "deep": "استعمال صيغة (نزّل) بالتشديد للقرآن لبيان نزوله مفرقاً، بخلاف التوراة والإنجيل حيث قيل (أنزل).",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:3",
+              "excerpt": "نَزَّل عليك -أيها الرسول- القرآن بالحق الذي لا ريب فيه"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "عَلَيْكَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "عليك يا محمد",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "القرآن العظيم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "بِٱلْحَقِّ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "repentance_dawn",
+          "gloss": "بالصدق والعدل الذي لا ريب فيه",
+          "simple": "ملتبساً بالحق في أخباره وأحكامه فلا يتطرق إليه شك.",
+          "deep": "الحق صفة لازمة للقرآن؛ فأخباره صدق وأوامره عدل وشرائعه صلاح للبشرية.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "3:3",
+              "excerpt": "المشتمل على الحق في إخباره وأوامره ونواهيه"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مُصَدِّقًۭا",
+          "focus": true,
+          "role": "بيان",
+          "motif": "prayer_prostration",
+          "gloss": "موافقاً ومؤيداً",
+          "simple": "موافقاً لما سبقه من الكتب في أصول التوحيد وشاهداً بصدقها.",
+          "deep": "تصديق القرآن للكتب السابقة يؤكد وحدة مصدر الوحي ويحتج به على أهل الكتاب.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:3",
+              "excerpt": "مصدِّقًا لما قبله من كتب ورسل"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "لِّمَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "للذي",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "بين",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "يَدَيْهِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "يديه من الكتب السابقة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "وَأَنزَلَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وأنزل جملةً",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلتَّوْرَىٰةَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "التوراة على موسى",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "وَٱلْإِنجِيلَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "والإنجيل على عيسى",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "verse_number": 4,
+      "words": [
+        {
+          "i": 1,
+          "text": "مِن",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "من",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 2,
+          "text": "قَبْلُ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "قبل نزول القرآن",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 3,
+          "text": "هُدًۭى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "هداية وإرشاداً",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "لِّلنَّاسِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "للناس من الضلال",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 5,
+          "text": "وَأَنزَلَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "وأنزل سبحانه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "ٱلْفُرْقَانَ ۗ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "book_guidance",
+          "gloss": "الفارق بين الحق والباطل",
+          "simple": "ما يفرق بين الحق والباطل والهدى والضلال من الحجج والكتب.",
+          "deep": "وصف الوحي بالفرقان يبين وظيفته في تمييز الحق من شبهات أهل الضلال.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "3:4",
+              "excerpt": "هدى للناس من الضلال"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "إن المؤكدة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الذين",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "كَفَرُوا۟",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "كفروا وجحدوا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "بِـَٔايَـٰتِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "بآيات وحجج",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "ٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "الله البينة",
+          "simple": "اسم الجلالة؛ صاحب الآيات البينات التي يجب الإيمان بها.",
+          "deep": "إضافة الآيات إلى اسم الله تعظيم لجرم من كفر بها واستحقاقه للعذاب.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "3:4",
+              "excerpt": "فمن قبل هدى الله فهو المهتدي"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لهم",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 13,
+          "text": "عَذَابٌۭ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "عذاب",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 14,
+          "text": "شَدِيدٌۭ ۗ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "شديد مهلك في الآخرة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 15,
+          "text": "وَٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "والله",
+          "simple": "اسم الجلالة؛ العزيز القاهر الذي لا يعجزه شيء.",
+          "deep": "اقتران اسم الله بصفة العزة والانتقام ترهيب للمعاندين من بطشه وعقابه.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "3:4",
+              "excerpt": "منيع الجناب عظيم السلطان"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "عَزِيزٌۭ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "allah_rope",
+          "gloss": "عزيز لا يغلب",
+          "simple": "من أسماء الله الحسنى؛ القوي الغالب الذي لا يرام جنابه.",
+          "deep": "عزة الله تقتضي امتناعه عن أن يُغلب أو يفوته ظالم.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:4",
+              "excerpt": "والله عزيز لا يُغَالَب"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "ذُو",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "صاحب",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 18,
+          "text": "ٱنتِقَامٍ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "انتقام ممن عصاه وكفر برسله",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "verse_number": 5,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِنَّ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "إن المؤكدة",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 2,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "gloss": "الله العليم",
+          "simple": "اسم الجلالة؛ المحيط علمه بالخلائق كلها.",
+          "deep": "علم الله محيط بكل ذرة في الكون ظاهراً وباطناً.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:5",
+              "excerpt": "إن الله محيط علمه بالخلائق"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "لَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "لا النافية",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 4,
+          "text": "يَخْفَىٰ",
+          "focus": true,
+          "role": "بيان",
+          "motif": "seven_ears",
+          "gloss": "يغيب ويستتر",
+          "simple": "نفي خفاء أي شيء على الله في السماوات والأرض.",
+          "deep": "استواء الغيب والشهادة في علم الله؛ فلا يستتر عنه سر ولا علن.",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "3:5",
+              "excerpt": "لا يخفى عليه شيء في الأرض ولا في السماء"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "عَلَيْهِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "عليه سبحانه",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 6,
+          "text": "شَىْءٌۭ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "شيء مهما صغر",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 7,
+          "text": "فِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "في",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَرْضِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "الأرض",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 9,
+          "text": "وَلَا",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "ولا",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 10,
+          "text": "فِى",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "في",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        },
+        {
+          "i": 11,
+          "text": "ٱلسَّمَآءِ",
+          "focus": false,
+          "role": null,
+          "motif": null,
+          "gloss": "السماء",
+          "simple": null,
+          "deep": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "ما هو المحور الأساسي الذي استفتحت به سورة آل عمران؟",
+    "options": [
+      "تقرير توحيد الألوهية والقيومية، وإنزال الكتب السماوية هدىً وفرقاناً، وإحاطة علم الله",
+      "بيان أحكام الحج والعمرة",
+      "ذكر تفاصيل غزوة بدر وأحد",
+      "توزيع الغنائم والأنفال"
+    ],
+    "correct_option_index": 0,
+    "glasses_line": "مطلع سورة آل عمران: إعلان التوحيد والقيومية، ووحدة الوحي السماوي، وسلطان الفرقان.",
+    "inspect": [
+      {
+        "ayah": "3:1-2",
+        "title": "الاستفتاح بالتوحيد والحياة والقيومية",
+        "text": "الإخبار بأنه لا إله إلا الله الحي القيوم تأصيلاً للعقيدة ورداً على شبهات وفد نجران.",
+        "motif": "miracle_letters"
+      },
+      {
+        "ayah": "3:3-4",
+        "title": "إنزال الكتب والفرقان هدايةً للناس",
+        "text": "تقرير تصديق القرآن للتوراة والإنجيل وإنزال الفرقان الفاصل بين الحق والباطل.",
+        "motif": "miracle_letters"
+      },
+      {
+        "ayah": "3:5",
+        "title": "إحاطة علم الله بكل شيء",
+        "text": "شمول علم الله لما في الأرض والسماء فلا يعزب عنه مثقال ذرة.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "الاعتصام بالتوحيد الخالص لله الحي القيوم، واتباع القرآن الفرقان في كل أمر، واستحضار مراقبة علمه الذي لا يخفى عليه شيء.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "3:2",
+          "excerpt": "وأنه الإله الذي لا إله إلا هو الذي لا ينبغي التأله والتعبد إلا لوجهه"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "تقرير توحيد الألوهية والقيومية في مطلع آل عمران",
+      "trigger_text": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ",
+      "explanation": "افتتح الله السورة بإثبات ألوهيته وقيوميته رداً على من غلا في عيسى عليه السلام وادعى فيه شيئاً من خصائص الربوبية.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "3:2",
+          "excerpt": "فكل معبود سواه فهو باطل"
+        }
+      ]
+    },
+    {
+      "action": "إنزال القرآن فرقاناً يميز الحق من الضلال",
+      "trigger_text": "نَزَّلَ عَلَيْكَ ٱلْكِتَـٰبَ بِٱلْحَقِّ مُصَدِّقًۭا",
+      "explanation": "أنزل الله القرآن مشتملاً على الحق ومصدقاً لما قبله، وفرقاناً يهدي الناس من الضلال.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "3:3",
+          "excerpt": "فما أخبر به صدق، وما حكم به فهو العدل"
+        }
+      ]
+    }
+  ]
+}

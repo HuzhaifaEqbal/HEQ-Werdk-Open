@@ -1,0 +1,1682 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "البقرة",
+  "ayah_range": "65-69",
+  "verses": [
+    {
+      "ayah": 65,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَقَدْ",
+          "focus": true,
+          "role": "قسم",
+          "motif": "patience_mountain",
+          "simple": "قسم وتوكيد لتحقيق علمهم بما حل بالمعتدين من المسخ والخزي.",
+          "deep": "تأكيد العلم الحاصل؛ الواو للقسم واللام والقد للتحقيق، لتذكيرهم بحادثة مشهورة متواترة عندهم لا سبيل لإنكارها.",
+          "gloss": null,
+          "analogy": "كإبراز وثيقة رسمية مختومة لا تقبل الإنكار في مواجهة المتجاهل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "يقول تعالى : ( ولقد علمتم ) يا معشر اليهود ، ما حل من البأس بأهل القرية التي عصت أمر الله وخالفوا عهده وميثاقه فيما أخذه عليهم من"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "أي: ولقد تقرر عندكم حالة { الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ } وهم الذين ذكر الله قصتهم مبسوطة في سورة"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "عَلِمْتُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عرفتم وتحققتم بخبر أسلافكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أولئك الذين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱعْتَدَوْا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "تجاوزوا حد الامتثال واحتالوا على اصطياد الحيتان المحرمة يوم السبت.",
+          "deep": "التحايل على الشرع؛ وضعوا الشباك وحفروا البرك يوم الجمعة لتأخذ الحيتان السبت ويصيدوها الأحد، وظنوا الحيلة تبيح المحرم.",
+          "gloss": null,
+          "analogy": "كمن يلتف حول نصوص القانون بحيلة شكلية ليمارس النشاط المحظور قانوناً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "سبت والقيام بأمره ، إذ كان مشروعا لهم ، فتحيلوا على اصطياد الحيتان في يوم السبت ، بما وضعوه لها من الشصوص والحبائل والبرك قبل يوم السبت ، فلما جاءت يوم السبت على عادتها في الك"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:65",
+              "excerpt": "ت الله، فيما أخذه عليهم من تعظيم السبت، فاحتالوا لاصطياد السمك في يوم السبت، بوضع الشِّباك وحفر البِرَك، ثم اصطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "مِنكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من قومكم وأسلافكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فِى",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في شأن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "ٱلسَّبْتِ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "lock",
+          "simple": "يوم السبت الذي حُرم عليهم فيه الصيد وأمروا بتعظيمه والتفرغ للعبادة.",
+          "deep": "امتحان الالتزام؛ كان السبت موعداً مفرغاً لعبادتهم واختباراً لطاعتهم، فابتلاهم الله بظهور الحيتان فيه بكثرة فخانوا الميثاق.",
+          "gloss": null,
+          "analogy": "كحظر التجول أو اختبار الأمانة في غياب الرقيب البشري المباشر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "لتي عصت أمر الله وخالفوا عهده وميثاقه فيما أخذه عليهم من تعظيم السبت والقيام بأمره ، إذ كان مشروعا لهم ، فتحيلوا على اصطياد الحيتان في يوم الس"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "أي: ولقد تقرر عندكم حالة { الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ } وهم الذين ذكر الله قصتهم مبسوطة في سو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فَقُلْنَا",
+          "focus": false,
+          "role": "أمر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فقضينا وأمرنا قدراً وتكويناً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "لَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لأولئك العصاة المحتالين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "كُونُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "praise_gratitude",
+          "simple": "أمر كوني نافذ فوري لا يتخلف بدّل صورهم وأجسادهم مسخاً.",
+          "deep": "نفاذ الأمر التكويني؛ أمر الله القدرى كن فيكون، تحولوا به مباشرة من خلقة الآدميين إلى صور الحيوانات جزاء عصيانهم.",
+          "gloss": null,
+          "analogy": "كالأمر البرمجي التأسيسي الذي يحوّل هيئة الكائن البرمجي في النظام بلحظة واحدة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "لهم هذا الذنب العظيم, أن غضب الله عليهم وجعلهم { قِرَدَةً خَاسِئِينَ } حقيرين ذليلين."
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:65",
+              "excerpt": "صطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم الله قردة منبوذين."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "قِرَدَةً",
+          "focus": true,
+          "role": "تنكير للتنويع",
+          "motif": "seven_ears",
+          "simple": "مسخهم الله قردة حقيقية عقوبة على مسخهم وتشويههم لأوامر الشريعة.",
+          "deep": "الجزاء من جنس العمل؛ لما تلاعبوا بالأحكام ومسخوا جوهر التكليف إلى مظهر وحيل باطلة، مسخ الله أبدانهم إلى قردة تشبه الإنسان ظاهراً وتفارقه باطناً.",
+          "gloss": null,
+          "analogy": "كالسلعة المقلدة التي تحاكي الأصل شكلاً ولكنها تخلو تماماً من حقيقته وقيمته.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "خذوها بعد انقضاء السبت . فلما فعلوا ذلك مسخهم الله إلى صورة القردة ، وهي أشبه شيء بالأناسي في الشكل الظاهر وليست بإنسان حقيقة . فكذلك أعمال هؤلاء وحيلهم لما كانت مشا"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:65",
+              "excerpt": "صطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم الله قردة منبوذين."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "خَـٰسِـِٔينَ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "people_many",
+          "simple": "مطرودين صاغرين منبوذين حقيرين لا قيمة لهم ولا كرامة.",
+          "deep": "الخسوء والصغار؛ الخاسئ هو المطرود بزجر ومهانة، فجمع الله عليهم بين بشاعة المسخ وذل الاحتقار والطرد من رحمة الله والمجتمع.",
+          "gloss": null,
+          "analogy": "كالمجرم المنبوذ الذي يفر الجميع من النظر إليه احتقاراً ومهانة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:65",
+              "excerpt": "لهم هذا الذنب العظيم, أن غضب الله عليهم وجعلهم { قِرَدَةً خَاسِئِينَ } حقيرين ذليلين."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:65",
+              "excerpt": "يقول تعالى : ( ولقد علمتم ) يا معشر اليهود ، ما حل من البأس بأهل القرية التي عصت أمر الله وخالفوا عهده وميثاقه فيما أخذه عليهم من"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 66,
+      "words": [
+        {
+          "i": 1,
+          "text": "فَجَعَلْنَـٰهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فجعلنا تلك العقوبة أو القرية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "نَكَـٰلًۭا",
+          "focus": true,
+          "role": "تنكير للتعظيم",
+          "motif": "guidance_beacon",
+          "simple": "عقوبة رادعة زاجرة تمنع وتكف غيرهم عن اقتراف مثل ذنبهم.",
+          "deep": "الردع والزجر العام؛ النكال هو العقوبة الفظيعة التي تنكل بالجاني وتشهره ليرتدع كل من تسول له نفسه انتهاك حرمات الله.",
+          "gloss": null,
+          "analogy": "كالعقوبة القضائية المشددة التي تُعلن للرأي العام لتحصين المجتمع ومنع تكرار الجريمة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "وجعل الله هذه العقوبة { نَكَالًا لِمَا بَيْنَ يَدَيْهَا } أي: لمن حضرها من الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أ"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لِّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "للأمم التي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يَدَيْهَا",
+          "focus": true,
+          "role": "بيان",
+          "motif": "seven_ears",
+          "simple": "لأهل زمانهم والقرى المعاصرة لهم التي بلغها نبأ عقوبتهم.",
+          "deep": "شهود العبرة؛ جعلها الله عظة حاضرة للقرى المجاورة والأمم المعاصرة ليروا عاقبة التمرد والتحايل عياناً فينزجروا.",
+          "gloss": null,
+          "analogy": "كالبلاغ التحذيري العاجل الذي يُرسل فوراً لكافة الفروع المتصلة بالحدث.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "وجعل الله هذه العقوبة { نَكَالًا لِمَا بَيْنَ يَدَيْهَا } أي: لمن حضرها من الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أ"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وللأجيال التي تأتي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "خَلْفَهَا",
+          "focus": true,
+          "role": "ظرفية",
+          "motif": "justice_scale",
+          "simple": "وللأجيال اللاحقة بعدهم إلى يوم القيامة ممن يسمع بخبرهم.",
+          "deep": "خلود العبرة التاريخية؛ لتقوم الحجة على العباد في كل عصر متأخر، فلا يظن أحد أن مكر الحيل ينجي من بأس الله.",
+          "gloss": null,
+          "analogy": "كتدوين السجلات التاريخية لتظل درساً محفوظاً للأجيال المتعاقبة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أي: من بعدهم, فتقوم على العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "ها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين; ليعلموا أنهم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "وَمَوْعِظَةًۭ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "say_command",
+          "simple": "تذكرة وعظة تحيي القلوب الصادقة وترشدها إلى خشية الله.",
+          "deep": "الوعظ القلبي؛ النكال يزجر بالخوف الظاهر، بينما الموعظة تغرس الإنابة والتقوى والتعظيم لله في باطن القلب.",
+          "gloss": null,
+          "analogy": "كالدرس التربوي البليغ الذي يزرع الوعي الداخلي قبل الحاجة للردع الخارجي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "ى العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين، وأما من عداهم فلا ينتفعون بالآيات."
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين; ليعلموا أنهم على الحق، فيثبتوا عليه."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "لِّلْمُتَّقِينَ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "guidance_beacon",
+          "simple": "للذين يتقون عذاب الله فينتفعون بالموعظة ويثبتون على الحق.",
+          "deep": "أهل الانتفاع الحقيقي؛ خُص المتقون لأن قلوبهم الحية هي التي تستشعر نداء الآيات وتخشى بطش الله وتستقيم على صراطه.",
+          "gloss": null,
+          "analogy": "كالأرض النقية المهيأة للغرس، هي وحدها التي تنبت وتثمر إذا أصابها المطر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:66",
+              "excerpt": "ى العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين، وأما من عداهم فلا ينتفعون بالآيات."
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:66",
+              "excerpt": "وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين; ليعلموا أنهم على الحق، فيثبتوا عليه."
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 67,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَىٰ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كليم الله موسى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِقَوْمِهِۦٓ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لبني إسرائيل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "إِنَّ",
+          "focus": true,
+          "role": "توكيد",
+          "motif": "sirat_path",
+          "simple": "توكيد جازم أن الأمر صادر عن وحي الله لا من تلقاء نفس موسى.",
+          "deep": "تأكيد المصدر التشريعي؛ تصدير الخطاب بإنّ لقطع أي تردد وإلزامهم بأن البلاغ وحي رباني يقتضي التسليم الفوري.",
+          "gloss": null,
+          "analogy": "كإصدار أمر رسمي مشفوع بختم القيادة العليا لقطع كل تشكيك في أصله.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "نتهم وجدالهم لموسى عليه الصلاة والسلام، حين قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "اسم الجلالة؛ الإله الحق الذي له الحكم والأمر المطلق على عباده.",
+          "deep": "مقام الألوهية؛ تذكيرهم بعظمة الآمر سبحانه ليقترن التكليف بالهيبة والتعظيم، فلا يجرؤ عاقل على الاستخفاف به.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "نتهم وجدالهم لموسى عليه الصلاة والسلام، حين قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "يَأْمُرُكُمْ",
+          "focus": true,
+          "role": "أمر",
+          "motif": "ascension_light",
+          "simple": "يكلفكم تكليفاً ملزماً واجباً لا خيرة لكم في تركه أو تأخيره.",
+          "deep": "وجوب الامتثال؛ الأمر يقتضي الوجوب الفوري، وكان الواجب عليهم المبادرة إلى الامتثال دون منازعة أو جدال.",
+          "gloss": null,
+          "analogy": "كالتعليمات الطارئة الواجبة النفاذ التي لا تقبل المساومة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "نتهم وجدالهم لموسى عليه الصلاة والسلام، حين قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "أَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بأن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "تَذْبَحُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "تذبحوا ذبحاً شرعياً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "بَقَرَةًۭ ۖ",
+          "focus": true,
+          "role": "تنكير للتنويع",
+          "motif": "four_pillars",
+          "simple": "أيّ بقرة كانت تجزئهم لو أطاعوا الأمر ابتداءً دون تعنت وتشديد.",
+          "deep": "تيسير الشريعة بالتنكير؛ اللفظ نكرة شائعة، فلو ذبحوا أدنى بقرة لأجزأت عنهم ووقع الامتثال، لكنهم ضيقوا على أنفسهم فشُدد عليهم.",
+          "gloss": null,
+          "analogy": "كمن يطلب شراء أي كتاب نافع، فيجزئه أي كتاب يختاره دون تعقيد الشروط.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:67",
+              "excerpt": "أعوذ بالله أن أكون من الجاهلين ) قال : فلو لم يعترضوا [ البقر ] لأجزأت عنهم أدنى بقرة ، ولكنهم شددوا فشدد عليهم ، حتى انتهوا إلى البقرة التي أمروا بذبح"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لا تبيين الله لكم - يحدث بينكم شر كبير، فقال لكم موسى في تبيين القاتل: اذبحوا بقرة، وكان من الواجب المبادرة إلى امتثال أمر"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "قَالُوٓا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال بنو إسرائيل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "أَتَتَّخِذُنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أتجعلنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "هُزُوًۭا ۖ",
+          "focus": true,
+          "role": "other",
+          "motif": "patience_mountain",
+          "simple": "موضع سخرية واستهزاء نسألك عن قتيل فتأمرنا بذبح بقرة؟",
+          "deep": "سوء الأدب وقصور الفهم؛ ظنوا الأمر الرباني عبثاً لأنهم لم يدركوا وجه ارتباط ذبح البقرة بكشف القاتل، فاتهموا نبيهم بالهزء.",
+          "gloss": null,
+          "analogy": "كمريض يستهزئ بوصفة الطبيب الدقيقة لجهله بكيفية عمل الدواء في شفاء المرض.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "قال لهم: إن الله يأمركم أن تذبحوا بقرة، فقالوا -مستكبرين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "رة إلى امتثال أمره, وعدم الاعتراض عليه، ولكنهم أبوا إلا الاعتراض, فقالوا: { أَتَتَّخِذُنَا هُزُوًا } فقال نبي الله: { أَعُوذُ بِاللَّهِ أَنْ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال موسى راداً عليهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "أَعُوذُ",
+          "focus": true,
+          "role": "استعاذة",
+          "motif": "heart_seal_veil",
+          "simple": "ألتجئ وأعتصم بالله من السفه أو الكذب عليه أو الاستهزاء بخلقه.",
+          "deep": "عصمة الأنبياء؛ براءة موسى ولجوءه التام إلى حمى الله من صفات أهل الخفة والسفه، فالاستهزاء عند التكليف منافٍ لحرمة الرسالة.",
+          "gloss": null,
+          "analogy": "كدرع الحصانة الذي يحمي العالم والرسول من الانحدار إلى سفاسف القول والعبث.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "راض, فقالوا: { أَتَتَّخِذُنَا هُزُوًا } فقال نبي الله: { أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ } فإن الجاهل هو الذي يتكلم بالكلام الذي لا فائدة فيه, وهو الذي يستهزئ بالناس، وأما العاقل في"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "ين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن أكون من المستهزئين."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "بِٱللَّهِ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "بالله المتعالي؛ الملاذ الأوحد والمعتصم الحق في كل نازلة.",
+          "deep": "الاحتماء بالجناب الإلهي؛ تعليق الاستعاذة بالله سبحانه ترسيخ للإخلاص والتوكل واستحضار لعظمته التي تطهر القلب من السفه.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:67",
+              "excerpt": "ين-: أتجعلنا موضعًا للسخرية والاستخفاف؟ فردَّ عليهم موسى بقوله: أستجير بالله أن أكون من المستهزئين."
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "راض, فقالوا: { أَتَتَّخِذُنَا هُزُوًا } فقال نبي الله: { أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ } فإن الجاهل هو الذي يتكلم بالكلام الذي ل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أَنْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من أن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "أَكُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أصير",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من جملة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "ٱلْجَـٰهِلِينَ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "diverging_paths",
+          "simple": "السفهاء الذين يهزأون بالناس أو يقولون على الله بلا علم.",
+          "deep": "تعريف الجهل الأخلاقي؛ الجاهل هنا هو الخفيف العقل الذي يتكلم بالباطل ويستهزئ بالعباد، وأما الرسل فأكمل الناس عقلاً وديناً.",
+          "gloss": null,
+          "analogy": "كالطائش الذي يخلط بين الجد والهزل في المواقف المصيرية التي تتطلب منتهى الحكمة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:67",
+              "excerpt": "لَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ } فإن الجاهل هو الذي يتكلم بالكلام الذي لا فائدة فيه, وهو الذي يستهزئ بالناس، وأما العاقل فيرى أن من أكبر العيوب الم"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:67",
+              "excerpt": "أعوذ بالله أن أكون من الجاهلين ) قال : فلو لم يعترضوا [ البقر ] لأجزأت عنهم أدنى بقرة ، ولكنهم شددوا فشدد عليهم ، حتى انتهوا إلى البقرة التي أمروا بذبح"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 68,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال بنو إسرائيل تعنتاً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱدْعُ",
+          "focus": false,
+          "role": "أمر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "سل واطلب",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لأجلنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ربك وخالقك؛ وفيه جفاء في مخاطبة نبيهم بدل قولهم ربنا.",
+          "deep": "جفاء الأسلوب وقسوة القلب؛ نسبوا الرب لموسى تعنتاً واستعلاءً، وأكثروا من التساؤل المذموم بدلاً من الطاعة المباشرة.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:68",
+              "excerpt": "أخبر تعالى عن تعنت بني إسرائيل وكثرة سؤالهم لرسولهم . ولهذا لما ضيقوا على أنفسهم ضيق عليهم"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "قالوا: ادع لنا ربَّك يوضح لنا صفة هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا ت"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُبَيِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يوضح ويصف",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ما هي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "هِىَ ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "ما سنها وصفتها؛ تشديد لا مسوغ له جلب عليهم المشقة.",
+          "deep": "التنطع بالسؤال؛ السؤال عن سنها تكلف وتشديد على أنفسهم، فكان سبباً في حرمانهم من سعة الاختيار وتضييق الدائرة.",
+          "gloss": null,
+          "analogy": "كمن يُطلب منه إحضار وسيلة نقل فيسأل عن تفاصيل دقيقة تجعل توفيرها شديد التعقيد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "{ قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَنَا مَا هِيَ } أي: ما سنها؟ { قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَ"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:68",
+              "excerpt": "تعنت بني إسرائيل وكثرة سؤالهم لرسولهم . ولهذا لما ضيقوا على أنفسهم ضيق عليهم ، ولو أنهم ذبحوا أي بقرة كانت لوقعت الموقع عنهم ، كما قال ابن عباس وعبيدة وغير واحد ، و"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال موسى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن الله تعالى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يقول لكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنَّهَا",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن صفتها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَقَرَةٌۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بقرة موصوفة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "لَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ليست",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَارِضٌۭ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "time_oath",
+          "simple": "ليست كبيرة مسنة طاعنة في السن هرمة.",
+          "deep": "نفي الهرم؛ الفارض في لسان العرب هي المسنة التي جاوزت سن القوة والنشاط وأصبحت هرمة عاجزة.",
+          "gloss": null,
+          "analogy": "كالآلة العتيقة المستهلكة التي قاربت على التوقف ولم تعد قادرة على الأداء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَا فَارِضٌ } أي: كبيرة { وَلَا بِكْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا ا"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ولا هي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "بِكْرٌ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "justice_scale",
+          "simple": "ولا صغيرة فتية لم تلد ولم تبلغ تمام قوتها ونضجها.",
+          "deep": "نفي الصغر الناقص؛ البكر هي الصغيرة العذراء التي لم تلد بعد، فلا تزال غضة لم تكتمل بنيتها واستعدادها.",
+          "gloss": null,
+          "analogy": "كالنبتة الصغيرة في طور النمو الأولي قبل أن تقوى وتنتج الثمار.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَا فَارِضٌ } أي: كبيرة { وَلَا بِكْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا ا"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى ا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "عَوَانٌۢ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "pure_olive_branch",
+          "simple": "متوسطة بين المسنة والصغيرة في أوج شبابها وأحسن حالها وقوتها.",
+          "deep": "كمال الوسطية؛ العوان هي النصف التي ولدت بطناً أو بطنين، وهي أحسن ما تكون الدواب وأقواها وأسمنها وأتمها نضجاً.",
+          "gloss": null,
+          "analogy": "كالشاب المكتمل الفتوة في ذروة حيويته وعطائه الإنتاجي المتوازن.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:68",
+              "excerpt": "بن عباس أيضا .وقال الضحاك ، عن ابن عباس ( عوان بين ذلك ) [ يقول : نصف ] بين الكبيرة والصغيرة ، وهي أقوى ما يكون من الدواب والبقر وأحسن ما تكون . وروي عن عكرمة ، ومجاهد ، وأبي العالية"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "بَيْنَ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "ذَٰلِكَ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بين السنين المذكورين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "فَٱفْعَلُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "dua_hands_ascend",
+          "simple": "أمر جازم بقطع الأسئلة والمسارعة الفورية إلى تنفيذ الذبح.",
+          "deep": "الحث على الامتثال؛ نهي ضمني عن مواصلة التلكؤ والجدال، وتنبيه لهم بأن التباطؤ سيعود عليهم بمزيد من المشقة والإحراج.",
+          "gloss": null,
+          "analogy": "كنداء القائد الحاسم لإنهاء المداولات والبدء الفوري في التطبيق العملي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:68",
+              "excerpt": "صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم."
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:68",
+              "excerpt": "ْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا التشديد والتعنت."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "تُؤْمَرُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "تؤمرون به من ذبح البقرة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 69,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قالوا متمادين في التعنت",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱدْعُ",
+          "focus": false,
+          "role": "أمر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "سل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "رَبَّكَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ربك وخالقك؛ تكرار لإسناد الربوبية لموسى دلالة على تماديهم في الجفاء.",
+          "deep": "الإصرار على التعنت؛ تكرار السؤال للمرة الثانية بصيغة ربك يظهر استمرار تمردهم وضيق صدورهم بالانقياد الصادق.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "فعادوا إلى جدالهم قائلين: ادع لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة ال"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "{ قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَنَا مَا لَوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "يُبَيِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يوضح",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "لَّنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ما",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "لَوْنُهَا ۚ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "سؤال عن لونها؛ قيد إضافي شددوا به على أنفسهم بلا حاجة.",
+          "deep": "تكلف التفاصيل؛ اللون لا أثر له في أصل القربة، لكن سؤالهم عنه أفضى إلى حصرها في لون شديد الندرة وغالي الثمن.",
+          "gloss": null,
+          "analogy": "كمن يُلزم نفسه بشراء جهاز بلون نادر جداً فيبحث طويلاً ويدفع أضعاف ثمنه المعتاد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "فعادوا إلى جدالهم قائلين: ادع لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة ال"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "{ قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَنَا مَا لَوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال موسى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "إِنَّهُۥ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن الله تعالى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "يَقُولُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يقول لكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنَّهَا",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إنها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بَقَرَةٌۭ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بقرة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "صَفْرَآءُ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "patience_mountain",
+          "simple": "صفراء الجسد كله، لا يخالط لونها سواد أو بياض.",
+          "deep": "تحديد اللون النادر؛ جاءت صفتها بالصفرة الكاملة حكماً قاطعاً ضيّق الدائرة على الباحثين عنها.",
+          "gloss": null,
+          "analogy": "كقطعة الذهب النقية الصافية الخالية تماماً من الشوائب والسبائك الأخرى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:69",
+              "excerpt": "وذلك قوله تعالى : ( صفراء فاقع لونها تسر الناظرين ) وكذا قال مجاهد ، ووهب بن منبه أنها كا"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فَاقِعٌۭ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "rain_lightning",
+          "simple": "شديدة الصفرة، ناصعة اللون تبرق من صفائها وخلوصها.",
+          "deep": "درجة النصوع؛ الفاقع في لغة العرب هو الخالص الصافي شديد البريق في الصفرة، وهو نادر جداً بين الأنعام.",
+          "gloss": null,
+          "analogy": "كشعاع الشمس الصافي عند الضحى في بهائه وشدة لمعانه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها."
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "لَّوْنُهَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لون صفرتها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "تَسُرُّ",
+          "focus": true,
+          "role": "other",
+          "motif": "say_command",
+          "simple": "تبتهج النفوس برؤيتها وتبعث الفرح والسرور في قلب كل من شاهدها.",
+          "deep": "الجمال الأخاذ؛ بلغت من حسن منظمتها ونضارة لونها وبهائها أن تسحر العيون وتدخل البهجة على الناظرين لحسنها التام.",
+          "gloss": null,
+          "analogy": "كالحديقة المزهرة الفاتنة التي تشرح صدر كل عابر يقع بصره عليها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها."
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:69",
+              "excerpt": "لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "ٱلنَّـٰظِرِينَ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "people_many",
+          "simple": "كل من يراها ويتأمل جمالها الفائق من عامة الناس.",
+          "deep": "عموم الحسن والإعجاب؛ لم يكن حسنها خاصاً بقوم دون قوم، بل كل من نظر إليها من سائر البشر استحسنها وامتلأ سروراً برؤيتها.",
+          "gloss": null,
+          "analogy": "كاللوحة الفنية الخالدة التي يجمع كافة المشاهدين على بهائها وروعتها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:69",
+              "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:69",
+              "excerpt": "وذلك قوله تعالى : ( صفراء فاقع لونها تسر الناظرين ) وكذا قال مجاهد ، ووهب بن منبه أنها كا"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "كيف يؤدي التحايل على حدود الله إلى المسخ، وما عاقبة التشديد وكثرة السؤال في أوامر الشرع؟",
+    "options": [
+      "أن الحيلة تبيح المحرم وأن كثرة السؤال مستحبة لمعرفة كل التفاصيل بدقة",
+      "أن التحايل مكر يستجلب النكال والمسخ، وأن التنطع في السؤال يضيق الواسع ويجلب المشقة",
+      "أن السبت كان مجرد عادة وأن طلب البقرة كان على سبيل المزاح النبوي",
+      "أن عقوبة المعتدين كانت خاصة بزمانهم ولا عبرة فيها للأجيال اللاحقة"
+    ],
+    "glasses_line": "عدسة النظارة تكشف الفرق بين الامتثال الصادق والتحايل الشكلي، وتبرز كيف يضيق الإنسان على نفسه بكثرة الجدال.",
+    "inspect": [
+      "قوله تعالى {كُونُوا قِرَدَةً خَاسِئِينَ}: إبراز خطورة التلاعب بجوهر التكليف عبر الحيل؛ فلما مسخوا الدين مسخ الله صورهم.",
+      "قوله تعالى {نَكَالًا لِمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا}: جعل العقوبة ردعاً معاصراً وتذكرة ممتدة للأجيال القادمة.",
+      "قوله تعالى {أَتَتَّخِذُنَا هُزُوًا}: كشف سوء أدب بني إسرائيل وظنهم أن التكاليف موضع هزل، وبراءة موسى بالاستعاذة بالله.",
+      "قوله تعالى {صَفْرَاءُ فَاقِعٌ لَوْنُهَا}: بيان كيف انقلب التيسير المطلق في {بَقَرَةً} إلى شروط بالغة الندرة بسبب تنطعهم."
+    ],
+    "salvation": {
+      "action": "المبادرة إلى امتثال أوامر الله بصدق وتسليم دون تحايل أو تنطع، واليقين بأن التيسير شريعة الله لمن صدق.",
+      "sources": [
+        {
+          "book": "تفسير ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:67",
+          "excerpt": "أعوذ بالله أن أكون من الجاهلين ) قال : فلو لم يعترضوا [ البقر ] لأجزأت عنهم أدنى بقرة ، ولكنهم شددوا فشدد عليهم ، حتى انتهوا إلى البقرة التي أمروا بذبح"
+        },
+        {
+          "book": "تفسير السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:66",
+          "excerpt": "الأمم, وبلغه خبرها, ممن هو في وقتهم. { وَمَا خَلْفَهَا } أي: من بعدهم, فتقوم على العباد حجة الله, وليرتدعوا عن معاصيه, ولكنها لا تكون موعظة نافعة إلا للمتقين"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "fishing_net",
+      "detected_action": "رؤية شباك صيد أو فخ أو حيلة التفافية",
+      "trigger_text": "شباك التحايل: {الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ}. المكر والتحايل على أوامر الله يستجلب الخزي والنكال.",
+      "simple_explanation": "نصب الشباك تحايلاً على تحريم السبت أدى لمسخهم قردة أذلاء؛ فالعبرة بالحقائق لا بالحيل.",
+      "sources": [
+        {
+          "book": "تفسير ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:65",
+          "excerpt": "سبت والقيام بأمره ، إذ كان مشروعا لهم ، فتحيلوا على اصطياد الحيتان في يوم السبت ، بما وضعوه لها من الشصوص والحبائل والبرك قبل يوم السبت ، فلما جاءت يوم السبت على عادتها في الك"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:65",
+          "excerpt": "ت الله، فيما أخذه عليهم من تعظيم السبت، فاحتالوا لاصطياد السمك في يوم السبت، بوضع الشِّباك وحفر البِرَك، ثم اصطادوا السمك يوم الأحد حيلة إلى المحرم، فلما فعلوا ذلك، مسخهم"
+        }
+      ]
+    },
+    {
+      "object": "yellow_cow",
+      "detected_action": "رؤية بقرة صفراء أو أنعام زاهية اللون",
+      "trigger_text": "البقرة الصفراء النادرة: {بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا تَسُرُّ النَّاظِرِينَ}. شددوا على أنفسهم بالجدال فضيق الله عليهم باشتراط أوصاف شديدة الندرة.",
+      "simple_explanation": "كانت تكفيهم أي بقرة، لكن كثرة أسئلتهم ألزمتهم ببقرة صفراء ناصعة باهظة الثمن.",
+      "sources": [
+        {
+          "book": "تفسير ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:68",
+          "excerpt": "تعنت بني إسرائيل وكثرة سؤالهم لرسولهم . ولهذا لما ضيقوا على أنفسهم ضيق عليهم ، ولو أنهم ذبحوا أي بقرة كانت لوقعت الموقع عنهم ، كما قال ابن عباس وعبيدة وغير واحد ، و"
+        },
+        {
+          "book": "تفسير السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:69",
+          "excerpt": "َوْنُهَا قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا } أي: شديد { تَسُرُّ النَّاظِرِينَ } من حسنها."
+        }
+      ]
+    },
+    {
+      "object": "question_mark",
+      "detected_action": "التردد أو كثرة الجدال والتعنت في الامتثال",
+      "trigger_text": "شؤم التعنت: {فَافْعَلُوا مَا تُؤْمَرُونَ}. كثرة السؤال عما سكت عنه الشرع تجلب المشقة والحرج.",
+      "simple_explanation": "المسارعة للامتثال تنجي العبد من أثقال التضييق والمشقة.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:68",
+          "excerpt": "صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم."
+        },
+        {
+          "book": "تفسير السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:68",
+          "excerpt": "ْرٌ } أي: صغيرة { عَوَانٌ بَيْنَ ذَلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ } واتركوا التشديد والتعنت."
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

@@ -1,0 +1,1420 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "129-134"
+  },
+  "verses": [
+    {
+      "ayah": 129,
+      "words": [
+        {
+          "i": 1,
+          "text": "رَبَّنَا",
+          "role": "نداء",
+          "focus": false,
+          "gloss": "يا ربنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "وَٱبْعَثْ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "دعاء بأن يرسل في أهل مكة نبياً منهم.",
+          "deep": "دعاء الخليلين إبراهيم وإسماعيل ببعثة النبي محمد صلى الله عليه وسلم، وقد استجاب الله دعوتهما.",
+          "interpretations": [],
+          "motif": "dua_hands_ascend",
+          "analogy": "كطلب إرسال معلم خبير من نفس البيئة ليفهمه القوم وينقادوا له.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:129",
+              "excerpt": "وقد وافقت هذه الدعوة المستجابة قدر الله السابق في تعيين محمد صلوات الله وسلامه عليه رسولا"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "فِيهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "في أهل هذا البلد وذريتنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَسُولًۭا",
+          "role": "تنكير للتعظيم",
+          "focus": true,
+          "simple": "رسولاً عظيماً هو خاتم الأنبياء محمد ﷺ.",
+          "deep": "تنكير للتعظيم؛ رسولاً بلسانهم ومن جنسهم ليكون أرفع لدرجتهم وأيسر في الانقياد لدعوته.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مِّنْهُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من أنفسهم ومن قومهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَتْلُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "يقرأ ويبلّغ",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "عَلَيْهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عليهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ءَايَـٰتِكَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "آيات القرآن العظيم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَيُعَلِّمُهُمُ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "يشرح ويفقههم في معاني القرآن والشرع.",
+          "deep": "عطف التعليم على التلاوة؛ فالغاية ليست مجرد سرد اللفظ بل فقه المعاني وتدبر الأحكام والعمل بها.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "كمن يسلّمك النص ويفصل لك دلالاته وأسرار العمل به.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:129",
+              "excerpt": "لفظا, وحفظا, وتحفيظا { وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ } معنى"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "القرآن المنزل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَٱلْحِكْمَةَ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "السنة النبوية وفقه مقاصد الشريعة.",
+          "deep": "الحكمة هي معرفة أسرار التشريع ووضع الأمور في مواضعها، وفُسرت بالسنة النبوية المبيّنة للقرآن.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "كالميزان الدقيق الذي يضبط تطبيق المعرفة في مواقف الحياة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَيُزَكِّيهِمْ ۚ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "يطهر نفوسهم من الشرك ورذائل الأخلاق.",
+          "deep": "التزكية هي التطهير والنماء بالتوحيد والعمل الصالح والتحلي بمكارم الأخلاق بعد تصحيح العقيدة.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "كتنقية الثوب الأبيض من كل شائبة ليزداد بهاءً ونضارة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "ربنا وابعث في هذه الأمة رسولا من ذرية إسماعيل يتلو عليهم آياتك ويعلمهم القرآن والسنة، ويُطهرهم من الشرك وسوء الأخلاق"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "إِنَّكَ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إنك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "أَنتَ",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "أنت وحدك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْعَزِيزُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "القوي الغالب الذي لا يمتنع عليه شيء.",
+          "deep": "اسم من أسماء الله الحسنى؛ ذو العزة والجبروت الذي ينفذ أمره ويقهر كل معاند.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "إنك أنت العزيز الذي لا يمتنع عليه شيء، الحكيم الذي يضع الأشياء في مواضعها"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "ٱلْحَكِيمُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "الذي يضع الأشياء في مواضعها اللائقة.",
+          "deep": "اسم من أسماء الله الحسنى؛ الحكيم في تدبيره وشرعه وإرسال الرسل في أوقاتهم المقدرة.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:129",
+              "excerpt": "إنك أنت العزيز الذي لا يمتنع عليه شيء، الحكيم الذي يضع الأشياء في مواضعها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 130,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَمَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "ولا أحد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "يَرْغَبُ",
+          "role": "other",
+          "focus": true,
+          "simple": "يزهد وينصرف معرضاً عن ملة التوحيد.",
+          "deep": "الرغبة عن الشيء هي الإعراض والزهد فيه، وهو استفهام إنكاري يفيد نفي أن يرغب عاقل عن ملة إبراهيم.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "كمن يرفض ينبوعاً عذباً صافياً ليختار شرب الماء المالح الآسن.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولا أحد يُعرض عن دين إبراهيم -وهو الإسلام- إلا سفيه جاهل"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "عن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مِّلَّةِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "دين وشريعة وتوحيد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "بيان",
+          "focus": false,
+          "gloss": "إبراهيم الخليل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِلَّا",
+          "role": "استثناء",
+          "focus": false,
+          "gloss": "إلا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "مَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "سَفِهَ",
+          "role": "other",
+          "focus": true,
+          "simple": "جهل قدر نفسه وامتهنها ورضي لها بالدون.",
+          "deep": "السَّفَه خفة العقل؛ ومن أعرض عن التوحيد فقد أهلك نفسه وباعها بصفقة خاسرة مغبونة.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "كتاجر بدّد ثروته الذهبية ليشتري بها تراباً لا قيمة له.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:130",
+              "excerpt": "أي: جهلها وامتهنها, ورضي لها بالدُّون, وباعها بصفقة المغبون"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "نَفْسَهُۥ ۚ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ذاته وعقله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَلَقَدِ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "والله لقد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱصْطَفَيْنَـٰهُ",
+          "role": "other",
+          "focus": true,
+          "simple": "اخترناه واجتبيناه في الدنيا نبياً وخليلاً.",
+          "deep": "الاصطفاء هو نقاوة الاختيار؛ اختار الله إبراهيم في الدنيا ليكون إماماً للناس ورسولاً صادقاً.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "كاصطفاء الجوهرة الفريدة من بين سائر الأحجار.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولقد اخترنا إبراهيم في الدنيا نبيًّا ورسولا وإنه في الآخرة لمن الصالحين"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "في",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱلدُّنْيَا ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الحياة الدنيا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "وَإِنَّهُۥ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "وإنه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "في",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلْـَٔاخِرَةِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الدار الآخرة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "لَمِنَ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "لمن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "ٱلصَّـٰلِحِينَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "من أهل أعلى الدرجات في نعيم الجنة.",
+          "deep": "الصلاح في الآخرة يعني الفوز برضوان الله وبلوغ أعلى مراتب الجنة مع النبيين والصديقين.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "كالمكانة الرفيعة التي يُكافأ بها الأوفياء بعد رحلة الصبر الطويلة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:130",
+              "excerpt": "ولقد اخترنا إبراهيم في الدنيا نبيًّا ورسولا وإنه في الآخرة لمن الصالحين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 131,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِذْ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "قال",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "لإبراهيم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَبُّهُۥٓ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "خالقه ومربيه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "أَسْلِمْ ۖ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أخلص نفسك لله وانقد لأمره دون تردد.",
+          "deep": "أمر إلهي بالاستسلام التام والانقياد والإخلاص في العبادة لله وحده لا شريك له.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "كأمر القائد بالامتثال المطلق لراية الحق دون أي تردد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:131",
+              "excerpt": "أي : أمره الله بالإخلاص له والاستسلام والانقياد ، فأجاب إلى ذلك شرعا وقدرا"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "فأجاب مبادراً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أَسْلَمْتُ",
+          "role": "other",
+          "focus": true,
+          "simple": "انقدت واستسلمت إخلاصاً وتوحيداً ومحبة.",
+          "deep": "مبادرة وفورية في الاستجابة؛ فكان التوحيد الخالص والانقياد لله نعت الخليل وخلقه الدائم.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "كاستجابة الجندي المخلص لنداء الواجب بلمح البصر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:131",
+              "excerpt": "إخلاصا وتوحيدا, ومحبة, وإنابة فكان التوحيد لله نعته"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "لِرَبِّ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "لخالق وسيد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلْعَـٰلَمِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الخلائق كلها",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 132,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَوَصَّىٰ",
+          "role": "other",
+          "focus": true,
+          "simple": "عهد وأوصى بالتوحيد والإسلام بنيه قبل وفاته.",
+          "deep": "الوصية بالدين أعظم تركة يورثها الآباء للأبناء؛ حافظ عليها إبراهيم وأوصى بها بنيه لتكون كلمة باقية.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "كأثمن كنز ووصية يودعها الوالد لفلذات كبده لحمايتهم من الضياع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:132",
+              "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "بِهَآ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بهذه الملة والكلمة (أسلمت لرب العالمين)",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "إِبْرَٰهِـۧمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الخليل عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "بَنِيهِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "أبناءه إسماعيل وإسحاق وغيرهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَيَعْقُوبُ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وكذلك أوصى يعقوب بنيه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَـٰبَنِىَّ",
+          "role": "نداء",
+          "focus": false,
+          "gloss": "يا أبنائي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهَ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ المشرع الذي اختار الدين لعباده.",
+          "deep": "تذكير الأبناء بأن الدين هبة من الله العلي القدير لا يجوز التفريط فيها.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "ٱصْطَفَىٰ",
+          "role": "other",
+          "focus": true,
+          "simple": "اختار ورضي لكم هذا الدين القويم.",
+          "deep": "اصطفاء الدين نعمة كبرى؛ اختار الله لكم دين الإسلام فلا تبتغوا غيره شرعة ولا منهاجاً.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كتاج ملكي لا يُمنح إلا لأكرم الخواص.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "لَكُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "لكم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱلدِّينَ",
+          "role": "تعريف",
+          "focus": false,
+          "gloss": "دين الإسلام الحق",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "فَلَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "فإياكم أن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "تَمُوتُنَّ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "اثبتوا على الإسلام حتى لا يفجأكم الموت إلا وأنتم عليه.",
+          "deep": "نهي مؤكد بنون التوكيد الثقيلة عن الموت على غير الإسلام، والمراد لزوم الإيمان في كل لحظة لأن الموت يأتي بغتة.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كالتمسك بحبل النجاة طوال الرحلة حتى الوصول الآمن للبر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:132",
+              "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "إِلَّا",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "إلا في حال واحدة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَأَنتُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "وأنتم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "مُّسْلِمُونَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "مخلصون موحدون لله منقادون لشرعه.",
+          "deep": "المسلمون الموحدون هم الفائزون؛ لا تفارقوا الإسلام أيام حياتكم لتموتوا عليه فتبعثوا آمنين.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "كالدرع الواقي الذي لا يخلعه المقاتل حتى تضع الحرب أوزارها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:132",
+              "excerpt": "وحثَّ إبراهيمُ ويعقوبُ أبناءهما على الثبات على الإسلام قائلَيْن: يا أبناءنا إن الله اختار لكم هذا الدين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 133,
+      "words": [
+        {
+          "i": 1,
+          "text": "أَمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بل أكنتم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "كُنتُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "كنتم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "شُهَدَآءَ",
+          "role": "other",
+          "focus": true,
+          "simple": "حاضرين تشهدون وصية يعقوب لبنيه عند وفاته؟",
+          "deep": "استفهام إنكاري يبطل دعوى اليهود والنصارى بأن يعقوب وبنيه ماتوا على غير الإسلام والتوحيد الخالص.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "كمن يدعي معرفة وصية سرية لم يشهد كتابتها ولا مجلسها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:133",
+              "excerpt": "ولما كان اليهود يزعمون أنهم على ملة إبراهيم, ومن بعده يعقوب, قال تعالى منكرا عليهم: { أَمْ كُنْتُمْ شُهَدَاءَ } أي: حضورا"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "إِذْ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "حَضَرَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "نزل وقربت أسبابه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "يَعْقُوبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يعقوب إسرائيل عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ٱلْمَوْتُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "مقدمات الوفاة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "إِذْ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "سأل مختبراً ومطمئناً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "لِبَنِيهِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "لأولاده الأسباط",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "أي شيء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "تَعْبُدُونَ",
+          "role": "other",
+          "focus": true,
+          "simple": "سؤال اختبار وتقرير للثبات على التوحيد بعد موته.",
+          "deep": "اهتمام الأنبياء بأعظم قضية عند فراق الدنيا: سلامة عقيدة الأبناء والتحقق من بقائهم على عبادة الله وحده.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "كتفقد القائد الحريص لثغور جيشه قبل ترجله عن صهوة جواده.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "مِنۢ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "بَعْدِى",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "بعد وفاتي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "قَالُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "فأجابوه بلسان واحد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "نَعْبُدُ",
+          "role": "other",
+          "focus": true,
+          "simple": "نفرده وحده بالعبادة والتعظيم والخضوع.",
+          "deep": "إعلان صريح للتوحيد؛ فالعبادة لا تُصرف إلا للإله الحق إله الآباء الصالحين.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "كبيعة ولاء قاطعة للراية الصحيحة دون انحراف.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "إِلَـٰهَكَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "معبودك الحق",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "وَإِلَـٰهَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ومعبود",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "ءَابَآئِكَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "أسلافك الأطهار",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "بدل",
+          "focus": false,
+          "gloss": "إبراهيم الجد الأكبر",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَإِسْمَـٰعِيلَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وإسماعيل عمه وسُمي أباً تغليباً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "وَإِسْحَـٰقَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وإسحاق أبيه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "إِلَـٰهًۭا",
+          "role": "بدل",
+          "focus": false,
+          "gloss": "إلهاً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "وَٰحِدًۭا",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "واحداً أحداً لا شريك له ولا ند.",
+          "deep": "توكيد التوحيد الخالص ونفي أي شرك أو تعدد في المعبود، وهو دين الأنبياء جميعاً.",
+          "interpretations": [],
+          "motif": "allah_rope",
+          "analogy": "كالقلب الذي لا ينبض إلا بحب واحد خالص لا يشركه فيه أحد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك"
+            }
+          ]
+        },
+        {
+          "i": 25,
+          "text": "وَنَحْنُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "ونحن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "لَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "له وحده",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "مُسْلِمُونَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "منقادون خاضعون لطاعته بالتوحيد.",
+          "deep": "إقرار نهائي بأن دين يعقوب وبنيه كان الإسلام والانقياد لله، لا يهودية ولا نصرانية.",
+          "interpretations": [],
+          "motif": "ascension_light",
+          "analogy": "كإعلان الهوية العقائدية الجامعة لكافة الأنبياء وأتباعهم المخلصين.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:133",
+              "excerpt": "أكنتم -أيها اليهود- حاضرين حين جاء الموتُ يعقوبَ، إذ جمع أبناءه وسألهم ما تعبدون من بعد موتي؟ قالوا: نعبد إلهك وإله آبائك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 134,
+      "words": [
+        {
+          "i": 1,
+          "text": "تِلْكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أولئك المذكورون من الأنبياء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "أُمَّةٌۭ",
+          "role": "تنكير للتعظيم",
+          "focus": false,
+          "gloss": "جماعة فاضلة عظيمة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "قَدْ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "قد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "خَلَتْ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "مضت وانقضت إلى ربها وجزائها.",
+          "deep": "بيان انقضاء أعمار الأنبياء السابقين، وأن انتساب الخلف إليهم دون عمل صالح طمع فارغ لا حقيقة له.",
+          "interpretations": [],
+          "motif": "four_pillars",
+          "analogy": "كركب مضى وانتهت رحلته وبقي للقادمين أن يصنعوا زادهم بأنفسهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:134",
+              "excerpt": "لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لَهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "لها وحدها",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "جزاء ما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "كَسَبَتْ",
+          "role": "other",
+          "focus": true,
+          "simple": "عملت من الخيرات والطاعات.",
+          "deep": "كل إنسان مرهون بعمله؛ فالأنبياء كسبوا أعمالهم الصالحة ونالوا ثوابها ولن يُعطى فضلهم لمن قصر وفرط.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كرصيد مصرفي شخصي لا يستفيد منه إلا من ادخره وعمل لأجله.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:134",
+              "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَلَكُم",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولكم أيها المخاطبون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "ما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "كَسَبْتُمْ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "ما قدمتم أنتم من إيمان وعمل.",
+          "deep": "المحاسبة شخصية وفردية؛ فلن ينفع الإنسان إلا ما قدمت يداه من اتباع النبي ومجانبة الهوى.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "كالمسؤولية الذاتية في قاعة الامتحان حيث يختبر كل ممتحن بمفرده.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:134",
+              "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم"
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "تُسْـَٔلُونَ",
+          "role": "other",
+          "focus": true,
+          "simple": "لا تؤاخذون ولا تُحاسبون عن أعمال غيركم.",
+          "deep": "قاعدة العدل الإلهي؛ لا تزر وازرة وزر أخرى، ولا يُسأل أحد عن ذنب غيره ولا ينفعه صلاح سلفه إلا بعمله.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "كميزان العدالة الصارم الذي لا يخلط سجلات المتقاضين.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:134",
+              "excerpt": "تلك أُمَّة من أسلافكم قد مضَتْ، لهم أعمالهم، ولكم أعمَالكم، ولا تُسْألون عن أعمالهم"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "عَمَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "عن الذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "كَانُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "كانوا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "يَعْمَلُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يفعلونه في دنياهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "ما هو جوهر وصية إبراهيم ويعقوب لأبنائهم، وهل يُغني مجرد الانتساب لآباء صالحين عن العمل الشخصي؟",
+    "options": [
+      {
+        "text": "الانتساب للأنبياء يمنح الأبناء النجاة تلقائياً دون حاجة إلى التزام التوحيد والعمل الصالح.",
+        "correct": false
+      },
+      {
+        "text": "جوهر وصيتهم هو التوحيد والاستسلام لله والموت على الإسلام، ولن يُسأل أحد عن عمل غيره.",
+        "correct": true
+      },
+      {
+        "text": "وصية يعقوب كانت باتباع ملة خاصة باليهود تختلف عن ملة إبراهيم وإسماعيل.",
+        "correct": false
+      },
+      {
+        "text": "الرسول المبعوث في أهل مكة كانت مهمته قراءة الألفاظ فقط دون تعليم الحكمة والتزكية.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "افحص الآيات لترى استجابة دعوة الخليل ببعثة النبي محمد ﷺ، ووصية التوحيد الخالدة، ومبدأ المسؤولية الفردية.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 129,
+        "word": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ",
+        "label": "دعوة إبراهيم وإسماعيل ببعثة النبي الخاتم لتعليم الكتاب والحكمة وتزكية النفوس.",
+        "motif": "repentance_dawn"
+      },
+      {
+        "position": 5,
+        "ayah": 131,
+        "word": "أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَـٰلَمِينَ",
+        "label": "سر الاصطفاء الإلهي: الاستسلام المطلق والمبادرة الفورية للتوحيد الخالص.",
+        "motif": "covenant_scroll"
+      },
+      {
+        "position": 1,
+        "ayah": 132,
+        "word": "وَوَصَّىٰ بِهَآ إِبْرَٰهِـۧمُ بَنِيهِ وَيَعْقُوبُ",
+        "label": "وراثة التوحيد الخالدة والوصية بالثبات على الإسلام حتى الوفاة.",
+        "motif": "covenant_scroll"
+      },
+      {
+        "position": 4,
+        "ayah": 134,
+        "word": "تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ",
+        "label": "إقرار قانون العدل والمسؤولية الفردية: لا ينفع المرء إلا كسبه وعمله.",
+        "motif": "time_oath"
+      }
+    ],
+    "salvation": {
+      "action": "الثبات على التوحيد والانقياد لأمر الله، والاعتماد على العمل الصالح الصادق وتجنب الاتكال على الأنساب.",
+      "sources": [
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:132",
+          "excerpt": "لحرصهم عليها ومحبتهم لها حافظوا عليها إلى حين الوفاة ووصوا أبناءهم بها من بعدهم"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:134",
+          "excerpt": "لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "prophetic_echo",
+      "trigger": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ",
+      "explanation": "استشعار حلقة الوصل بين دعوة الخليل إبراهيم ومبعث النبي محمد صلى الله عليه وسلم.",
+      "sources": [
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:129",
+          "excerpt": "وقد وافقت هذه الدعوة المستجابة قدر الله السابق في تعيين محمد صلوات الله وسلامه عليه رسولا"
+        }
+      ]
+    },
+    {
+      "action": "accountability_mirror",
+      "trigger": "تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ",
+      "explanation": "يقظة المسؤولية الفردية والتجرد من غرور الأنساب أو الأماني الباطلة.",
+      "sources": [
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:134",
+          "excerpt": "إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم"
+        }
+      ]
+    }
+  ]
+}

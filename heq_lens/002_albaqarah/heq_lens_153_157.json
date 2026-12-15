@@ -1,0 +1,914 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "153-157"
+  },
+  "verses": [
+    {
+      "ayah": 153,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰٓأَيُّهَا",
+          "role": "نداء",
+          "focus": false,
+          "gloss": "يا أيها",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ءَامَنُوا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "صدقوا بالله ورسوله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱسْتَعِينُوا۟",
+          "role": "أمر",
+          "focus": true,
+          "simple": "اطلبوا العون والقوة من الله في كل أموركم.",
+          "deep": "أمر بالاستعانة على مشاق التكاليف وأعباء الحياة بأعظم وسيلتين: حبس النفس في طاعة الله، والإقبال عليه في الصلاة.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "كالمسافر الذي يتزود بالزاد والماء الكافي قبل قطع الفيافي الوعرة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وبالصبر على ترك المعاصي والذنوب"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "بِٱلصَّبْرِ",
+          "role": "other",
+          "focus": true,
+          "simple": "حبس النفس على الطاعة وعن المعصية وعند المصيبة.",
+          "deep": "الصبر ثلاثة أقسام: صبر على طاعة الله حتى تؤديها، وعن معصيته حتى تتركها، وعلى أقداره المؤلمة فلا تتسخطها.",
+          "interpretations": [
+            {
+              "view": "الصبر حبس النفس وكفها وهو ثلاثة أقسام",
+              "scholar": "السعدي",
+              "source_book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:153",
+              "excerpt": "فالصبر هو: حبس النفس وكفها عما تكره, فهو ثلاثة أقسام: صبرها على طاعة الله حتى تؤديها, وعن معصية الله حتى تتركها, وعلى أقدار الله المؤلمة فلا تتسخطها"
+            }
+          ],
+          "motif": "rain_lightning",
+          "analogy": "كالدرع الحصين الذي يمتص ضربات المصائب دون أن ينكسر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:153",
+              "excerpt": "فالصبر هو: حبس النفس وكفها عما تكره, فهو ثلاثة أقسام: صبرها على طاعة الله حتى تؤديها, وعن معصية الله حتى تتركها, وعلى أقدار الله المؤلمة فلا تتسخطها"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَٱلصَّلَوٰةِ ۚ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "إقامة الصلاة التي تطمئن بها القلوب.",
+          "deep": "الصلاة قرة عين المؤمنين ومفزعهم عند الكرب؛ تنهى عن الفحشاء والمنكر وتمد الروح بالقوة والسكينة.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "كالواحة الخضراء التي يفيء إليها المكدود ليستعيد نشاطه وأمانه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وبالصبر على ترك المعاصي والذنوب"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "إِنَّ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱللَّهَ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الناصر المعين لأهل الصبر.",
+          "deep": "إثبات معية الله الخاصة بالصابرين؛ بالنصرة والتأييد والحفظ والتسديد.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "مَعَ",
+          "role": "other",
+          "focus": true,
+          "simple": "معية خاصة بالنصرة والتوفيق والتسديد.",
+          "deep": "معية الله نوعان: عامة بعلمه وإحاطته لجميع الخلق، وخاصة لأوليائه الصابرين بعونه ورعايته.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "كمرافقة الحارس الأقوى الذي يحيطك بحمايته في كل خطوة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "ٱلصَّـٰبِرِينَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "الثابتين المحتسبين الذين لا يتسخطون قضاء الله.",
+          "deep": "أهل الصبر هم المفلحون الفائزون بمعية الله في الدنيا وجزائه الأوفى في الآخرة.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كالأبطال الذين يثبتون في مواقعهم مهما اشتدت رماح الخصوم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:153",
+              "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 154,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "تَقُولُوا۟",
+          "role": "other",
+          "focus": true,
+          "simple": "نهي عن وصف الشهداء بالأموات الفانين.",
+          "deep": "نهي للمؤمنين عن توهم فناء الشهداء؛ فهم وإن فارقوا أجسادهم الدنيوية فقد انتقلوا إلى حياة برزخية أرقى.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "كمن يظن أن البذرة ماتت في التراب بينما هي قد تحولت إلى شجرة خضراء يانعة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:154",
+              "excerpt": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "لِمَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "للذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يُقْتَلُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يُستشهد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "فِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "في",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "سَبِيلِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "طريق ونصرة دين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "ٱللَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الذي يُبذل في سبيله الغالي والنفيس.",
+          "deep": "إخلاص القتال لله وحده هو شرط نيل رتبة الشهادة والخلود في نعيم البرزخ.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "أَمْوَٰتٌۢ ۚ",
+          "role": "other",
+          "focus": true,
+          "simple": "أموات لا حراك لهم كبقية الموتى.",
+          "deep": "نفي للموت المعنوي والبرزخي؛ فالشهيد حي يتنعم برزق ربه في الجنة.",
+          "interpretations": [],
+          "motif": "hereafter_horizon",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:154",
+              "excerpt": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "بَلْ",
+          "role": "other",
+          "focus": true,
+          "simple": "إضراب لإثبات حياتهم البرزخية الكاملة.",
+          "deep": "حرف إضراب وإبطال لظن الموت؛ بل هم أحياء في حواصل طير خضر تسرح في الجنة حيث شاءت.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كالتصحيح القاطع لمن يرى اليرقة الملتفة ويجهل أنها تطير الآن فراشة حرة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "أَحْيَآءٌۭ",
+          "role": "other",
+          "focus": true,
+          "simple": "أحياء عند ربهم يرزقون حياة برزخية كريمة.",
+          "deep": "حياة أكمل وأعلى من حياة أهل الدنيا؛ منعمون بالأرزاق والرضوان في جوار الرحمن.",
+          "interpretations": [],
+          "motif": "blessing_rain",
+          "analogy": "كالضيف المكرم في القصر الملكي الذي يعيش في أرقى مراتب النعيم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:154",
+              "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون"
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "وَلَـٰكِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "ولكن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "لَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "لا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "تَشْعُرُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "تدركون كنه حياتهم بحواسكم الدنيوية",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 155,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَنَبْلُوَنَّكُم",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "قسماً لنختبرنكم بالمحن لتمييز الصادق من الكاذب.",
+          "deep": "توكيد باللام ونون التوكيد الثقيلة؛ سنة إلهية ماضية لتمحيص الصفوف وتمييز الصابر الثابت من الجازع المتسخط.",
+          "interpretations": [],
+          "motif": "four_pillars",
+          "analogy": "كصهر الذهب بالنار لفرز المعدن النقي الصافي عن الخبث.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:155",
+              "excerpt": "أخبر تعالى أنه لا بد أن يبتلي عباده بالمحن, ليتبين الصادق من الكاذب, والجازع من الصابر"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "بِشَىْءٍۢ",
+          "role": "تنكير للتنويع",
+          "focus": false,
+          "gloss": "بقدر يسير محتمل برحمة الله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "مِّنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْخَوْفِ",
+          "role": "other",
+          "focus": true,
+          "simple": "الخوف من الأعداء والمخاطر.",
+          "deep": "الابتلاء بالخوف لممارسة الصبر والتوكل على الله؛ فيقلب الله خوف المؤمنين أمناً وتمكيناً.",
+          "interpretations": [],
+          "motif": "victory_crown",
+          "analogy": "كالظلمة المؤقتة التي يتمرن فيها البصير على إيقاد شمعة الأمل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "ولنختبرنكم بشيء يسير من الخوف، ومن الجوع، وبنقص من الأموال بتعسر الحصول عليها، أو ذهابها"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "وَٱلْجُوعِ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وقلة القوت والغذاء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَنَقْصٍۢ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وفقد ونقصان",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "مِّنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَمْوَٰلِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الثروات بالتلف أو الخسارة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَٱلْأَنفُسِ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "الأحباب بالموت أو الشهادة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَٱلثَّمَرَٰتِ ۗ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "المحاصيل والزروع بالجوائح",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "وَبَشِّرِ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "بشّر أيها النبي الصابرين بحسن العاقبة والجنة.",
+          "deep": "أمر بالبشارة؛ تكريماً للصابرين المحتسبين الذين فازوا بالمنحة الجسيمة والعوض الإلهي العظيم.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "كإعلان نجاح وتكريم الصامدين بعد اجتياز أقسى مراحل الاختبار.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "ٱلصَّـٰبِرِينَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "الذين يقابلون البلاء بالرضا والاسترجاع.",
+          "deep": "وصف المستحقين للبشارة الإلهية؛ الصابرون بألسنتهم وقلوبهم وجوارحهم دون سخط ولا تضجر.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كالجبال الراسية التي لا تزعزعها الرياح العاتية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:155",
+              "excerpt": "وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 156,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "هؤلاء الصابرون الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "إِذَآ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "إذا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "أَصَـٰبَتْهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "نزلت بهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مُّصِيبَةٌۭ",
+          "role": "تنكير للتنويع",
+          "focus": true,
+          "simple": "كل ما يؤلم القلب أو البدن من مكاره الدنيا.",
+          "deep": "المصيبة عامة تشمل فقد الأحبة، ونقص الأموال، والمرض، وكل أذى يعرض للمؤمن فيصبر عليه.",
+          "interpretations": [],
+          "motif": "rain_lightning",
+          "analogy": "كالريح الباردة المفاجئة التي يقابلها اللبيب بإحكام ستره.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:156",
+              "excerpt": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "قَالُوٓا۟",
+          "role": "other",
+          "focus": false,
+          "gloss": "نطقوا بالاسترجاع موقنين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "إِنَّا",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "إقرار بالعبودية التامة؛ نحن ملك لله وتدبيره.",
+          "deep": "اعتراف بالملك المطلق لله؛ فالعبد وما يملك لسيده، فإذا أخذ منه شيئاً فإنما استرد وديعته.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "كمن يعيد الأمانة لصاحبها الأصيل بنفس راضية مطمئنة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:156",
+              "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "لِلَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ المالك الحق الذي لا راد لقضائه.",
+          "deep": "إرجاع الأمر كله لله خضوعاً ورضاً وتسليماً لحكمته البالغة.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:156",
+              "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "وَإِنَّآ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "وإنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "إِلَيْهِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلى حكمه وجزائه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "رَٰجِعُونَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "راجعون إليه بالموت والبعث ليوفينا أجر الصبر.",
+          "deep": "اليقين بالمعاد يسلي عن كل مصيبة؛ فالدنيا دار ممر واللقاء قريب والجزاء عنده موفور.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كالمسافر المتعب الذي يهون عليه عناء الطريق لعلمه بقرب وصوله لوطنه الأم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:156",
+              "excerpt": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 157,
+      "words": [
+        {
+          "i": 1,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أولئك الصابرون المسترجعون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "عَلَيْهِمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عليهم خاصة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "صَلَوَٰتٌۭ",
+          "role": "تنكير للتعظيم",
+          "focus": true,
+          "simple": "ثناء عاطر وتنويه ومغفرة من الله لذنوبهم.",
+          "deep": "تنكير للتعظيم؛ صلوات من الله تعني ثناءه عليهم في الملأ الأعلى ومغفرته لذنوبهم ورفع درجاتهم.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "كالأوسمة الملكية الرفيعة التي تُوشح بها صدور الصامدين الأوفياء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:157",
+              "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "مِّن",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "رَّبِّهِمْ",
+          "role": "إضافة",
+          "focus": true,
+          "simple": "ربهم الكريم المربي لأوليائه باللطف والفضل.",
+          "deep": "إضافة الربوبية تفيد كمال الإحسان والعناية بعباده الصابرين وتوفيتهم أجرهم بغير حساب.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:157",
+              "excerpt": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَرَحْمَةٌۭ ۖ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "رحمة واسعة تفيض عليهم بالسكينة والجنة.",
+          "deep": "عطف الرحمة على الصلوات؛ شملت توفيقهم للصبر في الدنيا وإكرامهم بالنعيم المقيم في الآخرة.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "كالظل الظليل والماء البارد الذي يحيط بالمتعب بعد هجير الصحراء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:157",
+              "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "وَأُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "وأولئك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "هُمُ",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "هم خاصة دون سواهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "ٱلْمُهْتَدُونَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "المهتدون إلى صراط الرشاد والثبات في الشدائد.",
+          "deep": "حصر الهداية فيهم؛ لأنهم عرفوا الحق فاسترجعوا، وثبتوا عند الصدمة الأولى، ونالوا ثمار الصبر اليانعة.",
+          "interpretations": [],
+          "motif": "sirat_path",
+          "analogy": "كالربان الماهر الذي يعبر بسفينته العاصفة دون أن يحيد عن مسار النجاة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:157",
+              "excerpt": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "كيف يتسلح المؤمن لمواجهة تقلبات الحياة ومصائبها، وما هي منزلة الشهداء والصابرين عند الله؟",
+    "options": [
+      {
+        "text": "النجاة تكون بالجزع والتسخط عند نزول البلاء، وظن أن الشهداء أموات فانون.",
+        "correct": false
+      },
+      {
+        "text": "الاستعانة بالصبر والصلاة، واليقين بأن الشهداء أحياء يرزقون، ومقابلة المصائب بالاسترجاع والتسليم لله.",
+        "correct": true
+      },
+      {
+        "text": "المصائب دليل على غضب الله الدائم وليست سنة لتمحيص الصدق والصبر.",
+        "correct": false
+      },
+      {
+        "text": "معية الله خاصة بكل الناس مؤمنهم وكافرهم في النصرة والتأييد سواء بسواء.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "افحص الآيات لترى معية الله للصابرين، وخلود أرواح الشهداء، وميثاق الاسترجاع: «إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ».",
+    "inspect": [
+      {
+        "position": 4,
+        "ayah": 153,
+        "word": "ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ",
+        "label": "السلاح الروحي الأعظم للمؤمن في مواجهة نوائب الدهر.",
+        "motif": "sirat_path"
+      },
+      {
+        "position": 10,
+        "ayah": 154,
+        "word": "بَلْ أَحْيَآءٌۭ وَلَـٰكِن لَّا تَشْعُرُونَ",
+        "label": "الحياة البرزخية الرفيعة للشهداء في سبيل الله ونعيمهم المقيم.",
+        "motif": "time_oath"
+      },
+      {
+        "position": 6,
+        "ayah": 156,
+        "word": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+        "label": "كلمة التوحيد والاسترجاع المسلية لكل قلب مصاب.",
+        "motif": "hereafter_horizon"
+      },
+      {
+        "position": 3,
+        "ayah": 157,
+        "word": "أُو۟لَـٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌۭ مِّن رَّبِّهِمْ وَرَحْمَةٌۭ",
+        "label": "التاج الثلاثي للصابرين: صلوات الله، ورحمته العظيمة، ووسام الهداية.",
+        "motif": "ascension_light"
+      }
+    ],
+    "salvation": {
+      "action": "الاعتصام بالصبر والصلاة، والتسليم المطلق لقضاء الله بالاسترجاع، واحتساب البلايا لنيل الصلوات والرحمة.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:153",
+          "excerpt": "إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:157",
+          "excerpt": "أي: ثناء وتنويه بحالهم { وَرَحْمَةٌ } عظيمة، ومن رحمته إياهم, أن وفقهم للصبر الذي ينالون به كمال الأجر"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "istireja_shield",
+      "trigger": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+      "explanation": "سكينة التسليم وانطفاء نار الجزع عند استشعار حقيقة الملكية الإلهية وحتمية الرجوع إليه.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:156",
+          "excerpt": "أي: مملوكون لله, مدبرون تحت أمره وتصريفه, فليس لنا من أنفسنا وأموالنا شيء"
+        }
+      ]
+    },
+    {
+      "action": "martyr_light",
+      "trigger": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌۭ",
+      "explanation": "استشعار قداسة التضحية في سبيل الله وحياة البرزخ الشامخة للشهداء الأبرار.",
+      "sources": [
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:154",
+          "excerpt": "يخبر تعالى أن الشهداء في برزخهم أحياء يرزقون"
+        }
+      ]
+    }
+  ]
+}

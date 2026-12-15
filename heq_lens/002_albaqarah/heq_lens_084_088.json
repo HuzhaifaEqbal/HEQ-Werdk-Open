@@ -1,0 +1,2092 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "البقرة",
+  "ayah_range": "84-88",
+  "verses": [
+    {
+      "ayah": 84,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكروا حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَخَذْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أخذنا بالتوكيد",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مِيثَـٰقَكُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "العهد المؤكد في التوراة بحرمة الدماء والأوطان.",
+          "deep": "حرمة الميثاق؛ عهد مغلظ أُخذ على أسلافهم يحرم قتل بعضهم لبعض وإخراجهم من ديارهم، وهو ميثاق ملزم لهم ولقومهم.",
+          "gloss": null,
+          "analogy": "كالمعاهدة الأمنية المشتركة التي تحرم الاعتداء الداخلي بين أبناء الوطن الواحد.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لَا",
+          "focus": false,
+          "role": "أمر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ألا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "تَسْفِكُونَ",
+          "focus": true,
+          "role": "أمر",
+          "motif": "ascension_light",
+          "simple": "تحريم قاطع لإراقة دماء بعضكم بعضاً بالقتل والاعتداء.",
+          "deep": "صيانة الدم المعصوم؛ نهي جازم عن سفك الدماء، فإراقة دم المؤمن كإراقة دم سائر الأمة، وتعدٍّ على أصل الميثاق.",
+          "gloss": null,
+          "analogy": "كالجريمة الكبرى التي يعاقب عليها القانون بأقصى العقوبات لصيانة السلم الأهلي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته."
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:84",
+              "excerpt": "تفسير الآيات من 84 ال 85 وهذا الفعل المذكور في هذه الآية, فعل للذين كانوا في زمن الوحي بالمدينة، وذلك أن الأوس والخزرج - وهم الأنصار - كانوا قبل مبعث النبي صلى الله عليه وسلم مشركين, وكانوا يقتتلون على عادة الجاهلية، فنزل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "دِمَآءَكُمْ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "دماء إخوانكم في الملة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وألا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "تُخْرِجُونَ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "time_oath",
+          "simple": "تحريم إجلاء بعضكم بعضاً من ديارهم ومساكنهم قسراً.",
+          "deep": "حرمة التهجير؛ إخراج المسالمين من بيوتهم وطردهم اعتداء صارخ، وجعل إخراج بعضهم كإخراج أنفسهم لاتحاد الرابطة.",
+          "gloss": null,
+          "analogy": "كطرد الشريك لشريكه من العقار المشترك بالقوة الجبرية بغير وجه حق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَنفُسَكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إخوانكم الذين هم كنفس واحدة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "دِيَـٰرِكُمْ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "مساكنكم وقراكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ثم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "أَقْرَرْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "covenant_scroll",
+          "simple": "اعترفتم بوجوب هذا الميثاق وحرمة ما نُهيتم عنه.",
+          "deep": "ثبوت الحجة بالإقرار؛ اعترف أسلافهم بهذا العهد والتزموا به، فصار حجة لازمة لذريتهم لا سبيل لدفعها.",
+          "gloss": null,
+          "analogy": "كالتصديق الموثق على بنود المعاهدة الذي يمنع أي ادعاء بالجهل بأحكامها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَأَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والحال أنكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "تَشْهَدُونَ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "book_guidance",
+          "simple": "تشهدون على صحته وثبوته في التوراة بين أيديكم ولا تنكرونه.",
+          "deep": "شهادة المعاصرة؛ خطاب ليهود المدينة بأنهم شهود على هذا الميثاق المكتوب في كتابهم، ومع ذلك خالفوه بالتحالف والقتال.",
+          "gloss": null,
+          "analogy": "كالشاهد الذي يحوز الوثيقة الأصلية ويعاين بنودها ثم يخالفها عمداً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:84",
+              "excerpt": "واذكروا -يا بني إسرائيل- حين أَخَذْنا عليكم عهدًا مؤكدًا في التوراة: يحرم سفك بعضكم دم بعض، وإخراج بعضكم بعضًا من دياركم، ثم اعترفتم بذلك، وأنتم تشهدون على صحته."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:84",
+              "excerpt": "يقول ، تبارك وتعالى ، منكرا على اليهود الذين كانوا في زمان رسول الله صلى الله عليه وسلم بالمدينة ، وما كانوا يعانونه من القتال مع الأوس والخزرج ، وذلك أن الأوس والخزرج ، وهم الأنصار ،"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 85,
+      "words": [
+        {
+          "i": 1,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ثم بعد هذا العهد",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "أَنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أنتم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "هَـٰٓؤُلَآءِ",
+          "focus": false,
+          "role": "نداء",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يا هؤلاء الحاضرون",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "تَقْتُلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "يقتل بعضكم بعضاً بالتحالف مع المشركين ضد إخوانكم في الملة.",
+          "deep": "سفك دم الإخوة؛ تحالفت قبائل اليهود مع الأوس والخزرج، فصار اليهودي يقاتل أخاه ويقتله نصرة لحلفائه المشركين ونقضاً لميثاقه.",
+          "gloss": null,
+          "analogy": "كالأخ الذي يحارب أخاه في صفوف جيش أجنبي طمعاً في مغانم حلفائه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "ثم أنتم يا هؤلاء يقتل بعضكم بعضًا، ويُخرج بعضكم بعضًا من ديارهم، ويَتَقَوَّى كل فريق منكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:84",
+              "excerpt": "الفرق الثلاث من فرق اليهود, بنو قريظة, وبنو النضير, وبنو قينقاع، فكل فرقة منهم حالفت فرقة من أهل المدينة. فكانوا إذا اقتتلوا أعان اليهودي حليفه على مقاتليه الذين تعينهم الفرقة الأخرى من اليهود, ف"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "أَنفُسَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أهل ملتكم وقومكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "وَتُخْرِجُونَ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وتطردون",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَرِيقًۭا",
+          "focus": false,
+          "role": "تنكير للتنويع",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "طائفة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "مِّنكُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من أهل دينكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مِّن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "دِيَـٰرِهِمْ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "مساكنهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "تَظَـٰهَرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "تتعاونون وتتظاهرون مع أعدائهم عليهم بالظلم والعدوان.",
+          "deep": "التحالف الآثم؛ التظاهر هو التآزر والتعاون، يشد بعضهم أزر المشركين على إخوانهم في الدين بالإثم والاعتداء الصريح.",
+          "gloss": null,
+          "analogy": "كمن يعين منافساً خارجياً للسطو على حقوق أبناء قبيلته وشركائه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "ثم أنتم يا هؤلاء يقتل بعضكم بعضًا، ويُخرج بعضكم بعضًا من ديارهم، ويَتَقَوَّى كل فريق منكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "( ثم أنتم هؤلاء تقتلون أنفسكم وتخرجون فريقا منكم من ديارهم تظاهرون عليهم بالإثم والعدوان وإن يأتوكم أسارى تفادوهم وهو محرم عليكم إخراجهم ) قال محمد بن إسحاق بن يسار : حدثني محمد"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "عَلَيْهِم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "على إخوانكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "بِٱلْإِثْمِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بالمعصية والظلم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَٱلْعُدْوَٰنِ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وتجاوز الحدود",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "وَإِن",
+          "focus": false,
+          "role": "شرط",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وإن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "يَأْتُوكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يصلوا إليكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أُسَـٰرَىٰ",
+          "focus": false,
+          "role": "صفة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "مأسورين في أيدي الأعداء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "تُفَـٰدُوهُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "تدفعون الفدية لإطلاق سراحهم زعماً بالتمسك بأمر التوراة.",
+          "deep": "تناقض السلوك والموقف؛ يقاتلونهم ويخرجونهم، ثم إذا أسروا افتدوهم بالمال قائلين: أمرنا في التوراة بفدائهم، في تناقض فج.",
+          "gloss": null,
+          "analogy": "كمن يطلق النار على جاره ثم يشتري له باقة ورد في المستشفى ليتظاهر بالشهامة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "نكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في تحريرهم من الأسر، بدفع الفدية، مع أنه محرم عليكم إخراجهم من ديارهم. ما أقبح ما تفعلون حين تؤمنون ببعض أحكام"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "( ثم أنتم هؤلاء تقتلون أنفسكم وتخرجون فريقا منكم من ديارهم تظاهرون عليهم بالإثم والعدوان وإن يأتوكم أسارى تفادوهم وهو محرم عليكم إخراجهم ) قال محمد بن إسحاق بن يسار : حدثني محمد"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "وَهُوَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والحال أنه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "مُحَرَّمٌ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "محرم قطعا في كتابكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "عَلَيْكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عليكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "إِخْرَاجُهُمْ ۚ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "طردهم من مساكنهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "أَفَتُؤْمِنُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "إنكار عليهم؛ أتصدقون ببعض أحكام التوراة كالفداء وتكفرون ببعض كالقتل؟",
+          "deep": "الإيمان الانتقائي المذموم؛ التنديد باتباع الهوى في الشريعة، يأخذون ما يوافق سمعتهم ويدعون ما يتعارض مع أحلافهم وأطماعهم.",
+          "gloss": null,
+          "analogy": "كمن يلتزم بلائحة الأجور والمزايا ويتنصل تماماً من لائحة واجبات العمل والإنتاج.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "ة، مع أنه محرم عليكم إخراجهم من ديارهم. ما أقبح ما تفعلون حين تؤمنون ببعض أحكام التوراة وتكفرون ببعضها! فليس جزاء مَن يفعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذ"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "( ثم أنتم هؤلاء تقتلون أنفسكم وتخرجون فريقا منكم من ديارهم تظاهرون عليهم بالإثم والعدوان وإن يأتوكم أسارى تفادوهم وهو محرم عليكم إخراجهم ) قال محمد بن إسحاق بن يسار : حدثني محمد"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "بِبَعْضِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ببعض أحكام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "ٱلْكِتَـٰبِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "التوراة المنزلة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "وَتَكْفُرُونَ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وتجحدون وتخالفون",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "بِبَعْضٍۢ ۚ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ببعضها الآخر كتحريم القتل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "فَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فما",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 29,
+          "text": "جَزَآءُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عاقبة ومكافأة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 30,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 31,
+          "text": "يَفْعَلُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يقترف",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 32,
+          "text": "ذَٰلِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ذلك التناقض والتحريف",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 33,
+          "text": "مِنكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "منكم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 34,
+          "text": "إِلَّا",
+          "focus": false,
+          "role": "حصر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إلا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 35,
+          "text": "خِزْىٌۭ",
+          "focus": true,
+          "role": "تنكير للتعظيم",
+          "motif": "kursi_throne",
+          "simple": "ذل وهوان وفضيحة وقتل وجلاء ونفي في الحياة الدنيا.",
+          "deep": "عقوبة الدنيا المعجلة؛ الخزي الذي حل بيهود المدينة بالقتل لقريظة، والجلاء للنضير وقينقاع، والصغار وضرب الجزية.",
+          "gloss": null,
+          "analogy": "كالسقوط المهين من قمة النفوذ إلى الإدانة القضائية المصحوبة بمصادرة الأموال والتشهير.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "منون ببعض أحكام التوراة وتكفرون ببعضها! فليس جزاء مَن يفعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذ"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 36,
+          "text": "فِى",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 37,
+          "text": "ٱلْحَيَوٰةِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الحياة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 38,
+          "text": "ٱلدُّنْيَا ۖ",
+          "focus": false,
+          "role": "صفة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الدنيا الحاضرة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 39,
+          "text": "وَيَوْمَ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ويوم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 40,
+          "text": "ٱلْقِيَـٰمَةِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "القيامة والجزاء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 41,
+          "text": "يُرَدُّونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يُرجعون ويساقون",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 42,
+          "text": "إِلَىٰٓ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إلى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 43,
+          "text": "أَشَدِّ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "warning_flame",
+          "simple": "أعظم العذاب نكالاً وأثقله وأفظعه في قعر جهنم.",
+          "deep": "عذاب الآخرة المضاعف؛ عذاب أشد من عذاب غيرهم لاجتماع الكفر وقتل الأنفس وكتمان الوحي والافتراء على الله.",
+          "gloss": null,
+          "analogy": "كالعقوبة القصوى المشددة مع الأشغال الشاقة المؤبدة في أشد السجون صرامة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "فعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذاب في النار. وما الله بغافل عما تعملون."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 44,
+          "text": "ٱلْعَذَابِ ۗ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عذاب النار",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 45,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وما",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 46,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "اسم الجلالة؛ الرقيب المحيط الذي لا يغفل عن تلاعبكم وافترائكم.",
+          "deep": "تمام الرقابة؛ تذكيرهم باسم الله الذي لا يغيب عنه مكرهم وتناقضهم وسيجازيهم عليه أتم الجزاء بعدله.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:85",
+              "excerpt": "فعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذاب في النار. وما الله بغافل عما تعملون."
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:85",
+              "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 47,
+          "text": "بِغَـٰفِلٍ",
+          "focus": false,
+          "role": "صفة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بساهٍ ولا غائب",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 48,
+          "text": "عَمَّا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عن الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 49,
+          "text": "تَعْمَلُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "تفعلونه من التناقض والمعاصي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 86,
+      "words": [
+        {
+          "i": 1,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أولئك المفرطون",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ٱلَّذِينَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱشْتَرَوُا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "kursi_throne",
+          "simple": "استحبوا واختاروا الحياة الفانية ورضا الحلفاء على نعيم الآخرة.",
+          "deep": "الصفقة الخاسرة؛ آثروا الدنيا الزائلة وعارها على ثواب الآخرة ونعيمها، فباعوا الباقي بالفاني خساراً وبواراً.",
+          "gloss": null,
+          "analogy": "كمن يبيع عقاراً استثمارياً دائماً ليدفع ثمن سهرة عابرة لا تدوم ليلتها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:86",
+              "excerpt": "كفر ببعض الكتاب, والإيمان ببعضه فقال: { أُولَئِكَ الَّذِينَ اشْتَرَوُا الْحَيَاةَ الدُّنْيَا بِالْآخِرَةِ } توهموا أنهم إن لم يعينوا حلفاءهم حصل لهم عار, فاختاروا النار على العار، فلهذا قال: { فَلَا يُخَفَّفُ عَنْهُمُ ا"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:86",
+              "excerpt": "\"أولئك الذين اشتروا الحياة الدنيا بالآخرة\" أي : استحبوها على الآخرة واختاروها ( فلا يخفف عنهم العذاب ) أي : لا يفتر عنهم ساعة واحدة ( ولا هم ينصرون )أي : وليس لهم ناصر ينقذهم مما هم فيه من"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْحَيَوٰةَ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الحياة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ٱلدُّنْيَا",
+          "focus": false,
+          "role": "صفة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الدنيا الزائلة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "بِٱلْـَٔاخِرَةِ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في مقابل الآخرة ونعيمها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فَلَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فلا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "يُخَفَّفُ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "لا يُنقص من عذابهم ساعة ولا يفتر عنهم أبداً.",
+          "deep": "دوام النكال؛ استمرار العذاب بغير انقطاع ولا تخفيف، فلا راحة ولا نوم ولا فترات استراحة في نار جهنم.",
+          "gloss": null,
+          "analogy": "كالحريق المستمر الذي يتغذى بالوقود المتواصل بغير انقطاع قط.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:86",
+              "excerpt": "\"أولئك الذين اشتروا الحياة الدنيا بالآخرة\" أي : استحبوها على الآخرة واختاروها ( فلا يخفف عنهم العذاب ) أي : لا يفتر عنهم ساعة واحدة ( ولا هم ينصرون )أي : وليس لهم ناصر ينقذهم مما هم فيه من"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:86",
+              "excerpt": "أولئك هم الذين آثروا الحياة الدنيا على الآخرة، فلا يخفف عنهم العذاب، وليس لهم ناصر ينصرهم مِن عذاب الله."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "عَنْهُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عنهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "ٱلْعَذَابُ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عذاب جهنم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَلَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ولا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "هُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "هم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "يُنصَرُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "warning_flame",
+          "simple": "ليس لهم ناصر ينقذهم من بطش الله ولا شفيع يدفع عنهم العذاب.",
+          "deep": "سقوط الحلفاء؛ تبطل كل التحالفات والمناصرات التي قاتلوا من أجلها في الدنيا، فلا حليف ولا ناصر يغيثهم من بأس الله.",
+          "gloss": null,
+          "analogy": "كمن يجد نفسه معزولاً وحيداً أمام المحكمة العليا بعد تخلي جميع رفاقه عنه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:86",
+              "excerpt": "\"أولئك الذين اشتروا الحياة الدنيا بالآخرة\" أي : استحبوها على الآخرة واختاروها ( فلا يخفف عنهم العذاب ) أي : لا يفتر عنهم ساعة واحدة ( ولا هم ينصرون )أي : وليس لهم ناصر ينقذهم مما هم فيه من"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:86",
+              "excerpt": "أولئك هم الذين آثروا الحياة الدنيا على الآخرة، فلا يخفف عنهم العذاب، وليس لهم ناصر ينصرهم مِن عذاب الله."
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 87,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَقَدْ",
+          "focus": false,
+          "role": "قسم",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ولقد قسم وتوكيد",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أعطينا وأنزلنا على",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "مُوسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "نبي الله موسى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱلْكِتَـٰبَ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "التوراة المنزلة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "وَقَفَّيْنَا",
+          "focus": true,
+          "role": "other",
+          "motif": "kaaba_pillars",
+          "simple": "أتبعنا بعد موسى بالرسل تترى نبياً إثر نبي لإقامة الحجة.",
+          "deep": "تتابع الرسل؛ التقفية هي الإتباع المتتابع، أرسل الله أنبياء بني إسرائيل تترى يحكمون بالتوراة ويجددون أمر الدين.",
+          "gloss": null,
+          "analogy": "كإرسال دفعات متتالية من الخبراء لضمان دقة العمل وتجديد التوجيهات بانتظام.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:87",
+              "excerpt": "يمتن تعالى على بني إسرائيل أن أرسل لهم كليمه موسى, وآتاه التوراة, ثم تابع من بعده بالرسل الذين يحكمون بالتوراة, إلى أن ختم أنبياءهم بعيسى ابن مريم عليه السلام، وآتاه من الآيات البينات ما يؤمن على مث"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "ولقد أعطينا موسى التوراة، وأتبعناه برسل من بني إسرائيل، وأعطينا عيسى ابن مريم المعجزات الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا ي"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "مِنۢ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بَعْدِهِۦ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بعد وفاته",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "بِٱلرُّسُلِ ۖ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بالأنبياء والرسل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "وَءَاتَيْنَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وأعطينا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "عِيسَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "المسيح عيسى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱبْنَ",
+          "focus": false,
+          "role": "صفة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ابن",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مَرْيَمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "البتول مريم عليها السلام",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْبَيِّنَـٰتِ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "hereafter_horizon",
+          "simple": "المعجزات الظاهرة كإحياء الموتى وإبراء الأكمه والأبرص بإذن الله.",
+          "deep": "البراهين القاطعة؛ آيات خارقة للعادة أقامها الله على يد عيسى عليه السلام لتصديق رسالته ودحض شبهات المعاندين.",
+          "gloss": null,
+          "analogy": "كالأدلة المخبرية القاطعة التي لا تترك مجالاً لأي تشكيك علمي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "ولقد أعطينا موسى التوراة، وأتبعناه برسل من بني إسرائيل، وأعطينا عيسى ابن مريم المعجزات الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا ي"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:87",
+              "excerpt": "يمتن تعالى على بني إسرائيل أن أرسل لهم كليمه موسى, وآتاه التوراة, ثم تابع من بعده بالرسل الذين يحكمون بالتوراة, إلى أن ختم أنبياءهم بعيسى ابن مريم عليه السلام، وآتاه من الآيات البينات ما يؤمن على مث"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "وَأَيَّدْنَـٰهُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وقويناه وثبتناه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "بِرُوحِ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بالملك الكريم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "ٱلْقُدُسِ ۗ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "ascension_light",
+          "simple": "جبريل عليه السلام؛ أيده الله به طهارةً وقوةً وتثبيتاً في دعوته.",
+          "deep": "التأييد بالروح القدس؛ جبريل عليه السلام الموصوف بالطهارة والنقاء، صحب عيسى عليه السلام في سائر أحواله حتى رفعه الله إليه.",
+          "gloss": null,
+          "analogy": "كالمساندة المباشرة من قيادة عليا أمينة ترافق المبعوث وتثبت دعوته في وجه الخصوم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "ولقد أعطينا موسى التوراة، وأتبعناه برسل من بني إسرائيل، وأعطينا عيسى ابن مريم المعجزات الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا ي"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "أَفَكُلَّمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أفكل وقت وحين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "جَآءَكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أتاكم بالحق",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "رَسُولٌۢ",
+          "focus": false,
+          "role": "تنكير للتنويع",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "رسول من رسل الله",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِمَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بوحي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "تَهْوَىٰٓ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "لا يوافق أهواءكم وشهواتكم ورغباتكم الباطلة.",
+          "deep": "اتباع الهوى؛ جعلوا شهواتهم وأهواءهم المقياس، فما خالف رغباتهم ردوه وتكبروا على حامله.",
+          "gloss": null,
+          "analogy": "كمن يرفض النصيحة المهنية لمجرد أنها تلزمه ببذل جهد إضافي يخالف كسله.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "أَنفُسُكُمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "نفوسكم الأمارة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "ٱسْتَكْبَرْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "guidance_beacon",
+          "simple": "تعاليتم وتكبرتم عن الانقياد للحق وطاعة الرسل.",
+          "deep": "الكبر المانع؛ الاستكبار هو بطر الحق وغمط الناس، وكان العلة الكبرى في تمردهم على الأنبياء وقتلهم.",
+          "gloss": null,
+          "analogy": "كالمتمرد الذي يرفض الانصياع للقانون لتوهمه أنه فوق المحاسبة والنظام.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "فَفَرِيقًۭا",
+          "focus": false,
+          "role": "تنكير للتنويع",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فطائفة من الرسل",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "كَذَّبْتُمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "كذبتموهم كعيسى ومحمد صلى الله عليهما وسلم.",
+          "deep": "سجل التكذيب؛ كذبوا المرسلين الصادقين واتهموهم بالسحر والجنون لمجرد معارضة رسالتهم لأطماعهم.",
+          "gloss": null,
+          "analogy": "كمن يطعن في نزاهة القضاة والمحققين للتهرب من إدانة نفسه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "وَفَرِيقًۭا",
+          "focus": false,
+          "role": "تنكير للتنويع",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وطائفة أخرى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "تَقْتُلُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "pure_olive_branch",
+          "simple": "باشرتم قتلهم كزكريا ويحيى عليهما السلام بجرأة وبغي.",
+          "deep": "جريمة قتل الأنبياء؛ أفظع الجرائم في تاريخهم، سفكوا دماء الأنبياء ظلماً لنهيهم إياهم عن الفواحش والمعاصي.",
+          "gloss": null,
+          "analogy": "كالمجرمين الذين يغتالون دعاة الإصلاح والقضاة لإسكات صوت الحق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:87",
+              "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟"
+            },
+            {
+              "book": "تفسير ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:87",
+              "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 88,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَقَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وقال بنو إسرائيل اعتذاراً كاذباً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلُوبُنَا",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أفئدتنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "غُلْفٌۢ ۚ",
+          "focus": true,
+          "role": "صفة",
+          "motif": "prayer_prostration",
+          "simple": "مغطاة في أكنة وأغلفة لا ينفذ إليها قولك ولا تفقهه.",
+          "deep": "الاعتذار الكاذب بالجهل؛ زعموا أن قلوبهم محجوبة بأغطية خِلقية تمنع وصول القرآن إليها، ليعفوا أنفسهم من مسؤولية الكفر.",
+          "gloss": null,
+          "analogy": "كمن يغلق جهاز الاستقبال تماماً ثم يدعي أن محطة البث معطلة ولا ترسل إشارة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بَل",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بل إضراب وتكذيب لدعواهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَّعَنَهُمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "heart_seal_veil",
+          "simple": "طردهم وأبعدهم من رحمته وطبع على قلوبهم جزاء كفرهم.",
+          "deep": "حقيقة الطبع واللعن؛ اللعن هو الطرد من رحمة الله، فالمانع من إيمانهم ليس عجز القلوب بل عقوبة إلهية لعنادهم وجحودهم المديد.",
+          "gloss": null,
+          "analogy": "كالحرمان النهائي من العضوية والامتيازات نتيجة المخالفات الجسيمة المتكررة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "ٱللَّهُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "اسم الجلالة؛ العادل الحكيم الذي يطبع على قلوب المعاندين بعد استكبارهم.",
+          "deep": "عدالة العقاب الرباني؛ طردهم الله بعدله وحكمته، فالقلوب خلقت مهيأة للهدى، ولكنهم أفسدوها بالكفر فختم عليها.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِكُفْرِهِمْ",
+          "focus": true,
+          "role": "other",
+          "motif": "diverging_paths",
+          "simple": "بسبب جحودهم للآيات واختيارهم الضلالة عن علم وتكبر.",
+          "deep": "السبب والعلة؛ الباء للسببية، تثبت أن الحرمان نزل بهم بسبب ذنوبهم واختيارهم الكفر، فالله لا يظلم أحداً مثقال ذرة.",
+          "gloss": null,
+          "analogy": "كمن يقطع تيار الكهرباء بيده عن بيته ثم يلوم الشركة على انقطاع النور.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،"
+            },
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "فَقَلِيلًۭا",
+          "focus": true,
+          "role": "صفة",
+          "motif": "say_command",
+          "simple": "إيماناً قليلاً لا ينفعهم، أو قليل منهم فقط من يؤمن حقاً.",
+          "deep": "قلة الانتفاع؛ إما قلة عدد المؤمنين منهم كعبد الله بن سلام، أو قلة إيمانهم ببعض الكتاب مع الكفر ببعض فلا ينجيهم.",
+          "gloss": null,
+          "analogy": "كالبضاعة المشوبة بالغش التي ترفضها الأسواق لضآلة نسبة المادة الصافية فيها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "تفسير السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:88",
+              "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:88",
+              "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "مَّا",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ما الزائدة المؤكدة للقلة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "يُؤْمِنُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "يصدقون بالله ورسوله",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "كيف نقض بنو إسرائيل ميثاق الدماء والأوطان بالتحالفات الحزبية، وما عاقبة الإيمان ببعض الكتاب والكفر ببعض؟",
+    "options": [
+      "أنهم التزموا بحرمة الدماء وحافظوا على ديار إخوانهم ولم يقاتلوا بعضهم قط",
+      "أنهم تحالفوا مع المشركين فقتلوا إخوانهم وأخرجوهم ثم فدوهم انتقاءً للهوى، فنالوا الخزي في الدنيا وأشد العذاب في الآخرة",
+      "أن قلوبهم كانت عاجزة خِلقة عن فهم القرآن ولذلك عذرهم الله في كفرهم",
+      "أن قتل الأنبياء كان خطأ فردياً لم يقره علماؤهم ولا كبراؤهم"
+    ],
+    "glasses_line": "عدسة النظارة تفضح التناقض الصارخ بين فداء الأسير وقتل الأخ في المعركة، وتكشف خطورة استكبار النفس على الرسل.",
+    "inspect": [
+      "قوله تعالى {تَقْتُلُونَ أَنْفُسَكُمْ وَتُخْرِجُونَ فَرِيقًا مِنْكُمْ}: إبراز جريمة سفك دماء أبناء الملة الواحدة والتحالف مع الأعداء ضدهم.",
+      "قوله تعالى {أَفَتُؤْمِنُونَ بِبَعْضِ الْكِتَابِ وَتَكْفُرُونَ بِبَعْضٍ}: فضح مسلك الهوى في تطبيق الشرائع؛ بفداء الأسير وترك حرمة القتل والإخراج.",
+      "قوله تعالى {اسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ}: توثيق جناياتهم التاريخية ضد الأنبياء والمرسلين كلما جاءوهم بما يخالف أهواءهم.",
+      "قوله تعالى {وَقَالُوا قُلُوبُنَا غُلْفٌ ۚ بَلْ لَعَنَهُمُ اللَّهُ بِكُفْرِهِمْ}: تفنيد دعوى الجهل بالأكنة، وبيان أن الطرد والختم عقوبة تابعة لكفرهم."
+    ],
+    "salvation": {
+      "action": "الالتزام بالشريعة كاملة دون انتقائية، وصيانة دماء المؤمنين وأوطانهم، والحذر من داء الكبر ورد الحق إذا خالف الهوى.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:85",
+          "excerpt": "ة، مع أنه محرم عليكم إخراجهم من ديارهم. ما أقبح ما تفعلون حين تؤمنون ببعض أحكام التوراة وتكفرون ببعضها! فليس جزاء مَن يفعل ذلك منكم إلا ذُلا وفضيحة في الدنيا. ويوم القيامة يردُّهم الله إلى أفظع العذ"
+        },
+        {
+          "book": "تفسير السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:86",
+          "excerpt": "كفر ببعض الكتاب, والإيمان ببعضه فقال: { أُولَئِكَ الَّذِينَ اشْتَرَوُا الْحَيَاةَ الدُّنْيَا بِالْآخِرَةِ } توهموا أنهم إن لم يعينوا حلفاءهم حصل لهم عار, فاختاروا النار على العار، فلهذا قال: { فَلَا يُخَفَّفُ عَنْهُمُ ا"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "object": "broken_shackles",
+      "detected_action": "رؤية فداء أسير أو تحرير سجين بعد قتاله وتهجيره",
+      "trigger_text": "التناقض الفاضح: {وَإِنْ يَأْتُوكُمْ أُسَارَىٰ تُفَادُوهُمْ وَهُوَ مُحَرَّمٌ عَلَيْكُمْ إِخْرَاجُهُمْ}. الإيمان ببعض الكتاب والكفر ببعض يستوجب الخزي وأشد العذاب.",
+      "simple_explanation": "شنع القرآن على من يقاتل إخوانه ويهجرهم ثم يدعي الرحمة بافتدائهم أسرى انتقاءً للهوى.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:85",
+          "excerpt": "ثم أنتم يا هؤلاء يقتل بعضكم بعضًا، ويُخرج بعضكم بعضًا من ديارهم، ويَتَقَوَّى كل فريق منكم على إخوانه بالأعداء بغيًا وعدوانًا. وأن يأتوكم أسارى في يد الأعداء سعيتم في"
+        },
+        {
+          "book": "تفسير ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:85",
+          "excerpt": "الله يتكاتمونه بينهم ، ولهذا قال تعالى ( فما جزاء من يفعل ذلك منكم إلا خزي في الحياة الدنيا ) أي : بسبب مخالفتهم شرع الله وأمره ( ويوم القيامة يردون إلى أشد العذاب ) جزاء على ما كتموه من كتاب الله الذي بأي"
+        }
+      ]
+    },
+    {
+      "object": "locked_box",
+      "detected_action": "رؤية قفل مغلق أو صندوق محكم أو ادعاء عدم الفهم هرباً من الحق",
+      "trigger_text": "شؤم الغلاف: {وَقَالُوا قُلُوبُنَا غُلْفٌ ۚ بَلْ لَعَنَهُمُ اللَّهُ بِكُفْرِهِمْ}. الاعتذار بجهل القلب كذبة يفضحها الطبع الإلهي جزاء الكفر.",
+      "simple_explanation": "كذب الله زعمهم بأن قلوبهم مغلفة عن الهدى، وبين أن الطرد والختم جزاء كفرهم وعنادهم.",
+      "sources": [
+        {
+          "book": "تفسير السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:88",
+          "excerpt": "أي: اعتذروا عن الإيمان لما دعوتهم إليه, يا أيها الرسول, بأن قلوبهم غلف, أي: عليها غلاف وأغطية, فلا تفقه ما تقول، يعني فيكون لهم - بزعمهم - عذر لعدم الع"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:88",
+          "excerpt": "وقال بنو إسرائيل لنبي الله ورسوله محمد صلى الله عليه وسلم: قلوبنا مغطاة، لا يَنْفُذ إليها قولك. وليس الأمر كما ادَّعَوْا، بل قلوبهم ملعونة، مطبوع عليها، وهم مطرودون من رحمة الله بسبب جحودهم،"
+        }
+      ]
+    },
+    {
+      "object": "rebel_crown",
+      "detected_action": "رؤية استكبار عن النصيحة أو تمرد على الرسل والعلماء",
+      "trigger_text": "داء الاستكبار: {أَفَكُلَّمَا جَاءَكُمْ رَسُولٌ بِمَا لَا تَهْوَىٰ أَنْفُسُكُمُ اسْتَكْبَرْتُمْ}. رد الحق لعدم موافقته للهوى مهلكة تاريخية.",
+      "simple_explanation": "الكبر هو الذي حمل بني إسرائيل على تكذيب الرسل وسفك دمائهم لمجرد معارضة الوحي لأهوائهم.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:87",
+          "excerpt": "الواضحات، وقوَّيناه بجبريل عليه السلام. أفكلما جاءكم رسول بوحي من عند الله لا يوافق أهواءكم، استعليتم عليه، فكذَّبتم فريقًا وتقتلون فريقًا؟"
+        },
+        {
+          "book": "تفسير ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:87",
+          "excerpt": "ينعت ، تبارك وتعالى ، بني إسرائيل بالعتو والعناد والمخالفة ، والاستكبار على الأنبياء ، وأنهم إنما يتبعون أهواءهم ، فذكر تعالى أنه آتى موسى الكتاب وهو التوراة فحرفوها وبدلوها ، وخالفوا أوامرها وأولو"
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

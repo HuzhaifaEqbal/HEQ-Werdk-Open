@@ -1,0 +1,2025 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:26",
+      "status": "ok",
+      "chars": 10267
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:26",
+      "status": "ok",
+      "chars": 32468
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:26",
+      "status": "ok",
+      "chars": 2873
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:26",
+      "status": "ok",
+      "chars": 798
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:26",
+      "status": "ok",
+      "chars": 6773
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:27",
+      "status": "ok",
+      "chars": 7018
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:27",
+      "status": "ok",
+      "chars": 17883
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:27",
+      "status": "ok",
+      "chars": 1896
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:27",
+      "status": "ok",
+      "chars": 392
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:27",
+      "status": "ok",
+      "chars": 3704
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:28",
+      "status": "ok",
+      "chars": 3878
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:28",
+      "status": "ok",
+      "chars": 24343
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:28",
+      "status": "ok",
+      "chars": 711
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:28",
+      "status": "ok",
+      "chars": 464
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:28",
+      "status": "ok",
+      "chars": 3788
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:29",
+      "status": "ok",
+      "chars": 8598
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:29",
+      "status": "ok",
+      "chars": 29728
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:29",
+      "status": "ok",
+      "chars": 2357
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:29",
+      "status": "ok",
+      "chars": 381
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:29",
+      "status": "ok",
+      "chars": 17290
+    }
+  ],
+  "sources_used": [
+    "ابن كثير",
+    "الطبري",
+    "السعدي",
+    "التفسير الميسر",
+    "القرطبي"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "البقرة",
+      "journey": {
+        "opening_question": "حين يضرب الله الأمثال بأصغر خلقه كالبعوضة ويستكبر المعاند عن تدبرها، كيف ترى آيات الحكمة والإعجاز في دقيق الخلق وأطوار الحياة؟",
+        "options": [
+          "أتدبر بديع صنع الله في أدق الكائنات ولا أستنكف عن تدبر أمثال القرآن",
+          "أحذر من مسالك الفسق بنقض عهود الله وقطع الأرحام والإفساد في الأرض",
+          "أتفكر في أطوار حياتي: كنت عدماً فأحياني ربي ثم يميتني ثم يحييني",
+          "أعلم أن الله سخر لنا ما في الأرض جميعاً امتناناً ورحمة لنستعين به على طاعته",
+          "أوقن بأن الله استوى إلى السماء وسواهن سبع سماوات وهو بكل شيء عليم"
+        ],
+        "glasses_line": "أمثال القرآن هداية للمؤمنين وفتنة للفاسقين، ومن خلق البعوضة وسخر الأرض وبنى سبع سماوات هو المستحق للتوحيد وحده.",
+        "inspect": [
+          "ضرب المثل بالبعوضة وما فوقها بيان لكمال الحكمة وتحدٍّ لعجز الأصنام عن خلق أدنى كائن",
+          "الفاسق ينقض عهد الله ويقطع ما أمر بوصله من الأرحام وحقوق الإيمان، ومآله الخسران المبين",
+          "أطوار الخلق من العدم إلى الحياة فالموت فالبعث برهان قاطع يلزم العقل بالتوحيد",
+          "تسخير منافع الأرض واستواء السماء سبعاً دليل على سعة الملك وكمال العلم الإلهي المحيط"
+        ],
+        "salvation": {
+          "action": "تعظيم كلام الله وأمثاله، والوفاء بالمواثيق والعهود، وصلة الأرحام وموالاة المؤمنين، واليقين بالبعث والنشور بعد الموت.",
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:26",
+              "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:26",
+              "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:27",
+              "excerpt": "وهذا يعم العهد الذي بينهم وبينه والذي بينهم وبين عباده الذي أكده عليهم"
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 26,
+          "words": [
+            {
+              "i": 1,
+              "text": "۞ إِنَّ",
+              "focus": true,
+              "role": "توكيد",
+              "motif": "hereafter_horizon",
+              "simple": "حرف توكيد يقرر حقيقة شرعية جليلة في حكمة ضرب الأمثال.",
+              "deep": "رد إلهي حاسم على استنكار المشركين والمنافقين لضرب المثل بالذباب والعنكبوت، فبين الله كمال حكمته في ذلك.",
+              "gloss": null,
+              "analogy": "كإعلان رسمي حاسم يبدد كل تشكيك أو جدل باطل أثير حول حكمة القائد.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱللَّهَ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله الحكيم العليم، منزه عن ترك بيان الحق بأي مثل شاء.",
+              "deep": "لفظ الجلالة؛ الخالق العظيم الذي لا يستنكف عن ضرب الأمثال بدقيق خلقه وجليله إظهاراً لبديع قدرته.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "لَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف نفي",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "يَسْتَحْىِۦٓ",
+              "focus": true,
+              "role": "other",
+              "motif": "prayer_prostration",
+              "simple": "لا يترك ولا يمتنع من ضرب الأمثال؛ لأن الحق لا يستحيا من بيانه.",
+              "deep": "الحياء صفة كمال تمنع من القبيح، ولا يمنع الله كبرياءه من ضرب الأمثال بالصغار كما يضربها بالكبار.",
+              "gloss": null,
+              "analogy": "كطبيب عالم لا يستنكف عن فحص أدق الجراثيم المجهرية ليشخص الداء ويصف الدواء.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "القرطبي",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لا يستحيي من الحق . المعنى لا يأمر بالحياء فيه ، ولا يمتنع من ذكره .قوله تعالى"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "أَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أن المصدرية",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "يَضْرِبَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "يبين ويوضح للناس",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "مَثَلًۭا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "شَبَهاً وحالاً عجيبة توضح المعاني الغائبة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "مَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "نكرة للتقليل أو زائدة للتأكيد أي أيَّ مثل كان",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "بَعُوضَةًۭ",
+              "focus": true,
+              "role": "تنكير للتنويع",
+              "motif": "creation_many",
+              "simple": "حشرة البعوضة الصغيرة في حجمها، العظيمة في عجيب خلقها وتكوينها.",
+              "deep": "ضرب المثل بالبعوضة لإظهار دقيق قدرته؛ أودع فيها خرطوماً مجوفاً وأجنحة وجهازاً حيوياً يبهر العقول، مع عجز الأصنام عن خلقها.",
+              "gloss": null,
+              "analogy": "كشريحة إلكترونية متناهية الصغر تحتوي على مليارات الترانزستورات بدقة فائقة.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ولو كان تمثيلا بأصغر شيء، كالبعوضة والذباب ونحو ذلك، مما ضربه الله مثلا لِعَجْز"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "فَمَا",
+              "focus": false,
+              "role": "عطف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "فاء العطف مع ما الموصولة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "فَوْقَهَا ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "فما فوقها في الكبر كالذباب والعنكبوت، أو في الصغر واللطافة.",
+              "deep": "يحتمل فوقها في الحجم كالحشرات الأكبر والبهائم، أو فوقها في الصغر والضعف لبيان سريان قدرة الله في كل ذرة.",
+              "gloss": null,
+              "analogy": "كمقياس دقيق يقيس الأجرام السماوية الهائلة والذرات المتناهية في الصغر بميزان واحد.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فأما المؤمنون فيعلمون حكمة الله في التمثيل بالصغير والكبير من خلقه، وأما الكفار"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+                }
+              ],
+              "interpretations": [
+                {
+                  "view": "فما فوقها في الكبر والعظم كالذباب والعنكبوت.",
+                  "who": "قتادة وابن جرير والجمهور",
+                  "sources": [
+                    {
+                      "book": "التفسير الميسر",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:26",
+                      "excerpt": "فأما المؤمنون فيعلمون حكمة الله في التمثيل بالصغير والكبير من خلقه، وأما الكفار"
+                    }
+                  ]
+                },
+                {
+                  "view": "فما فوقها في الصغر واللطافة والضعف كجناح البعوضة.",
+                  "who": "طائفة من المفسرين ورواية عن ابن عباس",
+                  "sources": [
+                    {
+                      "book": "ابن كثير",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:26",
+                      "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "i": 12,
+              "text": "فَأَمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أما التفصيلية لبيان انقسام الناس حيال المثل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "تعريف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "الذين",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "ءَامَنُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "صدقوا بالله ورسوله",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "فَيَعْلَمُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "فيوقنون يقيناً جازماً ببديع حكمة الله في ضرب هذا المثل.",
+              "deep": "العلم الجازم؛ يعلم أهل الإيمان أن كلام الله كله حكمة وحق ونور، فلا يقع في قلوبهم أدنى شك أو استنكار.",
+              "gloss": null,
+              "analogy": "كعالم بصريات يدرك القوانين الهندسية الدقيقة وراء كل انعكاس ضوئي.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "أَنَّهُ",
+              "focus": false,
+              "role": "توكيد",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أن مع اسمها العائد على المثل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱلْحَقُّ",
+              "focus": true,
+              "role": "تعريف",
+              "motif": "book_guidance",
+              "simple": "الصدق والعدل والحكمة البالغة المطابقة للواقع.",
+              "deep": "الحق الثابت الذي لا ريب فيه؛ كلام الرحمن الصادق المشتمل على هداية القلوب ودفع الشبهات.",
+              "gloss": null,
+              "analogy": "كحقيقة رياضية بديهية لا مجال فيها للشك أو الاختلاف.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "مِن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "من",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "رَّبِّهِمْ ۖ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "ربهم وخالقهم الذي يربيهم بنعمه ويهديهم بكتابه.",
+              "deep": "إضافة الرب إلى ضمير المؤمنين تشريفاً لهم وبياناً لرعايته ولطفه بهم وتثبيت قلوبهم على اليقين.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فيعرفون أن المثَل الذي ضرَبه الله، لِما ضرَبه له، مثَل.564- كما حدثني به"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "وَأَمَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أما لبيان حال الصنف الثاني المقابل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 21,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "تعريف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "الذين",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 22,
+              "text": "كَفَرُوا۟",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "جحدوا واستكبروا عن قبول الحق",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 23,
+              "text": "فَيَقُولُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "يقولون سخرية واعتراضاً وجهلاً",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 24,
+              "text": "مَاذَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "اسم استفهام إنكاري استهزائي",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 25,
+              "text": "أَرَادَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "قصد وعنى",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 26,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله ذو الحكمة التامة، يعترض عليه الكفار بجهلهم وسفههم.",
+              "deep": "لفظ الجلالة؛ سياق الآية يحكي قول الكفار استهزاءً وجهلاً بحكمة الله وتدبيره في ضرب الأمثال بالأشياء الحقيرة.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فَيَسْخرون ويقولون: ما مراد الله مِن ضَرْب المثل بهذه الحشرات الحقيرة؟ ويجيبهم"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "وكأن في هذا, جوابا لمن أنكر ضرب الأمثال في الأشياء الحقيرة، واعترض على الله في"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 27,
+              "text": "بِهَـٰذَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بهذا المثل المحتقر عندهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 28,
+              "text": "مَثَلًۭا ۘ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "تمييز منصوب",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 29,
+              "text": "يُضِلُّ",
+              "focus": true,
+              "role": "other",
+              "motif": "book_guidance",
+              "simple": "يصرف عن الحق ويخذل من تكبر واستهزأ بالأمثال القرآنية.",
+              "deep": "الإضلال خذلان إلهي عادل؛ يترك المعاند لنفسه وهواه جزاء تكذيبه، فلا يزداد بسماع الآيات إلا عماية وضلالاً.",
+              "gloss": null,
+              "analogy": "كمن يطفئ مصباح الطريق بيده متعمداً فيسقط في حفرة مظلمة.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ويجيبهم الله بأن المراد هو الاختبار، وتمييز المؤمن من الكافر; لذلك يصرف الله"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى، كما اقتضت حكمته وفضله هداية من"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 30,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بسبب هذا المثل وتكذيبهم به",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 31,
+              "text": "كَثِيرًۭا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "عدداً كثيراً من المكذبين الفاسقين",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 32,
+              "text": "وَيَهْدِى",
+              "focus": true,
+              "role": "other",
+              "motif": "guidance_beacon",
+              "simple": "ويوفق بنور الأمثال وبراهينها أهل الإيمان واليقين.",
+              "deep": "الهداية توفيق الله ومعونته للمصدق؛ يزداد إيماناً وتدبراً لبديع صنع ربه وحكمته في كل آية ومثل.",
+              "gloss": null,
+              "analogy": "كبزوغ فجر مشرق يبدد كل حيرة ويكشف معالم الطريق الآمن بوضوح.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:26",
+                  "excerpt": "الأمثال صغيرها وكبيرها يؤمن بها المؤمنون ويعلمون أنها الحق من ربهم ، ويهديهم"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "ويوفق به غيرهم إلى مزيد من الإيمان والهداية. والله تعالى لا يظلم أحدًا; لأنه لا"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 33,
+              "text": "بِهِۦ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بالمثل وتدبر حكمته",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 34,
+              "text": "كَثِيرًۭا ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "جمعاً غفيراً من المؤمنين الصادقين",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 35,
+              "text": "وَمَا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "واو الاستئناف وما النافية تمهيداً للحصر",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 36,
+              "text": "يُضِلُّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "يصرف عن التوفيق",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 37,
+              "text": "بِهِۦٓ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بهذا المثل والقرآن",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 38,
+              "text": "إِلَّا",
+              "focus": true,
+              "role": "استثناء",
+              "motif": "diverging_paths",
+              "simple": "أداة حصر تفيد قصر الإضلال على الخارجين عن طاعة الله باختيارهم.",
+              "deep": "أسلوب قصر واستثناء مفرغ يحصر الإضلال في الفاسقين المتمردين، عدلاً من الله لأنه لا يظلم الناس شيئاً.",
+              "gloss": null,
+              "analogy": "كباب محكم يغلق عن النجاة في وجه من أبى الدخول واختار البقاء في العراء المهلك.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى، كما اقتضت حكمته وفضله هداية من"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لأنه لا يَصْرِف عن الحق إلا الخارجين عن"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 39,
+              "text": "ٱلْفَـٰسِقِينَ",
+              "focus": true,
+              "role": "تعريف",
+              "motif": "guidance_beacon",
+              "simple": "الخارجين عن طاعة الله ورسله المتمردين على أوامره ونواهيه.",
+              "deep": "الفسق هو الخروج عن الطاعة؛ فسقوا بنقض العهود وقطع الأرحام والإفساد، فجازاهم الله بالحرمان من نور الهداية.",
+              "gloss": null,
+              "analogy": "كثمرة رطبة فسقت فخرجت عن قشرتها ففسدت وتلوثت بالعطب.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:26",
+                  "excerpt": "والفسق نوعان: نوع مخرج من الدين، وهو الفسق المقتضي للخروج من الإيمان; كالمذكور"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:26",
+                  "excerpt": "لأنه لا يَصْرِف عن الحق إلا الخارجين عن"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 27,
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "role": "تعريف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "اسم موصول نعت للفاسقين لبيان قبائح صفاتهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "يَنقُضُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "people_many",
+              "simple": "ينكثون ويفسخون عهود الله المؤكدة بعد إبرامها وتوثيقها.",
+              "deep": "النقض إفساد ما أُبرم من العقد؛ ينكثون ميثاق التوحيد وأوامر الرسل بعد توكيدها بالحجج والبراهين.",
+              "gloss": null,
+              "analogy": "كمن يحل خيوط حبل وثيق محكم الفتل طاقة طاقة حتى يعود مفرداً ضعيفاً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "القرطبي",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:27",
+                  "excerpt": "النقض : إفساد ما أبرمته من بناء أو حبل أو عهد . والنقاضة ما نقض من حبل الشعر ."
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "عَهْدَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "وصية الله وميثاقه المأخوذ بالتوحيد والاتباع",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "ٱللَّهِ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "عهد الله الأعظم بالتوحيد والطاعة وإتباع رسله وكتبه.",
+              "deep": "إضافة العهد إلى الله لتعظيم شأنه وإيجاب الوفاء به؛ فمن نقض عهد ربه فقد باء بأعظم الإثم والخسران.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:27",
+                  "excerpt": "هو وصية الله إلى خلقه, وأمره إياهم بما أمرهم به من طاعته, ونهيه إياهم عما نهاهم"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "وهذا يعم العهد الذي بينهم وبينه والذي بينهم وبين عباده الذي أكده عليهم"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مِنۢ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "من",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "بَعْدِ",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بعد إحكامه وتوكيده",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "مِيثَـٰقِهِۦ",
+              "focus": true,
+              "role": "other",
+              "motif": "dua_hands_ascend",
+              "simple": "توكيده وتشديده بالرسل والكتب والعقول والفطرة السليمة.",
+              "deep": "الميثاق العهد الموثق المغلظ؛ نكثوه بعد أن أقام الله عليهم الحجج القاطعة وأخذ عليهم العهود بالانقياد لطاعته.",
+              "gloss": null,
+              "analogy": "كعقد رسمي ممهور بالأختام والتواقيع والشهود يُمزقه الخائن جهاراً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "الذي أكده عليهم بالمواثيق الثقيلة والإلزامات، فلا يبالون بتلك المواثيق; بل"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "وَيَقْطَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "heart_faith",
+              "simple": "يفصلون ويقطعون ما أوجب الله وصله من الأرحام وحقوق المؤمنين.",
+              "deep": "القطع ضد الوصل؛ يعمدون إلى تفريق ما أمر الله بجمعه من صلة القرابات، والتآلف بين المؤمنين، وموالاة الرسل.",
+              "gloss": null,
+              "analogy": "كمن يقطع شبكة إمدادات المياه والكهرباء عن أحياء سكنية متآخية.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "مَآ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "الذي",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "أَمَرَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أوجب وحث عليه",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ٱللَّهُ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "الله الآمر بالصلة والرحمة والموالاة وإصلاح ذات البين.",
+              "deep": "لفظ الجلالة؛ أمر الله وحكمه حق لازم، وقطيعة ما أمر بوصله مروق صريح وتعدٍّ على حدوده.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:27",
+                  "excerpt": "هو وصية الله إلى خلقه, وأمره إياهم بما أمرهم به من طاعته, ونهيه إياهم عما نهاهم"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "بِهِۦٓ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "بوصله",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "أَن",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أن المصدرية في موضع بدل",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "يُوصَلَ",
+              "focus": true,
+              "role": "other",
+              "motif": "kursi_throne",
+              "simple": "أن يتصل بالإيمان وصلة الأرحام وموالاة الصالحين والإحسان.",
+              "deep": "أمر الله بوصل حبل التوحيد، وموالاة الرسل والمؤمنين، وصلة الرحم والإحسان إلى الخلق، فعكس الفاسقون ذلك وقطعوه.",
+              "gloss": null,
+              "analogy": "كجسور المحبة والقرابة التي تصل القلوب وتشد بنيان المجتمع.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:27",
+                  "excerpt": "المراد به صلة الأرحام والقرابات ، كما فسره قتادة كقوله تعالى : ( فهل عسيتم إن"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "وَيُفْسِدُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "people_many",
+              "simple": "يسعون بالشر والكفر والمعاصي وصد الناس عن سبيل الله.",
+              "deep": "الإفساد في الأرض يكون بالكفر، والدعوة إلى الضلال، وإثارة الفتن، وقطع الأرحام، وسفك الدماء بغير حق.",
+              "gloss": null,
+              "analogy": "كمن يزرع الأشواك والألغام في طريق آمن يسلكه المشاة الآمنون.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "معتاضين عنها بالفسق والقطيعة; والعمل بالمعاصي; وهو: الإفساد في الأرض. فـ {"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "فِى",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "في",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "ٱلْأَرْضِ ۚ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "أرض الله",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "اسم إشارة للبعيد لبيان سقوط منزلتهم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "هُمُ",
+              "focus": true,
+              "role": "حصر",
+              "motif": "balance_to_zero",
+              "simple": "ضمير فصل يفيد حصر الخسران الكامل في هؤلاء الفاسقين.",
+              "deep": "قصر الخسارة المطلقة عليهم؛ لأنهم فوتوا على أنفسهم نعيم الأبد ورضوان الله، واستبدلوا به العذاب المقيم.",
+              "gloss": null,
+              "analogy": "كحصر صفة الإفلاس التام في تاجر غرق أسطوله كله وبقي مديناً لا يملك شيئاً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "أولئك هم الخاسرون في الدنيا"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "فحصر الخسارة فيهم; لأن خسرانهم عام في كل أحوالهم; ليس لهم نوع من الربح؛ لأن كل"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 20,
+              "text": "ٱلْخَـٰسِرُونَ",
+              "focus": true,
+              "role": "تعريف",
+              "motif": "balance_to_zero",
+              "simple": "الهالكون المحرومون من كل خير وفلاح في دنياهم وأخراهم.",
+              "deep": "تعريف الخاسرين بلام الجنس للدلالة على استغراق الخسارة؛ خسروا الإيمان، والأنفس، والجنة، واستحقوا سخط الجبار.",
+              "gloss": null,
+              "analogy": "كمن خسر في رحلته الزاد والراحلة والوجهة ووقع أسيراً في قبضة أعدائه.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:27",
+                  "excerpt": "فحصر الخسارة فيهم; لأن خسرانهم عام في كل أحوالهم; ليس لهم نوع من الربح؛ لأن كل"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:27",
+                  "excerpt": "أولئك هم الخاسرون في الدنيا"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 28,
+          "words": [
+            {
+              "i": 1,
+              "text": "كَيْفَ",
+              "focus": true,
+              "role": "other",
+              "motif": "covenant_scroll",
+              "simple": "استفهام تعجب وتوبيخ وإنكار لعظيم كفرهم وسفه عقولهم.",
+              "deep": "استفهام إنكاري تعجيبي؛ كيف يقع منكم الكفر والبرهان القاطع على قدرة الله ووحدانيته قائم ومشهود في أنفسكم؟",
+              "gloss": null,
+              "analogy": "كمن يتعجب ممن يرى الشمس بازغة في كبد السماء ثم ينكر وجود النهار.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "هذا استفهام بمعنى التعجب والتوبيخ والإنكار، أي: كيف يحصل منكم الكفر بالله; الذي"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "تَكْفُرُونَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "تجحدون وتشركون به غيره في العبادة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "بِٱللَّهِ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "divine_name_glow",
+              "simple": "بالله الواحد الأحد، واهب الحياة ومقدر الموت والنشور.",
+              "deep": "لفظ الجلالة؛ الكفر بالخالق الذي أوجد الإنسان بعد العدم وأحاطه بنعمه أقبح أنواع الجحود والظلم.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول تعالى محتجا على وجوده وقدرته ، وأنه الخالق المتصرف في عباده : ( كيف تكفرون"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "وَكُنتُمْ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "واو الحال مع كان",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "أَمْوَٰتًۭا",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "عدماً لا وجود لكم في أصلاب آبائكم وتراب الأرض.",
+              "deep": "الموتة الأولى؛ كنتم عدماً لا ذكر لكم ولا أرواح فيكم، نطفاً وتراباً هامداً قبل نفخ الروح.",
+              "gloss": null,
+              "analogy": "كحبة قمح جافة ساكنة في التراب لا نبض فيها ولا حياة قبل نزول الماء.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "وكنتم أمواتا فأحياكم ) أي : قد كنتم عدما فأخرجكم إلى الوجود ، كما قال تعالى : ("
+                },
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول: لم تكونوا شيئًا فخلقكم، ثم يميتكم، ثم يحييكم يومَ القيامة.577- حدثنا محمد"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فَأَحْيَـٰكُمْ ۖ",
+              "focus": true,
+              "role": "other",
+              "motif": "ascension_light",
+              "simple": "فنفخ فيكم الروح وأوجدكم أحياء تسمعون وتبصرون في الدنيا.",
+              "deep": "الإحياء الأول؛ خلقكم بشراً سوياً وأفاض عليكم الحياة والحواس والمدارك لتنتفعوا وتعقلوا وتعبدوه.",
+              "gloss": null,
+              "analogy": "كانبثاق فجر الحياة في كائن حي يرى النور لأول مرة في الوجود.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:28",
+                  "excerpt": "وكنتم أمواتا فأحياكم ) أي : قد كنتم عدما فأخرجكم إلى الوجود ، كما قال تعالى : ("
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "عطف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف عطف يفيد التراخي والترتيب",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "يُمِيتُكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "pure_olive_branch",
+              "simple": "يقبض أرواحكم عند انقضاء آجالكم المحددة في دار الدنيا.",
+              "deep": "الموتة الثانية؛ إنهاء الحياة الدنيوية وصيرورة الجسد إلى التراب والبرزخ، ولا راد لقضائه وأجله.",
+              "gloss": null,
+              "analogy": "كإسدال الستار على مسرح العمل بعد انقضاء الوقت المخصص له.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يميتكم بعد انقضاء آجالكم التي حددها لكم، ثم يعيدكم أحياء يوم البعث، ثم إليه"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يميتكم عند استكمال آجالكم; ويجازيكم في القبور; ثم يحييكم بعد البعث والنشور;"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "عطف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف عطف للتراخي",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "يُحْيِيكُمْ",
+              "focus": true,
+              "role": "other",
+              "motif": "justice_scale",
+              "simple": "يبعثكم أحياء من قبوركم يوم القيامة للحساب والجزاء الأوفى.",
+              "deep": "الإحياء الثاني؛ البعث بعد الموت؛ فمن قدر على الإنشاء الأول من غير مثال سابق، فالإعادة عليه أهون في القياس العقلي.",
+              "gloss": null,
+              "analogy": "كإحياء الأرض الهامدة بوابل الغيث فتخرج زرعها أخضر نضراً.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب"
+                },
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:28",
+                  "excerpt": "يقول: لم تكونوا شيئًا فخلقكم، ثم يميتكم، ثم يحييكم يومَ القيامة.577- حدثنا محمد"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "عطف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف عطف",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "إِلَيْهِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "إلى الله وحده للحساب",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "تُرْجَعُونَ",
+              "focus": true,
+              "role": "other",
+              "motif": "hereafter_horizon",
+              "simple": "تصيرون إلى حكمه وقضائه ليجازي كل إنسان بما قدمت يداه.",
+              "deep": "الرجوع الحتمي إلى الله؛ ليوفي المحسن إحسانه ويجازي المسيء بعدله، فلا يظلم ربك أحداً.",
+              "gloss": null,
+              "analogy": "كمسافرين تفرقت بهم السبل لكن محطتهم النهائية واحدة لا محيد عنها.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:28",
+                  "excerpt": "ثم إليه ترجعون; فيجازيكم الجزاء الأوفى، فإذا كنتم في تصرفه; وتدبيره; وبره; وتحت"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        },
+        {
+          "ayah": 29,
+          "words": [
+            {
+              "i": 1,
+              "text": "هُوَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "ضمير منفصل للمبتدأ، أي الله المتفرد بالخلق",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 2,
+              "text": "ٱلَّذِى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "اسم موصول في محل رفع خبر",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 3,
+              "text": "خَلَقَ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "أوجد وابتدع وسخر لمنافعكم ومعايشكم كل ما في الأرض.",
+              "deep": "الامتنان بالخلق؛ خلق كل ما على وجه الأرض رحمة وبراً بالإنسان، ودليل على أن الأصل في المنافع الطهارة والإباحة.",
+              "gloss": null,
+              "analogy": "كقصر عظيم جهزه صاحبه بكل الأثاث والمرافق لراحة ساكنه وكرامته.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:29",
+                  "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي"
+                },
+                {
+                  "book": "القرطبي",
+                  "tafsir_id": 90,
+                  "ayah_ref": "2:29",
+                  "excerpt": "الأولى : \" خلق \" معناه اخترع وأوجد بعد العدم . وقد يقال في الإنسان : \" خلق \""
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 4,
+              "text": "لَكُم",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "لمنافعكم ومصالحكم معشر بني آدم",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 5,
+              "text": "مَّا",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "الذي كائناً ما كان",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 6,
+              "text": "فِى",
+              "focus": false,
+              "role": "ظرفية",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "في",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 7,
+              "text": "ٱلْأَرْضِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "الأرض بما فيها من نبات ومعادن ومياه وحيوان",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 8,
+              "text": "جَمِيعًۭا",
+              "focus": true,
+              "role": "توكيد",
+              "motif": "creation_many",
+              "simple": "توكيد شمول واستيعاب لجميع خيرات الأرض ومنافعها للإنسان.",
+              "deep": "سخر للإنسان كل ما في الأرض بلا استثناء لتسخيره في عمارة الكون وعبادة ربه وحده.",
+              "gloss": null,
+              "analogy": "كمائدة حافلة تشمل كل أصناف الطيبات أُبيحت للضيف بأكملها.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "الطبري",
+                  "tafsir_id": 15,
+                  "ayah_ref": "2:29",
+                  "excerpt": "نَعَمْ والله سخر لكم ما في الأرض (100) .القول في تأويل قوله تعالى:  ثُمَّ"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 9,
+              "text": "ثُمَّ",
+              "focus": false,
+              "role": "عطف",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "حرف عطف وتراخٍ في الإخبار",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 10,
+              "text": "ٱسْتَوَىٰٓ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "قصد وعلا وارتفع إلى خلق السماء كما يليق بجلاله وعظمته.",
+              "deep": "استواء يليق بجلاله تعالى بلا تكييف ولا تمثيل؛ قصد إلى خلق السماء وهي دخان فأحكم بناءها وسواها بقدرته.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 11,
+              "text": "إِلَى",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "إلى لتضمين معنى القصد والإقبال",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 12,
+              "text": "ٱلسَّمَآءِ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "جهة العلو التي كانت دخاناً",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 13,
+              "text": "فَسَوَّىٰهُنَّ",
+              "focus": true,
+              "role": "other",
+              "motif": "creation_many",
+              "simple": "أحكم خلقهن وعدلهن وأتم بناءهن بإتقان متناهٍ بلا عيب ولا فطور.",
+              "deep": "التسوية إتمام الخلق وتعديله؛ جعلهن سبع سموات متماسكة محكمة البناء لا انشقاق فيها ولا تفاوت.",
+              "gloss": null,
+              "analogy": "كبناء معماري متقن الأبعاد خالٍ من أي خلل أو تصدع.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 14,
+              "text": "سَبْعَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "عدد السموات المخلوقة طباقاً",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 15,
+              "text": "سَمَـٰوَٰتٍۢ ۚ",
+              "focus": true,
+              "role": "other",
+              "motif": "time_oath",
+              "simple": "سبع سماوات طباقاً متماسكة متناسقة في غاية العظمة والاتساع.",
+              "deep": "خلق السموات السبع برهان باهر على سعة ملكه وجبروته وعظمته التي تخضع لها الرقاب.",
+              "gloss": null,
+              "analogy": "كقباب كونية عظيمة تتدرج في الاتساع والجمال والنور.",
+              "analogy_editorial": true,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:29",
+                  "excerpt": "أي : قصد إلى السماء ، والاستواء هاهنا تضمن معنى القصد والإقبال ؛ لأنه عدي بإلى"
+                }
+              ],
+              "interpretations": []
+            },
+            {
+              "i": 16,
+              "text": "وَهُوَ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "واو الاستئناف مع ضمير الجلالة",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 17,
+              "text": "بِكُلِّ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "لفظ عموم وشمول",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 18,
+              "text": "شَىْءٍ",
+              "focus": false,
+              "role": "other",
+              "motif": null,
+              "simple": null,
+              "deep": null,
+              "gloss": "من خلقه ومقدوراته",
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [],
+              "interpretations": []
+            },
+            {
+              "i": 19,
+              "text": "عَلِيمٌۭ",
+              "focus": true,
+              "role": "اسم من أسماء الله",
+              "motif": "blessing_rain",
+              "simple": "اسم من أسماء الله الحسنى، أحاط علمه بكل دقيق وجليل في الكون.",
+              "deep": "العليم؛ تام العلم الذي يعلم السر وأخفى، لا يعزب عنه مثقال ذرة في السموات ولا في الأرض، وهو المحيط بكل شيء.",
+              "gloss": null,
+              "analogy": null,
+              "analogy_editorial": false,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:29",
+                  "excerpt": "وهو بكل شيء عليم. فعِلْمُه -سبحانه- محيط بجميع ما"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:29",
+                  "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي"
+                }
+              ],
+              "interpretations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "insect_mosquito_or_spider",
+      "label_ar": "البعوضة أو الحشرة الدقيقة",
+      "opens": {
+        "surah": 2,
+        "ayah": 26
+      },
+      "why": "ضرب الله المثل بالبعوضة لبيان عظيم حكمته وإعجازه في أدق خلقه وتحدياً لمن استكبر عن تدبر آياته.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:26",
+          "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق، وكأن في هذا,"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:26",
+          "excerpt": "إن الله تعالى لا يستحيي من الحق أن يذكر شيئًا ما، قلَّ أو كثر، ولو كان تمثيلا"
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "tombstone_or_shroud",
+      "label_ar": "القبر أو مشهد تذكر الموت",
+      "opens": {
+        "surah": 2,
+        "ayah": 28
+      },
+      "why": "أطوار الحياة والموت: الإيجاد بعد العدم ثم الإماتة ثم الإحياء للحساب يوم القيامة برهان على قدرة الله.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:28",
+          "excerpt": "فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:28",
+          "excerpt": "ثم يميتكم عند استكمال آجالكم; ويجازيكم في القبور; ثم يحييكم بعد البعث والنشور;"
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "night_sky_seven_heavens",
+      "label_ar": "السماء المرصعة بالنجوم أو الأفق الكوني",
+      "opens": {
+        "surah": 2,
+        "ayah": 29
+      },
+      "why": "تسوية السموات السبع الطباق وإحكام بنائها وخلق ما في الأرض جميعاً دليل على كمال القدرة والعلم المحيط.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:29",
+          "excerpt": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:29",
+          "excerpt": "خلق لكم, برا بكم ورحمة, جميع ما على الأرض, للانتفاع والاستمتاع والاعتبار. وفي"
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "في الآية 2:26 بين المفسرون سبب نزولها في رد اعتراض المشركين والمنافقين على ضرب الأمثال بالأشياء الحقيرة كالذباب والعنكبوت والبعوضة.",
+    "في الآية 2:28 وثق المفسرون الموتتين والحياتين: موتى في أصلاب الآباء قبل النفخ، ثم أحياء في الدنيا، ثم أموات في القبور، ثم أحياء يوم البعث والنشور."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}

@@ -1,0 +1,1424 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "124-128"
+  },
+  "verses": [
+    {
+      "ayah": 124,
+      "words": [
+        {
+          "i": 1,
+          "text": "۞ وَإِذِ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "واذكر حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ٱبْتَلَىٰٓ",
+          "role": "other",
+          "focus": true,
+          "simple": "اختبر وامتحن الله نبيه إبراهيم بالتكاليف.",
+          "deep": "الابتلاء الإلهي للخليل عليه السلام بالأوامر والنواهي ليتبين ثباته وصدقه وترتفع درجته.",
+          "interpretations": [],
+          "motif": "pure_olive_branch",
+          "analogy": "كفحص واختبار دقيق لاجتياز رتبة القيادة العليا.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:124",
+              "excerpt": "أن الله ابتلاه وامتحنه بكلمات, أي: بأوامر ونواهٍ, كما هي عادة الله في ابتلائه لعباده"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "خليل الرحمن عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَبُّهُۥ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "خالقه وسيده ومربيه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "بِكَلِمَـٰتٍۢ",
+          "role": "تنكير للتنويع",
+          "focus": true,
+          "simple": "بأوامر وشرائع وتكاليف محددة أوحاها الله إليه.",
+          "deep": "تنكير الكلمات للتنويع والتعظيم؛ شملت شرائع الإسلام وسنن الفطرة ومناسك الحج فاختبره بها ربه.",
+          "interpretations": [
+            {
+              "view": "اختبره بكلمات أوحاهن إليه وأمره بالعمل بهن",
+              "scholar": "الطبري",
+              "source_book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:124",
+              "excerpt": "والصواب من القول في ذلك عندنا أن يقال: إن الله عز وجل أخبر عباده أنه اختبر إبراهيم خليله بكلمات أوحاهن إليه, وأمره أن يعمل بهن فأتمهن"
+            }
+          ],
+          "motif": "four_pillars",
+          "analogy": "كبنود عهد وميثاق دقيق أداه القائد حرفاً بحرف.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:124",
+              "excerpt": "والصواب من القول في ذلك عندنا أن يقال: إن الله عز وجل أخبر عباده أنه اختبر إبراهيم خليله بكلمات أوحاهن إليه, وأمره أن يعمل بهن فأتمهن"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "فَأَتَمَّهُنَّ ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "فقام بها وأداها على أكمل وجه وأتمه.",
+          "deep": "الفاء للتعقيب، وبيان كمال وفاء إبراهيم وتطبيقه لجميع التكاليف دون تقصير فاستحق الإمامة.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كإنجاز كامل للمهمة بلا أي نقص أو تراجع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:124",
+              "excerpt": "واذكر -أيها النبي- حين اختبر الله إبراهيم بما شرع له من تكاليف، فأدَّاها وقام بها خير قيام"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "قال الله تعالى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "إِنِّى",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إني",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "جَاعِلُكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "مصيِّرك ومعطيك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "لِلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "للبشرية جمعاء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "إِمَامًۭا ۖ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "قدوة يُقتدى بك في التوحيد والهدى.",
+          "deep": "تنكير للتعظيم؛ جزاء إتمام التكاليف أن صار إبراهيم عليه السلام إماماً وقدوة للأمم في دين التوحيد.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كمنارة يهتدي بها السائرون في دروب الظلام.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:124",
+              "excerpt": "قال الله له: إني جاعلك قدوة للناس"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "قال إبراهيم رجاءً ودعاءً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "وَمِن",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "واجعل من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "ذُرِّيَّتِى ۖ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "نسلي وأولادي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أجابه الله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "لَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "لا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "يَنَالُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يصيب أو ينال",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "عَهْدِى",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "إمامتي وعهدي في الدين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "ٱلظَّـٰلِمِينَ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "لا ينال عهد الإمامة في الدين من كان ظالماً أو مشركاً.",
+          "deep": "قاعدة شرعية حاسمة: الإمامة في الدين لا تُنال بالوراثة ولا بالنسب المجرد، وإنما تُحرم على الظالمين.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "كاستبعاد غير المؤهل أخلاقياً وعملياً من مناصب الأمانة والقيادة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:124",
+              "excerpt": "فأجابه الله سبحانه أنه لا تحصل للظالمين الإمامةُ في الدين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 125,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "واذكر حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "جَعَلْنَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "صيّرنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْبَيْتَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الكعبة والبيت الحرام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "مَثَابَةًۭ",
+          "role": "تنكير للتعظيم",
+          "focus": true,
+          "simple": "مرجعاً يثوب إليه الناس ويعودون ولا يشبعون منه.",
+          "deep": "مصدر ميمي مشتق من الثَّوْب؛ أي يرجعون إليه كل عام لحصول منافعهم ومغفرة ذنوبهم فلا يقضون منه وطراً.",
+          "interpretations": [],
+          "motif": "people_many",
+          "analogy": "كالينبوع العذب الذي يتردد عليه العطشى مراراً دون أن يملوا منه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:125",
+              "excerpt": "أي: مرجعا يثوبون إليه, لحصول منافعهم الدينية والدنيوية, يترددون إليه, ولا يقضون منه وطرا"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "لِّلنَّاسِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "للبشر جميعاً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "وَأَمْنًۭا",
+          "role": "عطف",
+          "focus": true,
+          "simple": "حرماً آمناً لا يُسفك فيه دم ولا يُخاف فيه أحد.",
+          "deep": "عطف الأمن على المثابة؛ جعل الله الحرم ملاذاً آمناً لكل قاصد حتى الحيوان والجماد حماية وتعظيماً.",
+          "interpretations": [],
+          "motif": "lock",
+          "analogy": "كدرع أمان وحصن سلام يضع عنده الجميع أسلحتهم ومخاوفهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:125",
+              "excerpt": "واذكر -أيها النبي- حين جعلنا الكعبة مرجعًا للناس، يأتونه، ثم يرجعون إلى أهليهم، ثم يعودون إليه"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "text": "وَٱتَّخِذُوا۟",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر بجعل مقام إبراهيم مكاناً للصلاة.",
+          "deep": "أمر تشريعي للمؤمنين باتخاذ موضع حجر إبراهيم مصلى، لاسيما ركعتي الطواف اقتداءً بسنة الخليل.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "كأمر باتباع خطى الأوائل الصالحين في نفس موقع قيامهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:125",
+              "excerpt": "وقلنا: اتخِذوا من مقام إبراهيم مكانًا للصلاة فيه، وهو الحجر الذي وقف عليه إبراهيم عند بنائه الكعبة"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "مِن",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مَّقَامِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "موضع وقوف",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "بيان",
+          "focus": false,
+          "gloss": "الخليل عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مُصَلًّۭى ۖ",
+          "role": "other",
+          "focus": true,
+          "simple": "مكاناً وموضعاً لأداء الصلاة.",
+          "deep": "تخصيص موضع مقام إبراهيم ليكون مكاناً مشهوداً للصلاة تقرباً إلى الله وتذكيراً بآثار إمامة إبراهيم.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:125",
+              "excerpt": "وقلنا: اتخِذوا من مقام إبراهيم مكانًا للصلاة فيه، وهو الحجر الذي وقف عليه إبراهيم عند بنائه الكعبة"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَعَهِدْنَآ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وأوحينا وأمرنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "إِلَىٰٓ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "إِبْرَٰهِـۧمَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إبراهيم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "وَإِسْمَـٰعِيلَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وابنه إسماعيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "أَن",
+          "role": "بيان",
+          "focus": false,
+          "gloss": "بأن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "طَهِّرَا",
+          "role": "أمر",
+          "focus": true,
+          "simple": "طهّرا بيتي الحرام من الشرك والأوثان والأقذار.",
+          "deep": "أمر مباشر لخليل الله وابنه بتطهير البيت الحسي والمعنوي ليكون خالصاً لعبادة الموحدين.",
+          "interpretations": [],
+          "motif": "justice_scale",
+          "analogy": "كتطهير وتجهيز الملاذ الأقدس قبل استقبال الوفود الكريمة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:125",
+              "excerpt": "وأوحينا إلى إبراهيم وابنه إسماعيل: أن طهِّرا بيتي من كل رجس ودنس; للمتعبدين فيه بالطواف حول الكعبة"
+            }
+          ]
+        },
+        {
+          "i": 18,
+          "text": "بَيْتِىَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "الكعبة المشرفة شرفها الله بإضافتها إليه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "لِلطَّآئِفِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "للطائفين حوله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "وَٱلْعَـٰكِفِينَ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "والملازمين المعتكفين فيه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "وَٱلرُّكَّعِ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "والراكعين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "ٱلسُّجُودِ",
+          "role": "صفة",
+          "focus": false,
+          "gloss": "الساجدين في صلاتهم لله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 126,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "واذكر حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "قال",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "إِبْرَٰهِـۧمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إبراهيم عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "رَبِّ",
+          "role": "نداء",
+          "focus": false,
+          "gloss": "يا ربي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱجْعَلْ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "دعاء وتضرع بأن يصيّر هذا المكان بلداً آمناً.",
+          "deep": "صيغة أمر في مقام الدعاء والتضرع؛ سأل إبراهيم ربه أولاً نعمة الأمن لمكة قبل الرزق لعظم خطر الخوف.",
+          "interpretations": [],
+          "motif": "dua_hands_ascend",
+          "analogy": "كطلب إرساء قواعد الأمان أولاً قبل تشييد العمران وتوفير الأرزاق.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:126",
+              "excerpt": "واذكر -أيها النبي- حين قال إبراهيم داعيًا: ربِّ اجعل «مكة» بلدًا آمنًا من الخوف"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "هَـٰذَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "هذا الوادي وهذا المكان",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "بَلَدًا",
+          "role": "تنكير للتعظيم",
+          "focus": false,
+          "gloss": "بلداً عظيماً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "ءَامِنًۭا",
+          "role": "صفة",
+          "focus": true,
+          "simple": "آمناً من الغارات والخوف وسفك الدماء.",
+          "deep": "وصف البلد بالأمن استجابة لدعوة الخليل، فصار حرماً آمناً يُجبى إليه ثمرات كل شيء.",
+          "interpretations": [],
+          "motif": "covenant_scroll",
+          "analogy": "كواحة سلام محصنة وسط صحراء تموج بالاضطرابات.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:126",
+              "excerpt": "واذكر -أيها النبي- حين قال إبراهيم داعيًا: ربِّ اجعل «مكة» بلدًا آمنًا من الخوف"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "وَٱرْزُقْ",
+          "role": "أمر",
+          "focus": false,
+          "gloss": "وأفض على",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "أَهْلَهُۥ",
+          "role": "other",
+          "focus": false,
+          "gloss": "سكانه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "ٱلثَّمَرَٰتِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أنواع الأقوات والفواكه",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "مَنْ",
+          "role": "بدل",
+          "focus": false,
+          "gloss": "خصوصاً من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "ءَامَنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "صدّق وانقاد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "مِنْهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "من أهل هذا البلد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "بِٱللَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الإله الحق المعبود وحده.",
+          "deep": "الإيمان بالله هو شرط الفلاح واستحقاق الكرامة الأخروية وإمامة الدين.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:126",
+              "excerpt": "ثم قيد عليه السلام هذا الدعاء للمؤمنين, تأدبا مع الله, إذ كان دعاؤه الأول, فيه الإطلاق, فجاء الجواب فيه مقيدا بغير الظالم"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "وَٱلْيَوْمِ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "واليوم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "ٱلْـَٔاخِرِ ۖ",
+          "role": "صفة",
+          "focus": false,
+          "gloss": "يوم القيامة والجزاء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "قَالَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "قال الله مبيناً سعة رزقه الدنيوي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "وَمَن",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ومن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "كَفَرَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "جحد وكفر",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "فَأُمَتِّعُهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "أرزقه في الدنيا وأمتعه متاعاً مؤقتاً.",
+          "deep": "بيان أن رزق الدنيا عام للمؤمن والكافر استدراجاً وابتلاءً، بخلاف الإمامة والكرامة الأخروية.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كضيافة عابرة تتاح للمسافر قبل محاسبته على تصرفاته.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:126",
+              "excerpt": "قال الله: ومن كفر منهم فأرزقه في الدنيا وأُمتعه متاعًا قليلا ثم أُلجئُه مرغمًا إلى عذاب النار"
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "text": "قَلِيلًۭا",
+          "role": "صفة",
+          "focus": false,
+          "gloss": "متاعاً زائلاً في عمر الدنيا القصير",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "ثُمَّ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ثم بعد الموت",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "أَضْطَرُّهُۥٓ",
+          "role": "other",
+          "focus": true,
+          "simple": "أُلجئه وأسوقه كرهاً ومرغماً إلى عذاب النار.",
+          "deep": "بيان المصير الحتمي؛ فالكافر يُساق رغماً عنه بعد انقضاء متاع الدنيا إلى عذاب جهنم وبئس المصير.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "كمن يُقاد بالأغلال مرغماً إلى محبسه بعد انتهاء مهلته.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:126",
+              "excerpt": "قال الله: ومن كفر منهم فأرزقه في الدنيا وأُمتعه متاعًا قليلا ثم أُلجئُه مرغمًا إلى عذاب النار"
+            }
+          ]
+        },
+        {
+          "i": 26,
+          "text": "إِلَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "عَذَابِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "عقاب",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 28,
+          "text": "ٱلنَّارِ ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "جهنم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "وَبِئْسَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "وقبح وساء",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 30,
+          "text": "ٱلْمَصِيرُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "المرجع والمآل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 127,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "واذكر حين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "يَرْفَعُ",
+          "role": "other",
+          "focus": true,
+          "simple": "يبني ويشيد ويعلي جدران الكعبة وأساساتها.",
+          "deep": "صيغة المضارع لاستحضار الصورة؛ كان إبراهيم يبني وإسماعيل يناوله الحجارة وهما في غاية الإخلاص والتضرع.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "كصورة حية متجددة للبناء الإيماني الشامخ حجراً بحجر.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:127",
+              "excerpt": "حتى إنهما مع هذا العمل دعوا الله أن يتقبل منهما عملهما, حتى يحصل فيه النفع العميم"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "text": "إِبْرَٰهِـۧمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "خليل الرحمن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْقَوَاعِدَ",
+          "role": "other",
+          "focus": true,
+          "simple": "أسس الكعبة وجدرانها المرفوعة.",
+          "deep": "القواعد جمع قاعدة وهي الأساس والجدران التي يُبنى عليها البيت الحرام ليكون قبلة للمسلمين.",
+          "interpretations": [],
+          "motif": "kaaba_pillars",
+          "analogy": "كالأساسات الراسخة التي تحمي الصرح من الانهيار مهما تقادمت السنين.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:127",
+              "excerpt": "واذكر -أيها النبي- حين رفع إبراهيم وإسماعيل أسس الكعبة، وهما يدعوان الله في خشوع: ربنا تقبل منَّا صالح أعمالنا ودعاءنا"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلْبَيْتِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "البيت الحرام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "وَإِسْمَـٰعِيلُ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وابنه إسماعيل معاوناً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "رَبَّنَا",
+          "role": "نداء",
+          "focus": false,
+          "gloss": "يا ربنا وسيدنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "تَقَبَّلْ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "اقبل منا هذا العمل واجعله خالصاً لوجهك.",
+          "deep": "دعاء بالقبول مع كمال الطاعة وبذل الجهد؛ وهو شأن الصالحين يخشون ألا يُتقبل منهم عملهم.",
+          "interpretations": [],
+          "motif": "time_oath",
+          "analogy": "كتواضع العامل المخلص الذي يقدم أفضل إنجازه راجياً رضى سيده.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:127",
+              "excerpt": "واذكر -أيها النبي- حين رفع إبراهيم وإسماعيل أسس الكعبة، وهما يدعوان الله في خشوع: ربنا تقبل منَّا صالح أعمالنا ودعاءنا"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "مِنَّآ ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "منا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "إِنَّكَ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إنك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "أَنتَ",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "أنت وحدك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱلسَّمِيعُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "السميع لدعائنا وأقوال عباده.",
+          "deep": "اسم من أسماء الله الحسنى؛ يسمع مناجاة الداعين وأقوالهم ولا يخفى عليه صوت.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:127",
+              "excerpt": "إنك أنت السميع لأقوال عبادك، العليم بأحوالهم"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "ٱلْعَلِيمُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "العليم بنياتنا وأفعالنا وسرائرنا.",
+          "deep": "اسم من أسماء الله الحسنى؛ يعلم خفايا الصدور وصدق الإخلاص في العمل والبناء.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:127",
+              "excerpt": "إنك أنت السميع لأقوال عبادك، العليم بأحوالهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 128,
+      "words": [
+        {
+          "i": 1,
+          "text": "رَبَّنَا",
+          "role": "نداء",
+          "focus": false,
+          "gloss": "يا ربنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "وَٱجْعَلْنَا",
+          "role": "أمر",
+          "focus": false,
+          "gloss": "وثبتنا وصيرنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "مُسْلِمَيْنِ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "منقادين خاضعين لأمرك مخلصين في طاعتك.",
+          "deep": "حقيقة الإسلام خضوع القلب وانقياد الجوارح لله سبحانه، ودعوا بالثبات عليه والزيادة فيه.",
+          "interpretations": [],
+          "motif": "prayer_prostration",
+          "analogy": "كالسفينة المطيعة التي تستجيب تماماً لتوجيهات القبطان وسط الأمواج.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:128",
+              "excerpt": "ودعوا لأنفسهما, وذريتهما بالإسلام, الذي حقيقته, خضوع القلب, وانقياده لربه المتضمن لانقياد الجوارح"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "لَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "لك وحدك لا شريك لك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَمِن",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "واجعل من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ذُرِّيَّتِنَآ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "أولادنا ونسلنا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أُمَّةًۭ",
+          "role": "تنكير للتعظيم",
+          "focus": false,
+          "gloss": "جماعة موحدة عظيمة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "مُّسْلِمَةًۭ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "جماعة منقادة لك بالتوحيد والإيمان.",
+          "deep": "سؤال استمرار التوحيد في الذرية؛ فأكرمهما الله ببعثة النبي محمد صلى الله عليه وسلم وأمته المرحومة.",
+          "interpretations": [],
+          "motif": "heart_faith",
+          "analogy": "كشجرة طيبة يتوارث أبناؤها ثمار التوحيد جيلاً بعد جيل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:128",
+              "excerpt": "ربنا واجعلنا ثابتَيْن على الإسلام، منقادَيْن لأحكامك، واجعل من ذريتنا أمة منقادة لك، بالإيمان"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "text": "لَّكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "لك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَأَرِنَا",
+          "role": "أمر",
+          "focus": true,
+          "simple": "علّمنا وبصّرنا معالم عبادتنا وحجنا عياناً.",
+          "deep": "طلب التعليم بالمشاهدة والرؤية ليكون أبلغ في العلم والامتثال، فجاء جبريل فأراهما المناسك.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كالمرشد الخبير الذي يأخذ بيدك ليعلمك الخطوات خطوة بخطوة عملياً.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:128",
+              "excerpt": "أي: عَلِّمْنَاهَا على وجه الإراءة والمشاهدة, ليكون أبلغ"
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "مَنَاسِكَنَا",
+          "role": "other",
+          "focus": true,
+          "simple": "معالم حجنا وأعمال عبادتنا لبيتك.",
+          "deep": "المناسك هي أعمال الحج وشرائع العبادة الخاصة بالبيت الحرام والتقرب إلى الله.",
+          "interpretations": [],
+          "motif": "allah_rope",
+          "analogy": "كالمسارات المحددة بدقة لأداء مراسم الميثاق الإيماني.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:128",
+              "excerpt": "ربنا واجعلنا ثابتَيْن على الإسلام، منقادَيْن لأحكامك، واجعل من ذريتنا أمة منقادة لك، بالإيمان"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "text": "وَتُبْ",
+          "role": "أمر",
+          "focus": false,
+          "gloss": "وتجاوز واغفر",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "عَلَيْنَآ ۖ",
+          "role": "other",
+          "focus": false,
+          "gloss": "علينا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "إِنَّكَ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إنك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "أَنتَ",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "أنت وحدك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 16,
+          "text": "ٱلتَّوَّابُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "كثير التوبة والرجوع بالرحمة على عباده.",
+          "deep": "اسم من أسماء الله الحسنى؛ يقبل توبة التائبين مهما عظمت ذنوبهم ويوفقهم للإنابة.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:128",
+              "excerpt": "إنك أنت كثير التوبة على عبادك، واسع الرحمة بهم"
+            }
+          ]
+        },
+        {
+          "i": 17,
+          "text": "ٱلرَّحِيمُ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "الواسع الرحمة بالمؤمنين.",
+          "deep": "اسم من أسماء الله الحسنى؛ يرحم أولياءه ويعطف عليهم بالمغفرة والنعم الدائمة.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:128",
+              "excerpt": "إنك أنت كثير التوبة على عبادك، واسع الرحمة بهم"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "كيف نال الخليل إبراهيم عليه السلام رتبة الإمامة في العالمين، وهل تُورث هذه الإمامة بالنسب؟",
+    "options": [
+      {
+        "text": "نالها بمجرد النسب الشريف، وتُورث تلقائياً لكل ذريته صالحهم وطالحهم.",
+        "correct": false
+      },
+      {
+        "text": "نالها بإتمام الكلمات والتكاليف الربانية، وقرّر الوحي حرمان الظالمين منها ولو كانوا من نسله.",
+        "correct": true
+      },
+      {
+        "text": "الإمامة كانت مقصورة على بناء الكعبة فقط دون أن يكون لها ارتباط بالدين والشرائع.",
+        "correct": false
+      },
+      {
+        "text": "الرزق والأمان الدنيوي خاص بالمؤمنين فقط ولا يناله أي كافر إطلاقاً.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "افحص الآيات لترى معالم بناء الكعبة، وقاعدة استحقاق الإمامة بالوفاء لا بالنسب، وأدب الخليل في الدعاء.",
+    "inspect": [
+      {
+        "position": 2,
+        "ayah": 124,
+        "word": "ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَـٰتٍۢ",
+        "label": "امتحان الخليل بالتكاليف وأداؤها على التمام لنيل رتبة الإمامة.",
+        "motif": "blessing_rain"
+      },
+      {
+        "position": 19,
+        "ayah": 124,
+        "word": "لَا يَنَالُ عَهْدِى ٱلظَّـٰلِمِينَ",
+        "label": "القاعدة الإلهية الصارمة: الإمامة لا تُنال بالوراثة ولا تُعطى للظالمين.",
+        "motif": "blessing_rain"
+      },
+      {
+        "position": 4,
+        "ayah": 125,
+        "word": "مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا",
+        "label": "تشريف البيت الحرام مرجعاً آمناً وملاذاً مقدساً للمؤمنين.",
+        "motif": "book_guidance"
+      },
+      {
+        "position": 9,
+        "ayah": 127,
+        "word": "رَبَّنَا تَقَبَّلْ مِنَّآ",
+        "label": "تواضع البناة الصالحين ورجاء القبول مع بذل أقصى الجهد في الطاعة.",
+        "motif": "victory_crown"
+      }
+    ],
+    "salvation": {
+      "action": "تحقيق الإخلاص في الطاعة والعمل الصالح، والانقياد لأمر الله، والتواضع بطلب القبول والمغفرة.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:124",
+          "excerpt": "واذكر -أيها النبي- حين اختبر الله إبراهيم بما شرع له من تكاليف، فأدَّاها وقام بها خير قيام"
+        },
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:128",
+          "excerpt": "ودعوا لأنفسهما, وذريتهما بالإسلام, الذي حقيقته, خضوع القلب, وانقياده لربه المتضمن لانقياد الجوارح"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "focus_depth",
+      "trigger": "لَا يَنَالُ عَهْدِى ٱلظَّـٰلِمِينَ",
+      "explanation": "إدراك تجرد معايير الاصطفاء الإلهي عن المحاباة العرقية أو الأنساب المجردة.",
+      "sources": [
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:124",
+          "excerpt": "فأجابه الله سبحانه أنه لا تحصل للظالمين الإمامةُ في الدين"
+        }
+      ]
+    },
+    {
+      "action": "humble_plea",
+      "trigger": "رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "explanation": "استشعار مقام الرجاء والخوف وسؤال الله قبول الطاعات عقب إتمامها.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:127",
+          "excerpt": "حتى إنهما مع هذا العمل دعوا الله أن يتقبل منهما عملهما, حتى يحصل فيه النفع العميم"
+        }
+      ]
+    }
+  ]
+}

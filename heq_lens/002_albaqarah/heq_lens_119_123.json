@@ -1,0 +1,1201 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_at": "2026-11-09",
+  "surah": {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "ayah_range": "119-123"
+  },
+  "verses": [
+    {
+      "ayah": 119,
+      "words": [
+        {
+          "i": 1,
+          "text": "إِنَّآ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "حرف توكيد يثبت صدق رسالة النبي وصحة بعثته بالحق.",
+          "deep": "تصدير الآية بحرف التوكيد 'إنّ' مع نون العظمة لتقرير بعثة النبي صلى الله عليه وسلم بالدين القويم وإزالة أي شك.",
+          "interpretations": [],
+          "motif": "patience_mountain",
+          "analogy": "كخاتم ملكي رسمي يوثق أصل الرسالة وبلاغها القاطع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:119",
+              "excerpt": "وهي ترجع إلى ثلاثة أمور: الأول: في نفس إرساله, والثاني: في سيرته وهديه ودله، والثالث: في معرفة ما جاء به من القرآن والسنة"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "أَرْسَلْنَـٰكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بعثناك رسولاً بالهدى",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "بِٱلْحَقِّ",
+          "role": "بيان",
+          "focus": false,
+          "gloss": "بالدين الحق المؤيد بالحجج",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "بَشِيرًۭا",
+          "role": "صفة",
+          "focus": true,
+          "simple": "مبشراً المؤمنين بالثواب الجزيل والجنة.",
+          "deep": "وظيفة الرسالة الأولى تبشير من آمن واتبع هدي الله بالنعيم المقيم والرضوان.",
+          "interpretations": [],
+          "motif": "paradise_rivers",
+          "analogy": "كرسول يحمل بشارة الفوز والأمان للمسافرين في دروب الخوف.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:119",
+              "excerpt": "بشيرا بالجنة ، ونذيرا من النار"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "وَنَذِيرًۭا ۖ",
+          "role": "عطف",
+          "focus": true,
+          "simple": "محذراً ومخوفاً المعاندين من عذاب الله.",
+          "deep": "عطف الإنذار على التبشير لتحقيق توازن الدعوة بين الترغيب لأهل الطاعة والترهيب لأهل المعصية.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "كجرس إنذار يحذر السائرين قبل الوقوع في الهاوية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:119",
+              "excerpt": "وتخويف المعاندين بما ينتظرهم من عذاب الله، ولست -بعد البلاغ- مسئولا عن كفر مَن كفر بك"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولست",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "تُسْـَٔلُ",
+          "role": "other",
+          "focus": true,
+          "simple": "لست مؤاخذاً بكفر من كفر بعد أن بلّغت الرسالة.",
+          "deep": "نفي للمؤاخذة؛ فمهمة الرسول البلاغ والبيان، وليس عليه إجبار النفوس ولا يُسأل عن مصير الهالكين.",
+          "interpretations": [
+            {
+              "view": "قراءة الجمهور بضم التاء على الخبر (لا تُسأل)",
+              "scholar": "الطبري",
+              "source_book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:119",
+              "excerpt": "بضم \" التاء \" من \" تسأل \"، ورفع \" اللام \" منها على الخبر"
+            }
+          ],
+          "motif": "four_pillars",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:119",
+              "excerpt": "بضم \" التاء \" من \" تسأل \"، ورفع \" اللام \" منها على الخبر"
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "text": "عَنْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عن مصير",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "أَصْحَـٰبِ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "أهل وملازمي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "ٱلْجَحِيمِ",
+          "role": "other",
+          "focus": false,
+          "gloss": "النار الموقدة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 120,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَلَن",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "نفي قاطع ومؤبد لرضاهم إلا بترك الحق واتباع باطلهم.",
+          "deep": "حرف نفي ينصب الفعل ويفيد تأكيد امتناع رضا اليهود والنصارى حتى يترك النبي دينه ويتبع ملتهم.",
+          "interpretations": [],
+          "motif": "book_guidance",
+          "analogy": "كباب موصد بإحكام لا يُفتح بالمساومات ولا بالتنازل عن الثوابت.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ولن ترضى عنك -أيها الرسول- اليهود ولا النصارى إلا إذا تركت دينك واتبعتَ دينهم"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "تَرْضَىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "تقبل وتسكن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "عَنكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عنك أيها الرسول",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "ٱلْيَهُودُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أهل التوراة المبدلون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "ٱلنَّصَـٰرَىٰ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "أهل الإنجيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "حَتَّىٰ",
+          "role": "other",
+          "focus": false,
+          "gloss": "إلى غاية",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "تَتَّبِعَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "تسير على",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "مِلَّتَهُمْ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "دينهم وأهواءهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "قُلْ",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر حاسم بإعلان الحقيقة والتبرؤ من أهوائهم.",
+          "deep": "أمر إلهي بإعلان التوحيد والمفاصلة، فالهدى الحقيقي هو هدى الله ورسالته وحدها.",
+          "interpretations": [],
+          "motif": "say_command",
+          "analogy": "كإعلان الموقف الصريح في مواجهة المساومات العقائدية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "قل لهم: إن دين الإسلام هو الدين الصحيح"
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "text": "إِنَّ",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "إن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "هُدَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "دين ودلالة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "ٱللَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ العلم الأعظم على الإله الحق خالق الهداية.",
+          "deep": "إضافة الهدى إلى اسم الجلالة 'الله' تدل على أنه المصدر الوحيد للحق والصراط المستقيم.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "قل لهم: إن دين الإسلام هو الدين الصحيح"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "text": "هُوَ",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "هو وحده",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْهُدَىٰ ۗ",
+          "role": "حصر",
+          "focus": true,
+          "simple": "حصر الهدى الكامل في دين الإسلام وما عداه ضلال.",
+          "deep": "تعريف الخبر بـ 'ال' مع ضمير الفصل 'هو' يفيد قصر الهدى الحقيقي على دين الله، وأن ما عداه أهواء باطلة.",
+          "interpretations": [],
+          "motif": "diverging_paths",
+          "analogy": "كالطريق المضاء الوحيد وسط ظلمات المسالك المتشعبة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:120",
+              "excerpt": "فهذا فيه النهي العظيم, عن اتباع أهواء اليهود والنصارى"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "وَلَئِنِ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "ولئن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "ٱتَّبَعْتَ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "وافقت وسرت خلف",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "أَهْوَآءَهُم",
+          "role": "other",
+          "focus": false,
+          "gloss": "آراءهم الباطلة ورغباتهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 19,
+          "text": "بَعْدَ",
+          "role": "ظرفية",
+          "focus": false,
+          "gloss": "بعد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 20,
+          "text": "ٱلَّذِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 21,
+          "text": "جَآءَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أتاك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 22,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 23,
+          "text": "ٱلْعِلْمِ ۙ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الوحي واليقين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 24,
+          "text": "مَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "ما",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 25,
+          "text": "لَكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "لك",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 26,
+          "text": "مِنَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "من",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 27,
+          "text": "ٱللَّهِ",
+          "role": "اسم من أسماء الله",
+          "focus": true,
+          "simple": "اسم الجلالة؛ الملك القاهر الذي لا عاصم من بأسه.",
+          "deep": "بيان أنه لا أحد يقدر على دفع عذاب الله إذا خالف العبد أمره واتبع الهوى بعد قيام الحجة.",
+          "interpretations": [],
+          "motif": "divine_name_glow",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ما لك عند الله مِن وليٍّ ينفعك، ولا نصير ينصرك"
+            }
+          ]
+        },
+        {
+          "i": 28,
+          "text": "مِن",
+          "role": "توكيد",
+          "focus": false,
+          "gloss": "من أي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 29,
+          "text": "وَلِىٍّۢ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "لا قريب يتولى حمايتك أو جلب النفع لك.",
+          "deep": "دخول 'من' الاستغراقية لتوكيد النفي القاطع لوجود أي ولي أو نصير يدفع بأس الله.",
+          "interpretations": [],
+          "motif": "seven_ears",
+          "analogy": "كتلاشي كل الدروع والحصون أمام قضاء الله وقدره.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:120",
+              "excerpt": "ما لك عند الله مِن وليٍّ ينفعك، ولا نصير ينصرك"
+            }
+          ]
+        },
+        {
+          "i": 30,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 31,
+          "text": "نَصِيرٍ",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ناصر يدفع عنك العذاب",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 121,
+      "words": [
+        {
+          "i": 1,
+          "text": "ٱلَّذِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "الذين",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 2,
+          "text": "ءَاتَيْنَـٰهُمُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أعطيناهم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱلْكِتَـٰبَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "التوراة والإنجيل",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "يَتْلُونَهُۥ",
+          "role": "other",
+          "focus": true,
+          "simple": "يتبعونه ويعملون بما فيه حق العمل والاتباع.",
+          "deep": "التلاوة هنا فُسرت بالاتباع والعمل بالمحكم والإيمان بالمتشابه، وقيل قراءته دون تحريف.",
+          "interpretations": [
+            {
+              "view": "يتبعونه حق اتباعه ويعملون به",
+              "scholar": "الطبري",
+              "source_book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:121",
+              "excerpt": "والصواب من القول في تأويل ذلك أنه بمعنى: يتبعونه حق اتباعه ، من قول القائل: ما زلت أتلو أثره ، إذا اتبع أثره، (9) لإجماع الحجة من أهل التأويل على أن ذلك تأويله"
+            },
+            {
+              "view": "يقرؤونه كما أنزل ولا يحرفونه",
+              "scholar": "ابن مسعود وجماعة",
+              "source_book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:121",
+              "excerpt": "يحلون حلاله ويحرمون حرامه ، ويقرءونه كما أنـزل"
+            }
+          ],
+          "motif": "book_guidance",
+          "analogy": "كالمسافر الذي يتتبع بدقة أثر الخريطة ليصل إلى وجهته بسلام.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:121",
+              "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "text": "حَقَّ",
+          "role": "توكيد",
+          "focus": true,
+          "simple": "غاية الإتقان والصدق في الاتباع والامتثال.",
+          "deep": "مفعول مطلق مؤكد يبين بلوغ الذروة في التزام أحكام الكتاب دون تحريف أو كتمان.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "كتنفيذ المعايير الصارمة دون أدنى إخلال بأي بند.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:121",
+              "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "text": "تِلَاوَتِهِۦٓ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "اتباعه وقراءته",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "أُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "أولئك المتبعون حقاً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "يُؤْمِنُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يصدقون به وينقادون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "بِهِۦ ۗ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بالكتاب وبمحمد",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "وَمَن",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "ومن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "يَكْفُرْ",
+          "role": "شرط",
+          "focus": false,
+          "gloss": "يجحد ويحرف",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "بِهِۦ",
+          "role": "other",
+          "focus": false,
+          "gloss": "بالكتاب",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 13,
+          "text": "فَأُو۟لَـٰٓئِكَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "فأولئك الجاحدون",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "هُمُ",
+          "role": "حصر",
+          "focus": false,
+          "gloss": "هم خاصة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "ٱلْخَـٰسِرُونَ",
+          "role": "حصر",
+          "focus": true,
+          "simple": "حصر الخسران الكامل والدائم فيمن جحد وكفر.",
+          "deep": "تعريف الخاسرين بـ 'ال' مع ضمير الفصل يفيد أن خسرانهم هو الخسران التام الذي لا ربح بعده.",
+          "interpretations": [],
+          "motif": "balance_to_zero",
+          "analogy": "كتاجر استبدل بضاعته الثمينة بركام لا قيمة له فأفلس بالكامل.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:121",
+              "excerpt": "ومن يكفر به فأولئك هم أشد الناس خسرانًا عند الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah": 122,
+      "words": [
+        {
+          "i": 1,
+          "text": "يَـٰبَنِىٓ",
+          "role": "نداء",
+          "focus": true,
+          "simple": "نداء للتذكير بنسبهم الكريم إلى نبي الله يعقوب.",
+          "deep": "تكرار النداء استعطافاً لهم وتذكيراً بفضل آبائهم الصالحين ليقتدوا بهم في الإيمان والانقياد للحق.",
+          "interpretations": [],
+          "motif": "repentance_dawn",
+          "analogy": "كمن يذكّر الأبناء بمجد والدهم النبيل لينهضوا بمسؤوليتهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:122",
+              "excerpt": "وتذكير منه لهم ما سلف من أياديه إليهم في صنعه بأوائلهم ، استعطافا منه لهم على دينه وتصديق رسوله محمد صلى الله عليه وسلم"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "إِسْرَٰٓءِيلَ",
+          "role": "بيان",
+          "focus": false,
+          "gloss": "يعقوب عليه السلام",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "ٱذْكُرُوا۟",
+          "role": "أمر",
+          "focus": true,
+          "simple": "أمر بتذكر النعم بالقلب وشكرها بالعمل والإيمان.",
+          "deep": "أمر مكرر للتأكيد والحث على شكر نعمة الله واتباع النبي الأمي والتحذير من كتمان صفته.",
+          "interpretations": [],
+          "motif": "praise_gratitude",
+          "analogy": "كنداء مكرر بإلحاح للغافل لينتبه قبل فوات الفرصة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:122",
+              "excerpt": "قد تقدم نظير هذه الآية في صدر السورة ، وكررت هاهنا للتأكيد والحث على اتباع الرسول النبي الأمي"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "text": "نِعْمَتِىَ",
+          "role": "إضافة",
+          "focus": false,
+          "gloss": "إحساني ورعايتي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "ٱلَّتِىٓ",
+          "role": "other",
+          "focus": false,
+          "gloss": "التي",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "أَنْعَمْتُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "تفضلت بها",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "عَلَيْكُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عليكم وعلى آبائكم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "وَأَنِّى",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "وأني",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "فَضَّلْتُكُمْ",
+          "role": "صفة",
+          "focus": true,
+          "simple": "ميزتكم بالنبوة والكتب على أهل زمانكم.",
+          "deep": "تذكير بالتفضيل التاريخي على أمم زمانهم بكثرة الرسل والكتب، ليكون ذلك دافعاً لاتباع الرسول الخاتم.",
+          "interpretations": [],
+          "motif": "pure_olive_branch",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:122",
+              "excerpt": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، وأني فَضَّلتكم على عالَمي زمانكم بكثرة أنبيائكم، وما أُنزل عليهم من الكتب"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "عَلَى",
+          "role": "other",
+          "focus": false,
+          "gloss": "على",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "ٱلْعَـٰلَمِينَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "عالمي زمانكم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    },
+    {
+      "ayah": 123,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَٱتَّقُوا۟",
+          "role": "أمر",
+          "focus": true,
+          "simple": "احذروا واجعلوا بينكم وبين عذاب ذلك اليوم وقاية.",
+          "deep": "أمر بالتقوى والترهيب من أهوال يوم القيامة، وكررت للتأكيد على انقطاع الأنساب والوساطات.",
+          "interpretations": [],
+          "motif": "guidance_beacon",
+          "analogy": "كدرع يحتمي به المرء من ضربات يوم الحساب الشديدة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الطبري",
+              "tafsir_id": 15,
+              "ayah_ref": "2:123",
+              "excerpt": "وهذه الآية ترهيب من الله جل ثناؤه للذين سلفت عظته إياهم بما وعظهم به في الآية قبلها"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "text": "يَوْمًۭا",
+          "role": "تنكير للتعظيم",
+          "focus": false,
+          "gloss": "يوماً هائلاً شديد الهول",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 3,
+          "text": "لَّا",
+          "role": "other",
+          "focus": false,
+          "gloss": "لا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 4,
+          "text": "تَجْزِى",
+          "role": "other",
+          "focus": false,
+          "gloss": "تقضي أو تغني",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 5,
+          "text": "نَفْسٌ",
+          "role": "تنكير للتنويع",
+          "focus": false,
+          "gloss": "أي نفس مؤمنة أو قريبة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 6,
+          "text": "عَن",
+          "role": "other",
+          "focus": false,
+          "gloss": "عن",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 7,
+          "text": "نَّفْسٍۢ",
+          "role": "تنكير للتنويع",
+          "focus": false,
+          "gloss": "نفس مذنبة",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 8,
+          "text": "شَيْـًۭٔا",
+          "role": "تنكير للتنويع",
+          "focus": false,
+          "gloss": "شيئاً ولو كان حقيراً",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 9,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 10,
+          "text": "يُقْبَلُ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يُؤخذ",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 11,
+          "text": "مِنْهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "من تلك النفس",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 12,
+          "text": "عَدْلٌۭ",
+          "role": "تنكير للتنويع",
+          "focus": true,
+          "simple": "فدية وبدل تفتدي به النفس نفسها من النار.",
+          "deep": "العدل هنا الفدية المكافئة، فلا يقبل الله يومئذ أي مال أو بديل لتخليص المذنب من عذاب الآخرة.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "كمحكمة صارمة ترفض الكفالات المالية تماماً ولا تعتمد إلا العمل الشخصي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:123",
+              "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 14,
+          "text": "تَنفَعُهَا",
+          "role": "other",
+          "focus": false,
+          "gloss": "تفيدها",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 15,
+          "text": "شَفَـٰعَةٌۭ",
+          "role": "تنكير للتنويع",
+          "focus": true,
+          "simple": "لا وساطة تدفع عنها العذاب بلا إذن الله.",
+          "deep": "نفي للشفاعة الذاتية التي كان يعول عليها بنو إسرائيل بقرابتهم للأنبياء دون إيمان وعمل صالح.",
+          "interpretations": [],
+          "motif": "warning_flame",
+          "analogy": "كسقوط كل الوساطات حين يقف المتهم منفرداً أمام قاضٍ يعلم السر وأخفى.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:123",
+              "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "text": "وَلَا",
+          "role": "عطف",
+          "focus": false,
+          "gloss": "ولا",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 17,
+          "text": "هُمْ",
+          "role": "other",
+          "focus": false,
+          "gloss": "هم",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        },
+        {
+          "i": 18,
+          "text": "يُنصَرُونَ",
+          "role": "other",
+          "focus": false,
+          "gloss": "يُمنعون بالقوة من عذاب الله",
+          "motif": null,
+          "analogy": null,
+          "analogy_editorial": false
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "هل تكفي مجرد النسبة إلى الأنبياء للنجاة دون اتباع الوحي والعمل الصالح؟",
+    "options": [
+      {
+        "text": "نعم، الانتساب المجرد للأنبياء والصالحين يضمن النجاة والشفاعة يوم القيامة.",
+        "correct": false
+      },
+      {
+        "text": "النجاة تتحقق بمجرد الرضا الشكلي والمهادنة مع أهل الكتاب ولو على حساب الثوابت.",
+        "correct": false
+      },
+      {
+        "text": "لا، النجاة مقرونة باتباع هدى الله وتلاوة كتابه حق تلاوته دون تحريف ولا اتكال على وساطة.",
+        "correct": true
+      },
+      {
+        "text": "الكتب السابقة أُلغيت بالكامل ولم يكن فيها أي مؤمن صادق أبداً.",
+        "correct": false
+      }
+    ],
+    "glasses_line": "افحص الآيات لترى كيف حسم القرآن أن الهدى هدى الله وحده، وأن التلاوة الصادقة تقتضي كمال الاتباع.",
+    "inspect": [
+      {
+        "position": 1,
+        "ayah": 119,
+        "word": "إِنَّآ أَرْسَلْنَـٰكَ بِٱلْحَقِّ",
+        "label": "توكيد أصل الرسالة وبلاغ النبي الخاتم.",
+        "motif": "patience_mountain"
+      },
+      {
+        "position": 10,
+        "ayah": 120,
+        "word": "قُلْ إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ",
+        "label": "إعلان المفاصلة وحصر الهدى الحقيقي في هدى الله.",
+        "motif": "book_guidance"
+      },
+      {
+        "position": 4,
+        "ayah": 121,
+        "word": "يَتْلُونَهُۥ حَقَّ تِلَاوَتِهِۦٓ",
+        "label": "ميزان الإيمان الصادق بالعمل بالمحكم وكمال الاتباع.",
+        "motif": "four_pillars"
+      },
+      {
+        "position": 3,
+        "ayah": 122,
+        "word": "ٱذْكُرُوا۟ نِعْمَتِىَ",
+        "label": "تكرار العظة والتحذير من هول يوم تنقطع فيه الشفاعات الذاتية.",
+        "motif": "repentance_dawn"
+      }
+    ],
+    "salvation": {
+      "action": "الاعتصام بالوحي المنزل وتلاوته حق تلاوته بالعمل الصالح، وعدم الركون إلى الأماني أو الأنساب.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:121",
+          "excerpt": "أي: يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه, ويعملون بمحكمه, ويؤمنون بمتشابهه"
+        },
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:122",
+          "excerpt": "قد تقدم نظير هذه الآية في صدر السورة ، وكررت هاهنا للتأكيد والحث على اتباع الرسول النبي الأمي"
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "action": "look_around",
+      "trigger": "إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ",
+      "explanation": "استشعار مفاصلة الحق وثبات الصراط المستقيم في مواجهة أهواء وضغوط المضلين.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:120",
+          "excerpt": "فهذا فيه النهي العظيم, عن اتباع أهواء اليهود والنصارى"
+        }
+      ]
+    },
+    {
+      "action": "salvation_shield",
+      "trigger": "وَٱتَّقُوا۟ يَوْمًۭا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍۢ شَيْـًۭٔا",
+      "explanation": "التحصن بتقوى الله والعمل الصالح قبل يوم القيامة الذي لا تنفع فيه فدية ولا شفاعة.",
+      "sources": [
+        {
+          "book": "الطبري",
+          "tafsir_id": 15,
+          "ayah_ref": "2:123",
+          "excerpt": "وهذه الآية ترهيب من الله جل ثناؤه للذين سلفت عظته إياهم بما وعظهم به في الآية قبلها"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1868 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "surah": 2,
+  "surah_name": "البقرة",
+  "ayah_range": "30-34",
+  "verses": [
+    {
+      "ayah": 30,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكر حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال تعالى للملائكة مخبراً ومشيراً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "رَبُّكَ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ربك وخالقك ومدبر أمور خلقه بحكمته البالغة.",
+          "deep": "إضافة الرب لكاف الخطاب تشريفاً للنبي ﷺ وتذكيراً بابتداء خلق الإنسان وتدبير الملأ الأعلى.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "يخبر تعالى بامتنانه على بني آدم ، بتنويهه بذكرهم في الملأ الأعلى قبل إيجادهم ، فقال تعالى : ( وإذ قال ربك للملا"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "هذا شروع في ذكر فضل آدم عليه السلام أبي البشر أن الله حين أراد خلقه أخبر الملائكة بذلك, وأن الله مستخلفه في الأرض. فقالت"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "لِلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "للملائكة الكرام الأطهار",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "إِنِّى",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن مع ياء المتكلم سبحانه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "جَاعِلٌۭ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "خالق ومقدّر ومستخلف بحكمتي ومشيئتي.",
+          "deep": "اسم فاعل يفيد التحقيق والثبوت؛ إرادة إلهية جازمة بإنشاء طور جديد من الخلق لعمارة الأرض وإقامة العدل.",
+          "gloss": null,
+          "analogy": "كبناء مهندس حكيم يؤسس مدينة جديدة ويوكل فيها من يدير مرافقها بدقة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ربك للملائكة: إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْ"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "الملائكة بذلك, وأن الله مستخلفه في الأرض. فقالت الملائكة عليهم السلام: { أَت"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "فِى",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْأَرْضِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كوكب الأرض موضع الخلافة والابتلاء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "خَلِيفَةًۭ ۖ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "خليفة يخلف بعضهم بعضاً لعمارتها وتطبيق شرع الله فيها.",
+          "deep": "الخليفة من يخلف غيره؛ إما قوم يخلف بعضهم بعضاً قرناً بعد قرن، أو خليفة لله في إمضاء أوامره وأحكامه بين بريته.",
+          "gloss": null,
+          "analogy": "كأمير يعينه الملك نائباً عنه في إقامة العدل وتدبير شؤون الرعية.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِد"
+            },
+            {
+              "book": "القرطبي",
+              "tafsir_id": 90,
+              "ayah_ref": "2:30",
+              "excerpt": "يقة \" بالقاف . والمعني بالخليفة هنا - في قول ابن مسعود وابن عباس وجميع أهل التأويل - آدم عليه السلام ، وهو خليفة الله في إمضاء أحكامه وأوامره ; لأنه أول رسول إلى الأرض ، كما في"
+            }
+          ],
+          "interpretations": [
+            {
+              "source": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "meaning": "قوم يخلف بعضهم بعضاً لعمارة الأرض",
+              "excerpt": "إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها."
+            },
+            {
+              "source": "تفسير القرطبي",
+              "tafsir_id": 90,
+              "ayah_ref": "2:30",
+              "meaning": "آدم خليفة الله في إمضاء أحكامه وأوامره",
+              "excerpt": "والمعني بالخليفة هنا - في قول ابن مسعود وابن عباس وجميع أهل التأويل - آدم عليه السلام ، وهو خليفة الله في إمضاء أحكامه وأوامره"
+            }
+          ]
+        },
+        {
+          "i": 10,
+          "text": "قَالُوٓا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قالت الملائكة مستفهمين مسترشدين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "أَتَجْعَلُ",
+          "focus": true,
+          "role": "other",
+          "motif": "envy_glance",
+          "simple": "استفهام استعلام وطلب لمعرفة الحكمة، لا اعتراض ولا حسد.",
+          "deep": "الهمزة للاستفهام الاستخباري؛ سألت الملائكة طلباً لكشف حكمة استخلاف بني آدم مع علمهم بما جُبل عليه البشر من هوى وضعف.",
+          "gloss": null,
+          "analogy": "كتلميذ نجيب يسأل أستاذه بأدب عن حكمة تكليف معين ليتعلم سر اختياره.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "راض على الله ، ولا على وجه الحسد لبني آدم ، كما قد يتوهمه بعض المفسرين [ وقد وصفهم الله تعالى بأنهم لا يس"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "عمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْنا ما الحكمة في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في الأرض",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "مَن",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من شأن بعضهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "يُفْسِدُ",
+          "focus": true,
+          "role": "other",
+          "motif": "sirat_path",
+          "simple": "يحدث الفساد بالمعاصي والظلم ومخالفة شرع الله.",
+          "deep": "الإفساد هو خروج النفوس عن الاستقامة باتباع الهوى والشهوات، وإشاعة الخراب والظلم في الأرض بعد إصلاحها.",
+          "gloss": null,
+          "analogy": "كمن يلوث نبع ماء زلالاً يشرب منه أهل القرية فيفسد حياتهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "عليهم السلام: { أَتَجْعَلُ فِيهَا مَنْ يُفْسِدُ فِيهَا } بالمعاصي { وَيَسْفِكُ الدِّمَاءَ } [و]هذا ت"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "فِيهَا",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "في الأرض",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَيَسْفِكُ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "praise_gratitude",
+          "simple": "يصب ويهريق الدماء ظلماً وعدواناً.",
+          "deep": "السفك هو الصب؛ عطف سفك الدماء على الإفساد تخصيص بعد تعميم لبيان فظاعة جريمة القتل وعظم مفسدتها.",
+          "gloss": null,
+          "analogy": "كإشعال نار تدمر بنيان المجتمع وتقضي على أثمن ما فيه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "مَاءَ } [و]هذا تخصيص بعد تعميم, لبيان [شدة] مفسدة القتل، وهذا بحسب ظنهم أن الخليفة المجعول"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "إفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "ٱلدِّمَآءَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "lock",
+          "simple": "دماء الأبرياء المحرمة، وأعظم الاعتداء على حرمات الخلق.",
+          "deep": "تعريف الدماء للدلالة على استعظام القتل؛ فالنفس الإنسانية مصونة وقتلها بغير حق من أشنع الموبقات.",
+          "gloss": null,
+          "analogy": "كهدم صرح متقن شيده الصانع وأحكم أركانه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "مَاءَ } [و]هذا تخصيص بعد تعميم, لبيان [شدة] مفسدة القتل، وهذا بحسب ظنهم أن الخليفة المجعول"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "إفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه الل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "وَنَحْنُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والحال أننا معشر الملائكة طوع أمرك",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "نُسَبِّحُ",
+          "focus": true,
+          "role": "other",
+          "motif": "book_guidance",
+          "simple": "ننزهك ونبرئك من كل نقص وعيب ونصفك بكل كمال.",
+          "deep": "التسبيح هو التنزيه المطلق؛ عبادة دائمة قائمة على تعظيم جلال الله وتنزيهه عن كل ما لا يليق بكماله المقدس.",
+          "gloss": null,
+          "analogy": "كتنقية البلور الصافي من أي غبار أو شائبة تلامس سطحه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "ملائكة هذا ليس على وجه الاعتراض على الله ، ولا على وجه الحسد لبني آدم ، كما قد يتوهمه بعض المفسرين [ وقد وصفهم الله تعالى بأنهم لا يس"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "بِحَمْدِكَ",
+          "focus": true,
+          "role": "other",
+          "motif": "four_pillars",
+          "simple": "ملتبسين بحمدك والثناء عليك بجميل صفاتك وإنعامك.",
+          "deep": "اقتران التسبيح بالحمد يجمع بين التخلية والتحلية؛ نفي النقائص بالتسبيح، وإثبات الكمالات بالحمد والثناء.",
+          "gloss": null,
+          "analogy": "كمرآة صقيلة تعكس أنوار الشمس الساطعة بلا تشويه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "عناها: ونقدسك, فتكون اللام مفيدة للتخصيص والإخلاص، ويحتمل أن يكون: ونقدس لك أنفسنا، أي: نطهرها بالأخلاق الجميلة, كمحب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "وَنُقَدِّسُ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "hereafter_horizon",
+          "simple": "نعظمك ونطهر ذكرك وأنفسنا من كل دنس.",
+          "deep": "التقديس التطهير والتعظيم؛ تطهير القلوب والأعمال تعظيماً لله وإخلاصاً للعبودية الخالصة له وحده.",
+          "gloss": null,
+          "analogy": "كتطهير المعبد المقدس من أي أثر للرجس والشوائب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "لك أنفسنا، أي: نطهرها بالأخلاق الجميلة, كمحبة الله وخشيته وتعظيمه, ونطهرها من الأخلاق الرذيلة. قال ا"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلم"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "لَكَ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "مخلصين لك العبادة والتقديس",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 23,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال الله تعالى رداً مبيناً حكمته",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 24,
+          "text": "إِنِّىٓ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن مع ياء المتكلم سبحانه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 25,
+          "text": "أَعْلَمُ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "أعلم علم إحاطة شامل لا يبلغه إدراك المخلوقين.",
+          "deep": "علم الله المحيط؛ علم سبحانه من المصالح والمقاصد الكبرى في خلق هذا الجنس البشري ما تقصر عنه عقول الملائكة.",
+          "gloss": null,
+          "analogy": "كمهندس يرى الصورة الكلية للصرح الباهر بينما يرى العامل موضع حفر الأساسات فقط.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:30",
+              "excerpt": "قال الله لهم: إني أعلم ما لا تعلمون من المصلحة الراجحة في خلقهم."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:30",
+              "excerpt": "تعلمون ) أي : إني أعلم من المصلحة الراجحة في خلق هذا الصنف على المفاسد التي ذكرتموها ما لا تعلمون أنتم ؛ فإني سأجعل فيهم الأنبياء ، وأرسل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 26,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ما غاب عنكم من المصالح العظيمة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 27,
+          "text": "لَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لا النافية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 28,
+          "text": "تَعْلَمُونَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لا تدركون كنهه وحكمته الخفية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 31,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَعَلَّمَ",
+          "focus": true,
+          "role": "other",
+          "motif": "time_oath",
+          "simple": "ألقى في روعه وفهمه أسماء الموجودات ومعانيها.",
+          "deep": "التعليم الإلهي؛ فضل الله آدم بنعمة الإدراك والبيان والقدرة على تسمية الأشياء وفهم حقائقها دون سائر خلقه.",
+          "gloss": null,
+          "analogy": "كشحن عقل حاسوبي فائق بأضخم قاعدة بيانات ومعجم لغوي للتعرف على العالم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، وا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "ءَادَمَ",
+          "focus": true,
+          "role": "other",
+          "motif": "blessing_rain",
+          "simple": "أبو البشر خلقه الله بيده وفضله بنور العلم.",
+          "deep": "آدم عليه السلام؛ مظهر التكريم الإلهي ومبتدأ الاستخلاف الإنساني، ميزه الله بالعقل والقدرة على التعلم والارتقاء.",
+          "gloss": null,
+          "analogy": "كطالب نجيب اصطفاه أستاذه ليحمل شعلة المعرفة ويدير مختبر الأبحاث.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:31",
+              "excerpt": "هذا مقام ذكر الله تعالى فيه شرف آدم على الملائكة ، بما اختصه به من علم أسماء كل شيء دونهم ، وهذا كان بعد سجودهم له ، وإنما ق"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:30",
+              "excerpt": "هذا شروع في ذكر فضل آدم عليه السلام أبي البشر أن الله حين أراد خلقه أخبر الملائك"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "ٱلْأَسْمَآءَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "creation_many",
+          "simple": "أسماء جميع المخلوقات والموجودات وأوصافها ووظائفها.",
+          "deep": "الألفاظ والمعاني معاً؛ علمه أسماء الذوات والأفعال والمنافع، وبذلك امتلك مفتاح الفهم والتواصل وبناء الحضارة.",
+          "gloss": null,
+          "analogy": "كنظام فهرسة شامل يربط كل كائن برمز دقيق يميزه عن غيره.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، والمصغر كالقصيعة. { ثُمَّ عَرَضَهُمْ } أي: عرض المسم"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "كُلَّهَا",
+          "focus": true,
+          "role": "توكيد",
+          "motif": "exception_door",
+          "simple": "توكيد لفظي ومعنوي يدل على شمول جميع الموجودات بلا استثناء.",
+          "deep": "لفظ الإحاطة والاستيعاب؛ لم يترك اسماً ولا مفهوماً نافعاً إلا أودعه في إدراكه، ليظهر عظيم علمه وتفوقه المعرفي.",
+          "gloss": null,
+          "analogy": "كأرشفة رقمية كاملة تحتوي كل الكتب والمصطلحات دون نقص ورقة واحدة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "اءَ كُلَّهَا } أي: أسماء الأشياء, وما هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:31",
+              "excerpt": "على الملائكة ، بما اختصه به من علم أسماء كل شيء دونهم ، وهذا كان بعد سجودهم له ، وإنما ق"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "ثُمَّ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ثم للتراخي وإظهار المشهد للملائكة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "عَرَضَهُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أبرز تلك المسميات والموجودات أمامهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "عَلَى",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "على",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "ٱلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الملائكة المقربين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "فَقَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فقال الله تعالى اختباراً وبياناً للعجز",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَنۢبِـُٔونِى",
+          "focus": true,
+          "role": "أمر",
+          "motif": "justice_scale",
+          "simple": "أخبروني وعرفوني بأسماء هذه الأشياء المعروضة.",
+          "deep": "أمر تعجيز وإظهار للحكمة؛ أمرهم بالإخبار ليكشف لهم عجزهم عن معرفتها، ويظهر فضل آدم ومبرر استخلافه بالعلم.",
+          "gloss": null,
+          "analogy": "كطرح مسألة معقدة أمام لجنة كبرى لبيان تميز من خصه الخبير بسر حلها.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "ا على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "الله في الأرض, أراد الله تعالى, أن يبين لهم من فضل آدم, ما يعرفون به فضله, وكمال حكمة الله وعلمه فـ { عَلَّمَ آدَمَ الْأَسْمَاءَ كُ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "بِأَسْمَآءِ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بحقائق وأسماء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "هَـٰٓؤُلَآءِ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "المعروضات والمخلوقات",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "إِن",
+          "focus": false,
+          "role": "شرط",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن الشرطية",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كنتم فيما تظنون",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "صَـٰدِقِينَ",
+          "focus": true,
+          "role": "other",
+          "motif": "ascension_light",
+          "simple": "صادقين في أنكم أولى بالخلافة وأفضل من هذا الخليفة.",
+          "deep": "المقصود صدق ظنهم في أحقيتهم بالخلافة؛ علق الأمر على صدقهم ليعلموا أن من لا يحيط بأسماء ما في الأرض لا يستقل بتدبيرها.",
+          "gloss": null,
+          "analogy": "كمن يدعي الكفاءة لإدارة مشروع عالمي قبل أن يثبت إتقانه لأبجديات أدواته.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:31",
+              "excerpt": "لاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض منهم."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:31",
+              "excerpt": "عليهم السلام, فيه إشارة إلى فضلهم على الخليفة الذي يجعله الله في الأرض, أراد الله تعالى, أن يبين لهم من ف"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 32,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالُوا۟",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قالت الملائكة معترفين بالعجز والتنزيه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "سُبْحَـٰنَكَ",
+          "focus": true,
+          "role": "other",
+          "motif": "justice_scale",
+          "simple": "ننزهك ونقدسك عن كل نقص أو اعتراض على حكمتك.",
+          "deep": "افتتاح الاعتذار بالتسبيح؛ نزهوا الخالق سبحانه عن أي خلل في أفعاله، وأقروا بأن علمه وحكمته يعلوان على مدارك كل المخلوقين.",
+          "gloss": null,
+          "analogy": "كاعتراف جليل من حكماء أمام سلطان مهاب بأن سر حكمته يجاوز علمهم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "{ قَالُوا سُبْحَانَكَ } أي: ننزهك من الاعتراض منا عليك, ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجو"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لَا",
+          "focus": true,
+          "role": "حصر",
+          "motif": "say_command",
+          "simple": "لا نافية للجنس تفيد النفي القاطع لأي علم ذاتي مستقل.",
+          "deep": "سلب العلم الذاتي؛ اعتراف كامل بالافتقار المطلق إلى الله، فلا يملك مخلوق ذرة علم إلا بمشيئة الله وإلهامه.",
+          "gloss": null,
+          "analogy": "كصفحة بيضاء خالية تماماً لا يظهر عليها حرف إلا بحبر الكاتب.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:32",
+              "excerpt": "لعليم الحكيم ) هذا تقديس وتنزيه من الملائكة لله تعالى أن يحيط أحد بشيء من علمه إلا بما شاء ، وأن يعلموا شيئا إلا ما علمهم الل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "عِلْمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "علم وإدراك بحقائق هذه الأشياء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لَنَآ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "عندنا",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "إِلَّا",
+          "focus": true,
+          "role": "استثناء",
+          "motif": "patience_mountain",
+          "simple": "أداة حصر واستثناء تثبت أن العلم هبة إلهية محضة.",
+          "deep": "أسلوب حصر؛ حصرت الملائكة علمها بما أفاضه الله عليها من المعرفة، إقراراً بالفضل والمنة للخالق العليم وحده.",
+          "gloss": null,
+          "analogy": "ككوة ضيقة في غرفة معتمة لا ينفذ إليها النور إلا من الشمس المشرقة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "ِهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "عَلَّمْتَنَآ ۖ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "علمتنا إياه تفضلاً وإنعاماً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "إِنَّكَ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن مع كاف الخطاب سبحانه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَنتَ",
+          "focus": false,
+          "role": "حصر",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "ضمير فصل يفيد القصر والاختصاص",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "ٱلْعَلِيمُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "الذي أحاط علمه بكل شيء فلا يخفى عليه خافية.",
+          "deep": "العليم على الإطلاق؛ يعلم ما كان وما يكون وما لم يكن لو كان كيف يكون، محيط بكل ذرة في السموات والأرض.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ } العليم الذي أحاط علما بكل شيء, فلا يغيب عنه ولا يعزب مثقال ذرة في السماوات والأرض, ولا أصغر من ذل"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:32",
+              "excerpt": "علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "ٱلْحَكِيمُ",
+          "focus": true,
+          "role": "اسم من أسماء الله",
+          "motif": "divine_name_glow",
+          "simple": "ذو الحكمة البالغة في خلقه وشرعه وتدبيره للأمور.",
+          "deep": "الحكيم الذي يضع الأمور في مواضعها الصحيحة؛ فلا يخلق شيئاً عبثاً، وله الحكمة المطلقة في تفضيل آدم واستخلافه.",
+          "gloss": null,
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:32",
+              "excerpt": "ذلك ولا أكبر. الحكيم: من له الحكمة التامة التي لا يخرج عنها مخلوق, ولا يشذ عنها مأمور، فما خلق شيئا إلا لحكمة: ولا أمر ب"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:32",
+              "excerpt": "عليم بكل شيء ، الحكيم في خلقك وأمرك وفي تعليمك من تشاء ومنعك من تشاء ، لك الحكمة في ذلك ، والعدل التام .قال ابن أبي حاتم : حدثنا أبو سعيد"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 33,
+      "words": [
+        {
+          "i": 1,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال الله تعالى منادياً آدم ومكرماً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "يَـٰٓـَٔادَمُ",
+          "focus": true,
+          "role": "نداء",
+          "motif": "ascension_light",
+          "simple": "نداء تشريف وتكليف لإبراز فضل آدم أمام الملائكة.",
+          "deep": "النداء الإلهي المباشر؛ تقديم آدم في هذا المحفل السماوي الرفيع ليتولى بيان الأسماء، شاهداً حياً على رفعة رتبة العلم.",
+          "gloss": null,
+          "analogy": "كنداء رئيس الهيئة على العالم المبتكر ليلقي بيانه أمام المؤتمر العالمي.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للمل"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "فحينئذ قال الله: { يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ } أي: أسماء المسميات التي عرضها الله على الملائكة; فعجزوا عنها، { فَلَمَّا أَنْبَأَهُمْ بِأَسْمَا"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "أَنۢبِئْهُم",
+          "focus": true,
+          "role": "أمر",
+          "motif": "seven_ears",
+          "simple": "أخبرهم بأسمائها وحقائقها التي عجزوا عن إدراكها.",
+          "deep": "أمر ببيان العلم؛ النبأ هو الخبر العظيم ذو الشأن، فكان إخبار آدم برهاناً ساطعاً على أهليته للاستخلاف وعمارة الكون.",
+          "gloss": null,
+          "analogy": "كشرح مهندس متمرس تفاصيل تصميمه المعقد أمام فريق الإشراف ليثبت كفاءته.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للم"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "فعجزوا عنها، { فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ } تبين للملائكة فضل آدم عليهم; وحكمة الباري وعلمه في استخلاف هذا الخليفة، { قَالَ أَ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "بِأَسْمَآئِهِمْ ۖ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بأسماء المسميات والمخلوقات",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "فَلَمَّآ",
+          "focus": false,
+          "role": "شرط",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "فلما الحينية الرابطة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "أَنۢبَأَهُم",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أخبرهم آدم اسماً اسماً ببيان شاف",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "بِأَسْمَآئِهِمْ",
+          "focus": false,
+          "role": "إضافة",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "بأسماء تلك الموجودات",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "قَالَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال الله تعالى مذكراً مقرراً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَلَمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "استفهام تقرير وتذكير",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "أَقُل",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أقل لكم حين سألتم عن الاستخلاف",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "لَّكُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لكم معشر الملائكة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "إِنِّىٓ",
+          "focus": false,
+          "role": "توكيد",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "إن مع ياء المتكلم سبحانه",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "أَعْلَمُ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "أعلم علم إحاطة لا يعزب عنه شيء",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 14,
+          "text": "غَيْبَ",
+          "focus": true,
+          "role": "إضافة",
+          "motif": "hereafter_horizon",
+          "simple": "ما غاب وخفي عن أبصار الخلائق وإدراكهم.",
+          "deep": "الغيب المطلق؛ اختصاص الله بعلم ما احتجبت أسراره في أرجاء الكون، فإذا علم الغيب المستور كان بالشهادة أعلم.",
+          "gloss": null,
+          "analogy": "كخريطة مغلقة في خزينة حصينة لا يعلم ما بداخلها إلا من رسمها بيديه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "ف هذا الخليفة، { قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ } وهو ما غاب عنا; فلم نشاهده، فإذا كان عالما بالغيب; فالشهادة م"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "الله للملائكة: لقد أخبرتكم أني أعلم ما خفي عنكم في السموات والأرض، وأعلم ما تظهرونه وما تخفونه."
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 15,
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "السموات العلى وما فيها من أسرار",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 16,
+          "text": "وَٱلْأَرْضِ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والأرض وكل كائن عليها",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 17,
+          "text": "وَأَعْلَمُ",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وأعلم سبحانه ما يظهر وما يخفى",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 18,
+          "text": "مَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "الذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 19,
+          "text": "تُبْدُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "seen_unseen",
+          "simple": "ما تظهرونه بألسنتكم وجوارحكم من الأقوال والأفعال.",
+          "deep": "المقابلة بين الظاهر والباطن؛ علم الله محيط بما أظهرته الملائكة من القول، وبما كتمه إبليس في صدره من الكبر والحسد.",
+          "gloss": null,
+          "analogy": "كشاشة عرض مكشوفة تعرض كل المعاملات أمام الجميع.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "لسموات والأرض، وأعلم ما تظهرونه وما تخفونه."
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:33",
+              "excerpt": "نبأهم بأسمائهم قال ألم أقل لكم إني أعلم غيب السماوات والأرض وأعلم ما تبدون وما كنتم تكتمون ) قال زيد بن أسلم . قال : أنت جبري"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 20,
+          "text": "وَمَا",
+          "focus": false,
+          "role": "عطف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "والذي",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 21,
+          "text": "كُنتُمْ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "كنتم فيما مضى وفي ضمائركم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 22,
+          "text": "تَكْتُمُونَ",
+          "focus": true,
+          "role": "other",
+          "motif": "hypocrisy_mask",
+          "simple": "ما تخفونه في ضمائركم وصدوركم من الأسرار والخواطر.",
+          "deep": "الكتمان هو الإخفاء؛ إحاطة تامة بما أسرته النفوس، ومنه ما أضمره إبليس اللعين من الامتناع والعصيان والترفع.",
+          "gloss": null,
+          "analogy": "كأعماق محيط مظلم لا تراه العين، لكن جهاز السونار يرصد كل حركة فيه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:33",
+              "excerpt": "لسموات والأرض، وأعلم ما تظهرونه وما تخفونه."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:33",
+              "excerpt": "َسْمَائِهِمْ } تبين للملائكة فضل آدم عليهم; وحكمة الباري وعلمه في استخلاف هذا الخليفة، { قَالَ أَلَمْ أَقُلْ لَكُمْ إِنّ"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    },
+    {
+      "ayah": 34,
+      "words": [
+        {
+          "i": 1,
+          "text": "وَإِذْ",
+          "focus": false,
+          "role": "ظرفية",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "واذكر حين",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 2,
+          "text": "قُلْنَا",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "قال الله تعالى معظماً أمره",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 3,
+          "text": "لِلْمَلَـٰٓئِكَةِ",
+          "focus": false,
+          "role": "تعريف",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "للملائكة وكان إبليس مأموراً معهم",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 4,
+          "text": "ٱسْجُدُوا۟",
+          "focus": true,
+          "role": "أمر",
+          "motif": "prayer_prostration",
+          "simple": "سجود تحية وتكريم لآدم وعبودية وطاعة لله تعالى.",
+          "deep": "سجود تعظيم وإظهار لفضل العلم؛ ليس سجود عبادة لغير الله، بل امتثال لأمر الله بطاعة صريحة وتكريم لأبي البشر.",
+          "gloss": null,
+          "analogy": "كانحناء تشريفي أمام وسام ملكي رفيع يمنحه القائد للمكرم بأمر السيادة.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "حانه للملائكة: اسجدوا لآدم إكرامًا له وإظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا و"
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم ب"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 5,
+          "text": "لِـَٔادَمَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "لآدم تكريماً وتشريفاً",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 6,
+          "text": "فَسَجَدُوٓا۟",
+          "focus": true,
+          "role": "other",
+          "motif": "repentance_dawn",
+          "simple": "امتثلوا وسارعوا بالسجود دون تردد تعظيماً لأمر ربهم.",
+          "deep": "الفاء للتعقيب والمبادرة؛ سارع الملائكة كلهم امتثالاً فورياً، في صورة باهرة للانقياد الملائكي الكامل لأمر الخالق.",
+          "gloss": null,
+          "analogy": "كفرقة عسكرية منضبطة تؤدي التحية الفورية فور صدور أمر القيادة العليا.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "دية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "إظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 7,
+          "text": "إِلَّآ",
+          "focus": true,
+          "role": "استثناء",
+          "motif": "exception_door",
+          "simple": "استثناء منقطع يفصل المتمرد الكافر عن جموع الطائعين.",
+          "deep": "أداة استثناء تميز الفريقين؛ انشقاق إبليس عن صفوف الملائكة الساجدين، كاشفاً عن خبث باطنه وتمرده.",
+          "gloss": null,
+          "analogy": "كباب يخرج منه العاصي المتكبر ليبقى وحيداً في دائرة السخط والإقصاء.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع عن السجود; واستكبر عن أمر الله وعلى آدم، قال: { أَأَسْجُدُ لِمَنْ خَلَقْتَ"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 8,
+          "text": "إِبْلِيسَ",
+          "focus": true,
+          "role": "other",
+          "motif": "whisper_retreat",
+          "simple": "رأس الشر والشيطان الأكبر الذي أبلس من رحمة الله.",
+          "deep": "إبليس اللعين؛ كان من الجن ففسق عن أمر ربه، حمله الغرور والحسد لآدم على مجاهرة الخالق بالعصيان والتمرد.",
+          "gloss": null,
+          "analogy": "كمتمرد مأزوم يرفض الاعتراف بفضل غيره فيقوده الحقد إلى هلاك نفسه.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكفره واستكباره. وفي هذه الآيات من العبر والآيات; إ"
+            },
+            {
+              "book": "ابن كثير",
+              "tafsir_id": 14,
+              "ayah_ref": "2:34",
+              "excerpt": "وهذه كرامة عظيمة من الله تعالى لآدم امتن بها على ذريته ، حيث أخبر أنه تعالى أمر الملائكة"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 9,
+          "text": "أَبَىٰ",
+          "focus": true,
+          "role": "other",
+          "motif": "victory_crown",
+          "simple": "امتنع ورفض السجود بعناد وتحدٍّ صريح.",
+          "deep": "الإباء هو الامتناع الشديد مع القدرة؛ رفض طاعة الأمر الإلهي جحوداً ومكابرة، فكان مبتدأ السقوط الأبدي.",
+          "gloss": null,
+          "analogy": "كمن يرفض ركوب سفينة النجاة عناداً مع علمه بطوفان الهلاك.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "كلهم بالسجود، { إِلَّا إِبْلِيسَ أَبَى } امتنع عن السجود; واستكبر عن أمر الله وعلى آدم، قال: { أَأَسْجُدُ لِمَنْ خَلَقْتَ"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 10,
+          "text": "وَٱسْتَكْبَرَ",
+          "focus": true,
+          "role": "عطف",
+          "motif": "justice_scale",
+          "simple": "تعاظم وتكبر في نفسه على أمر الله وعلى آدم.",
+          "deep": "الكبر داء القلوب المهلك؛ رأى نفسه خيراً من آدم لأنه خلق من نار وآدم من طين، فجرّه القياس الفاسد إلى الكفر.",
+          "gloss": null,
+          "analogy": "كفقاعة صابون تنتفخ بالهواء حتى تنفجر وتتلاشى في العدم.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "َقْتَ طِينًا } وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكف"
+            },
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "يعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين ل"
+            }
+          ],
+          "interpretations": []
+        },
+        {
+          "i": 11,
+          "text": "وَكَانَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "وكان في علم الله وصار بفعله",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 12,
+          "text": "مِنَ",
+          "focus": false,
+          "role": "other",
+          "motif": null,
+          "simple": null,
+          "deep": null,
+          "gloss": "من جملة",
+          "analogy": null,
+          "analogy_editorial": false,
+          "sources": [],
+          "interpretations": []
+        },
+        {
+          "i": 13,
+          "text": "ٱلْكَـٰفِرِينَ",
+          "focus": true,
+          "role": "تعريف",
+          "motif": "seven_ears",
+          "simple": "الجاحدين العاصين لأمر الله المطرودين من رحمته.",
+          "deep": "ختام المشهد؛ صار من الكافرين في علم الله وبمقتضى تمرده، حكماً عدلاً يخلده في اللعنة والعذاب الأليم.",
+          "gloss": null,
+          "analogy": "كمن يطرد نفسه بنفسه خارج مملكة الأمان ليصبح مطارداً محكوماً عليه بالخسران.",
+          "analogy_editorial": true,
+          "sources": [
+            {
+              "book": "الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:34",
+              "excerpt": "تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره."
+            },
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:34",
+              "excerpt": "هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكفره واستكباره. وفي هذه الآيات من العبر والآيات; إ"
+            }
+          ],
+          "interpretations": []
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "opening_question": "لماذا استخلف الله الإنسان في الأرض رغم علم الملائكة بأنه قد يفسد ويسفك الدماء؟",
+    "options": [
+      "لحاجة الأرض لمن يعمرها فقط بلا تمييز لصفات روحية أو علمية",
+      "لأن الإنسان ميزه الله بالعقل والقدرة على التعلم وحمل الأمانة وإقامة العدل",
+      "لأن الملائكة لم تكن تسبح بحمد الله فاحتاج إلى من يعبده",
+      "لأن إبليس طلب الخلافة فمنعها عنه الله وأعطاها لآدم"
+    ],
+    "glasses_line": "تفحص حوار الملأ الأعلى، وتأمل كيف ميز الله آدم بسلاح العلم بالأسماء، ولماذا سجدت الملائكة طاعة وتمرّد إبليس كبراً وحسداً.",
+    "inspect": [
+      {
+        "ayah": 30,
+        "title": "سؤال الملأ الأعلى",
+        "text": "الملائكة لم تسأل اعتراضاً أو حسداً، بل استعلاماً عن الحكمة الإلهية في خلق من قد يفسد ويسفك الدماء، بينما هم مسبحون مقدسون.",
+        "motif": "ascension_light"
+      },
+      {
+        "ayah": 31,
+        "title": "سلاح العلم والتسمية",
+        "text": "عَلَّم الله آدم أسماء الأشياء كلها ومعانيها، ليكون العلم هو المعيار الحقيقي للأهلية والاستخلاف وبناء الحضارة.",
+        "motif": "time_oath"
+      },
+      {
+        "ayah": 32,
+        "title": "أدب الملائكة وإقرار العجز",
+        "text": "اعترفت الملائكة بعجزها الكامل ونزهت ربها قائلة 'سبحانك لا علم لنا إلا ما علمتنا'، مقدمة درساً خالداً في التواضع العلمي.",
+        "motif": "divine_name_glow"
+      },
+      {
+        "ayah": 34,
+        "title": "امتحان الطاعة وكبر إبليس",
+        "text": "أمر الله بالسجود لآدم تكريماً، فسارعت الملائكة طاعة، بينما أظهر إبليس كبره وحسده فامتنع وصار من الكافرين المطرودين.",
+        "motif": "divine_name_glow"
+      }
+    ],
+    "salvation": {
+      "action": "استشعر كرامة العلم والتكليف، واعلم أن الاستخلاف في الأرض أمانة لإقامة العدل والخير، واحذر كبر إبليس وحسده الذي يهوي بصاحبه في قعر الخسران.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:34",
+          "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى، فامتثلوا أمر الله; وبادروا كلهم ب"
+        },
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:30",
+          "excerpt": "قال الله لهم: إني أعلم ما لا تعلمون من المصلحة الراجحة في خلقهم."
+        }
+      ]
+    }
+  },
+  "lens_triggers": [
+    {
+      "trigger": "book",
+      "title": "الكتاب وأسماء المعرفة",
+      "ayah_ref": "2:31",
+      "explanation": "عندما تفتح كتاباً أو تتعلم مسمى جديداً، تذكر كيف كرم الله أباك آدم بتعليمه الأسماء كلها ليكون العلم قوام الاستخلاف.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:31",
+          "excerpt": "ا هو مسمى بها، فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، وا"
+        },
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:31",
+          "excerpt": "دم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء ال"
+        }
+      ]
+    },
+    {
+      "trigger": "classroom",
+      "title": "قاعة الدرس وإقرار العجز",
+      "ayah_ref": "2:32",
+      "explanation": "عندما تعجز عن حل مسألة أو تجهل جواباً، تذكر أدب الملائكة حين قالوا 'سبحانك لا علم لنا إلا ما علمتنا'.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:32",
+          "excerpt": "ومخالفة أمرك. { لَا عِلْمَ لَنَا } بوجه من الوجوه { إِلَّا مَا عَلَّمْتَنَا } إياه, فضلا منك وجودا، { إِنَّكَ أَنْتَ الْعَلِيمُ الْحَ"
+        },
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:32",
+          "excerpt": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، ال"
+        }
+      ]
+    },
+    {
+      "trigger": "mirror",
+      "title": "المرآة ومكافحة داء الكبر",
+      "ayah_ref": "2:34",
+      "explanation": "عندما تنظر إلى نفسك، احذر من إعجاب النفس واستعظام شأنك، وتذكر أن إبليس أهلكه قوله واستكباره 'أبى واستكبر وكان من الكافرين'.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:34",
+          "excerpt": "َقْتَ طِينًا } وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه; فتبينت حينئذ عداوته لله ولآدم وكف"
+        },
+        {
+          "book": "الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:34",
+          "excerpt": "فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره."
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "motif_requests": []
+}

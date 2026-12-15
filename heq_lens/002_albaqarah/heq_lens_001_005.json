@@ -1,0 +1,1258 @@
+{
+  "dataset": "heq_lens",
+  "version": "0.1.0",
+  "generated_by": "Gemini 3.8 Flash (High)",
+  "fetch_log": [
+    {
+      "url": "https://api.quran.com/api/v4/verses/by_chapter/2?words=true&word_fields=text_uthmani&page=1&per_page=50",
+      "status": "ok",
+      "chars": 313312
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1",
+      "status": "ok",
+      "chars": 34474
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:1",
+      "status": "ok",
+      "chars": 33473
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:1",
+      "status": "ok",
+      "chars": 367
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:1",
+      "status": "ok",
+      "chars": 466
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:1",
+      "status": "ok",
+      "chars": 8335
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:2",
+      "status": "ok",
+      "chars": 7860
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:2",
+      "status": "ok",
+      "chars": 25679
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:2",
+      "status": "ok",
+      "chars": 2317
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:2",
+      "status": "ok",
+      "chars": 381
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:2",
+      "status": "ok",
+      "chars": 8386
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:3",
+      "status": "ok",
+      "chars": 12970
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:3",
+      "status": "ok",
+      "chars": 24416
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:3",
+      "status": "ok",
+      "chars": 3046
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:3",
+      "status": "ok",
+      "chars": 784
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:3",
+      "status": "ok",
+      "chars": 27548
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:4",
+      "status": "ok",
+      "chars": 5795
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:4",
+      "status": "ok",
+      "chars": 5507
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:4",
+      "status": "ok",
+      "chars": 1566
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:4",
+      "status": "ok",
+      "chars": 574
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:4",
+      "status": "ok",
+      "chars": 2453
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:5",
+      "status": "ok",
+      "chars": 3965
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:5",
+      "status": "ok",
+      "chars": 8791
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/2:5",
+      "status": "ok",
+      "chars": 1346
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:5",
+      "status": "ok",
+      "chars": 333
+    },
+    {
+      "url": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:5",
+      "status": "ok",
+      "chars": 2694
+    }
+  ],
+  "sources_used": [
+    "ابن كثير",
+    "الطبري",
+    "السعدي",
+    "التفسير الميسر",
+    "القرطبي"
+  ],
+  "surahs": [
+    {
+      "surah": 2,
+      "name": "البقرة",
+      "journey": {
+        "opening_question": "حين تفتح المصحف لتقرأ كلام الله، كيف تستقبل آياته لتكون لك نوراً وهداية في حياتك؟",
+        "options": [
+          "أبحث عن اليقين والاطمئنان ودفع الشكوك",
+          "أرجو أن أعرف صفات المتقين لأكون منهم",
+          "أطلب دليلاً عملياً ومنهجاً واضحاً للسلوك",
+          "أريد الفوز برضوان الله والنجاة من عذابه",
+          "أتعلم كيف أجمع بين الإيمان والعمل الصالح"
+        ],
+        "glasses_line": "القرآن لا ريب فيه، لكن نوره وهدايته لا ينالان إلا بقلبٍ يوقن بالغيب ويقيم الصلاة وينفق مما آتاه الله.",
+        "inspect": [
+          {
+            "ayah": 1,
+            "word_i": 1,
+            "motif": "miracle_letters"
+          },
+          {
+            "ayah": 2,
+            "word_i": 4,
+            "motif": "justice_scale"
+          },
+          {
+            "ayah": 2,
+            "word_i": 7,
+            "motif": "guidance_beacon"
+          },
+          {
+            "ayah": 3,
+            "word_i": 3,
+            "motif": "seen_unseen"
+          },
+          {
+            "ayah": 4,
+            "word_i": 12,
+            "motif": "hereafter_horizon"
+          },
+          {
+            "ayah": 5,
+            "word_i": 8,
+            "motif": "victory_crown"
+          }
+        ],
+        "salvation": {
+          "text": "تحقيق التقوى بالإيمان التام بالغيب، وإقام الصلاة، والإنفاق في وجوه البر، والإيقان بالدار الآخرة؛ فبذلك ينال العبد الهدى التام والفلاح.",
+          "action": "جدد يقينك باليوم الآخر، وحافظ على الصلاة في وقتها بخشوع، واجعل لك سهماً يومياً من النفقة ابتغاء وجه الله.",
+          "sources": [
+            {
+              "book": "السعدي",
+              "tafsir_id": 91,
+              "ayah_ref": "2:5",
+              "excerpt": "الفلاح [هو] الفوز بالمطلوب والنجاة من المرهوب، حصر الفلاح فيهم؛ لأنه لا سبيل"
+            },
+            {
+              "book": "التفسير الميسر",
+              "tafsir_id": 16,
+              "ayah_ref": "2:5",
+              "excerpt": "وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه"
+            }
+          ]
+        }
+      },
+      "ayahs": [
+        {
+          "ayah": 1,
+          "core_idea": "افتتاح السورة بالحروف المقطعة للتنبيه على إعجاز القرآن وعجز الخلق عن معارضته.",
+          "words": [
+            {
+              "i": 1,
+              "text": "الٓمٓ",
+              "focus": true,
+              "gloss": "حروف مقطعة للتنبيه والإعجاز",
+              "role": "توكيد",
+              "simple": "حروف مقطعة افتتحت بها السورة للإشارة إلى إعجاز القرآن والتحدي به.",
+              "deep": "حروف مقطعة للتنبيه على إعجاز القرآن؛ فمع كونه مؤلفاً من هذه الحروف التي ينطق بها العرب عجزوا عن معارضته بمثله، وقيل الأسلم فيها السكوت عن التعرض لمعناها والقطع بأن الله لم ينزلها عبثاً.",
+              "interpretations": [
+                {
+                  "meaning": "الإشارة إلى إعجاز القرآن وتحدي العرب بأن هذا الكتاب من جنس كلامهم وعجزوا عنه",
+                  "by": [
+                    "الزمخشري وابن كثير والجمهور",
+                    "التفسير الميسر"
+                  ],
+                  "sources": [
+                    {
+                      "book": "التفسير الميسر",
+                      "tafsir_id": 16,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطَّعة في أوائل السور فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي"
+                    },
+                    {
+                      "book": "ابن كثير",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطعة التي في أوائل السور ، فمنهم من قال : هي مما استأثر الله بعلمه ،"
+                    }
+                  ]
+                },
+                {
+                  "meaning": "سر من أسرار الله الأسلم فيها السكوت عما لم يرد فيه بيان",
+                  "by": [
+                    "الخلفاء الأربعة والشعبي وسفيان الثوري",
+                    "السعدي"
+                  ],
+                  "sources": [
+                    {
+                      "book": "السعدي",
+                      "tafsir_id": 91,
+                      "ayah_ref": "2:1",
+                      "excerpt": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير"
+                    },
+                    {
+                      "book": "ابن كثير",
+                      "tafsir_id": 14,
+                      "ayah_ref": "2:1",
+                      "excerpt": "استأثر الله بعلمه ، فردوا علمها إلى الله ، ولم يفسروها [ حكاه القرطبي في تفسيره"
+                    }
+                  ]
+                }
+              ],
+              "analogy": "كأحرف الهجاء المعروفة التي يصاغ منها أبلغ الكلام، ومع ذلك يعجز أمهر البلغاء عن الإتيان بمثله.",
+              "analogy_editorial": true,
+              "motif": "miracle_letters",
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:1",
+                  "excerpt": "الحروف المقطَّعة في أوائل السور فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:1",
+                  "excerpt": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير"
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 2,
+          "core_idea": "نفي الشك والريب عن القرآن العظيم وإثبات كونه هداية ونوراً للمتقين خاصة.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ذَٰلِكَ",
+              "focus": true,
+              "gloss": "هذا الكتاب العظيم",
+              "role": "تنكير للتعظيم",
+              "simple": "إشارة للقرآن بـ(ذلك) للتعظيم وعلو المنزلة والشأن.",
+              "deep": "أشار بـ(ذلك) وهو للبعيد إشعاراً بعلو شأن هذا القرآن ورفعته؛ أي هذا الكتاب العظيم الذي لا يدانيه كتاب في عظمته وصدقه وهو الكتاب على الحقيقة.",
+              "interpretations": [],
+              "analogy": "كمن يشير إلى قمة جبل شامخة في الأفق للدلالة على رفعتها ومكانتها العالية.",
+              "analogy_editorial": true,
+              "motif": "book_guidance",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة, المشتمل على ما لم تشتمل عليه"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "ٱلْكِتَـٰبُ",
+              "focus": false,
+              "gloss": "القرآن الجامع للحق",
+              "role": "تعريف",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "لَا",
+              "focus": false,
+              "gloss": "نفي قاطع للشك",
+              "role": "حصر",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "رَيْبَ ۛ",
+              "focus": true,
+              "gloss": "شك بوجه من الوجوه",
+              "role": "توكيد",
+              "simple": "لا شك فيه بوجه من الوجوه بأنه حق نزل من عند الله.",
+              "deep": "نفي الريب عنه يستلزم ضده وهو اليقين التام؛ فهذا الكتاب مشتمل على علم اليقين المزيل للشكوك، فلا يصح لمن أنصف أن يرتاب في صدقه لوضوح براهينه.",
+              "interpretations": [],
+              "analogy": "كنور الشمس الساطعة في رابعة النهار التي لا يمارى في ظهورها عاقل.",
+              "analogy_editorial": true,
+              "motif": "justice_scale",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ولا شك بوجه من الوجوه، ونفي الريب عنه, يستلزم ضده, إذ ضد الريب والشك اليقين،"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "فِيهِ ۛ",
+              "focus": false,
+              "gloss": "في ذاته وتنزيله",
+              "role": "ظرفية",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "هُدًۭى",
+              "focus": true,
+              "gloss": "إرشاد ودلالة ونور",
+              "role": "بيان",
+              "simple": "هداية ودلالة إلى الحق والخير، ونور يخرج الناس من الظلمات.",
+              "deep": "الهدى هو الدلالة على ما يوصل إلى البغية؛ وجاء نكرة للتعظيم، فالقرآن هادٍ لجميع مصالح المعاش والمعاد، يوصل المتمسك به إلى الفلاح وسعادة الدارين.",
+              "interpretations": [],
+              "analogy": "كبدر منير في ليلة ظلماء يبدد كل حيرة ويرشد الساري في دربه.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "الهدى: ما تحصل به الهداية من الضلالة والشبه، وما به الهداية إلى سلوك الطرق"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:2",
+                  "excerpt": "والريب : الشك ، قال السدي عن أبي مالك ، وعن أبي صالح عن ابن عباس ، وعن مرة"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "لِّلْمُتَّقِينَ",
+              "focus": true,
+              "gloss": "الذين جعلوا بينهم وبين عذاب الله وقاية",
+              "role": "صفة",
+              "simple": "المتقون هم الذين جعلوا بينهم وبين سخط الله وقاية بفعل الأوامر وترك النواهي.",
+              "deep": "خصّ المتقين بالهدى مع أنه هدى للناس كافة؛ لأنهم هم الذين انتفعوا به وعملوا بما فيه فصار هدى حقيقياً لهم، والتقوى هي اجتناب ما يسخط الله بفعل طاعته وترك معصيته.",
+              "interpretations": [],
+              "analogy": "كالدرع الحصين الذي يقيك السهام، فتقوى الله وقاية تحمي العبد من سخط ربه.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:2",
+                  "excerpt": "التقوى التي حقيقتها: اتخاذ ما يقي سخط الله وعذابه, بامتثال أوامره, واجتناب"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:2",
+                  "excerpt": "ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون"
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 3,
+          "core_idea": "بيان أول صفات المتقين: الإيمان بالغيب، وإقام الصلاة، والإنفاق مما رزقهم الله.",
+          "words": [
+            {
+              "i": 1,
+              "text": "ٱلَّذِينَ",
+              "focus": false,
+              "gloss": "المتقين الموصوفين",
+              "role": "صفة",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "ثم وصف المتقين بالعقائد والأعمال الباطنة, والأعمال الظاهرة, لتضمن التقوى لذلك"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُؤْمِنُونَ",
+              "focus": true,
+              "gloss": "يصدقون تصديقاً تاماً وتنقاد جوارحهم",
+              "role": "بيان",
+              "simple": "التصديق التام الجازم بما أخبرت به الرسل متضمناً انقياد الجوارح والأعمال.",
+              "deep": "الإيمان كلمة جامعة للإقرار بالله وملائكته وكتبه ورسله واليوم الآخر والقدر؛ وهو تصديق جازم بالقلب وقول باللسان وعمل بالأركان، يظهر أثره في طاعة العبد لربه.",
+              "interpretations": [],
+              "analogy": "كجذر الشجرة الراسخ في أعماق التربة الذي يغذي سائر الأغصان والثمار.",
+              "analogy_editorial": true,
+              "motif": "heart_faith",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "حقيقة الإيمان: هو التصديق التام بما أخبرت به الرسل, المتضمن لانقياد الجوارح،"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "والإيمان: كلمة جامعة للإقرار بالله وملائكته وكتبه ورسله واليوم الآخر والقدر"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِٱلْغَيْبِ",
+              "focus": true,
+              "gloss": "بما غاب عن الحواس وأخبر به الوحي",
+              "role": "صفة",
+              "simple": "الإيمان بما غاب عن الأعين والحواس مما أخبرت به الرسل كالملائكة واليوم الآخر.",
+              "deep": "الغيب هو ما غاب عن الحواس ولم يُشاهد وإنما عُلم بوحي الله؛ والمدح بالإيمان بالغيب لأن الإيمان بالمشاهد لا ميزة فيه، فالصادق يؤمن بما أخبر به الله من غير أن يراه إيماناً جازماً.",
+              "interpretations": [],
+              "analogy": "كمن يثق تماماً بنور الفجر القادم ودفئه وهو ما يزال في ظلمة الليل استناداً إلى خبر الصادق.",
+              "analogy_editorial": true,
+              "motif": "seen_unseen",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "بالغيب, الذي لم نره ولم نشاهده, وإنما نؤمن به, لخبر الله وخبر رسوله. فهذا"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "يُصَدِّقون بالغيب الذي لا تدركه حواسُّهم ولا عقولهم وحدها; لأنه لا يُعْرف إلا"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "وَيُقِيمُونَ",
+              "focus": true,
+              "gloss": "يؤدونها تامة بأركانها وشروطها",
+              "role": "عطف",
+              "simple": "إقامتها بأدائها ظاهراً بأركانها وشروطها، وباطناً بحضور القلب والخشوع.",
+              "deep": "لم يقل يفعلون الصلاة بل يقيمونها؛ وإقامتها تكون بإتمام ركوعها وسجودها وخشوعها، والمحافظة عليها في أوقاتها بجميع حقوقها لتثمر النهي عن الفحشاء والمنكر.",
+              "interpretations": [],
+              "analogy": "كبناء محكم يُرفع على أعمدة قوية مستقيمة لا ميل فيها ولا تصدع.",
+              "analogy_editorial": true,
+              "motif": "prayer_prostration",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "فإقامة الصلاة, إقامتها ظاهرا, بإتمام أركانها, وواجباتها, وشروطها. وإقامتها"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "ٱلصَّلَوٰةَ",
+              "focus": false,
+              "gloss": "الصلوات المفروضة والنوافل",
+              "role": "بيان",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَمِمَّا",
+              "focus": false,
+              "gloss": "ومن بعض الذي",
+              "role": "عطف",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "التبعيض, لينبههم أنه لم يرد منهم إلا جزءا يسيرا من أموالهم, غير ضار لهم ولا"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "رَزَقْنَـٰهُمْ",
+              "focus": true,
+              "gloss": "أعطيناهم وتفضلنا به عليهم",
+              "role": "صفة",
+              "simple": "نبه بـ(رزقناهم) على أن المال مال الله، وهو المنعم به على عباده تفضلاً.",
+              "deep": "أدخل (مِن) التبعيضية ليدل على أنه لم يكلفهم إلا بجزء يسير من أموالهم لا يضرهم، ونسب الرزق إلى نفسه تذكيراً بأنهم مؤتمنون على فضل الله ليعطفوا به على المحتاجين.",
+              "interpretations": [],
+              "analogy": "كمن يأتمنك على بستان مليء بالخيرات ويطلب منك أن تهدي قطفة يسيرة منه لفقير محتاج.",
+              "analogy_editorial": true,
+              "motif": "pure_olive_branch",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "التبعيض, لينبههم أنه لم يرد منهم إلا جزءا يسيرا من أموالهم, غير ضار لهم ولا"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:3",
+                  "excerpt": "الزكاة .وقال جويبر ، عن الضحاك : كانت النفقات قربات ، يتقربون بها إلى الله على"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "يُنفِقُونَ",
+              "focus": true,
+              "gloss": "يخرجون في وجوه الطاعات والبر",
+              "role": "بيان",
+              "simple": "يخرجون الأموال في الواجبات كالزكاة والنفقة على الأهل، والمستحبات كالإحسان.",
+              "deep": "الإنفاق يشمل الواجبات كالزكاة والنفقات الواجبة على الأهل والمستحقين، والمستحبات من سائر وجوه البر، وجمع الله بين الصلاة والإنفاق لأنهما قوام حق الله وحق العباد.",
+              "interpretations": [],
+              "analogy": "كالنهر الجاري الذي يسقي كل أرض يمر بها فيحييها وينشر فيها النماء.",
+              "analogy_editorial": true,
+              "motif": "seven_ears",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:3",
+                  "excerpt": "النفقة على الزوجات والأقارب, والمماليك ونحو ذلك. والنفقات المستحبة بجميع طرق"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:3",
+                  "excerpt": "صدقة أموالهم الواجبة والمستحبة."
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 4,
+          "core_idea": "بيان إيمان المتقين بجميع الكتب والرسل، ويقينهم الجازم بالدار الآخرة والجزاء.",
+          "words": [
+            {
+              "i": 1,
+              "text": "وَٱلَّذِينَ",
+              "focus": false,
+              "gloss": "المتقين المصدقين بالرسالات",
+              "role": "عطف",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه,"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "يُؤْمِنُونَ",
+              "focus": false,
+              "gloss": "يصدقون بقلوبهم وأعمالهم",
+              "role": "بيان",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه,"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "بِمَآ",
+              "focus": false,
+              "gloss": "بالذي أنزله الله",
+              "role": "إضافة",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وهو القرآن والسنة، قال تعالى: { وَأَنْزَلَ اللَّهُ عَلَيْكَ الْكِتَابَ"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "أُنزِلَ",
+              "focus": false,
+              "gloss": "أوحاه من الوحي",
+              "role": "صفة",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وهو القرآن والسنة، قال تعالى: { وَأَنْزَلَ اللَّهُ عَلَيْكَ الْكِتَابَ"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "إِلَيْكَ",
+              "focus": false,
+              "gloss": "إلى النبي محمد صلى الله عليه وسلم",
+              "role": "ظرفية",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "بما أُنزل إليك أيها الرسول من القرآن، وبما أنزل إليك من الحكمة، وهي السنة، وبكل"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَمَآ",
+              "focus": false,
+              "gloss": "وبالذي نزل",
+              "role": "عطف",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وبكل ما أُنزل مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "أُنزِلَ",
+              "focus": false,
+              "gloss": "أوحى الله به",
+              "role": "صفة",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "وبكل ما أُنزل مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "مِن",
+              "focus": false,
+              "gloss": "في الزمن السابق",
+              "role": "بيان",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون بدار الحياة"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 9,
+              "text": "قَبْلِكَ",
+              "focus": false,
+              "gloss": "قبل بعثتك",
+              "role": "ظرفية",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "مِن قبلك على الرسل من كتب، كالتوراة والإنجيل وغيرهما، ويُصَدِّقون بدار الحياة"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 10,
+              "text": "وَبِٱلْـَٔاخِرَةِ",
+              "focus": true,
+              "gloss": "وبالدار الآخرة وما فيها من البعث والجزاء",
+              "role": "عطف",
+              "simple": "الإيمان باليوم الآخر وما فيه من الحساب والجنة والنار وثواب الأعمال.",
+              "deep": "خصّ الآخرة بالذكر بعد عموم الإيمان بالغيب لعظم شأنها؛ ولأن الإيمان الجازم بالجزاء والحساب هو الدافع الأكبر للعمل الصالح والخوف من المعصية ومجانبة الهوى.",
+              "interpretations": [],
+              "analogy": "كمن يضع نصب عينيه وجهة سفره النهائية، فيرتب كل خطوة وزاد ليصل إليها سالماً غانماً.",
+              "analogy_editorial": true,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "ويُصَدِّقون بدار الحياة بعد الموت وما فيها من الحساب والجزاء، تصديقا بقلوبهم"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليوم الآخر, أحد أركان الإيمان؛ ولأنه أعظم باعث على الرغبة والرهبة والعمل، و\""
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 11,
+              "text": "هُمْ",
+              "focus": false,
+              "gloss": "هم دون غيرهم من الشاكين",
+              "role": "توكيد",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليقين \" هو العلم التام الذي ليس فيه أدنى شك, الموجب"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 12,
+              "text": "يُوقِنُونَ",
+              "focus": true,
+              "gloss": "يستيقنون علماً تاماً لا يخالطه شك",
+              "role": "بيان",
+              "simple": "اليقين هو العلم التام الراسخ الذي لا يخالطه أدنى شك ولا تردد.",
+              "deep": "اليقين أبلغ مراتب العلم؛ فهو العلم المستقر في القلب الذي يثمر الخشية والعمل الدؤوب والاستعداد للقاء الله، بخلاف مجرد الظن أو الشك العارض.",
+              "interpretations": [],
+              "analogy": "كرؤية الصخرة الثابتة بالعين المجردة لا تزعزعها عواصف الرياح ولا تزلزلها الأمواج.",
+              "analogy_editorial": true,
+              "motif": "hereafter_horizon",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:4",
+                  "excerpt": "اليقين \" هو العلم التام الذي ليس فيه أدنى شك, الموجب"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:4",
+                  "excerpt": "تصديقا بقلوبهم يظهر على ألسنتهم وجوارحهم وخص يوم الآخرة بالذكر; لأن الإيمان به"
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "ayah": 5,
+          "core_idea": "عاقبة المتقين: التمكن من الهدى والنور بتوفيق ربهم، وحصر الفلاح التام فيهم.",
+          "words": [
+            {
+              "i": 1,
+              "text": "أُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "gloss": "المتصفون بتلك الصفات العظيمة",
+              "role": "بدل",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الموصوفون بتلك الصفات الحميدة { عَلَى هُدًى مِنْ رَبِّهِمْ } أي: على هدى عظيم,"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 2,
+              "text": "عَلَىٰ",
+              "focus": true,
+              "gloss": "مستعلون ومتمكنون من الهدى",
+              "role": "ظرفية",
+              "simple": "أتى بحرف الاستعلاء (على) ليدل على تمكنهم العظيم من الهداية وثباتهم عليها.",
+              "deep": "استعمال (على) يشعر بالتمكن والاستعلاء بالحق؛ كمن ركب مركباً وثيقاً يقوده إلى مراده، فالمهتدي مستعلٍ بهداية ربه راسخ القدم فيها، بخلاف أهل الضلال الذين هم في ضلال منغمسون.",
+              "interpretations": [],
+              "analogy": "كمن يمتطي صهوة جواد أصيل يقوده بثبات وثقة على طريق ممهد مستوٍ.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الاستعلاء, وفي الضلالة يأتي بـ \\\" في \\\" كما في قوله: { وَإِنَّا أَوْ إِيَّاكُمْ"
+                },
+                {
+                  "book": "ابن كثير",
+                  "tafsir_id": 14,
+                  "ayah_ref": "2:5",
+                  "excerpt": "هدى من ربهم ) أي : على نور من ربهم ، واستقامة على ما جاءهم ، ( وأولئك هم"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 3,
+              "text": "هُدًۭى",
+              "focus": true,
+              "gloss": "هداية عظيمة ونور مبين",
+              "role": "تنكير للتعظيم",
+              "simple": "نُكّر الهدى لتعظيم شأنه؛ فهو أكمل هداية وتوفيق من الله لأوليائه.",
+              "deep": "التنكير هنا للتعظيم البالغ؛ وأي هداية أعظم من هداية من جمع بين الإيمان بالغيب والوحي واليقين بالآخرة والعمل بالصلاة والإنفاق، فصار على هدى عظيم لا يساويه هدى.",
+              "interpretations": [],
+              "analogy": "كنور الفجر حين يسطع فيغمر الأفق كله بالضياء والسكينة.",
+              "analogy_editorial": true,
+              "motif": "guidance_beacon",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "على هدى عظيم, لأن التنكير للتعظيم، وأي هداية أعظم من تلك الصفات المذكورة"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "أصحاب هذه الصفات على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 4,
+              "text": "مِّن",
+              "focus": false,
+              "gloss": "صادر بتوفيق ومنة",
+              "role": "بيان",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 5,
+              "text": "رَّبِّهِمْ ۖ",
+              "focus": true,
+              "gloss": "خالقهم ومربيهم بالهداية",
+              "role": "اسم من أسماء الله",
+              "simple": "من ربهم الذي رباهم بنعمه وأسبغ عليهم التوفيق لنيل الإيمان والعمل الصالح.",
+              "deep": "إضافة الربوبية إلى ضميرهم (ربهم) ربوبية خاصة؛ وهي تربية أولياء الله بلطفه وتوفيقهم لما يحبه ويرضاه وعصمتهم من الضلال، فالفضل كله منه ابتداءً وانتهاءً.",
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": "divine_name_glow",
+              "sources": [
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا،"
+                },
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وهل الهداية [الحقيقية] إلا هدايتهم، وما سواها [مما خالفها]، فهو ضلالة. وأتى بـ"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 6,
+              "text": "وَأُو۟لَـٰٓئِكَ",
+              "focus": false,
+              "gloss": "وهؤلاء الموصوفون خاصة",
+              "role": "عطف",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "حصر الفلاح فيهم؛ لأنه لا سبيل إلى الفلاح إلا بسلوك سبيلهم, وما عدا تلك السبيل,"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 7,
+              "text": "هُمُ",
+              "focus": false,
+              "gloss": "هم الفائزون دون غيرهم",
+              "role": "حصر",
+              "simple": null,
+              "deep": null,
+              "interpretations": [],
+              "analogy": null,
+              "analogy_editorial": false,
+              "motif": null,
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "حصر الفلاح فيهم؛ لأنه لا سبيل إلى الفلاح إلا بسلوك سبيلهم, وما عدا تلك السبيل,"
+                }
+              ],
+              "confidence": "high"
+            },
+            {
+              "i": 8,
+              "text": "ٱلْمُفْلِحُونَ",
+              "focus": true,
+              "gloss": "الفائزون بالمطلوب الناجون من المرهوب",
+              "role": "صفة",
+              "simple": "الفلاح هو الظفر بكل مطلوب محبوب، والنجاة من كل شر ومكروه مرهوب.",
+              "deep": "المفلحون هم الفائزون الذين أدركوا ما طلبوا في الدنيا والآخرة ونجوا من شر ما منه هربوا؛ وحصر الفلاح فيهم لأن من سلك غير سبيلهم خسر خسراناً مبيناً.",
+              "interpretations": [],
+              "analogy": "كالمتسابق الذي اجتاز خط النهاية فائزاً بالتاج والكرامة سالماً من كل عطب.",
+              "analogy_editorial": true,
+              "motif": "victory_crown",
+              "sources": [
+                {
+                  "book": "السعدي",
+                  "tafsir_id": 91,
+                  "ayah_ref": "2:5",
+                  "excerpt": "الفلاح [هو] الفوز بالمطلوب والنجاة من المرهوب، حصر الفلاح فيهم؛ لأنه لا سبيل"
+                },
+                {
+                  "book": "التفسير الميسر",
+                  "tafsir_id": 16,
+                  "ayah_ref": "2:5",
+                  "excerpt": "وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه"
+                }
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lens_triggers": [
+    {
+      "object": "mushaf_or_quran_book",
+      "label_ar": "المصحف الشريف أو كتاب القرآن",
+      "opens": {
+        "surah": 2,
+        "ayah": 2
+      },
+      "why": "الكتاب في قوله (ذلك الكتاب) هو هذا القرآن العظيم الذي لا ريب فيه هدى للمتقين، ورؤية المصحف تذكر بصدقه وعلو منزلته.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:2",
+          "excerpt": "أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة, المشتمل على ما لم تشتمل عليه"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:2",
+          "excerpt": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه"
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "standing_in_prayer_mihrab",
+      "label_ar": "المحراب أو أداء الصلاة بخشوع",
+      "opens": {
+        "surah": 2,
+        "ayah": 3
+      },
+      "why": "إقام الصلاة بإتمام أركانها وواجباتها وروحها وهو الخشوع من أوائل صفات المتقين في مطلع سورة البقرة.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:3",
+          "excerpt": "فإقامة الصلاة, إقامتها ظاهرا, بإتمام أركانها, وواجباتها, وشروطها. وإقامتها"
+        },
+        {
+          "book": "ابن كثير",
+          "tafsir_id": 14,
+          "ayah_ref": "2:3",
+          "excerpt": "إقامة الصلاة إتمام الركوع والسجود والتلاوة والخشوع والإقبال عليها وفيها .وقال"
+        }
+      ],
+      "sensitivity": "normal"
+    },
+    {
+      "object": "giving_charity_or_coins",
+      "label_ar": "الصدقة أو بذل المال للمحتاج",
+      "opens": {
+        "surah": 2,
+        "ayah": 3
+      },
+      "why": "الإنفاق مما رزق الله من صفات المتقين الأساسية المقرونة بإقام الصلاة في الواجب والمستحب.",
+      "sources": [
+        {
+          "book": "السعدي",
+          "tafsir_id": 91,
+          "ayah_ref": "2:3",
+          "excerpt": "النفقة على الزوجات والأقارب, والمماليك ونحو ذلك. والنفقات المستحبة بجميع طرق"
+        },
+        {
+          "book": "التفسير الميسر",
+          "tafsir_id": 16,
+          "ayah_ref": "2:3",
+          "excerpt": "صدقة أموالهم الواجبة والمستحبة."
+        }
+      ],
+      "sensitivity": "normal"
+    }
+  ],
+  "motif_requests": [],
+  "flags": [
+    "في الآية 2:1 (الم) تعددت أقوال المفسرين في الحروف المقطعة، ورجح المحققون كابن كثير والقرطبي والزمخشري أنها للإشارة إلى إعجاز القرآن، بينما رجح السعدي وطائفة من السلف السكوت عن تأويلها قطعا؛ وقد وثقنا كلا القولين في حقل interpretations.",
+    "في الآية 2:2 تم الالتزام بوقف المراقبة (لا ريب / لا ريب فيه) وبيان أن نفي الريب يستلزم كمال اليقين والصدق."
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+  }
+}
