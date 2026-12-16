@@ -1,0 +1,148 @@
+{
+  "pack_id": "adhkar_and_asma",
+  "project": "HEQ-Werdk-Open",
+  "version": "1.0.0",
+  "language": "ar",
+  "generated_by": "Agent 1 — Adhkar & Asma Specialist (Gemini 4 Neon)",
+  "generated_at": "2026-12-16T13:40:02Z",
+  "title": "حزمة الأذكار والأدعية وأسماء الله الحسنى — HEQ-Werdk-Open",
+  "description": "حزمة بيانات إسلامية مفتوحة وموثقة باللغات الأربع (العربية، الإنجليزية، الألمانية، الروسية) تضم أذكار الصباح والمساء والنوم والاستيقاظ وبعد الصلاة، والأدعية القرآنية والنبوية الصحيحة، وأسماء الله الحسنى التسعة والتسعين.",
+  "languages": [
+    "ar",
+    "en",
+    "de",
+    "ru"
+  ],
+  "dataset_count": 6,
+  "total_records_per_language": 222,
+  "total_json_files": 28,
+  "datasets": [
+    {
+      "id": "adhkar_morning",
+      "title": "أذكار الصباح",
+      "file": "adhkar_morning.json",
+      "record_count": 25,
+      "size_bytes": 23292,
+      "all_languages": {
+        "ar": "adhkar_morning.json",
+        "en": "adhkar_morning.en.json",
+        "de": "adhkar_morning.de.json",
+        "ru": "adhkar_morning.ru.json"
+      }
+    },
+    {
+      "id": "adhkar_evening",
+      "title": "أذكار المساء",
+      "file": "adhkar_evening.json",
+      "record_count": 24,
+      "size_bytes": 23544,
+      "all_languages": {
+        "ar": "adhkar_evening.json",
+        "en": "adhkar_evening.en.json",
+        "de": "adhkar_evening.de.json",
+        "ru": "adhkar_evening.ru.json"
+      }
+    },
+    {
+      "id": "adhkar_sleep_and_waking",
+      "title": "أذكار النوم والاستيقاظ",
+      "file": "adhkar_sleep_and_waking.json",
+      "record_count": 17,
+      "size_bytes": 21631,
+      "all_languages": {
+        "ar": "adhkar_sleep_and_waking.json",
+        "en": "adhkar_sleep_and_waking.en.json",
+        "de": "adhkar_sleep_and_waking.de.json",
+        "ru": "adhkar_sleep_and_waking.ru.json"
+      }
+    },
+    {
+      "id": "adhkar_after_prayer",
+      "title": "أذكار بعد الصلاة المفروضة",
+      "file": "adhkar_after_prayer.json",
+      "record_count": 13,
+      "size_bytes": 12354,
+      "all_languages": {
+        "ar": "adhkar_after_prayer.json",
+        "en": "adhkar_after_prayer.en.json",
+        "de": "adhkar_after_prayer.de.json",
+        "ru": "adhkar_after_prayer.ru.json"
+      }
+    },
+    {
+      "id": "quranic_and_prophetic_duas",
+      "title": "الأدعية القرآنية والنبوية الصحيحة",
+      "file": "quranic_and_prophetic_duas.json",
+      "record_count": 44,
+      "size_bytes": 39564,
+      "all_languages": {
+        "ar": "quranic_and_prophetic_duas.json",
+        "en": "quranic_and_prophetic_duas.en.json",
+        "de": "quranic_and_prophetic_duas.de.json",
+        "ru": "quranic_and_prophetic_duas.ru.json"
+      }
+    },
+    {
+      "id": "asma_ul_husna",
+      "title": "أسماء الله الحسنى (99 اسماً)",
+      "file": "asma_ul_husna.json",
+      "record_count": 99,
+      "size_bytes": 62578,
+      "all_languages": {
+        "ar": "asma_ul_husna.json",
+        "en": "asma_ul_husna.en.json",
+        "de": "asma_ul_husna.de.json",
+        "ru": "asma_ul_husna.ru.json"
+      }
+    }
+  ],
+  "schema_notes": {
+    "encoding": "UTF-8 (بدون BOM) مع الحفاظ الكامل على التشكيل العربي والرسم العثماني للآيات القرآنية.",
+    "naming_convention": "الأصل العربي: <name>.json | الإنجليزية: <name>.en.json | الألمانية: <name>.de.json | الروسية: <name>.ru.json",
+    "arabic_preservation": "يحتفظ كل سجل في جميع ملفات الترجمة بحقل arabic الأصلي بالتشكيل الكامل بجانب النصوص المترجمة.",
+    "adhkar_fields": [
+      "id",
+      "section",
+      "title",
+      "arabic",
+      "translation (en/de/ru)",
+      "repeat",
+      "repeat_label",
+      "virtue",
+      "note (optional)",
+      "source_ar",
+      "reference"
+    ],
+    "duas_fields": [
+      "id",
+      "category (quranic|prophetic)",
+      "topic",
+      "title",
+      "arabic",
+      "translation (en/de/ru)",
+      "virtue",
+      "surah_number",
+      "ayah_range",
+      "source_ar",
+      "reference"
+    ],
+    "asma_fields": [
+      "number (1-99)",
+      "arabic",
+      "transliteration",
+      "meaning",
+      "explanation",
+      "quranic_evidence",
+      "source_ar",
+      "reference"
+    ]
+  },
+  "authentic_sources": [
+    "Al-Quran Al-Karim (Uthmani Script via api.alquran.cloud: quran-uthmani, en.sahih, de.bubenheim, ru.kuliev)",
+    "Hisn al-Muslim by Sa'id ibn 'Ali ibn Wahf al-Qahtani (hisnmuslim.com API & rn0x/Adhkar-json)",
+    "Sahih al-Bukhari & Sahih Muslim",
+    "Sunan Abi Dawud, Jami' at-Tirmidhi, Sunan an-Nasa'i, Sunan Ibn Majah, Musnad Ahmad",
+    "Aladhan Asma al-Husna Reference API (verified & corrected against Quran and Sunan at-Tirmidhi 3507)",
+    "Read-only reference: heq_werdk_app/assets/data/adhkar_morning_evening.json"
+  ]
+}

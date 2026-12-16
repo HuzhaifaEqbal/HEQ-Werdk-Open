@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.3.0` | 2026-12-17 |
-| English | `translation-en-v1.3.0` | 2026-12-17 |
-| German | `translation-de-v1.2.0` | 2026-12-17 |
-| Russian | `translation-ru-v1.2.0` | 2026-12-17 |
+| Arabic data | `data-v1.4.0` | 2026-12-16 |
+| English | `translation-en-v1.4.0` | 2026-12-16 |
+| German | `translation-de-v1.3.0` | 2026-12-16 |
+| Russian | `translation-ru-v1.3.0` | 2026-12-16 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -16,7 +16,21 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
 
-## data-v1.3.0 — 2026-12-17
+## data-v1.4.0 — 2026-12-16
+
+Reviewed before publishing: what we kept and what we changed is in [`reviews/REVIEW_generated_packs_2026-12.md`](reviews/REVIEW_generated_packs_2026-12.md).
+
+- New `adhkar/`: morning, evening, sleep and waking, after prayer (79 adhkar), 44 Quran and Prophetic duas, and the 99 Names of Allah with meaning, explanation and Quran references. The Arabic texts were compared word by word with Hisn al-Muslim.
+- `seerah_map/`: batches 2 and 3, twenty new events (`seerah_009` … `seerah_028`), from the beginning of the revelation to the passing of the Prophet ﷺ. The manifest now lists all three batches.
+- `reviews/REVIEW_generated_packs_2026-12.md`: the public review of the generated packs.
+- Fix: the dates of data-v1.3.0 and its translations in this file and in the README said 2026-12-17; they were released on 2026-12-16.
+
+## translation-en-v1.4.0 / translation-de-v1.3.0 / translation-ru-v1.3.0 — 2026-12-16
+
+- `adhkar/` in English, German and Russian. Verse and hadith meanings are never AI translations: English quotes Hisn al-Muslim (61) and QuranEnc (33), German quotes QuranEnc (33); everything else keeps a marker until a published translation exists (English 29, German 90, Russian 123). Titles, virtues and the meanings of the Names of Allah are our text, translated with the help of AI.
+- `seerah_map/` batches 2 and 3: six full quotations (five verses, one hadith) that the generator had translated itself now show the Arabic text with a marker; the verses are filled from QuranEnc in English and German.
+
+## data-v1.3.0 — 2026-12-16
 
 Fixes:
 
@@ -32,7 +46,7 @@ New:
 - `audio/adhans.json` (8 adhans), `audio/seerah_audio.json` (30 episodes), `library_books/books_manifest.json` (46 books).
 - `sources/islamhouse/`: the German Quran translation of QuranEnc (Bubenheim, v1.1.5) and the German hadiths of HadeethEnc (59 of the 75; the other 16 are not published in German yet). `scripts/refresh_islamhouse.cjs` now keeps them up to date too.
 
-## translation-en-v1.3.0 / translation-de-v1.2.0 / translation-ru-v1.2.0 — 2026-12-17
+## translation-en-v1.3.0 / translation-de-v1.2.0 / translation-ru-v1.2.0 — 2026-12-16
 
 - `quran_oasis/`: the surah names, the surah themes and the tutor notes are now translated (720 texts, 2,060 places in each language); before, only the node titles were. Quran words in the activities stay in Arabic.
 - Verse and hadith markers filled with the IslamHouse texts, word for word with their source after each one (`scripts/resolve_islamhouse_markers.cjs`): 448 in English, 354 in German, 66 in Russian (hadiths only: QuranEnc lists no Russian Quran translation yet). Markers with no published source stay as they are.
