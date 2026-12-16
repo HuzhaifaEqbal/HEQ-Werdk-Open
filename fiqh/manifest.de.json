@@ -6,8 +6,8 @@
   "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
   "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh",
-  "total_nodes": 5,
-  "total_files": 31,
+  "total_nodes": 7,
+  "total_files": 43,
   "nodes": [
     {
       "id": "01_Taharah",
@@ -121,6 +121,43 @@
       ]
     },
     {
+      "id": "03_Zakah",
+      "title_ar": "Zakāt",
+      "title_en": "Zakah",
+      "files": [
+        {
+          "file": "01_zakat_conditions_and_eligible_wealth.json",
+          "type": "lesson",
+          "title_ar": "Bedingungen der Zakāt und die zakātpflichtigen Güter"
+        },
+        {
+          "file": "02_zakat_trade_goods_minerals_and_co_ownership.json",
+          "type": "lesson",
+          "title_ar": "Zakāt auf Handelswaren, Bodenschätze und gemeinsames Vermögen"
+        },
+        {
+          "file": "03_zakat_nisab_and_rates.json",
+          "type": "lesson",
+          "title_ar": "Nisāb-Grenzen und Zakāt-Sätze"
+        },
+        {
+          "file": "04_zakat_al_fitr.json",
+          "type": "lesson",
+          "title_ar": "Zakāt al-Fitr"
+        },
+        {
+          "file": "05_zakat_recipients_and_etiquettes.json",
+          "type": "lesson",
+          "title_ar": "Empfänger der Zakāt und ihre Etikette"
+        },
+        {
+          "file": "06_boss_level_zakat.json",
+          "type": "boss_level",
+          "title_ar": "Abschlusstest: Zakāt"
+        }
+      ]
+    },
+    {
       "id": "04_Sawm/level_1",
       "title_ar": "Knoten: Saum (Fasten) – Stufe 1",
       "title_en": "Saum (Fasten) – Stufe 1",
@@ -196,6 +233,43 @@
           "file": "fasting_enrichment_misconceptions.json",
           "type": "enrichment",
           "title_ar": "Vertiefungsanhang: Häufige Missverständnisse und Empfehlungen"
+        }
+      ]
+    },
+    {
+      "id": "05_Hajj",
+      "title_ar": "Hadsch und ʿUmra",
+      "title_en": "Hajj and Umrah",
+      "files": [
+        {
+          "file": "01_hajj_conditions_and_pillars.json",
+          "type": "lesson",
+          "title_ar": "Bedingungen und Säulen von Hadsch und ʿUmra"
+        },
+        {
+          "file": "02_hajj_miqats_and_duties.json",
+          "type": "lesson",
+          "title_ar": "Die Mīqāt-Orte und die Pflichten des Hadsch"
+        },
+        {
+          "file": "03_hajj_prohibitions_and_penalties.json",
+          "type": "lesson",
+          "title_ar": "Verbote im Ihrām und ihre Sühne"
+        },
+        {
+          "file": "04_hajj_fidyah_and_missed_or_blocked.json",
+          "type": "lesson",
+          "title_ar": "Opfer, Fidya, Verpassen des Hadsch und Verhinderung"
+        },
+        {
+          "file": "05_hajj_udhiyah_aqiqah_and_visitation.json",
+          "type": "lesson",
+          "title_ar": "Udhiya, ʿAqīqa und der Besuch der Prophetenmoschee"
+        },
+        {
+          "file": "06_boss_level_hajj.json",
+          "type": "boss_level",
+          "title_ar": "Abschlusstest: Hadsch"
         }
       ]
     }

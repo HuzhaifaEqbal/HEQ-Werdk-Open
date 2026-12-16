@@ -14,11 +14,11 @@ fiqh/
 ├── 02_Salah/                   ← Salāh (Gebet)
 │   ├── level_1/                ← Stufe 1, 6 Dateien
 │   └── level_2/                ← Stufe 2, 6 Dateien
-├── 03_Zakah/                   ← Zakāh, 6 Dateien (nur Arabisch, nicht in manifest.json)
+├── 03_Zakah/                   ← Zakāh, 6 Dateien
 ├── 04_Sawm/                    ← Saum (Fasten)
 │   ├── level_1/                ← Stufe 1, 6 Dateien
 │   └── level_2/                ← Stufe 2, 6 Dateien + Vertiefungsanhang
-├── 05_Hajj/                    ← Haddsch und 'Umra, 6 Dateien (nur Arabisch, nicht in manifest.json)
+├── 05_Hajj/                    ← Haddsch und 'Umra, 6 Dateien
 ├── manifest.json
 └── STRUCTURE_MAP.md
 ```
@@ -217,7 +217,7 @@ Pfad: `fiqh/02_Salah/level_2/`. Behandelt fortgeschrittene Gebetsthemen: Gemeins
 
 ### 03: Zakāh
 
-Pfad: `fiqh/03_Zakah/`. Diese Dateien liegen nur auf Arabisch vor und sind noch nicht in `manifest.json` aufgeführt.
+Pfad: `fiqh/03_Zakah/`. Diese Dateien sind in `manifest.json` aufgeführt und ins Englische, Deutsche und Russische übersetzt.
 
 | Datei | Thema | Schritte | Fragetypen | Art |
 |-------|-------|----------|------------|-----|
@@ -259,7 +259,7 @@ Der Anhang hat einen anderen Aufbau: ein Objekt mit `enrichment_id`, `enrichment
 
 ### 05: Haddsch und 'Umra
 
-Pfad: `fiqh/05_Hajj/`. Diese Dateien liegen nur auf Arabisch vor und sind noch nicht in `manifest.json` aufgeführt.
+Pfad: `fiqh/05_Hajj/`. Diese Dateien sind in `manifest.json` aufgeführt und ins Englische, Deutsche und Russische übersetzt.
 
 | Datei | Thema | Schritte | Fragetypen | Art |
 |-------|-------|----------|------------|-----|
@@ -351,10 +351,10 @@ for (var q in questions) {
 | Kennzahl | Wert |
 |----------|------|
 | Knoten in `manifest.json` | 5 (Tahāra, Salāh in zwei Stufen, Saum in zwei Stufen) |
-| Dateien in `manifest.json` | 31 (6 Tahāra + 6 Salāh S1 + 6 Salāh S2 + 6 Saum S1 + 7 Saum S2) |
+| Dateien in `manifest.json` | 43 (6 Tahāra + 6 Salāh S1 + 6 Salāh S2 + 6 Zakāh + 6 Saum S1 + 7 Saum S2 + 6 Haddsch) |
 | Lektionsschritte in diesen Dateien | 199 Schritte + 19 Vertiefungskarten |
 | Fragen der Abschlussprüfungen in diesen Dateien | 45 (5 Tahāra + 10 Salāh S1 + 10 Salāh S2 + 10 Saum S1 + 10 Saum S2) |
-| Zusätzliche Dateien nur auf Arabisch | 12 (6 Zakāh + 6 Haddsch), mit 60 Lektionsschritten und 20 Prüfungsfragen |
+| Davon Zakāh und Haddsch | 12 (6 Zakāh + 6 Haddsch), mit 60 Lektionsschritten und 20 Prüfungsfragen |
 | Fragetypen | 5 (Multiple Choice, Fill in Blanks, Scrambled, Scenario, Matching) |
 | Rechtsschule | Schāfi'ī |
 

@@ -6,8 +6,8 @@
   "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
   "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh",
-  "total_nodes": 5,
-  "total_files": 31,
+  "total_nodes": 7,
+  "total_files": 43,
   "nodes": [
     {
       "id": "01_Taharah",
@@ -121,6 +121,43 @@
       ]
     },
     {
+      "id": "03_Zakah",
+      "title_ar": "Закят",
+      "title_en": "Zakah",
+      "files": [
+        {
+          "file": "01_zakat_conditions_and_eligible_wealth.json",
+          "type": "lesson",
+          "title_ar": "Условия обязательности закята и виды имущества"
+        },
+        {
+          "file": "02_zakat_trade_goods_minerals_and_co_ownership.json",
+          "type": "lesson",
+          "title_ar": "Закят с товаров, полезных ископаемых и совместного имущества"
+        },
+        {
+          "file": "03_zakat_nisab_and_rates.json",
+          "type": "lesson",
+          "title_ar": "Нисаб и размеры закята"
+        },
+        {
+          "file": "04_zakat_al_fitr.json",
+          "type": "lesson",
+          "title_ar": "Закят аль-фитр"
+        },
+        {
+          "file": "05_zakat_recipients_and_etiquettes.json",
+          "type": "lesson",
+          "title_ar": "Получатели закята и его этикет"
+        },
+        {
+          "file": "06_boss_level_zakat.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый тест: закят"
+        }
+      ]
+    },
+    {
       "id": "04_Sawm/level_1",
       "title_ar": "Раздел поста (Саум — уровень 1)",
       "title_en": "Sawm (Fasting) - Level 1",
@@ -196,6 +233,43 @@
           "file": "fasting_enrichment_misconceptions.json",
           "type": "enrichment",
           "title_ar": "Дополнительный справочник: ошибочные представления и желательные действия"
+        }
+      ]
+    },
+    {
+      "id": "05_Hajj",
+      "title_ar": "Хадж и умра",
+      "title_en": "Hajj and Umrah",
+      "files": [
+        {
+          "file": "01_hajj_conditions_and_pillars.json",
+          "type": "lesson",
+          "title_ar": "Условия и столпы хаджа и умры"
+        },
+        {
+          "file": "02_hajj_miqats_and_duties.json",
+          "type": "lesson",
+          "title_ar": "Микаты и обязательные действия хаджа"
+        },
+        {
+          "file": "03_hajj_prohibitions_and_penalties.json",
+          "type": "lesson",
+          "title_ar": "Запреты ихрама и искупления за них"
+        },
+        {
+          "file": "04_hajj_fidyah_and_missed_or_blocked.json",
+          "type": "lesson",
+          "title_ar": "Жертвы, фидья, пропуск хаджа и препятствие"
+        },
+        {
+          "file": "05_hajj_udhiyah_aqiqah_and_visitation.json",
+          "type": "lesson",
+          "title_ar": "Жертвоприношение, акыка и посещение Мечети Пророка"
+        },
+        {
+          "file": "06_boss_level_hajj.json",
+          "type": "boss_level",
+          "title_ar": "Итоговый тест: хадж"
         }
       ]
     }

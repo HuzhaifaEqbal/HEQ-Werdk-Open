@@ -11,7 +11,7 @@ Dieser Ordner enthält interaktive Fiqh-Lektionen nach der **Schāfi'ī-Rechtssc
 - **CDN-URL (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`
 - **Rechtsschule:** Schāfi'ī (die maßgebliche Position, mit Quellenangaben)
 - **Format:** JSON, UTF-8
-- **Umfang:** 5 Knoten und 31 Dateien, aufgeführt in `manifest.json`
+- **Umfang:** 7 Knoten und 43 Dateien, aufgeführt in `manifest.json`
 
 ## Überblick
 
@@ -182,7 +182,7 @@ print("Lesson title:", data['steps'][0]['title'])
 | **Saum (Fasten), Stufe 1** | `04_Sawm/level_1/` | 6 Dateien | Bedingungen, Mondsichtung, Absicht und Säulen, Sunnahs, Fastenbrecher und Abschlussprüfung |
 | **Saum (Fasten), Stufe 2** | `04_Sawm/level_2/` | 7 Dateien | Entschuldigungen, Kaffāra, freiwilliges und verbotenes Fasten, I'tikāf, Nadhr, Abschlussprüfung und Vertiefungsanhang |
 
-Der Ordner enthält außerdem `03_Zakah/` (Zakāh) und `05_Hajj/` (Haddsch und 'Umra) mit je 6 Dateien, nur auf Arabisch. Diese beiden Ordner sind noch nicht in `manifest.json` aufgeführt.
+Der Ordner enthält außerdem `03_Zakah/` (Zakāh) und `05_Hajj/` (Haddsch und 'Umra) mit je 6 Dateien (5 Lektionen und ein Abschlusstest). Beide sind in `manifest.json` aufgeführt und ins Englische, Deutsche und Russische übersetzt.
 
 ## Lizenz
 

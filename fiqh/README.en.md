@@ -11,7 +11,7 @@ This folder holds interactive fiqh (Islamic jurisprudence) lessons according to 
 - **CDN URL (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`
 - **Madhhab:** Shafi'i (the relied-upon position, with sources)
 - **Format:** JSON, UTF-8
-- **Size:** 5 nodes and 31 files listed in `manifest.json`
+- **Size:** 7 nodes and 43 files listed in `manifest.json`
 
 ## Overview
 
@@ -182,7 +182,7 @@ print("Lesson title:", data['steps'][0]['title'])
 | **Sawm (fasting), level 1** | `04_Sawm/level_1/` | 6 files | Conditions, crescent sighting, intention and pillars, sunnahs, things that break the fast, and the final test |
 | **Sawm (fasting), level 2** | `04_Sawm/level_2/` | 7 files | Excuses, kaffarah (expiation), voluntary and prohibited days, i'tikaf (retreat in the mosque), nadhr (vows), the final test, and an enrichment supplement |
 
-The folder also contains `03_Zakah/` (zakah) and `05_Hajj/` (Hajj and Umrah), with 6 files each, in Arabic only. These two folders are not listed in `manifest.json` yet.
+The folder also contains `03_Zakah/` (zakah) and `05_Hajj/` (Hajj and Umrah), with 6 files each (5 lessons and a final test). Both are listed in `manifest.json` and translated into English, German and Russian.
 
 ## Licence
 

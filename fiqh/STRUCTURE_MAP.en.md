@@ -14,11 +14,11 @@ fiqh/
 ├── 02_Salah/                   ← Salah (prayer)
 │   ├── level_1/                ← Level 1, 6 files
 │   └── level_2/                ← Level 2, 6 files
-├── 03_Zakah/                   ← Zakah, 6 files (Arabic only, not in manifest.json)
+├── 03_Zakah/                   ← Zakah, 6 files
 ├── 04_Sawm/                    ← Sawm (fasting)
 │   ├── level_1/                ← Level 1, 6 files
 │   └── level_2/                ← Level 2, 6 files + enrichment supplement
-├── 05_Hajj/                    ← Hajj and Umrah, 6 files (Arabic only, not in manifest.json)
+├── 05_Hajj/                    ← Hajj and Umrah, 6 files
 ├── manifest.json
 └── STRUCTURE_MAP.md
 ```
@@ -217,7 +217,7 @@ Path: `fiqh/02_Salah/level_2/`. Covers advanced prayer topics: congregational pr
 
 ### 03: Zakah
 
-Path: `fiqh/03_Zakah/`. These files are in Arabic only and are not listed in `manifest.json` yet.
+Path: `fiqh/03_Zakah/`. These files are listed in `manifest.json` and translated into English, German and Russian.
 
 | File | Topic | Steps | Question types | Kind |
 |------|-------|-------|----------------|------|
@@ -259,7 +259,7 @@ The supplement has a different structure: an object with `enrichment_id`, `enric
 
 ### 05: Hajj and Umrah
 
-Path: `fiqh/05_Hajj/`. These files are in Arabic only and are not listed in `manifest.json` yet.
+Path: `fiqh/05_Hajj/`. These files are listed in `manifest.json` and translated into English, German and Russian.
 
 | File | Topic | Steps | Question types | Kind |
 |------|-------|-------|----------------|------|
@@ -351,10 +351,10 @@ for (var q in questions) {
 | Metric | Value |
 |--------|-------|
 | Nodes listed in `manifest.json` | 5 (Taharah, Salah in two levels, Sawm in two levels) |
-| Files listed in `manifest.json` | 31 (6 Taharah + 6 Salah L1 + 6 Salah L2 + 6 Sawm L1 + 7 Sawm L2) |
+| Files listed in `manifest.json` | 43 (6 Taharah + 6 Salah L1 + 6 Salah L2 + 6 Zakah + 6 Sawm L1 + 7 Sawm L2 + 6 Hajj) |
 | Lesson steps in these files | 199 steps + 19 enrichment cards |
 | Final test questions in these files | 45 (5 Taharah + 10 Salah L1 + 10 Salah L2 + 10 Sawm L1 + 10 Sawm L2) |
-| Extra Arabic-only files | 12 (6 Zakah + 6 Hajj), with 60 lesson steps and 20 final test questions |
+| Of which Zakah and Hajj | 12 (6 Zakah + 6 Hajj), with 60 lesson steps and 20 final test questions |
 | Question types | 5 (Multiple Choice, Fill in Blanks, Scrambled, Scenario, Matching) |
 | Madhhab | Shafi'i |
 

@@ -6,8 +6,8 @@
   "repository": "https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open",
   "raw_base_url": "https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh",
-  "total_nodes": 5,
-  "total_files": 31,
+  "total_nodes": 7,
+  "total_files": 43,
   "nodes": [
     {
       "id": "01_Taharah",
@@ -121,6 +121,43 @@
       ]
     },
     {
+      "id": "03_Zakah",
+      "title_ar": "Zakah",
+      "title_en": "Zakah",
+      "files": [
+        {
+          "file": "01_zakat_conditions_and_eligible_wealth.json",
+          "type": "lesson",
+          "title_ar": "Conditions of zakah and the wealth it is due on"
+        },
+        {
+          "file": "02_zakat_trade_goods_minerals_and_co_ownership.json",
+          "type": "lesson",
+          "title_ar": "Zakah on trade goods, minerals and jointly owned wealth"
+        },
+        {
+          "file": "03_zakat_nisab_and_rates.json",
+          "type": "lesson",
+          "title_ar": "Nisab thresholds and zakah rates"
+        },
+        {
+          "file": "04_zakat_al_fitr.json",
+          "type": "lesson",
+          "title_ar": "Zakat al-Fitr"
+        },
+        {
+          "file": "05_zakat_recipients_and_etiquettes.json",
+          "type": "lesson",
+          "title_ar": "Recipients of zakah and its etiquette"
+        },
+        {
+          "file": "06_boss_level_zakat.json",
+          "type": "boss_level",
+          "title_ar": "Final test: Zakah"
+        }
+      ]
+    },
+    {
       "id": "04_Sawm/level_1",
       "title_ar": "Sawm (Fasting) Node (Level 1)",
       "title_en": "Sawm (Fasting) - Level 1",
@@ -196,6 +233,43 @@
           "file": "fasting_enrichment_misconceptions.json",
           "type": "enrichment",
           "title_ar": "Enrichment Supplement: Misconceptions and Recommended Acts"
+        }
+      ]
+    },
+    {
+      "id": "05_Hajj",
+      "title_ar": "Hajj and Umrah",
+      "title_en": "Hajj and Umrah",
+      "files": [
+        {
+          "file": "01_hajj_conditions_and_pillars.json",
+          "type": "lesson",
+          "title_ar": "Conditions and pillars of Hajj and Umrah"
+        },
+        {
+          "file": "02_hajj_miqats_and_duties.json",
+          "type": "lesson",
+          "title_ar": "The miqats and the obligations of Hajj"
+        },
+        {
+          "file": "03_hajj_prohibitions_and_penalties.json",
+          "type": "lesson",
+          "title_ar": "Prohibitions of ihram and their penalties"
+        },
+        {
+          "file": "04_hajj_fidyah_and_missed_or_blocked.json",
+          "type": "lesson",
+          "title_ar": "Sacrifices, fidyah, missing the Hajj and being prevented"
+        },
+        {
+          "file": "05_hajj_udhiyah_aqiqah_and_visitation.json",
+          "type": "lesson",
+          "title_ar": "Udhiyah, aqiqah and visiting the Prophet's Mosque"
+        },
+        {
+          "file": "06_boss_level_hajj.json",
+          "type": "boss_level",
+          "title_ar": "Final test: Hajj"
         }
       ]
     }
