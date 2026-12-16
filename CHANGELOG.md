@@ -4,8 +4,8 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.5.0` | 2026-12-16 |
-| English | `translation-en-v1.5.0` | 2026-12-16 |
+| Arabic data | `data-v1.6.0` | 2026-12-16 |
+| English | `translation-en-v1.6.0` | 2026-12-16 |
 | German | `translation-de-v1.4.0` | 2026-12-16 |
 | Russian | `translation-ru-v1.4.0` | 2026-12-16 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
@@ -15,6 +15,17 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.6.0 — 2026-12-16
+
+- New `quran_tafseer/tafseer_muyassar/`: Al-Tafsir al-Muyassar (King Fahd Glorious Quran Printing Complex) for all 6,236 ayahs, verbatim as published by Quran.com, with the source in every file. Where one explanation covers several ayahs, the others point to it (`same_as`).
+- New `quran_word_by_word/manifest.json` (the English word meanings are in `translation-en-v1.6.0`).
+- New `scripts/build_quran_com_data.cjs`: rebuilds both from Quran.com.
+- Both were rebuilt by us from one named source instead of the generated pack's copy, see [`reviews/REVIEW_generated_packs_2026-12.md`](reviews/REVIEW_generated_packs_2026-12.md).
+
+## translation-en-v1.6.0 — 2026-12-16
+
+- New `quran_word_by_word/surahs/*.en.json`: the English meaning and transliteration of every word of the Quran (77,429 words), exactly as published by Quran.com.
 
 ## data-v1.5.0 — 2026-12-16
 

@@ -67,4 +67,16 @@ The pack's own Markdown reports were not published: they describe how the files 
 | QuranEnc Russian (`russian_rwwad` v1.0.1) | **Held** | QuranEnc does not list this translation publicly yet. We will publish it once IslamHouse confirms. |
 | QuranEnc German (`german_bubenheim` v1.1.5) | Not needed | Already in `sources/islamhouse/` since `data-v1.3.0`. |
 
+### Follow-up (`data-v1.6.0`, `translation-en-v1.6.0`)
+
+The two held datasets were rebuilt by us from one named source, instead of the pack's copy (`scripts/build_quran_com_data.cjs`):
+
+- `quran_tafseer/tafseer_muyassar/`: Al-Tafsir al-Muyassar (King Fahd Complex), all 6,236 ayahs, verbatim from Quran.com (resource 16).
+  - Where one explanation covers several ayahs, the first ayah holds the text and the others point to it (`same_as`). There are 5,278 explanations, and 958 ayahs share one.
+  - This grouping is what put the wrong text on 15:51 in the pack. In the rebuilt files, 15:49–50 share one explanation and 15:51 has its own.
+- `quran_word_by_word/`: the English word meanings and transliteration of Quran.com.
+  - Quran.com publishes word meanings in English only, so there are no German or Russian word meanings. Those in the pack named no source and were not used.
+  - The Arabic Gharib glosses had no source and were not used either.
+- Still held: Asbab al-Nuzul (no hadith references to verify the grades) and the Russian QuranEnc translation (waiting for IslamHouse).
+
 Found a mistake? support@heqwerdk.com
