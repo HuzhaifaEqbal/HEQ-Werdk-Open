@@ -4,9 +4,10 @@
 - `nawawi_40_complete.json`: объединённый файл с хадисами 1–40.
 - `nawawi_40_batch_01.json` — `nawawi_40_batch_04.json`: четыре отдельных массива по десять хадисов в каждом.
 - Соответствующие файлы `.md` для частей описывают их охват и поля.
+- У каждого из этих файлов есть английская, немецкая и русская версии (`.en.json`, `.de.json`, `.ru.json`).
 
 ## Схема записи
-Каждый JSON-элемент содержит следующие ключи без изменений: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`.
+Каждый JSON-элемент содержит следующие ключи без изменений: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`. В переведённых файлах после `matn` добавляется ключ `matn_translation`.
 
 Элементы `isnadChain` упорядочены от шейха составителя вверх к сподвижнику; внутри каждого передатчика находятся поля: `step`, `narratorId`, `name`, `role`, `generation`, `grade`, `deathYearHijri`, `city`. Идентификаторы `narratorId` связывают узлы передатчиков при построении графа; не полагайтесь исключительно на имя.
 
@@ -21,5 +22,6 @@
 
 ## Источники текстов и тахриджа
 - [Сборник «Сорок хадисов» ан-Навави — Sunnah.com](https://sunnah.com/nawawi40)
-- [Сунан Ибн Маджи 3976, хадис «من حسن إسلام المرء» [[hadith-translation:nawawi_40_12]]](https://hadithprophet.com/hadith-45294.html)
+- [Сунан Ибн Маджи 3976, хадис «من حسن إسلام المرء»](https://hadithprophet.com/hadith-45294.html) (хадис 12)
+- Переводы хадисов в `matn_translation`: приведены дословно с сайта [HadeethEnc.com](https://hadeethenc.com), ссылка на каждый хадис указана после его перевода. Тексты хадисов никогда не переводятся машинным способом; если на HadeethEnc нет перевода, остаётся метка `[[hadith-translation:nawawi_40_NN]]`.
 - Названия книг и номера хадисов в тахридже приведены в соответствии с указанными цифровыми изданиями; номера страниц не использовались, поскольку они различаются в зависимости от издания.

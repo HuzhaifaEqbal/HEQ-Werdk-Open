@@ -2,30 +2,30 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 📜 Оазис Пророческого жизнеописания — руководство разработчика и интеграции данных
-## (Prophetic Seerah Interactive Curriculum — Developer & API Integration Guide)
+# Уроки по Пророческому жизнеописанию
 
 > **Репозиторий:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
 > **Прямая ссылка (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/`  
-> **Сеть доставки контента (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
-> **Структура:** 8 хронологических глав, включающих 59 интерактивных уроков | **Формат:** JSON (UTF-8)
+> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
+> **Содержание:** 8 хронологических глав, 59 уроков | **Формат:** JSON (UTF-8)
 
 ---
 
-## 🌍 Обзор (Overview)
+## Обзор
 
-### 🇷🇺 На русском языке
-Курс Пророческого жизнеописания представляет собой упорядоченную хронологическую последовательность событий жизни Пророка (да благословит его Аллах и приветствует), разделённую на **8 хронологических глав** (всего 59 интерактивных уроков), начиная с положения Мекки до пророчества, рождения и взросления, проходя через Хиджру, построение общества Медины и походы, вплоть до Прощального паломничества и кончины Пророка ﷺ.
-Каждый урок содержит карточки объяснения (`concept`), подтверждённые проверенными источниками по сире («Сира Ибн Хишама» и «Жизнь Пророка» / «ар-Рахик аль-Махтум»), а также интерактивные вопросы, исторические сценарии и задания на упорядочивание событий для облегчения понимания и запоминания.
+В этой папке жизнь Пророка ﷺ изложена в хронологическом порядке: **8 глав**, всего 59 уроков. Курс начинается с положения Мекки до пророчества, рождения и взросления, проходит через Хиджру, построение общества в Медине и походы и завершается Прощальным паломничеством и кончиной Пророка ﷺ.
 
-### 🇬🇧 In English
-The Prophetic Seerah Curriculum offers a chronological educational pathway through the life of Prophet Muhammad ﷺ, structured across **8 historical chapters** containing 59 interactive lessons from pre-Islamic Mecca to the Farewell Pilgrimage and the passing of the Prophet ﷺ. Concept cards include historical citations, followed by interactive exercises.
+Каждый урок состоит из карточек объяснения (`concept`) со ссылками на признанные источники по сире («Сира Ибн Хишама» и «ар-Рахик аль-Махтум»), за которыми следуют вопросы: множественный выбор, сценарии, заполнение пропусков и упорядочивание событий.
+
+Файлы глав написаны на арабском языке. Переводы имеют те же имена с языковым суффиксом: `.en.json`, `.de.json` и `.ru.json`; то же относится к манифесту (`manifest.ru.json` и т. д.).
+
+Описание полей и порядок добавления материала приведены в [`Alle_md_File/README_data.ru.md`](Alle_md_File/README_data.ru.md), план глав и уроков — в [`Alle_md_File/seerah_path_plan.ru.md`](Alle_md_File/seerah_path_plan.ru.md).
 
 ---
 
-## ⚡ Прямые точки доступа (Direct Endpoints)
+## Как получить данные
 
-### 1. Через сервер GitHub Raw (Raw GitHub API)
+### 1. Напрямую с GitHub (Raw)
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnab
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/04_alhijra_wbina_almadina.json
   ```
 
-### 2. Через облачную сеть доставки (jsDelivr CDN)
+### 2. Через jsDelivr
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -48,16 +48,16 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/01_makka_w_wlada_alrasul.json
 ```
 
-### 3. Сводный манифест (Dynamic Discovery Manifest)
+### 3. Манифест
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/manifest.json
 ```
 
 ---
 
-## 📐 Структура данных сиры (JSON Schema)
+## Формат данных
 
-Каждый файл главы содержит массив интерактивных уроков:
+Каждый файл главы — это массив уроков. Короткий пример:
 
 ```json
 [
@@ -95,9 +95,9 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/m
 
 ---
 
-## 💻 Готовые примеры кода (Ready Code Snippets)
+## Примеры кода
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -126,7 +126,7 @@ class SeerahService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const SEERAH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia';
 
@@ -141,7 +141,7 @@ getSeerahChapter('01_makka_w_wlada_alrasul.json')
   .then(lessons => console.log('Loaded lessons count:', lessons.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -161,20 +161,22 @@ print("Total lessons in migration chapter:", len(chapter))
 
 ---
 
-## 🗂️ Указатель хронологических глав (Chronological Chapters Index)
+## Главы
 
-| Глава (#) | Имя файла (File) | Название на русском | English Title | Фактическое число уроков |
+| Глава | Файл | Название на русском | English Title | Уроков |
 |---|---|---|---|---|
-| 01 | `01_makka_w_wlada_alrasul.json` | Мекка до пророчества, рождение и взросление | Pre-Islamic Mecca, Birth & Upbringing | 8 уроков |
-| 02 | `02_alwahy_waldawa_fi_makka.json` | Начало откровения и призыв в Мекке | Revelation & Meccan Call | 10 уроков |
-| 03 | `03_altamhid_lilhijra.json` | Подготовка к Хиджре и присяги | Preparations for Hijrah | 5 уроков |
-| 04 | `04_alhijra_wbina_almadina.json` | Хиджра и построение общества Медины | Migration & Establishing Medina | 8 уроков |
-| 05 | `05_tathbit_almujtama_waldifaa.json` | Укрепление общества и защита послания | Defending the Message & Battles | 9 уроков |
-| 06 | `06_ittisaa_aldawa_wfath_makka.json` | Расширение призыва и открытие Мекки | Spread of Islam & Mecca Conquest | 8 уроков |
-| 07 | `07_hajjat_alwadaa_walwufud.json` | Год делегаций и Прощальное паломничество | Delegations & Farewell Pilgrimage | 6 уроков |
-| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | Последние дни Пророка ﷺ и наследие послания | Final Days & Enduring Legacy | 5 уроков |
-| **Итого** | **8 файлов** | **Полный курс Пророческого жизнеописания** | **Complete Seerah Pathway** | **59 уроков** |
+| 01 | `01_makka_w_wlada_alrasul.json` | Мекка до пророчества, рождение и взросление | Pre-Islamic Mecca, Birth & Upbringing | 8 |
+| 02 | `02_alwahy_waldawa_fi_makka.json` | Начало откровения и призыв в Мекке | Revelation & Meccan Call | 10 |
+| 03 | `03_altamhid_lilhijra.json` | Подготовка к Хиджре и присяги | Preparations for Hijrah | 5 |
+| 04 | `04_alhijra_wbina_almadina.json` | Хиджра и построение общества Медины | Migration & Establishing Medina | 8 |
+| 05 | `05_tathbit_almujtama_waldifaa.json` | Укрепление общества и защита послания | Defending the Message & Battles | 9 |
+| 06 | `06_ittisaa_aldawa_wfath_makka.json` | Расширение призыва и открытие Мекки | Spread of Islam & Mecca Conquest | 8 |
+| 07 | `07_hajjat_alwadaa_walwufud.json` | Год делегаций и Прощальное паломничество | Delegations & Farewell Pilgrimage | 6 |
+| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | Последние дни Пророка ﷺ и наследие послания | Final Days & Enduring Legacy | 5 |
+| **Итого** | **8 файлов** | | | **59** |
 
 ---
+
+## Лицензия
 
 Этот контент распространяется по лицензии CC BY-NC 4.0, за исключением указанного в файле LICENSE (шрифт, материалы третьих сторон, визуальная айдентика, составные изображения). Подробности в LICENSE и ATTRIBUTION.md.

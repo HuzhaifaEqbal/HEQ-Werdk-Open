@@ -2,46 +2,44 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# ⚖️ Oasis of Fiqh and Daily Worship — Developer & Data Integration Guide
-## (Interactive Fiqh & Worship Curriculum — Developer & API Integration Guide)
+# Fiqh and daily worship
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`  
-> **Jurisprudence School (Madhhab):** Shafi'i (relied-upon position in Shafi'i fiqh with documented sources)  
-> **Format:** 100% UTF-8 JSON | **Total Nodes:** 5 | **Total Files:** 31
+This folder holds interactive fiqh (Islamic jurisprudence) lessons according to the **Shafi'i madhhab**, covering Taharah (purification), Salah (prayer) and Sawm (fasting), in JSON format.
 
----
+- **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **Raw URL:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`
+- **CDN URL (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`
+- **Madhhab:** Shafi'i (the relied-upon position, with sources)
+- **Format:** JSON, UTF-8
+- **Size:** 5 nodes and 31 files listed in `manifest.json`
 
-## 🌍 Overview
+## Overview
 
-### 🇸🇦 Arabic Overview (Translated)
-This Fiqh track provides an accessible, verified Islamic jurisprudence curriculum covering Taharah (purification), Salah (prayer), and Sawm (fasting) according to the **Shafi'i madhhab (school of law)**.
-The lessons are structured using a micro-learning system: each explanation card (`concept`) contains clear texts and authoritative references from classical Shafi'i reference works (such as *Matn Abi Shuja'* and *Fath al-Qarib*), paired with interactive real-life questions and scenarios (multiple choice, case scenarios, step ordering), and each node concludes with a comprehensive challenge exam (`boss_level`).
-You can fetch the lesson files directly as JSON and integrate them into your application with a single call.
+The lessons are split into short steps. Each explanation card (`concept`) has a clear text and references to standard Shafi'i works (such as *Matn Abi Shuja'* and *Fath al-Qarib*) with links to al-Maktaba al-Shamela. The cards are followed by applied questions taken from daily life: multiple choice, scenarios, fill in the blanks, step ordering and matching. Each node ends with a comprehensive test (`boss_level`).
 
-### 🇬🇧 In English
-The Interactive Fiqh & Daily Worship Curriculum is an open-access, verified Islamic jurisprudence educational dataset based on the authoritative **Shafi'i school of jurisprudence**. Built following the gamified micro-learning methodology, every lesson pairs concept cards—referenced with classical jurisprudential sources and electronic library links—with applied interactive questions (multiple choice, real-world case scenarios, fill-in-the-blanks, and step ordering), concluding with comprehensive Boss Level assessments.
+The lesson files can be fetched directly as JSON and used in any application.
 
----
+## Languages
 
-## ⚡ Direct Endpoints
+The Arabic file is the original. Next to each file there are translated versions named `.en.json`, `.de.json` and `.ru.json`. Translated titles are in `manifest.en.json`, `manifest.de.json` and `manifest.ru.json`.
 
-### 1. Via Raw GitHub Server (Raw GitHub API)
+## How to fetch
+
+### 1. Raw GitHub
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
 **Examples:**
-* Taharah Lesson 1:
+* Taharah, lesson 1:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/01_Taharah/01_water_and_purity.json
   ```
-* Salah Level 1 Lesson 1:
+* Salah, level 1, lesson 1:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/02_Salah/level_1/01_prayer_times_and_adhan.json
   ```
 
-### 2. Via Cloud Distribution Network (jsDelivr CDN)
+### 2. jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
@@ -50,16 +48,14 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/04_Sawm/level_1/01_fasting_definition_and_conditions.json
 ```
 
-### 3. Unified Dynamic Index (Dynamic Discovery Manifest)
+### 3. Manifest
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 ```
 
----
+## Data format
 
-## 📐 JSON Schemas
-
-### 1. Referenced Concept Step
+### 1. Concept card with sources
 ```json
 {
   "type": "concept",
@@ -80,7 +76,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 2. Deductive / Scenario-Based Question Card
+### 2. Scenario question
 ```json
 {
   "type": "question",
@@ -98,7 +94,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 3. Drag-and-Drop Fill in the Blanks Card
+### 3. Fill in the blanks (drag and drop)
 ```json
 {
   "type": "question",
@@ -110,11 +106,11 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
----
+All fields and question types are described in [STRUCTURE_MAP.en.md](STRUCTURE_MAP.en.md).
 
-## 💻 Ready Code Snippets
+## Code examples
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -143,7 +139,7 @@ class FiqhService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const FIQH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh';
 
@@ -158,7 +154,7 @@ getFiqhLesson('01_Taharah', '01_water_and_purity.json')
   .then(data => console.log('Loaded steps:', data.steps.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -176,18 +172,18 @@ data = fetch_fiqh_file("04_Sawm/level_1", "01_fasting_definition_and_conditions.
 print("Lesson title:", data['steps'][0]['title'])
 ```
 
----
+## Nodes and files
 
-## 🗂️ Nodes & Files Registry
+| Node | Path | Files | Content |
+|------|------|-------|---------|
+| **Taharah (purification)** | `01_Taharah/` | 6 files | Water, wudu (ablution), nullifiers, ghusl (full ritual bath), tayammum (dry ablution), and the final test |
+| **Salah (prayer), level 1** | `02_Salah/level_1/` | 6 files | Prayer times, conditions, pillars, sunnahs, nullifiers, and the final test |
+| **Salah (prayer), level 2** | `02_Salah/level_2/` | 6 files | Congregational prayer, traveler's prayer, Jumu'ah (Friday prayer), funerals and Eids, prostration of forgetfulness, and the final test |
+| **Sawm (fasting), level 1** | `04_Sawm/level_1/` | 6 files | Conditions, crescent sighting, intention and pillars, sunnahs, things that break the fast, and the final test |
+| **Sawm (fasting), level 2** | `04_Sawm/level_2/` | 7 files | Excuses, kaffarah (expiation), voluntary and prohibited days, i'tikaf (retreat in the mosque), nadhr (vows), the final test, and an enrichment supplement |
 
-| Node | Path | File Count | Curriculum Content |
-|---|---|---|---|
-| **Taharah (Purification)** | `01_Taharah/` | 6 files | Water, wudu (ablution), nullifiers, ghusl (full ritual bath), tayammum (dry ablution), and Boss Level |
-| **Salah (Prayer) — Level 1** | `02_Salah/level_1/` | 6 files | Prayer times, conditions, pillars, sunnahs, nullifiers, and Boss Level |
-| **Salah (Prayer) — Level 2** | `02_Salah/level_2/` | 6 files | Congregational prayer, traveler's prayer, Jumu'ah (Friday prayer), funerals and Eids, prostration of forgetfulness, and Boss Level |
-| **Sawm (Fasting) — Level 1** | `04_Sawm/level_1/` | 6 files | Conditions, crescent sighting, intention and pillars, sunnahs, fast-breakers, and Boss Level |
-| **Sawm (Fasting) — Level 2** | `04_Sawm/level_2/` | 7 files | Excuses, kaffarah (expiation), voluntary and prohibited days, i'tikaf (spiritual retreat in the mosque), nadhr (vows), Boss Level, and enrichment supplement |
+The folder also contains `03_Zakah/` (zakah) and `05_Hajj/` (Hajj and Umrah), with 6 files each, in Arabic only. These two folders are not listed in `manifest.json` yet.
 
----
+## Licence
 
 This content is licensed under CC BY-NC 4.0, except as stated in the LICENSE file (fonts, third-party materials, visual identity, and compiled images). See LICENSE and ATTRIBUTION.md for details.

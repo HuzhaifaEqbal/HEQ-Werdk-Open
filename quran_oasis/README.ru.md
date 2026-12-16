@@ -2,72 +2,80 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# Оазис Корана — руководство разработчика по интеграции данных микрозаучивания
-## (Quran Oasis Micro-Hifz Curriculum — Developer & API Integration Guide)
+# Оазис Корана: короткие уроки заучивания
 
-> **Репозиторий:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Прямая ссылка (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`  
-> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`  
-> **Шрифт и орфография:** османское начертание (расм усмани)  
-> **Главное правило:** **СТРОГО БЕЗ ПЕРЕМЕШИВАНИЯ (STRICTLY NO SCRAMBLING)**  
-> **Формат:** JSON (UTF-8)  
-> **Полная карта заданий:** [STRUCTURE_MAP.ru.md](./STRUCTURE_MAP.ru.md) (13 188 интерактивных заданий по всем 30 джузам)  
-> **Рекомендуемые алгоритмы тестов и повторения:** [RECOMMENDED_ALGORITHMS.ru.md](./RECOMMENDED_ALGORITHMS.ru.md)
+Оазис Корана (`quran_oasis/`) — открытый набор коротких уроков заучивания (хифз) по всему мусхафу: 30 джузов, 114 сур, 1 137 узлов и 13 138 заданий. Каждый узел охватывает несколько аятов и содержит к ним задания на заполнение пропуска и на следующий аят.
 
----
+- Репозиторий: [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- Исходные файлы (raw): `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`
+- CDN (jsDelivr): `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`
+- Начертание: османское начертание мусхафа (расм усмани)
+- Формат: JSON (UTF-8)
+- Карта всех узлов: [STRUCTURE_MAP.ru.md](./STRUCTURE_MAP.ru.md)
+- Предлагаемые алгоритмы тестов и повторения: [RECOMMENDED_ALGORITHMS.ru.md](./RECOMMENDED_ALGORITHMS.ru.md)
 
-## Обзор
+## Как устроены узлы
 
-### Как использовать коранические узлы
+Узлы разбиты по собственным правилам проекта, поэтому число узлов в суре и длина узлов различаются.
 
-Узлы в данном репозитории сформированы согласно алгоритмам разбиения проекта, поэтому количество узлов и длина каждого узла не являются фиксированными для всех сур и уроков.
+Узлы можно использовать как есть или разбить аяты иначе под нужды своего приложения. Каждый узел — отдельный файл, поэтому приложение может загружать узлы по одному, не скачивая весь набор.
 
-Разработчики могут использовать готовые узлы как есть либо адаптировать разбиение под требования своего приложения. Каждый узел можно загружать независимо во Flutter или любом другом фреймворке, не скачивая весь набор данных целиком.
+Тафсир не хранится в файлах узлов, чтобы не дублировать его. Приложение может загружать его по запросу через выбранный разработчиком API тафсира. В примерах ниже `your_API_ForTafseer` — условное обозначение такого API; репозиторий его не предоставляет.
 
-Толкование аятов (тафсир) рекомендуется запрашивать по требованию через внешний API по выбору разработчика, а не дублировать внутри файлов узлов. В примерах ниже `your_API_ForTafseer` используется как условный заполнитель для выбранного разработчиком сервиса тафсира, а не как готовый API данного репозитория.
+> **Правило о тексте Корана:** ни одно задание не перемешивает и не переставляет слова или аяты Корана — из уважения к словам Аллаха. Задания ограничиваются вставкой пропущенного слова на его место и определением следующего аята.
 
-> **Строгое шариатское правило:** Любые задания на перемешивание или перестановку слов либо аятов Священного Корана категорически запрещены из уважения к священности речи Всевышнего Аллаха. Допускаются только задания на заполнение пропусков на своих местах и определение следующего аята.
+## Языки
 
----
+Каждый файл узла есть в той же папке в четырёх вариантах:
 
-## Прямые конечные точки (Direct Endpoints)
+| Файл | Язык текстов узла |
+|---|---|
+| `node_112_01.json` | арабский |
+| `node_112_01.en.json` | английский |
+| `node_112_01.de.json` | немецкий |
+| `node_112_01.ru.json` | русский |
 
-### 1. Через GitHub Raw API
+В переведённых файлах те же задания, что и в арабском. Переведены только тексты узла: заголовок, тема суры и пояснения для наставника. Слова Корана (варианты ответов и текст аятов) во всех языках остаются на арабском. Манифест тоже есть в четырёх вариантах: `manifest.json`, `manifest.en.json`, `manifest.de.json` и `manifest.ru.json`.
+
+## Как загрузить
+
+### Исходные файлы GitHub
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**Примеры:**
+Примеры:
 * Первый узел суры «Ан-Наба» (джуз 30):
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_078_01.json
   ```
-* Узел суры «Аль-Ихляс» (джуз 30):
+* Сура «Аль-Ихлас» (джуз 30), русская версия:
   ```http
-  https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.json
+  https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.ru.json
   ```
 
-### 2. Через jsDelivr CDN
+### CDN jsDelivr
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**Пример:**
+Пример:
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/juz_30/node_112_01.json
 ```
 
-### 3. Общий манифест (Dynamic Discovery Manifest)
+### Манифест
+В манифесте перечислены все папки джузов с диапазоном сур, числом узлов и числом заданий.
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json
 ```
 
----
+## Формат узла
 
-## Схема данных узла (JSON Node Schema)
+Пример из `juz_30/node_112_01.ru.json` (сокращён; в файле 9 заданий):
 
 ```json
 {
   "nodeId": "node_112_01",
-  "title": "Сура «Аль-Ихляс»: Качества Милостивого и чистое единобожие в сущности и атрибутах",
+  "title": "Сура «Аль-Ихлас»: Описание Милостивого и единство сущности и атрибутов Аллаха",
   "surahId": 112,
   "ayahStart": 1,
   "ayahEnd": 4,
@@ -96,21 +104,28 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manife
     }
   ],
   "tutorContext": {
-    "surahName": "الإخلاص",
+    "surahName": "Аль-Ихлас",
     "juz": 30,
-    "theme": "بيان صفة الله تعالى وتوحيده الخالص: الأحد الصمد المنزه عن الولد والوالد والمكافئ والمثيل"
+    "theme": "Разъяснение атрибутов Аллаха Всевышнего и Его чистого единства: Единственный, Самодостаточный, превыше того, чтобы иметь сына или отца, равного или подобного"
   }
 }
 ```
 
-> **Примечания о структуре узла и `tutorContext`:**
-> - Основное поле в `tutorContext` — `theme`, содержащее краткое тематическое описание отрывка; в части файлов также присутствуют поля `surahName` и `juz`.
-> - Файлы голосовых испытаний (например, `node_078_09_voice.json`) используют специализированную структуру типа `voice_challenge`, где текст подсказки встроен непосредственно в задание.
-> - Тафсиры аятов не хранятся внутри файлов узлов, чтобы избежать дублирования и дать разработчику свободу выбора внешнего API тафсира.
+Типы заданий:
 
----
+| `type` | Что делает ученик |
+|---|---|
+| `fill_in_the_blank` | Выбирает из `options` пропущенное слово в позиции `missingWordPosition` аята `ayahNumber`. |
+| `next_ayah` | Выбирает аят, который следует за `currentAyahNumber`; неверные варианты указаны номерами аятов (`wrongOptionsAyahNumbers`). |
+| `next_ayah_sequence` | Выбирает аят, который следует за `currentAyahNumber`, из `options`; у каждого варианта есть `ayahNumber` и первые слова этого аята. |
+| `voice_challenge` | Читает наизусть целую суру. Встречается один раз, в `juz_30/node_078_09_voice.json` (сура «Ан-Наба»). |
 
-## Готовые фрагменты кода
+Примечания о `tutorContext`:
+- В большинстве файлов узлов это объект с полями `surahName`, `juz` и `theme` (краткое содержание отрывка).
+- В большинстве файлов джуза 30 это одна строка текста, а не объект.
+- В некоторых файлах `tutorContext` нет (джуз 25, часть джуза 26). В файле голосового задания текст подсказки находится внутри самого задания.
+
+## Примеры кода
 
 ### Flutter / Dart
 ```dart
@@ -121,7 +136,7 @@ class QuranOasisService {
   static const String baseUrl =
       'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis';
 
-  // 1. Загрузка манифеста
+  // 1. Fetch Dynamic Manifest
   static Future<Map<String, dynamic>> fetchManifest() async {
     final response = await http.get(Uri.parse('$baseUrl/manifest.json'));
     if (response.statusCode == 200) {
@@ -130,7 +145,7 @@ class QuranOasisService {
     throw Exception('Failed to load Quran Oasis manifest');
   }
 
-  // 2. Загрузка конкретного узла
+  // 2. Fetch Specific Quran Node
   static Future<Map<String, dynamic>> fetchNode(String juzFolder, String nodeFile) async {
     final response = await http.get(Uri.parse('$baseUrl/$juzFolder/$nodeFile'));
     if (response.statusCode == 200) {
@@ -139,8 +154,9 @@ class QuranOasisService {
     throw Exception('Failed to load Quran node: $nodeFile');
   }
 
-  // 3. Загрузка тафсира по запросу пользователя через выбранный API
+  // 3. Fetch Tafseer upon user demand from developer-chosen API
   static Future<String> fetchTafseer(int surah, int ayah) async {
+    // your_API_ForTafseer is a placeholder for your chosen Tafseer service
     final response = await http.get(Uri.parse('https://your_API_ForTafseer?surah=$surah&ayah=$ayah'));
     if (response.statusCode == 200) {
       final data = jsonDecode(utf8.decode(response.bodyBytes));
@@ -161,6 +177,7 @@ async function getQuranNode(juzFolder: string, nodeFile: string) {
   return await response.json();
 }
 
+// Example usage:
 getQuranNode('juz_30', 'node_112_01.json')
   .then(data => console.log('Loaded node activities:', data.activities.length));
 ```
@@ -178,22 +195,51 @@ def fetch_quran_node(juz_folder: str, node_file: str) -> dict:
     resp.encoding = 'utf-8'
     return resp.json()
 
+# Example:
 node = fetch_quran_node("juz_30", "node_112_01.json")
 print("Surah ID:", node['surahId'], "Title:", node['title'])
 ```
 
----
+## Джузы
 
-## Индекс джузов и сур
+Числа взяты из `manifest.json`. В столбце «Суры» указаны первая и последняя сура в папке.
 
-| Джуз | Путь | Диапазон сур | Утверждённые файлы | Типы заданий |
-|---|---|---|---|---|
-| **Джуз «Амма» (Juz 30)** | `juz_30/` | Сура 78 (Ан-Наба) — сура 114 (Ан-Нас) | 108 файлов (107 узлов заучивания + 1 голосовое испытание) | Пропуски + следующий аят + голосовое испытание |
-| **Джуз «Табарак» (Juz 29)** | `juz_29/` | Сура 67 (Аль-Мульк) — сура 77 (Аль-Мурсалят) | 84 узла | Пропуски + следующий аят |
-| **Джуз «Алиф-Лям-Мим» (Juz 1)** | `juz_01/` | Сура 1 (Аль-Фатиха) и начало суры 2 (Аль-Бакара) | 30 узлов | Пропуски + следующий аят |
+| Джуз | Папка | Суры | Узлы | Задания |
+|---|---|---|---:|---:|
+| 1 | `juz_01/` | 1 - 2 | 30 | 264 |
+| 2 | `juz_02/` | 2 | 24 | 198 |
+| 3 | `juz_03/` | 2 - 3 | 26 | 226 |
+| 4 | `juz_04/` | 3 - 4 | 27 | 235 |
+| 5 | `juz_05/` | 4 | 25 | 223 |
+| 6 | `juz_06/` | 4 - 5 | 23 | 197 |
+| 7 | `juz_07/` | 5 - 6 | 27 | 271 |
+| 8 | `juz_08/` | 6 - 7 | 24 | 260 |
+| 9 | `juz_09/` | 7 - 8 | 27 | 291 |
+| 10 | `juz_10/` | 8 - 9 | 22 | 232 |
+| 11 | `juz_11/` | 9 - 11 | 27 | 275 |
+| 12 | `juz_12/` | 11 - 12 | 29 | 311 |
+| 13 | `juz_13/` | 12 - 14 | 27 | 281 |
+| 14 | `juz_14/` | 15 - 16 | 39 | 415 |
+| 15 | `juz_15/` | 17 - 18 | 33 | 337 |
+| 16 | `juz_16/` | 18 - 20 | 46 | 492 |
+| 17 | `juz_17/` | 21 - 22 | 33 | 347 |
+| 18 | `juz_18/` | 23 - 25 | 35 | 369 |
+| 19 | `juz_19/` | 25 - 27 | 61 | 617 |
+| 20 | `juz_20/` | 27 - 29 | 31 | 311 |
+| 21 | `juz_21/` | 29 - 33 | 34 | 322 |
+| 22 | `juz_22/` | 33 - 36 | 34 | 304 |
+| 23 | `juz_23/` | 36 - 39 | 65 | 649 |
+| 24 | `juz_24/` | 39 - 41 | 33 | 317 |
+| 25 | `juz_25/` | 41 - 45 | 42 | 450 |
+| 26 | `juz_26/` | 46 - 50 | 35 | 450 |
+| 27 | `juz_27/` | 51 - 57 | 45 | 979 |
+| 28 | `juz_28/` | 58 - 66 | 41 | 759 |
+| 29 | `juz_29/` | 67 - 77 | 84 | 1 214 |
+| 30 | `juz_30/` | 78 - 114 | 108 | 1 542 |
+| **Итого** | | **114 сур** | **1 137** | **13 138** |
 
-> **Примечание:** Остальные папки джузов, присутствующие в репозитории, рассматриваются как рабочие черновики до завершения их полной проверки и аудита.
+Числа для джуза 30 включают, помимо 107 узлов заучивания, файл голосового задания (`node_078_09_voice.json`, одно задание).
 
----
+## Лицензия
 
 Данный контент распространяется по лицензии CC BY-NC 4.0, за исключением позиций, оговорённых в файле `LICENSE` (шрифты, материалы третьих сторон, визуальная айдентика, сводные изображения). Подробности см. в `LICENSE` и `ATTRIBUTION.md`.

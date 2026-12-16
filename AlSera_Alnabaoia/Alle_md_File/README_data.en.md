@@ -1,37 +1,34 @@
-# 📚 Prophetic Seerah Learning Path Data Guide & Structure (Seerah Learning Path Data)
-## (Seerah Chronological Learning Path Schema & Integration Guide)
+# Seerah learning path data
 
-> ### 📌 Core Functions and Scope of This File (File Functions & Scope):
-> * **Prophetic Seerah Data Integration Guide:** Documenting the folder tree and the eight chapter lesson files in UTF-8 JSON format.
-> * **Data Schema (JSON Schema):** Details of the lesson identifier (`lesson_id`), titles, and the alternating steps array (`steps`).
-> * **Question Type Documentation:** Multiple choice, historical scenarios, fill in the blanks, and event ordering.
-> * **Target Audience:** Backend engineers, application developers, and data engineers.
-
----
+This file describes the layout of the Seerah folder, the fields of the JSON files, the question types, and how to add new lessons.
 
 ## Folder tree
 
 ```text
-Alsira_Alnabauia/
-├── promt_for_data.md                     # Original project brief
-├── seerah_path_plan.md                   # Course plan and editorial rules
-├── README_data.md                        # This data and integration guide
-└── data/
-    ├── 01_makka_w_wlada_alrasul.json      # Makkah, birth, family and upbringing
-    ├── 02_alwahy_waldawa_fi_makka.json    # Revelation and Makkan mission
-    ├── 03_altamhid_lilhijra.json          # Yathrib contacts and pledges
-    ├── 04_alhijra_wbina_almadina.json    # Hijrah and Madinah community
-    ├── 05_tathbit_almujtama_waldifaa.json # Battles, treaties and defense
-    ├── 06_ittisaa_aldawa_wfath_makka.json # Outreach, campaigns and Makkah
-    ├── 07_hajjat_alwadaa_walwufud.json   # Tabuk, delegations and final Hajj
-    └── 08_akhir_hayat_alrasul_wathar_alrisala.json # Final illness and legacy
+AlSera_Alnabaoia/
+├── README.md                                   # Folder guide and fetch links
+├── manifest.json                               # Index of chapters and lesson counts
+├── 01_makka_w_wlada_alrasul.json               # Makkah, birth, family and upbringing
+├── 02_alwahy_waldawa_fi_makka.json             # Revelation and the call in Makkah
+├── 03_altamhid_lilhijra.json                   # Contacts with Yathrib and the pledges
+├── 04_alhijra_wbina_almadina.json              # Hijrah and the Madinah community
+├── 05_tathbit_almujtama_waldifaa.json          # Battles, treaties and defence
+├── 06_ittisaa_aldawa_wfath_makka.json          # Outreach, campaigns and the conquest of Makkah
+├── 07_hajjat_alwadaa_walwufud.json             # Tabuk, delegations and the Farewell Pilgrimage
+├── 08_akhir_hayat_alrasul_wathar_alrisala.json # Final illness and legacy
+├── Alle_md_File/
+│   ├── README_data.md                          # This file
+│   └── seerah_path_plan.md                     # Chapter and lesson plan, editorial rules
+└── sira_asstes/                                # Supporting JSON files: summaries of Seerah lesson episodes, split by timestamp
 ```
 
-File names use lowercase Latin transliteration, digits, and underscores to avoid Unicode filename issues on servers. Keep Arabic in the user-facing titles and lesson text.
+Every JSON and Markdown file in the root and in `Alle_md_File/` has translated copies with the same name and a language suffix (`.en`, `.de`, `.ru`). The translated files contain the same lessons, with the same `lesson_id` values and the same number of steps.
 
-## Data shape
+File names use lowercase Latin transliteration, digits and underscores to avoid Unicode filename issues on servers. Titles and lesson text shown to the learner are in the language of the file.
 
-Each file is a JSON array of lessons. Each lesson has a stable `lesson_id`, an Arabic `title`, and an ordered `steps` array. Current lessons have six steps, alternating `concept`, `question`, and ending with a question.
+## Data format
+
+Each file is a JSON array of lessons. Each lesson has a stable `lesson_id`, a `title`, and an ordered `steps` array. All current lessons (59) have six steps, alternating `concept` and `question`, and end with a question.
 
 ```json
 {
@@ -64,19 +61,21 @@ Each file is a JSON array of lessons. Each lesson has a stable `lesson_id`, an A
 - `scrambled_words`: `correct_order` in chronological order.
 - Every question has `question_type`, `question_text`, and `explanation`.
 
-## Sources, images, and narration review
+## Sources, images and the grading of reports
 
-- Every concept card includes a `sources` array with a source name and link. Prefer a direct hadith, Quran passage, or a relevant Seerah source page when adding material.
-- Add `image_url` only where a map or illustration helps the learner, using an agreed CDN placeholder such as `{{CDN_IMAGE_BADR_MAP}}`. Replace placeholders when the approved assets are available.
-- Do not present an unverified report as established fact. If a weak report is included for editorial review, put the exact label **`رواية ضعيفة`** ("weak narration") immediately beside its text and cite the source of the weakness judgment when available. The current files avoid relying on identified weak reports; disputed details are described cautiously or omitted.
-- Avoid asserting disputed exact dates. State the well-known period and explain uncertainty where needed.
+- Every concept card has a `sources` array with a source name and link. When adding material, prefer a direct hadith or Quran reference, or a relevant page of a Seerah source.
+- Add `image_url` only where a map or illustration helps the learner. The current values are placeholders such as `{{CDN_IMAGE_BADR_MAP}}` (in 8 cards); they are replaced with image links once the approved images are available.
+- Do not present an unverified report as established fact. If a weak report is included for review, put the exact label **`رواية ضعيفة`** ("weak narration") right beside its text and cite the source of the weakness judgment when available. The current files do not rely on reports known to be weak; disputed details are described cautiously or left out.
+- Do not assert disputed exact dates. Give the well-known period and explain the uncertainty where needed.
 
 ## Adding or changing content
 
-1. Add the lesson to the chronological chapter file, keeping `lesson_id` unique across the project.
-2. Keep 5–8 steps per lesson; use an even count if alternating concept and question cards from a concept card.
-3. Provide sources on every concept card and vary question types across a lesson.
-4. Use lowercase Latin transliteration for new file names and stable IDs; use Arabic for learner-facing content.
-5. Update this README and `seerah_path_plan.md` if the folder structure or chapter sequence changes.
+1. Add the lesson to the right chronological chapter file, keeping `lesson_id` unique across the project.
+2. Keep 5–8 steps per lesson; use an even count if concept and question cards alternate starting with a concept card.
+3. Give sources on every concept card and vary the question types within a lesson.
+4. Use lowercase Latin transliteration for new file names and stable IDs, and the language of the file for learner-facing text.
+5. Update this file and `seerah_path_plan.md` if the folder structure or the chapter order changes.
 
-The JSON files were parsed successfully after generation. Integrators can load each file as a lesson array and render `steps` in their stored order.
+## Usage
+
+Load each chapter file as an array of lessons and render `steps` in their stored order.

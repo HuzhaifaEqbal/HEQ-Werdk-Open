@@ -1,17 +1,8 @@
-# 🗺️ Plan und Lehrplan des Lernpfads Oase der Prophetischen Sira
-## (Seerah Curriculum Roadmap & Chronological Chapter Outline)
-
-> ### 📌 Hauptfunktionen und Aufgaben dieser Datei (File Functions & Scope):
-> * **Chronologische Roadmap der Prophetischen Sira:** Gliederung der Sira von Mekka vor der Entsendung bis zur Abschiedspilgerfahrt, dem Ableben des Propheten (Allahs Segen und Frieden auf ihm) und der Wirkung der Botschaft.
-> * **Struktur der 8 Kapitel und Lektionen:** Festlegung der Lektionstitel und Schlüsselereignisse für jedes Kapitel.
-> * **Wissenschaftliche Kriterien und historische Prüfung:** Trennung bekannter Überlieferungen von umstrittenen Fragen sowie Stützung auf gesicherte Überlieferungen.
-> * **Zielgruppe:** Autoren von Sira-Lehrplänen, Designer von Lernpfaden und Entwickler.
-
----
+# Plan des Sira-Lernpfads
 
 Ein schrittweiser chronologischer Lernpfad, der den Lernenden vom Umfeld vor der Geburt des Propheten ﷺ bis zu seinem Ableben begleitet und anschließend die Wirkung der Botschaft beim Aufbau der Gesellschaft betrachtet. Die Ereignisse werden in Form kurzer Lektionen dargestellt, wobei sich jede Lektion auf ein bestimmtes Ereignis oder eine bestimmte Bedeutung konzentriert, bekannte Überlieferungen von Fragen getrennt werden, über die sich die Quellen uneinig sind, und umstrittene Daten nicht als endgültig festgelegt dargestellt werden.
 
-## Gliederung des Lernpfads in Kapitel und Lektionen
+## Kapitel und Lektionen
 
 ### Erstes Kapitel: Mekka vor der Entsendung, Geburt und Jugend
 1. Mekka und das Heilige Haus zur Zeit der Quraisch
@@ -88,15 +79,15 @@ Ein schrittweiser chronologischer Lernpfad, der den Lernenden vom Umfeld vor der
 4. Was er der Umma an Rechtleitung und Grundsätzen hinterließ
 5. Rückblick auf die Zeitlinie der Sira und ihre wichtigsten Stationen
 
-## Vorgeschlagene Lektionsvorlage
+## Lektionsvorlage
 
-- Eine Lektion besteht standardmäßig aus 6 Karten, innerhalb des geforderten Rahmens (5–8).
+- Eine Lektion besteht standardmäßig aus 6 Karten; erlaubt sind 5 bis 8. Alle aktuellen Lektionen haben 6 Karten.
 - Die Karten wechseln sich ab: Erklärung (`concept`), dann Frage (`question`); die Lektion beginnt mit einer Erklärung und endet mit einer Frage, daher ist die Anzahl gerade (6 oder 8).
 - Die Fragen variieren zwischen dem Ordnen von Ereignissen, Multiple Choice, Lückentexten und Szenarien. Ein Szenario wird nur dann verwendet, wenn es eine klare historische Grundlage hat und vom Lernenden nicht verlangt, etwas zu erraten, das in den Quellen nicht vorkommt.
 - Jede Erklärung enthält eine oder mehrere Quellen sowie direkte, überprüfbare Links. Kein Ereignis und kein dem Propheten ﷺ zugeschriebener Ausspruch wird ohne geeignete Referenz hinzugefügt.
 - `image_url` wird nur bei tatsächlichem didaktischem Bedarf hinzugefügt, etwa bei Karten, mit einem einheitlichen Platzhalterwert, bis die freigegebenen Bild-Assets vorliegen.
 
-## Prinzipien für Ordnung und Redaktion
+## Ordnung und redaktionelle Regeln
 
 1. Die Anordnung ist chronologisch und macht den Übergang von Mekka nach Medina deutlich.
 2. Jede Lektion hat einen klar abgegrenzten Umfang, damit sich dieselbe Geschichte nicht in mehreren Kapiteln wiederholt; bei Bedarf wird auf eine frühere Lektion verwiesen, statt Inhalte zu wiederholen.
@@ -105,20 +96,19 @@ Ein schrittweiser chronologischer Lernpfad, der den Lernenden vom Umfeld vor der
 5. Kontext, Ursache und Ergebnis des Ereignisses werden berücksichtigt, in einer vereinfachten Sprache (im Original vereinfachtes Arabisch), die sich für kurzes Lernen eignet.
 6. Links und Quellen werden vor der Freigabe der Datendateien überprüft.
 
-## Vorschlag zur Dateiorganisation bei Beginn der Generierung
+## Datendateien
+
+Jedes Kapitel ist eine eigene JSON-Datei, die seine Lektionen in Reihenfolge enthält:
 
 ```text
-seerah_path_plan.md
-README_data.md
-data/
-  01_makka_w_wlada_alrasul.json
-  02_alwahy_waldawa_fi_makka.json
-  03_altamhid_lilhijra.json
-  04_alhijra_wbina_almadina.json
-  05_tathbit_almujtama_waldifaa.json
-  06_ittisaa_aldawa_wfath_makka.json
-  07_hajjat_alwadaa_walwufud.json
-  08_akhir_hayat_alrasul_wathar_alrisala.json
+01_makka_w_wlada_alrasul.json
+02_alwahy_waldawa_fi_makka.json
+03_altamhid_lilhijra.json
+04_alhijra_wbina_almadina.json
+05_tathbit_almujtama_waldifaa.json
+06_ittisaa_aldawa_wfath_makka.json
+07_hajjat_alwadaa_walwufud.json
+08_akhir_hayat_alrasul_wathar_alrisala.json
 ```
 
-Datei- und Ordnernamen werden ausschließlich mit lateinischen Buchstaben, Ziffern und Unterstrichen geschrieben, um Kodierungsprobleme beim Abrufen der Daten von Servern zu vermeiden. Jede Datendatei steht für ein Kapitel und enthält dessen Lektionen in Reihenfolge. `README_data.md` erläutert die Ordnerstruktur, die JSON-Felder, die Nummerierung der Kapitel und Lektionen, das Hinzufügen neuer Dateien zur Anwendung sowie die Kennzeichnung von Überlieferungen mit dem Hinweis `رواية ضعيفة`.
+Datei- und Ordnernamen bestehen nur aus lateinischen Buchstaben, Ziffern und Unterstrichen, um Kodierungsprobleme beim Abrufen der Daten von Servern zu vermeiden. [`README_data.de.md`](README_data.de.md) erläutert die Ordnerstruktur, die JSON-Felder, das Hinzufügen neuer Lektionen sowie die Kennzeichnung von Überlieferungen mit dem Hinweis `رواية ضعيفة` (schwache Überlieferung).

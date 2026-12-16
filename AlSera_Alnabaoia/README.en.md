@@ -2,30 +2,30 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 📜 Oasis of the Noble Prophetic Seerah — Developer & Data Integration Guide
-## (Prophetic Seerah Interactive Curriculum — Developer & API Integration Guide)
+# Prophetic Seerah lessons
 
 > **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Link (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/`  
+> **Raw link:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/`  
 > **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
-> **Structure:** 8 chronological chapters comprising 59 interactive lessons | **Format:** JSON (UTF-8)
+> **Content:** 8 chronological chapters with 59 lessons | **Format:** JSON (UTF-8)
 
 ---
 
-## 🌍 Overview
+## Overview
 
-### Overview (Translated from Arabic)
-The Prophetic Seerah pathway offers an ordered chronological sequence of the life of the Prophet (peace and blessings be upon him), divided into **8 chronological chapters** (totaling 59 interactive lessons) starting from conditions in Makkah before prophethood, his birth, and his upbringing, continuing through the Hijrah, building Madinah, and the expeditions, up to the Farewell Pilgrimage and his passing ﷺ.
-Each lesson includes explanation cards (`concept`) documented from verified Seerah sources (*Ibn Hisham* and *al-Rahiq al-Makhtum*), paired with interactive questions, scenarios, and event-ordering exercises to support understanding and retention.
+This folder presents the life of the Prophet ﷺ in chronological order, divided into **8 chapters** with 59 lessons. The path starts with conditions in Makkah before prophethood, his birth and upbringing, continues through the Hijrah, building the community in Madinah and the expeditions, and ends with the Farewell Pilgrimage and the passing of the Prophet ﷺ.
 
-### Summary
-The Prophetic Seerah Curriculum offers a chronological educational pathway through the life of Prophet Muhammad ﷺ, structured across **8 historical chapters** containing 59 interactive lessons from pre-Islamic Makkah to the Farewell Pilgrimage and the passing of the Prophet ﷺ. Concept cards include historical citations, followed by interactive exercises.
+Each lesson consists of explanation cards (`concept`) that cite established Seerah sources (such as *Ibn Hisham* and *al-Rahiq al-Makhtum*), followed by questions: multiple choice, scenarios, fill in the blanks, and putting events in order.
+
+The chapter files are in Arabic. Translations use the same names with a language suffix: `.en.json`, `.de.json` and `.ru.json`; the same applies to the manifest (`manifest.en.json` and so on).
+
+Field details and how to add content are in [`Alle_md_File/README_data.en.md`](Alle_md_File/README_data.en.md); the chapter and lesson plan is in [`Alle_md_File/seerah_path_plan.en.md`](Alle_md_File/seerah_path_plan.en.md).
 
 ---
 
-## ⚡ Direct Endpoints
+## How to fetch
 
-### 1. Via Raw GitHub API
+### 1. From GitHub (raw)
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnab
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/04_alhijra_wbina_almadina.json
   ```
 
-### 2. Via Cloud CDN (jsDelivr CDN)
+### 2. Through jsDelivr
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -48,16 +48,16 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/01_makka_w_wlada_alrasul.json
 ```
 
-### 3. Unified Index (Dynamic Discovery Manifest)
+### 3. Manifest
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/manifest.json
 ```
 
 ---
 
-## 📐 Seerah Data Schema (JSON Schema)
+## Data format
 
-Each chapter file contains an array of interactive lessons:
+Each chapter file is an array of lessons. A short example:
 
 ```json
 [
@@ -95,9 +95,9 @@ Each chapter file contains an array of interactive lessons:
 
 ---
 
-## 💻 Ready Code Snippets
+## Code examples
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -126,7 +126,7 @@ class SeerahService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const SEERAH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia';
 
@@ -141,7 +141,7 @@ getSeerahChapter('01_makka_w_wlada_alrasul.json')
   .then(lessons => console.log('Loaded lessons count:', lessons.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -161,20 +161,22 @@ print("Total lessons in migration chapter:", len(chapter))
 
 ---
 
-## 🗂️ Chronological Chapters Index
+## Chapters
 
-| Chapter (#) | File Name | Translated Arabic Title | English Title | Actual Lesson Count |
-|---|---|---|---|---|
-| 01 | `01_makka_w_wlada_alrasul.json` | Makkah Before Prophethood, Birth, and Upbringing | Pre-Islamic Makkah, Birth & Upbringing | 8 lessons |
-| 02 | `02_alwahy_waldawa_fi_makka.json` | Beginning of Revelation and the Call in Makkah | Revelation & Makkan Call | 10 lessons |
-| 03 | `03_altamhid_lilhijra.json` | Preparation for the Hijrah and the Pledges | Preparations for Hijrah | 5 lessons |
-| 04 | `04_alhijra_wbina_almadina.json` | The Hijrah and Building the Community in Madinah | Hijrah & Establishing Madinah | 8 lessons |
-| 05 | `05_tathbit_almujtama_waldifaa.json` | Strengthening the Community and Defending the Message | Defending the Message & Battles | 9 lessons |
-| 06 | `06_ittisaa_aldawa_wfath_makka.json` | Expansion of the Call and the Conquest of Makkah | Spread of Islam & Conquest of Makkah | 8 lessons |
-| 07 | `07_hajjat_alwadaa_walwufud.json` | The Year of Delegations and the Farewell Pilgrimage | Delegations & Farewell Pilgrimage | 6 lessons |
-| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | Final Days of the Prophet ﷺ and the Impact of the Message | Final Days & Enduring Legacy | 5 lessons |
-| **Total** | **8 files** | **Complete Prophetic Seerah Pathway** | **Complete Seerah Pathway** | **59 lessons** |
+| Chapter | File | Title | Lessons |
+|---|---|---|---|
+| 01 | `01_makka_w_wlada_alrasul.json` | Makkah Before Prophethood, Birth, and Upbringing | 8 |
+| 02 | `02_alwahy_waldawa_fi_makka.json` | Beginning of Revelation and the Call in Makkah | 10 |
+| 03 | `03_altamhid_lilhijra.json` | Preparation for the Hijrah and the Pledges | 5 |
+| 04 | `04_alhijra_wbina_almadina.json` | The Hijrah and Building the Community in Madinah | 8 |
+| 05 | `05_tathbit_almujtama_waldifaa.json` | Strengthening the Community and Defending the Message | 9 |
+| 06 | `06_ittisaa_aldawa_wfath_makka.json` | Expansion of the Call and the Conquest of Makkah | 8 |
+| 07 | `07_hajjat_alwadaa_walwufud.json` | The Year of Delegations and the Farewell Pilgrimage | 6 |
+| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | Final Days of the Prophet ﷺ and the Impact of the Message | 5 |
+| **Total** | **8 files** | | **59** |
 
 ---
+
+## Licence
 
 This content is licensed under CC BY-NC 4.0, except as noted in the LICENSE file (fonts, third-party materials, visual identity, and compiled images). See LICENSE and ATTRIBUTION.md for details.

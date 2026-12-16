@@ -1,46 +1,42 @@
-# 🧠 Empfohlene Algorithmen für Koran-Quiz- und Wiederholungssysteme
-## (Recommended Quranic Quiz & Retention Algorithms for Developers)
+# Vorschläge für Quiz- und Wiederholungsalgorithmen
 
-> ⚠️ **Wichtiger Hinweis für Entwickler (Important Developer Notice):**  
-> Die in diesem Dokument vorgestellten Algorithmen, Formeln und Codebeispiele sind **unverbindliche Standardvorschläge**, die Entwicklern als Orientierung beim Aufbau intelligenter Quiz- und Wiederholungsfunktionen in ihren Koran-Anwendungen dienen sollen.  
-> **Diese Modelle entsprechen nicht den internen oder proprietären Algorithmen der App HEQ Werdk**, sondern sind offene Lösungsvorschläge zur optimalen Nutzung der Daten und Knoten der Koran-Oase (`quran_oasis`).
+Die Algorithmen, Formeln und Codebeispiele in dieser Datei sind Vorschläge für Entwickler, die auf Grundlage der Koran-Oase (`quran_oasis`) Quizze und Wiederholungspläne bauen. Es sind nicht die Algorithmen, die in der App HEQ Werdk verwendet werden. Sie können sie als Ausgangspunkt nehmen und frei verändern.
 
----
+## Einführung
 
-## 🎯 Einführung
-Die Koran-Oase (`quran_oasis`) umfasst **1.137 interaktive Knoten** und **13.138 Lernaktivitäten** über den gesamten Edlen Koran (114 Suren in 30 Dschuz'). Um diese Daten für eine intelligente Prüfungs- und Hifz-Wiederholungserfahrung zu nutzen, empfehlen wir Entwicklern eine oder beide der folgenden Algorithmen:
+Die Koran-Oase umfasst 1.137 Knoten und 13.138 Übungen für den gesamten Mushaf (114 Suren in 30 Dschuzʾ). Hier werden zwei Algorithmen beschrieben:
 
-1. **Erster Algorithmus:** Adaptives verteiltes Lernen (Adaptive Spaced Repetition) zur Planung von Wiederholungen und Festigung des Auswendiggelernten.
-2. **Zweiter Algorithmus:** Adaptiver Quiz- und Distraktor-Generator (Adaptive Quiz & Distractor Generator) für faire, dynamische Tests unter strikter Einhaltung der religiösen Vorgabe (**absolutes Verbot der Wortvertauschung im Edlen Koran**).
+1. **Verteiltes Wiederholen (Spaced Repetition)**, um Wiederholungen zu planen und das Gelernte zu festigen.
+2. **Erzeugung von Quizfragen und Distraktoren**, um aus den Knotendaten faire Quizze zu bauen, ohne die Wörter des Korans zu vertauschen.
 
----
+## 1. Verteiltes Wiederholen
 
-## 1. Erster empfohlener Algorithmus: Adaptives verteiltes Lernen (Quranic Spaced Repetition)
+### Idee
 
-### 📌 Theoretischer Ansatz
-Dieser Algorithmus passt das bekannte **SuperMemo (SM-2)**-Verfahren an die Besonderheiten des Koranauswendiglernens an: Auf Basis der Vergessenskurve (Forgetting Curve) wird der optimale Wiederholungszeitpunkt für jeden Koran-Knoten (`nodeId`) berechnet, wobei eine Obergrenze von 30 Tagen gilt (um die regelmäßige Pflege und monatliche Vollendung des Korans gemäß der prophetischen Leitung sicherzustellen).
+Grundlage ist der bekannte Algorithmus SuperMemo (SM-2), angepasst an das Auswendiglernen des Korans. Er berechnet anhand der Vergessenskurve den nächsten Wiederholungstermin für jeden Knoten (`nodeId`). Das Intervall ist auf 30 Tage begrenzt, damit jeder Teil mindestens einmal im Monat wiederholt wird, entsprechend der prophetischen Anleitung, den Koran regelmäßig zu vollenden.
 
-### 📐 Empfohlene Berechnungsformeln
-Nach Abschluss einer Wiederholung oder Prüfung eines Koran-Knotens wird die Leistung mit einer Note \(q\) von 0 bis 5 bewertet (5 = sichere Beherrschung ohne Zögern, 0 = vollständiges Stocken):
+### Formeln
 
-1. **Aktualisierung des Leichtigkeitsfaktors (Ease Factor – \(EF\)):**
-   \[
+Nach einer Wiederholung oder einem Quiz zu einem Knoten erhält die Leistung eine Note $q$ von 0 bis 5 (5 = sicher und ohne Zögern, 0 = nicht abrufbar).
+
+1. **Neuer Leichtigkeitsfaktor ($EF$):**
+   $$
    EF' = \max\left(1.3, \; EF + \left(0.1 - (5 - q) \times (0.08 + (5 - q) \times 0.02)\right)\right)
-   \]
-2. **Berechnung des nächsten Intervalls in Tagen (\(I\)):**
-   - Bei \(q < 3\) (nicht sicher beherrscht): sofortige Neuanplanung:
-     \[
+   $$
+2. **Nächstes Intervall in Tagen ($I$):**
+   - Wenn $q < 3$ (noch nicht sicher), beginnt die Zählung von vorn:
+     $$
      \text{Repetitions} = 0, \quad I = 1
-     \]
-   - Bei \(q \ge 3\) (sicher beherrscht):
-     - Erstes Mal (\(n = 1\)): \(I_1 = 1 \text{ Tag}\)
-     - Zweites Mal (\(n = 2\)): \(I_2 = 3 \text{ Tage}\)
-     - Weitere Male (\(n > 2\)):
-       \[
+     $$
+   - Wenn $q \ge 3$ (sicher):
+     - Erstes Mal ($n = 1$): $I_1 = 1$ Tag
+     - Zweites Mal ($n = 2$): $I_2 = 3$ Tage
+     - Danach ($n > 2$):
+       $$
        I_n = \min\left(30, \; \text{round}(I_{n-1} \times EF')\right)
-       \]
+       $$
 
-### 💻 Beispielimplementierung in Dart (Flutter)
+### Beispiel in Dart (Flutter)
 ```dart
 class QuranReviewItem {
   final String nodeId;
@@ -73,7 +69,7 @@ class QuranReviewItem {
         intervalDays = 3;
       } else {
         intervalDays = (intervalDays * easeFactor).round();
-        // Obergrenze für Koran-Hifz: keinen Vers länger als 30 Tage ohne Wiederholung lassen
+        // Obergrenze: keinen Vers länger als 30 Tage ohne Wiederholung lassen
         if (intervalDays > 30) intervalDays = 30;
       }
       repetitions += 1;
@@ -88,29 +84,33 @@ class QuranReviewItem {
 }
 ```
 
----
+## 2. Erzeugung von Quizfragen und Distraktoren
 
-## 2. Zweiter empfohlener Algorithmus: Adaptiver Quiz-Generator (Adaptive Quiz Generator)
+### Idee
 
-### 📌 Theoretischer Ansatz
-Bei der Prüfung des Auswendiglernens eines Knotens oder einer Sure sollten kluge, kontextnahe Ablenkungsoptionen (Distractors) erzeugt werden, unter strikter Beachtung folgender Grundsätze:
-1. **Wahrung der Heiligkeit des Korans:** Das Mischen oder Vertauschen von Versen und Wörtern ist strikt untersagt (No Scrambled Sentences).
-2. **Intelligente Ablenkungsoptionen (Smart Distractors):** Statt zufälliger, kontextfremder Wörter wählt der Algorithmus Distraktoren aus:
-   - Wörtern mit ähnlicher Struktur oder Schreibweise aus derselben Sure oder demselben Hizb-Viertel.
-   - Ähnlichen Versschlüssen (z. B. „عَلِيمٌ حَكِيمٌ“ gegenüber „حَكِيمٌ عَلِيمٌ“ oder „غَفُورٌ رَحِيمٌ“).
-   - Versanfängen benachbarter Verse derselben Sure bei Fragen zum nächsten Vers.
+Wenn ein Lernender zu einem Knoten oder einer Sure geprüft wird, sollten die falschen Antworten (Distraktoren) nah genug an der richtigen liegen, damit die Prüfung aussagekräftig ist. Dabei gelten zwei Regeln:
 
-### 📐 Ablauf des empfohlenen Algorithmus
-1. **Analyse des Leistungsniveaus (Skill Level):**
-   - **Anfänger (Beginner):** Lücken beschränken sich auf Versschlüsse und markante Wörter, mit nur 3 Antwortoptionen.
-   - **Fortgeschritten (Intermediate):** Lücken in der Versmitte mit Optionen aus derselben Sure.
-   - **Profi (Advanced):** Lücken bei feinen wörtlichen Ähnlichkeiten (Mutaschābihāt) mit sehr naheliegenden grammatischen und orthografischen Optionen.
-2. **Dynamische Fragengenerierung aus der Knoten-JSON-Datei:**
-   - Einlesen des Arrays `activities` aus dem Knoten (`node_xxx.json`).
-   - Extraktion der Zielfrage und Trennung der richtigen Antwort.
-   - Laden der alternativen Wörter aus dem `options`-Array des Knotens oder benachbarter Knoten.
+1. **Achtung vor dem Korantext:** Verse und Wörter werden nie gemischt oder vertauscht.
+2. **Sinnvolle Distraktoren:** Statt zufälliger, unpassender Wörter stammen die Distraktoren aus:
+   - Wörtern mit ähnlichem Muster oder ähnlicher Schreibung aus derselben Sure oder demselben Viertel (Rubʿ);
+   - ähnlichen Versschlüssen (zum Beispiel `"عَلِيمٌ حَكِيمٌ"` und `"حَكِيمٌ عَلِيمٌ"` oder `"غَفُورٌ رَحِيمٌ"`);
+   - den Anfängen benachbarter Verse derselben Sure, bei Fragen zum nächsten Vers.
 
-### 💻 Beispielimplementierung in TypeScript / JavaScript
+### Schritte
+
+1. **Schwierigkeit nach dem Niveau des Lernenden wählen:**
+   - **Anfänger:** Lücken nur an Versschlüssen und markanten Wörtern, mit 3 Optionen.
+   - **Mittelstufe:** Lücken in der Versmitte, mit Optionen aus derselben Sure.
+   - **Fortgeschritten:** Lücken an feinen wörtlichen Ähnlichkeiten (Mutaschābihāt), mit Optionen, die sich in Grammatik und Schreibung sehr ähneln.
+2. **Fragen aus der Knotendatei bauen:**
+   - Das Array `activities` des Knotens (`node_xxx.json`) einlesen.
+   - Jede Frage mit ihrer richtigen Antwort übernehmen.
+   - Die übrigen Optionen aus dem Array `options` des Knotens oder benachbarter Knoten nehmen.
+
+### Beispiel in TypeScript / JavaScript
+
+`QuizActivity` ist hier ein Modell der App. Die Übungen des Knotens (`fill_in_the_blank`, `next_ayah`, `next_ayah_sequence`) müssen zuerst darauf abgebildet werden.
+
 ```typescript
 interface QuizActivity {
   id: string;
@@ -142,7 +142,6 @@ export function buildAdaptiveQuiz(
 
   // 2. Fragen aufbereiten und nur die Antwortoptionen mischen (ohne den Verstext anzutasten)
   return selected.map((act, index) => {
-    // Antwortoptionen neutral mischen
     const uniqueOptions = Array.from(new Set([act.correctAnswer, ...act.options]));
     const shuffled = uniqueOptions.sort(() => Math.random() - 0.5);
 
@@ -157,9 +156,10 @@ export function buildAdaptiveQuiz(
 }
 ```
 
----
+Gemischt wird nur die Reihenfolge der Antwortoptionen; der Verstext wird nie verändert.
 
-## 💡 Weitere Empfehlungen für Entwickler (Best Practices)
-1. **Lokale Zwischenspeicherung (Offline First):** Es empfiehlt sich, die Knotendaten beim ersten Abruf lokal zu speichern (z. B. mit SQLite oder Hive in Flutter), damit Wiederholungen und Tests auch offline funktionieren.
-2. **Tafsīr-Einblendung bei Fehlern:** Macht der Nutzer bei einem Vers einen Fehler, sollte der Tafsīr dieses Verses über die gewählte API angeboten werden, um die Bedeutung vor dem nächsten Versuch zu festigen.
-3. **Motivation ohne Überforderung:** Ein Punktesystem und tägliche Lernserien (Daily Streaks) unterstützen den Nutzer dabei, sein tägliches Pensum beständig einzuhalten.
+## Weitere Hinweise
+
+1. **Offline arbeiten:** Speichern Sie die Knoten nach dem ersten Abruf lokal (zum Beispiel mit SQLite oder Hive in Flutter), damit Wiederholungen und Quizze auch ohne Verbindung funktionieren.
+2. **Tafsīr nach einem Fehler zeigen:** Wenn ein Lernender bei einem Vers einen Fehler macht, bieten Sie vor dem nächsten Versuch den Tafsīr dieses Verses aus Ihrer gewählten API an, damit die Bedeutung das Behalten stützt.
+3. **Gleichmäßige Motivation:** Punkte und tägliche Serien (Streaks) können Lernenden helfen, ihr tägliches Pensum beizubehalten.

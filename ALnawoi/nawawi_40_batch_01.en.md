@@ -1,13 +1,14 @@
 # Nawawi Forty Hadith — Batch 01
 
-Developer guide for consuming [`nawawi_40_batch_01.json`](./nawawi_40_batch_01.json), covering hadiths 1–10 of Al-Nawawi's Forty Hadiths.
+This page describes the structure of [`nawawi_40_batch_01.json`](./nawawi_40_batch_01.json) and how to read it. The file holds hadiths 1–10 of Al-Nawawi's Forty Hadiths.
 
-## File Structure
+## File structure
 
 - The file is UTF-8 JSON, and its content is an `Array` of ten hadith objects.
 - Each hadith is a standalone object, with no wrapper layer around the array.
 - Field names are fixed as shown in the table below; do not depend on the order in which they appear in the file.
 - File names and narrator IDs use Latin characters to avoid encoding issues across different systems, whereas the scholarly content is in Arabic.
+- In the translated versions (`nawawi_40_batch_01.en.json`, `.de.json`, `.ru.json`) the text fields are translated, the Arabic text stays in `matn`, and a `matn_translation` field holds the translation of the hadith quoted from HadeethEnc.com. See [README.en.md](./README.en.md).
 
 ## Hadith Fields
 

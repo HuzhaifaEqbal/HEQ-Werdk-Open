@@ -2,30 +2,30 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 📜 Oase der edlen Prophetischen Sira — Entwickler- und Datenabruf-Leitfaden
-## (Prophetic Seerah Interactive Curriculum — Developer & API Integration Guide)
+# Lektionen zur Prophetischen Sira
 
 > **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
 > **Direktlink (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/`  
-> **Content Delivery Network (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
-> **Struktur:** 8 chronologische Kapitel mit 59 interaktiven Lektionen | **Format:** JSON (UTF-8)
+> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
+> **Inhalt:** 8 chronologische Kapitel mit 59 Lektionen | **Format:** JSON (UTF-8)
 
 ---
 
-## 🌍 Überblick (Overview)
+## Überblick
 
-### 🇩🇪 Auf Deutsch
-Der Lernpfad der Prophetischen Sira bietet eine geordnete chronologische Abfolge des Lebens des Propheten (Allahs Segen und Frieden auf ihm), unterteilt in **8 chronologische Kapitel** (mit insgesamt 59 interaktiven Lektionen), beginnend mit den Verhältnissen in Mekka vor der Entsendung, der Geburt und dem Aufwachsen, über die Hidschra, den Aufbau Medinas und die Feldzüge bis hin zur Abschiedspilgerfahrt und dem Ableben des Propheten ﷺ.
-Jede Lektion enthält Erklärungskarten (`concept`), die durch anerkannte Sira-Quellen (Ibn Hischām und *ar-Rahīq al-Machtūm*) belegt sind, begleitet von interaktiven Fragen, Szenarien und Übungen zur chronologischen Reihenfolge der Ereignisse, um Verständnis und Einprägen zu erleichtern.
+Dieser Ordner stellt das Leben des Propheten ﷺ in chronologischer Reihenfolge dar, gegliedert in **8 Kapitel** mit 59 Lektionen. Der Lernpfad beginnt mit den Verhältnissen in Mekka vor der Entsendung, der Geburt und dem Aufwachsen, führt über die Hidschra, den Aufbau der Gemeinschaft in Medina und die Feldzüge und endet mit der Abschiedspilgerfahrt und dem Ableben des Propheten ﷺ.
 
-### 🇬🇧 In English
-The Prophetic Seerah Curriculum offers a chronological educational pathway through the life of Prophet Muhammad ﷺ, structured across **8 historical chapters** containing 59 interactive lessons from pre-Islamic Mecca to the Farewell Pilgrimage and the passing of the Prophet ﷺ. Concept cards include historical citations, followed by interactive exercises.
+Jede Lektion besteht aus Erklärungskarten (`concept`), die anerkannte Sira-Quellen angeben (etwa Ibn Hischām und *ar-Rahīq al-Machtūm*), gefolgt von Fragen: Multiple Choice, Szenarien, Lückentexte und das Ordnen von Ereignissen.
+
+Die Kapiteldateien sind auf Arabisch. Übersetzungen tragen denselben Namen mit Sprachendung: `.en.json`, `.de.json` und `.ru.json`; dasselbe gilt für das Manifest (`manifest.de.json` usw.).
+
+Die Felder und das Hinzufügen von Inhalten sind in [`Alle_md_File/README_data.de.md`](Alle_md_File/README_data.de.md) beschrieben, der Plan der Kapitel und Lektionen in [`Alle_md_File/seerah_path_plan.de.md`](Alle_md_File/seerah_path_plan.de.md).
 
 ---
 
-## ⚡ Direkte Abruf-Endpunkte (Direct Endpoints)
+## Abruf
 
-### 1. Über GitHub Raw (Raw GitHub API)
+### 1. Direkt von GitHub (Raw)
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnab
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/04_alhijra_wbina_almadina.json
   ```
 
-### 2. Über das Content Delivery Network (jsDelivr CDN)
+### 2. Über jsDelivr
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -48,16 +48,16 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/01_makka_w_wlada_alrasul.json
 ```
 
-### 3. Gesamtverzeichnis (Dynamic Discovery Manifest)
+### 3. Manifest
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/manifest.json
 ```
 
 ---
 
-## 📐 Datenstruktur der Sira (JSON Schema)
+## Datenformat
 
-Jede Kapiteldatei enthält ein Array interaktiver Lektionen:
+Jede Kapiteldatei ist ein Array von Lektionen. Ein kurzes Beispiel:
 
 ```json
 [
@@ -95,9 +95,9 @@ Jede Kapiteldatei enthält ein Array interaktiver Lektionen:
 
 ---
 
-## 💻 Fertige Code-Beispiele (Ready Code Snippets)
+## Code-Beispiele
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -126,7 +126,7 @@ class SeerahService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const SEERAH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia';
 
@@ -141,7 +141,7 @@ getSeerahChapter('01_makka_w_wlada_alrasul.json')
   .then(lessons => console.log('Loaded lessons count:', lessons.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -161,20 +161,22 @@ print("Total lessons in migration chapter:", len(chapter))
 
 ---
 
-## 🗂️ Verzeichnis der chronologischen Kapitel (Chronological Chapters Index)
+## Kapitel
 
-| Kapitel (#) | Dateiname (File) | Deutscher Titel | Englischer Titel | Tatsächliche Lektionsanzahl |
+| Kapitel | Datei | Deutscher Titel | Englischer Titel | Lektionen |
 |---|---|---|---|---|
-| 01 | `01_makka_w_wlada_alrasul.json` | Mekka vor der Entsendung, Geburt und Jugend | Pre-Islamic Mecca, Birth & Upbringing | 8 Lektionen |
-| 02 | `02_alwahy_waldawa_fi_makka.json` | Beginn der Offenbarung und der Ruf in Mekka | Revelation & Meccan Call | 10 Lektionen |
-| 03 | `03_altamhid_lilhijra.json` | Vorbereitung auf die Hidschra und die Treueide | Preparations for Hijrah | 5 Lektionen |
-| 04 | `04_alhijra_wbina_almadina.json` | Die Hidschra und der Aufbau der Gesellschaft in Medina | Migration & Establishing Medina | 8 Lektionen |
-| 05 | `05_tathbit_almujtama_waldifaa.json` | Festigung der Gemeinschaft und Verteidigung der Botschaft | Defending the Message & Battles | 9 Lektionen |
-| 06 | `06_ittisaa_aldawa_wfath_makka.json` | Ausbreitung der Botschaft und Eroberung Mekkas | Spread of Islam & Mecca Conquest | 8 Lektionen |
-| 07 | `07_hajjat_alwadaa_walwufud.json` | Das Jahr der Delegationen und die Abschiedspilgerfahrt | Delegations & Farewell Pilgrimage | 6 Lektionen |
-| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | Die letzten Tage des Propheten ﷺ und das Erbe der Botschaft | Final Days & Enduring Legacy | 5 Lektionen |
-| **Gesamt** | **8 Dateien** | **Vollständiger Lernpfad der Prophetischen Sira** | **Complete Seerah Pathway** | **59 Lektionen** |
+| 01 | `01_makka_w_wlada_alrasul.json` | Mekka vor der Entsendung, Geburt und Jugend | Pre-Islamic Mecca, Birth & Upbringing | 8 |
+| 02 | `02_alwahy_waldawa_fi_makka.json` | Beginn der Offenbarung und der Ruf in Mekka | Revelation & Meccan Call | 10 |
+| 03 | `03_altamhid_lilhijra.json` | Vorbereitung auf die Hidschra und die Treueide | Preparations for Hijrah | 5 |
+| 04 | `04_alhijra_wbina_almadina.json` | Die Hidschra und der Aufbau der Gesellschaft in Medina | Migration & Establishing Medina | 8 |
+| 05 | `05_tathbit_almujtama_waldifaa.json` | Festigung der Gemeinschaft und Verteidigung der Botschaft | Defending the Message & Battles | 9 |
+| 06 | `06_ittisaa_aldawa_wfath_makka.json` | Ausbreitung der Botschaft und Eroberung Mekkas | Spread of Islam & Mecca Conquest | 8 |
+| 07 | `07_hajjat_alwadaa_walwufud.json` | Das Jahr der Delegationen und die Abschiedspilgerfahrt | Delegations & Farewell Pilgrimage | 6 |
+| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | Die letzten Tage des Propheten ﷺ und das Erbe der Botschaft | Final Days & Enduring Legacy | 5 |
+| **Gesamt** | **8 Dateien** | | | **59** |
 
 ---
+
+## Lizenz
 
 Dieser Inhalt ist unter der Lizenz CC BY-NC 4.0 lizenziert, mit Ausnahme dessen, was in der Datei LICENSE angegeben ist (Schriftart, Materialien Dritter, visuelle Identität, zusammengestellte Bilder). Einzelheiten finden sich in LICENSE und ATTRIBUTION.md.

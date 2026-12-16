@@ -2,84 +2,80 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 🕋 Koran-Oase — Entwicklerhandbuch & API-Integration für Mikro-Hifz
-## (Quran Oasis Micro-Hifz Curriculum — Developer & API Integration Guide)
+# Koran-Oase: kurze Lektionen zum Auswendiglernen
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direktlink (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`  
-> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`  
-> **Schriftart & Orthografie:** Uthmānī-Mushaf-Schrift  
-> **Grundregel:** **Streng ohne Wortvertauschung (STRICTLY NO SCRAMBLING)**  
-> **Format:** JSON (UTF-8)  
-> **Vollständige Strukturkarte:** [STRUCTURE_MAP.de.md](./STRUCTURE_MAP.de.md) (13.188 interaktive Übungen über alle 30 Dschuz')  
-> **Empfohlene Quiz- & Wiederholungsalgorithmen:** [RECOMMENDED_ALGORITHMS.de.md](./RECOMMENDED_ALGORITHMS.de.md)
+Die Koran-Oase (`quran_oasis/`) ist eine offene Sammlung kurzer Lektionen zum Auswendiglernen (Hifz) für den gesamten Mushaf: 30 Dschuzʾ, 114 Suren, 1.137 Knoten und 13.138 Übungen. Jeder Knoten umfasst einige Verse und enthält dazu Lückenübungen und Übungen zum nächsten Vers.
 
----
+- Repository: [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- Rohdateien: `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`
+- CDN (jsDelivr): `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`
+- Schrift: Uthmānī-Schrift des Mushaf
+- Format: JSON (UTF-8)
+- Karte aller Knoten: [STRUCTURE_MAP.de.md](./STRUCTURE_MAP.de.md)
+- Vorschläge für Quiz- und Wiederholungsalgorithmen: [RECOMMENDED_ALGORITHMS.de.md](./RECOMMENDED_ALGORITHMS.de.md)
 
-## 🌍 Überblick (Overview)
+## Aufbau der Knoten
 
-### 🇩🇪 Auf Deutsch
-### Verwendung der Koran-Knoten
+Die Knoten wurden nach den eigenen Aufteilungsregeln des Projekts geschnitten. Daher sind die Zahl der Knoten je Sure und die Länge der Knoten unterschiedlich.
 
-Die Knoten in diesem Repository sind gemäß den Segmentierungsalgorithmen des Projekts aufgebaut. Daher sind Anzahl und Länge der Knoten nicht in allen Suren und Lektionen identisch.
+Sie können die Knoten unverändert verwenden oder die Verse für Ihre App anders aufteilen. Jeder Knoten ist eine eigene Datei, sodass eine App einen Knoten nach dem anderen laden kann, statt den ganzen Datensatz herunterzuladen.
 
-Entwickler können die vorgefertigten Knoten unverändert nutzen oder die Aufteilung an die Anforderungen ihrer Anwendung und Algorithmen anpassen. Jeder Knoten lässt sich in Flutter oder jedem anderen Framework einzeln abrufen, ohne den gesamten Datensatz auf einmal laden zu müssen.
+Tafsīr ist nicht in den Knotendateien gespeichert, um Doppelungen zu vermeiden. Eine App kann ihn bei Bedarf über eine Tafsīr-API ihrer Wahl laden. In den Beispielen unten ist `your_API_ForTafseer` ein Platzhalter für diese API; das Repository stellt keine bereit.
 
-Verserläuterungen (Tafsīr) können bei Bedarf über eine vom Entwickler gewählte externe API abgerufen werden, statt doppelten Text in den Knotendateien zu speichern. In den Beispielen dient `your_API_ForTafseer` als Platzhalter für die vom Entwickler gewählte Tafsīr-Schnittstelle und ist kein im Repository enthaltener Dienst.
+> **Regel zum Korantext:** Keine Übung vertauscht oder ordnet die Wörter oder Verse des Korans um, aus Ehrfurcht vor dem Wort Allahs. Die Übungen beschränken sich darauf, ein fehlendes Wort an seiner Stelle einzusetzen und den folgenden Vers zu erkennen.
 
-> **Strenge religiöse Regel:** Jede Übung, bei der Wörter oder Verse des Edlen Korans vertauscht oder durcheinandergebracht werden, ist aus Ehrfurcht vor dem Wort Allahs (erhaben ist Er) strikt untersagt. Zulässige Übungen beschränken sich auf gezielte Lückentexte und das Erkennen des folgenden Verses.
+## Sprachen
 
-### 🇬🇧 In English
-### How to Use Quranic Nodes
+Jede Knotendatei gibt es im selben Ordner in vier Fassungen:
 
-The nodes in this repository are structured according to the project's chunking algorithms. Therefore, the number of nodes and the length of each node are not fixed across all Surahs and lessons.
+| Datei | Sprache der Knotentexte |
+|---|---|
+| `node_112_01.json` | Arabisch |
+| `node_112_01.en.json` | Englisch |
+| `node_112_01.de.json` | Deutsch |
+| `node_112_01.ru.json` | Russisch |
 
-Developers can use the provided nodes as they are, or adapt the segmentation to match their application requirements and algorithms. Each node can be fetched independently in Flutter or other frameworks without downloading the full dataset at once.
+Die übersetzten Dateien enthalten dieselben Übungen wie die arabische Datei. Übersetzt sind nur die Knotentexte: der Titel, das Thema der Sure und die Hinweise für den Tutor. Koranwörter (Antwortoptionen und Verstext) bleiben in allen Sprachen arabisch. Auch das Manifest gibt es als `manifest.json`, `manifest.en.json`, `manifest.de.json` und `manifest.ru.json`.
 
-For verse interpretations (Tafseer), applications can fetch them on-demand via a developer-selected API rather than duplicating text within node files. In illustrative examples, `your_API_ForTafseer` serves as a placeholder for the developer's chosen Tafseer endpoint, not a bundled service.
+## Abruf
 
-> **Sacred Rule:** Strictly no scrambled words or disordered verses are permitted in any activity, preserving the sanctity and exact order of the Noble Quran.
-
----
-
-## ⚡ Direkte Endpunkte (Direct Endpoints)
-
-### 1. Über GitHub Raw
+### GitHub-Rohdateien
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**Beispiele:**
-* Erster Knoten von Sure an-Naba' (Dschuz' 30):
+Beispiele:
+* Erster Knoten der Sure an-Nabaʾ (Dschuzʾ 30):
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_078_01.json
   ```
-* Knoten von Sure al-Ichlās (Dschuz' 30):
+* Sure al-Ichlās (Dschuzʾ 30), deutsche Fassung:
   ```http
-  https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.json
+  https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.de.json
   ```
 
-### 2. Über jsDelivr CDN
+### jsDelivr-CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**Beispiel:**
+Beispiel:
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/juz_30/node_112_01.json
 ```
 
-### 3. Zentrales Manifest (Dynamic Discovery Manifest)
+### Manifest
+Das Manifest führt jeden Dschuzʾ-Ordner mit Surenbereich, Knotenzahl und Übungszahl auf.
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json
 ```
 
----
+## Format eines Knotens
 
-## 📐 Datenstruktur eines Koran-Knotens (JSON Node Schema)
+Beispiel aus `juz_30/node_112_01.de.json` (gekürzt; die Datei enthält 9 Übungen):
 
 ```json
 {
   "nodeId": "node_112_01",
-  "title": "Sure al-Ichlās: Die Eigenschaft des Allerbarmers und die reine Einheit Allahs",
+  "title": "Sure Al-Ichlas: Beschreibung des Allerbarmers und Einheit Seines Wesens und Seiner Eigenschaften",
   "surahId": 112,
   "ayahStart": 1,
   "ayahEnd": 4,
@@ -108,28 +104,36 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manife
     }
   ],
   "tutorContext": {
-    "surahName": "الإخلاص",
+    "surahName": "al-Ichlas",
     "juz": 30,
-    "theme": "بيان صفة الله تعالى وتوحيده الخالص: الأحد الصمد المنزه عن الولد والوالد والمكافئ والمثيل"
+    "theme": "Darlegung der Eigenschaften Allahs, des Erhabenen, und Seiner reinen Einheit: der Eine, der Unabhängige, erhaben über Sohn und Vater, über Ebenbürtige und Gleiche"
   }
+}
 ```
 
-> 📌 **Hinweise zur Knotenstruktur und `tutorContext`:**
-> - Das Hauptfeld in `tutorContext` ist `theme`, das einen kurzen thematischen Überblick über den Versabschnitt liefert; manche Dateien enthalten zusätzlich Metadaten wie `surahName` und `juz`.
-> - Sprachherausforderungen (z. B. `node_078_09_voice.json`) verwenden den speziellen Typ `voice_challenge`, wobei der Anleitungstext direkt in der Aktivität eingebettet ist.
-> - Tafsīr-Texte werden nicht in den Knotendateien gespeichert, um Duplikate zu vermeiden und dem Entwickler die freie Wahl der Tafsīr-API zu lassen.
+Übungstypen:
 
----
+| `type` | Was der Lernende tut |
+|---|---|
+| `fill_in_the_blank` | Wählt aus `options` das fehlende Wort an Position `missingWordPosition` im Vers `ayahNumber`. |
+| `next_ayah` | Wählt den Vers, der auf `currentAyahNumber` folgt; die falschen Antworten sind als Versnummern angegeben (`wrongOptionsAyahNumbers`). |
+| `next_ayah_sequence` | Wählt den Vers, der auf `currentAyahNumber` folgt, aus `options`; jede Option hat eine `ayahNumber` und die ersten Wörter dieses Verses. |
+| `voice_challenge` | Rezitiert eine ganze Sure auswendig. Kommt einmal vor, in `juz_30/node_078_09_voice.json` (Sure an-Nabaʾ). |
 
-## 💻 Fertige Codebeispiele (Ready Code Snippets)
+Hinweise zu `tutorContext`:
+- In den meisten Knotendateien ist es ein Objekt mit `surahName`, `juz` und `theme` (eine kurze Zusammenfassung des Abschnitts).
+- In den meisten Dateien von Dschuzʾ 30 ist es ein einzelner Text statt eines Objekts.
+- Einige Dateien haben kein `tutorContext` (Dschuzʾ 25, ein Teil von Dschuzʾ 26). In der Datei der Rezitationsübung steht der Hinweistext in der Übung selbst.
 
-### 📱 Flutter / Dart
+## Codebeispiele
+
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class QuranOasisService {
-  static const String baseUrl = 
+  static const String baseUrl =
       'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis';
 
   // 1. Fetch Dynamic Manifest
@@ -163,7 +167,7 @@ class QuranOasisService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const QURAN_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis';
 
@@ -178,7 +182,7 @@ getQuranNode('juz_30', 'node_112_01.json')
   .then(data => console.log('Loaded node activities:', data.activities.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -196,18 +200,46 @@ node = fetch_quran_node("juz_30", "node_112_01.json")
 print("Surah ID:", node['surahId'], "Title:", node['title'])
 ```
 
----
+## Dschuzʾ
 
-## 🗂️ Übersicht der Dschuz' und Suren (Ajzaa & Surahs Index)
+Die Zahlen stammen aus `manifest.json`. Die Spalte Suren nennt die erste und die letzte Sure im Ordner.
 
-| Dschuz' (Juz) | Pfad (Path) | Surenbereich | Anzahl freigegebener Dateien | Übungstypen |
-|---------------|-------------|--------------|------------------------------|-------------|
-| **Dschuz' 'Amma (Juz 30)** | `juz_30/` | Sure 78 (an-Naba') bis Sure 114 (an-Nās) | 108 Dateien (107 Hifz-Knoten + 1 Sprachherausforderung) | Lückentext + Nächster Vers + Sprachherausforderung |
-| **Dschuz' Tabārak (Juz 29)** | `juz_29/` | Sure 67 (al-Mulk) bis Sure 77 (al-Mursalāt) | 84 Knoten | Lückentext + Nächster Vers |
-| **Dschuz' Alif-Lām-Mīm (Juz 1)** | `juz_01/` | Sure 1 (al-Fātiha) und Beginn von Sure 2 (al-Baqara) | 30 Knoten | Lückentext + Nächster Vers |
+| Dschuzʾ | Ordner | Suren | Knoten | Übungen |
+|---|---|---|---:|---:|
+| 1 | `juz_01/` | 1 - 2 | 30 | 264 |
+| 2 | `juz_02/` | 2 | 24 | 198 |
+| 3 | `juz_03/` | 2 - 3 | 26 | 226 |
+| 4 | `juz_04/` | 3 - 4 | 27 | 235 |
+| 5 | `juz_05/` | 4 | 25 | 223 |
+| 6 | `juz_06/` | 4 - 5 | 23 | 197 |
+| 7 | `juz_07/` | 5 - 6 | 27 | 271 |
+| 8 | `juz_08/` | 6 - 7 | 24 | 260 |
+| 9 | `juz_09/` | 7 - 8 | 27 | 291 |
+| 10 | `juz_10/` | 8 - 9 | 22 | 232 |
+| 11 | `juz_11/` | 9 - 11 | 27 | 275 |
+| 12 | `juz_12/` | 11 - 12 | 29 | 311 |
+| 13 | `juz_13/` | 12 - 14 | 27 | 281 |
+| 14 | `juz_14/` | 15 - 16 | 39 | 415 |
+| 15 | `juz_15/` | 17 - 18 | 33 | 337 |
+| 16 | `juz_16/` | 18 - 20 | 46 | 492 |
+| 17 | `juz_17/` | 21 - 22 | 33 | 347 |
+| 18 | `juz_18/` | 23 - 25 | 35 | 369 |
+| 19 | `juz_19/` | 25 - 27 | 61 | 617 |
+| 20 | `juz_20/` | 27 - 29 | 31 | 311 |
+| 21 | `juz_21/` | 29 - 33 | 34 | 322 |
+| 22 | `juz_22/` | 33 - 36 | 34 | 304 |
+| 23 | `juz_23/` | 36 - 39 | 65 | 649 |
+| 24 | `juz_24/` | 39 - 41 | 33 | 317 |
+| 25 | `juz_25/` | 41 - 45 | 42 | 450 |
+| 26 | `juz_26/` | 46 - 50 | 35 | 450 |
+| 27 | `juz_27/` | 51 - 57 | 45 | 979 |
+| 28 | `juz_28/` | 58 - 66 | 41 | 759 |
+| 29 | `juz_29/` | 67 - 77 | 84 | 1.214 |
+| 30 | `juz_30/` | 78 - 114 | 108 | 1.542 |
+| **Gesamt** | | **114 Suren** | **1.137** | **13.138** |
 
-> 📌 **Hinweis:** Die übrigen Dschuz'-Ordner im Repository gelten als Arbeitsentwürfe außerhalb des offiziellen Index, bis ihre Prüfung abgeschlossen ist.
+Die Zahlen für Dschuzʾ 30 enthalten neben den 107 Lernknoten die Datei der Rezitationsübung (`node_078_09_voice.json`, eine Übung).
 
----
+## Lizenz
 
 Dieser Inhalt steht unter der Lizenz CC BY-NC 4.0, mit Ausnahme der in `LICENSE` genannten Bestandteile (Schriftart, Drittanbieter-Materialien, visuelle Identität, zusammengestellte Bilder). Einzelheiten in `LICENSE` und `ATTRIBUTION.md`.

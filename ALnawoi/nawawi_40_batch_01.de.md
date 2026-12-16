@@ -1,13 +1,14 @@
 # Die Vierzig Hadithe von an-Nawawi — Teil 01
 
-Entwickler-Leitfaden zur Verwendung der Datei [`nawawi_40_batch_01.json`](./nawawi_40_batch_01.json), die die Hadithe 1–10 der Vierzig Hadithe von an-Nawawi umfasst.
+Diese Seite beschreibt den Aufbau der Datei [`nawawi_40_batch_01.json`](./nawawi_40_batch_01.json) und wie man sie liest. Die Datei enthält die Hadithe 1–10 der Vierzig Hadithe von an-Nawawi.
 
 ## Dateistruktur
 
 - Die Datei liegt im Format JSON (UTF-8) vor und besteht aus einem Array (`Array`) von zehn Hadith-Objekten.
 - Jeder Hadith ist ein eigenständiges Objekt; es gibt kein umschließendes Wrapper-Objekt um das Array.
 - Die Feldnamen sind fest wie in der folgenden Tabelle angegeben; verlassen Sie sich nicht auf ihre Reihenfolge in der Datei.
-- Dateinamen und Überlieferer-Kennungen sind in lateinischer Schrift gehalten, um Kodierungsprobleme zwischen verschiedenen Systemen zu vermeiden, während der wissenschaftliche Inhalt im Original auf Arabisch (bzw. in den `.de.json`-Dateien auf Deutsch) vorliegt.
+- Dateinamen und Überlieferer-Kennungen sind in lateinischer Schrift gehalten, um Kodierungsprobleme zwischen verschiedenen Systemen zu vermeiden, während der wissenschaftliche Inhalt auf Arabisch vorliegt.
+- In den übersetzten Fassungen (`nawawi_40_batch_01.en.json`, `.de.json`, `.ru.json`) sind die Textfelder übersetzt, der arabische Text bleibt in `matn`, und das Feld `matn_translation` enthält die von HadeethEnc.com übernommene Übersetzung des Hadith. Siehe [README.de.md](./README.de.md).
 
 ## Felder eines Hadith
 

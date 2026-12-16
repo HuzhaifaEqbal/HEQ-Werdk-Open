@@ -3,10 +3,11 @@
 ## Dateien
 - `nawawi_40_complete.json`: Gesamtdatei für die Hadithe 1–40.
 - `nawawi_40_batch_01.json` bis `nawawi_40_batch_04.json`: Vier eigenständige Arrays mit jeweils zehn Hadithen.
-- Die zugehörigen `.md`-Dateien der Pakete erläutern Umfang und Felder.
+- Die zugehörigen `.md`-Dateien der Teile erläutern Umfang und Felder.
+- Zu jeder dieser Dateien gibt es eine englische, deutsche und russische Fassung (`.en.json`, `.de.json`, `.ru.json`).
 
 ## Datensatz-Schema
-Jedes JSON-Element enthält exakt die folgenden Schlüssel: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`.
+Jedes JSON-Element enthält exakt die folgenden Schlüssel: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`. In den übersetzten Dateien kommt nach `matn` der Schlüssel `matn_translation` hinzu.
 
 Die Einträge in `isnadChain` sind vom Lehrer des Verfassers aufsteigend bis zum Gefährten geordnet. Jeder Überlieferer enthält: `step`, `narratorId`, `name`, `role`, `generation`, `grade`, `deathYearHijri`, `city`. Die Kennungen `narratorId` verknüpfen die Überlieferer-Knoten beim Aufbau eines Graphen; verlassen Sie sich nicht allein auf den arabischen Namen.
 
@@ -21,5 +22,6 @@ Die Einträge in `isnadChain` sind vom Lehrer des Verfassers aufsteigend bis zum
 
 ## Quellen der Texte und des Tachridsch
 - [Sammlung der Vierzig Hadithe von an-Nawawi — Sunnah.com](https://sunnah.com/nawawi40)
-- [Sunan Ibn Madscha 3976, Hadith «من حسن إسلام المرء» ([[hadith-translation:nawawi_40_12]])](https://hadithprophet.com/hadith-45294.html)
+- [Sunan Ibn Madscha 3976, Hadith «من حسن إسلام المرء»](https://hadithprophet.com/hadith-45294.html) (Hadith 12)
+- Hadith-Übersetzungen in `matn_translation`: wörtlich übernommen von [HadeethEnc.com](https://hadeethenc.com), mit dem Link zu jedem Hadith nach seiner Übersetzung. Hadith-Texte werden nie maschinell übersetzt; wo HadeethEnc keine Übersetzung hat, bleibt die Markierung `[[hadith-translation:nawawi_40_NN]]` stehen.
 - Die im Tachridsch genannten Buchtitel und Hadith-Nummern folgen den angegebenen digitalen Ausgaben; Seitenzahlen variieren zwischen Druckausgaben und wurden daher nicht verwendet.

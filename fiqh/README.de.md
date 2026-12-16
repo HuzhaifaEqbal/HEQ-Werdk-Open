@@ -2,46 +2,44 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# ⚖️ Oase des Fiqh und der täglichen Gottesdienste — Entwickler- und Datenabruf-Leitfaden
-## (Interactive Fiqh & Worship Curriculum — Developer & API Integration Guide)
+# Fiqh und tägliche Gottesdienste
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`  
-> **Rechtsschule (Madhhab):** Schāfi'ī-Rechtsschule (verlässliche Position im Schāfi'ī-Fiqh mit Quellenbelegen)  
-> **Format:** 100 % UTF-8 JSON | **Knoten gesamt:** 5 | **Dateien gesamt:** 31
+Dieser Ordner enthält interaktive Fiqh-Lektionen nach der **Schāfi'ī-Rechtsschule** zu ritueller Reinheit (Tahāra), Gebet (Salāh) und Fasten (Saum) im JSON-Format.
 
----
+- **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **Raw-URL:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`
+- **CDN-URL (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`
+- **Rechtsschule:** Schāfi'ī (die maßgebliche Position, mit Quellenangaben)
+- **Format:** JSON, UTF-8
+- **Umfang:** 5 Knoten und 31 Dateien, aufgeführt in `manifest.json`
 
-## 🌍 Überblick (Overview)
+## Überblick
 
-### 🇩🇪 Auf Deutsch
-Der Fiqh-Lernpfad bietet ein zugängliches und quellenbasiertes Curriculum für die Fragen der rituellen Reinheit (Tahāra), des Gebets (Salāh) und des Fastens (Saum) gemäß der **Schāfi'ī-Rechtsschule**.
-Die Lektionen sind nach dem Prinzip des Micro-Learning gegliedert: Jede Erklärungskarte (`concept`) enthält klare Texte und anerkannte Quellen aus den Hauptwerken der Schāfi'ī-Rechtsschule (wie *Matn Abī Schudschā'* und *Fath al-Qarīb*), begleitet von interaktiven Fragen und alltagsnahen Szenarien (Multiple Choice, Szenarien, Lückentexte, Schrittfolgen), und am Ende jedes Knotens steht eine umfassende Abschlussprüfung (`boss_level`).
-Du kannst die Lektionsdateien direkt als JSON abrufen und mit minimalem Aufwand in deine Anwendung integrieren.
+Die Lektionen sind in kurze Schritte gegliedert. Jede Erklärungskarte (`concept`) enthält einen klaren Text und Verweise auf anerkannte Werke der Schāfi'ī-Rechtsschule (wie *Matn Abī Schudschā'* und *Fath al-Qarīb*) mit Links zur al-Maktaba asch-Schāmila. Darauf folgen Anwendungsfragen aus dem Alltag: Multiple Choice, Fallbeispiele, Lückentexte, Schrittfolgen und Zuordnungen. Jeder Knoten endet mit einer umfassenden Abschlussprüfung (`boss_level`).
 
-### 🇬🇧 In English
-The Interactive Fiqh & Daily Worship Curriculum is an open-access, verified Islamic jurisprudence educational dataset based on the authoritative **Shafi'i school of jurisprudence**. Built following the gamified micro-learning methodology, every lesson pairs concept cards—referenced with classical jurisprudential sources and electronic library links—with applied interactive questions (multiple choice, real-world case scenarios, fill-in-the-blanks, and step ordering), concluding with comprehensive Boss Level assessments.
+Die Lektionsdateien lassen sich direkt als JSON abrufen und in jeder Anwendung verwenden.
 
----
+## Sprachen
 
-## ⚡ Direkte Abruf-Endpunkte (Direct Endpoints)
+Die arabische Datei ist das Original. Neben jeder Datei liegen übersetzte Fassungen mit den Endungen `.en.json`, `.de.json` und `.ru.json`. Die übersetzten Titel stehen in `manifest.en.json`, `manifest.de.json` und `manifest.ru.json`.
 
-### 1. Über den Raw-GitHub-Server (Raw GitHub API)
+## Abruf
+
+### 1. Raw GitHub
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
 **Beispiele:**
-* Tahāra Lektion 1:
+* Tahāra, Lektion 1:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/01_Taharah/01_water_and_purity.json
   ```
-* Salāh Stufe 1 Lektion 1:
+* Salāh, Stufe 1, Lektion 1:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/02_Salah/level_1/01_prayer_times_and_adhan.json
   ```
 
-### 2. Über das Content Delivery Network (jsDelivr CDN)
+### 2. jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
@@ -50,16 +48,14 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/04_Sawm/level_1/01_fasting_definition_and_conditions.json
 ```
 
-### 3. Dynamisches Gesamtverzeichnis (Dynamic Discovery Manifest)
+### 3. Manifest
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 ```
 
----
+## Datenformat
 
-## 📐 Datenstrukturen (JSON Schemas)
-
-### 1. Quellenbelegte Erklärungskarte (Referenced Concept Step)
+### 1. Erklärungskarte mit Quellen
 ```json
 {
   "type": "concept",
@@ -80,7 +76,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 2. Anwendungs- / Szenariofrage (Scenario-based Question)
+### 2. Fallbeispiel-Frage
 ```json
 {
   "type": "question",
@@ -98,7 +94,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 3. Lückentext per Drag-and-Drop (Fill in the Blanks)
+### 3. Lückentext (Drag and Drop)
 ```json
 {
   "type": "question",
@@ -110,11 +106,11 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
----
+Alle Felder und Fragetypen sind in [STRUCTURE_MAP.de.md](STRUCTURE_MAP.de.md) beschrieben.
 
-## 💻 Fertige Codebeispiele (Ready Code Snippets)
+## Codebeispiele
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -143,7 +139,7 @@ class FiqhService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const FIQH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh';
 
@@ -158,7 +154,7 @@ getFiqhLesson('01_Taharah', '01_water_and_purity.json')
   .then(data => console.log('Loaded steps:', data.steps.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -176,18 +172,18 @@ data = fetch_fiqh_file("04_Sawm/level_1", "01_fasting_definition_and_conditions.
 print("Lesson title:", data['steps'][0]['title'])
 ```
 
----
+## Knoten und Dateien
 
-## 🗂️ Verzeichnis der verfügbaren Knoten und Dateien (Nodes & Files Registry)
+| Knoten | Pfad | Dateien | Inhalt |
+|--------|------|---------|--------|
+| **Tahāra (Reinheit)** | `01_Taharah/` | 6 Dateien | Wasserarten, Wudū', Aufheber, Ghusl, Tayammum und Abschlussprüfung |
+| **Salāh (Gebet), Stufe 1** | `02_Salah/level_1/` | 6 Dateien | Gebetszeiten, Bedingungen, Säulen, Sunnahs, Ungültigmacher und Abschlussprüfung |
+| **Salāh (Gebet), Stufe 2** | `02_Salah/level_2/` | 6 Dateien | Gemeinschaftsgebet, Reisender, Freitagsgebet, Toten- und Festtagsgebete, Niederwerfung der Vergesslichkeit und Abschlussprüfung |
+| **Saum (Fasten), Stufe 1** | `04_Sawm/level_1/` | 6 Dateien | Bedingungen, Mondsichtung, Absicht und Säulen, Sunnahs, Fastenbrecher und Abschlussprüfung |
+| **Saum (Fasten), Stufe 2** | `04_Sawm/level_2/` | 7 Dateien | Entschuldigungen, Kaffāra, freiwilliges und verbotenes Fasten, I'tikāf, Nadhr, Abschlussprüfung und Vertiefungsanhang |
 
-| Knoten (Node) | Pfad (Path) | Anzahl Dateien | Fachlicher Inhalt |
-|---------------|--------------|-------------|----------------|
-| **Tahāra (Reinheit)** | `01_Taharah/` | 6 Dateien | Wasserarten, Wudū', Aufheber, Ghusl, Tayammum und Boss Level |
-| **Salāh (Gebet – Stufe 1)** | `02_Salah/level_1/` | 6 Dateien | Gebetszeiten, Bedingungen, Säulen, Sunnahs, Ungültigmacher und Boss Level |
-| **Salāh (Gebet – Stufe 2)** | `02_Salah/level_2/` | 6 Dateien | Gemeinschaftsgebet, Reisender, Freitagsgebet, Toten- und Festtagsgebete, Niederwerfung der Vergesslichkeit und Boss Level |
-| **Saum (Fasten – Stufe 1)** | `04_Sawm/level_1/` | 6 Dateien | Bedingungen, Mondsichtung, Absicht und Säulen, Sunnahs, Fastenbrecher und Boss Level |
-| **Saum (Fasten – Stufe 2)** | `04_Sawm/level_2/` | 7 Dateien | Entschuldigungen, Kaffāra, freiwilliges und verbotenes Fasten, I'tikāf, Nadhr, Boss Level und Vertiefungsanhang |
+Der Ordner enthält außerdem `03_Zakah/` (Zakāh) und `05_Hajj/` (Haddsch und 'Umra) mit je 6 Dateien, nur auf Arabisch. Diese beiden Ordner sind noch nicht in `manifest.json` aufgeführt.
 
----
+## Lizenz
 
 Dieser Inhalt steht unter der Lizenz CC BY-NC 4.0, mit Ausnahme der in der Datei LICENSE genannten Bestandteile (Schriftart, Materialien Dritter, visuelle Identität, zusammengestellte Bilder). Einzelheiten finden sich in LICENSE und ATTRIBUTION.md.

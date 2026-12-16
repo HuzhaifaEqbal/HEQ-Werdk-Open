@@ -2,27 +2,29 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 📖 Interactive Tajweed Oasis — Developer & API Integration Guide
-## (Interactive Tajweed Curriculum — Developer & API Integration Guide)
+# Tajweed
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/`  
-> **Format:** JSON (UTF-8) | **Total Modules:** 10 | **Total Files:** 50
+This folder holds an interactive tajweed curriculum of **10 modules** and **50 JSON files**.
 
----
+- **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **Raw URL:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/`
+- **CDN URL (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/`
+- **Format:** JSON, UTF-8
+- **Size:** 10 modules, 50 files
 
-## 🌍 Overview
+## Overview
 
-The Open Interactive Tajweed Curriculum provides a practical, structured educational dataset consisting of **10 learning modules** and **50 JSON files**. Designed using a micro-learning pattern to make learning light and smooth, each lesson alternates between bite-sized concept cards (`concept`) with illustrative examples and audio references, followed immediately by an interactive quiz checkpoint (`question`) to reinforce the rule. Every module concludes with a comprehensive "Boss Level" evaluation (`boss_level`).
+The lessons are split into short steps. Each part starts with a concept card (`concept`) with an explanation, examples and a recitation audio clip, followed directly by an interactive question (`question`) to reinforce the rule. Each module ends with a comprehensive test (`boss_level`).
 
----
+## Languages
 
-## ⚡ Direct Fetch Endpoints
+The Arabic file is the original. Next to each file there are translated versions named `.en.json`, `.de.json` and `.ru.json`. Translated titles are in `manifest.en.json`, `manifest.de.json` and `manifest.ru.json`.
 
-You can consume these JSON datasets directly without downloading the repository using two reliable endpoints:
+## How to fetch
 
-### 1. Via Raw GitHub API
+The files can be fetched directly without downloading the repository.
+
+### 1. Raw GitHub
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/{MODULE_NAME}/{FILE_NAME}
 ```
@@ -31,7 +33,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/{MOD
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/01_Basics_and_Makharij/01_intro_and_importance.json
 ```
 
-### 2. Via Fast Distribution Network (jsDelivr CDN)
+### 2. jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/{MODULE_NAME}/{FILE_NAME}
 ```
@@ -40,18 +42,16 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/{MODULE_NA
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/01_Basics_and_Makharij/01_intro_and_importance.json
 ```
 
-### 3. Dynamic Discovery Manifest
-To list all modules and files dynamically without hardcoding URLs in your app:
+### 3. Manifest
+To list all modules and files without hardcoding URLs in your app:
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/manifest.json
 ```
 
----
+## Data format
 
-## 📐 JSON Data Schemas
-
-### 1. Daily Lesson Files (`01` to `04`)
-Each lesson file is a JSON Object with a `steps` array of 10 alternating items (5 concepts + 5 questions):
+### 1. Lesson files (`01` to `04`)
+Each lesson file is a JSON object with a `steps` array in which concept cards and questions alternate. A lesson has 8 or 10 steps (4 or 5 concepts and the same number of questions):
 
 ```json
 {
@@ -80,8 +80,8 @@ Each lesson file is a JSON Object with a `steps` array of 10 alternating items (
 }
 ```
 
-### 2. Boss Level Files (`05_boss_level_*.json`)
-Boss Level files are directly formatted as a JSON Array of 10 evaluation questions:
+### 2. Final test files (`05_boss_level_*.json`)
+A final test file is a JSON array of 10 questions:
 
 ```json
 [
@@ -101,11 +101,11 @@ Boss Level files are directly formatted as a JSON Array of 10 evaluation questio
 ]
 ```
 
----
+All fields and the full file list are in [STRUCTURE_MAP.en.md](STRUCTURE_MAP.en.md).
 
-## 💻 Ready Code Snippets
+## Code examples
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -134,7 +134,7 @@ class TajweedService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript / Node.js
+### JavaScript / TypeScript / Node.js
 ```typescript
 const BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed';
 
@@ -155,7 +155,7 @@ getTajweedLesson('01_Basics_and_Makharij', '01_intro_and_importance.json')
   .then(lesson => console.log('Loaded steps:', lesson.steps.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -173,33 +173,31 @@ lesson = load_tajweed_lesson("03_Nun_Sakinah_and_Tanween", "01_izhar_halqi.json"
 print(f"Loaded lesson with {len(lesson['steps'])} steps")
 ```
 
----
+## Modules
 
-## 🗂️ Directory Structure Index
+| # | Module ID | Topic | English title | Files |
+|---|-----------|-------|---------------|-------|
+| 1 | `01_Basics_and_Makharij` | Basics & Articulation Points of Letters | Basics & Articulations | 4 lessons + final test |
+| 2 | `02_Sifat_Al_Huroof` | Characteristics of Letters | Letter Characteristics | 4 lessons + final test |
+| 3 | `03_Nun_Sakinah_and_Tanween` | Nun Sakinah & Tanween | Nun Sakinah & Tanween | 4 lessons + final test |
+| 4 | `04_Meem_Sakinah_and_Mushaddadah` | Meem Sakinah & Mushaddadah | Meem Sakinah Rules | 4 lessons + final test |
+| 5 | `05_Madd_Rules_Part_1` | Rules of Madd (Part 1) | Madd Rules (Part 1) | 4 lessons + final test |
+| 6 | `06_Madd_Rules_Part_2` | Rules of Madd (Part 2) | Madd Rules (Part 2) | 4 lessons + final test |
+| 7 | `07_Tafkheem_and_Tarqeeq` | Tafkheem & Tarqeeq | Tafkheem & Tarqeeq | 4 lessons + final test |
+| 8 | `08_Relations_Between_Letters` | Relationships Between Letters | Letter Relationships | 4 lessons + final test |
+| 9 | `09_Hamzat_and_Waqf` | Hamzahs & Stopping (Waqf) | Hamzah & Waqf | 4 lessons + final test |
+| 10 | `10_Maqtoo_Mawsool_and_Conclusion` | Al-Maqtoo', al-Mawsool & Conclusion | Maqtoo, Mawsool & Conclusion | 4 lessons + final test |
 
-| # | Module ID | Topic Title | English Title | Lessons |
-|---|-----------|-------------|---------------|---------|
-| 1 | `01_Basics_and_Makharij` | Basics & Articulation Points of Letters | Basics & Articulations | 4 Lessons + Boss Level |
-| 2 | `02_Sifat_Al_Huroof` | Characteristics of Letters | Letter Characteristics | 4 Lessons + Boss Level |
-| 3 | `03_Nun_Sakinah_and_Tanween` | Nun Sakinah & Tanween | Nun Sakinah & Tanween | 4 Lessons + Boss Level |
-| 4 | `04_Meem_Sakinah_and_Mushaddadah` | Meem Sakinah & Mushaddadah | Meem Sakinah Rules | 4 Lessons + Boss Level |
-| 5 | `05_Madd_Rules_Part_1` | Rules of Madd (Part 1) | Madd Rules (Part 1) | 4 Lessons + Boss Level |
-| 6 | `06_Madd_Rules_Part_2` | Rules of Madd (Part 2) | Madd Rules (Part 2) | 4 Lessons + Boss Level |
-| 7 | `07_Tafkheem_and_Tarqeeq` | Tafkheem & Tarqeeq | Tafkheem & Tarqeeq | 4 Lessons + Boss Level |
-| 8 | `08_Relations_Between_Letters` | Relationships Between Letters | Letter Relationships | 4 Lessons + Boss Level |
-| 9 | `09_Hamzat_and_Waqf` | Hamzahs & Stopping (Waqf) | Hamzah & Waqf | 4 Lessons + Boss Level |
-| 10 | `10_Maqtoo_Mawsool_and_Conclusion` | Al-Maqtoo', al-Mawsool & Conclusion | Maqtoo, Mawsool & Conclusion | 4 Lessons + Boss Level |
+## Sources
 
-## 📚 Scholarly References for the Tajweed Curriculum
+The content follows the narration of Hafs from 'Asim via the Shatibiyyah path and is based on these classical texts and reference works:
+1. **Al-Muqaddimah al-Jazariyyah (Matn al-Jazariyyah) (المقدمة الجزرية)**: Imam Shams al-Din Muhammad ibn Muhammad ibn al-Jazari (d. 833 AH).
+2. **Tuhfat al-Atfal wal-Ghilman fi Tajweed al-Quran (تحفة الأطفال والغلمان في تجويد القرآن)**: Shaykh Sulayman ibn Husayn al-Jamzuri (d. after 1198 AH).
+3. **Al-Tahdid fi al-Itqan wal-Tasdid (التحديد في الإتقان والتسديد)**: Imam Abu 'Amr 'Uthman ibn Sa'id al-Dani (d. 444 AH).
+4. **Ghayat al-Murid fi 'Ilm al-Tajweed (غاية المريد في علم التجويد)**: Shaykh 'Atiyyah Qabil Nasr.
+5. **Haqq al-Tilawah (حق التلاوة)**: Shaykh Husni Shaykh 'Uthman.
+6. **Ahkam Qira'at al-Quran al-Karim (أحكام قراءة القرآن الكريم)**: Shaykh Mahmud Khalil al-Husari.
 
-The scholarly content of this tajweed curriculum is derived in accordance with the narration of Hafs from 'Asim via the Shatibiyyah path, based on authoritative classical texts and foundational reference works:
-1. **Al-Muqaddimah al-Jazariyyah (Matn al-Jazariyyah) (المقدمة الجزرية)** — Imam Shams al-Din Muhammad ibn Muhammad ibn al-Jazari (d. 833 AH).
-2. **Tuhfat al-Atfal wal-Ghilman fi Tajweed al-Quran (تحفة الأطفال والغلمان في تجويد القرآن)** — Shaykh Sulayman ibn Husayn al-Jamzuri (d. after 1198 AH).
-3. **Al-Tahdid fi al-Itqan wal-Tasdid (التحديد في الإتقان والتسديد)** — Imam Abu 'Amr 'Uthman ibn Sa'id al-Dani (d. 444 AH).
-4. **Ghayat al-Murid fi 'Ilm al-Tajweed (غاية المريد في علم التجويد)** — Shaykh 'Atiyyah Qabil Nasr.
-5. **Haqq al-Tilawah (حق التلاوة)** — Shaykh Husni Shaykh 'Uthman.
-6. **Ahkam Qira'at al-Quran al-Karim (أحكام قراءة القرآن الكريم)** — Shaykh Mahmud Khalil al-Husari.
-
----
+## Licence
 
 This content is licensed under CC BY-NC 4.0, except as noted in the LICENSE file (fonts, third-party materials, visual identity, and compiled images). See LICENSE and ATTRIBUTION.md for details.

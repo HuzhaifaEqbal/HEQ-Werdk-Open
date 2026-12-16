@@ -2,46 +2,49 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 📜 Die Vierzig Hadithe von an-Nawawi — Entwickler- und Datenabruf-Leitfaden
-## (An-Nawawi 40 Hadiths Dataset — Developer & API Integration Guide)
+# Die Vierzig Hadithe von an-Nawawi
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direktlink (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi/`  
-> **Content Delivery Network (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/`  
-> **Format:** JSON (UTF-8) | **Anzahl geprüfter Hadithe:** 40 Hadithe | **Funktionen:** Überlieferungsketten (Isnad), Quellenangaben (Tachridsch) und Fiqh-Themen
+Dieser Ordner enthält die **Vierzig Hadithe** von Imam Yahya ibn Scharaf an-Nawawi (möge Allah sich seiner erbarmen) als JSON-Dateien.
+Zu jedem Hadith gehören der vollständig vokalisierte arabische Text (Matn), die Quellenangabe (Tachridsch), die Bewertung, die Überlieferungskette (`isnadChain`) vom Lehrer des Quellenverfassers bis zum Gefährten, Fiqh-Themen, eine kurze Erläuterung und erzieherische Nutzen.
 
----
+- **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **Direktlink (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi/`
+- **jsDelivr CDN:** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/`
+- **Format:** JSON, UTF-8
+- **Anzahl der Hadithe:** 40
 
-## 🌍 Überblick (Overview)
+## Anzahl der Hadithe
 
-### 🇩🇪 Auf Deutsch
-In diesem Verzeichnis sind die **Vierzig Hadithe von an-Nawawi** von Imam an-Nawawi (möge Allah sich seiner erbarmen) in geordneten, strukturierten JSON-Dateien zusammengestellt.
-Jeder Hadith enthält den vollständig vokalisierten arabischen Text (Matn), die Quellenangabe (Tachridsch), die Überlieferungskette (`isnadChain`) vom Lehrer des Verfassers bis zum Gefährten, Erläuterungen schwieriger Begriffe sowie die aus dem Hadith abgeleiteten rechtlichen (Fiqh-) und erzieherischen Nutzen.
+Diese Version enthält **40 Hadithe** (1 bis 40), in einer Gesamtdatei und in 4 Teilen zu je 10 Hadithen. Der bekannte Text der Sammlung umfasst 42 Hadithe. Die Hadithe 41 und 42 werden derzeit hadithwissenschaftlich geprüft und nach Abschluss der Prüfung in das Repository aufgenommen.
 
-> 📌 **Hinweis zur Anzahl der Hadithe:**  
-> Diese Version umfasst derzeit **40 Hadithe**, aufgeteilt auf 4 Pakete (je 10 Hadithe) oder gebündelt in einer einzigen Gesamtdatei. Die bekannte Sammlung enthält 42 Hadithe; die Hadithe 41 und 42 befinden sich derzeit in der hadithwissenschaftlichen Prüfung und werden nach Abschluss der Überprüfung in das Repository aufgenommen.
+## Dateien
 
-### 🇬🇧 In English
-This dataset provides a structured digital edition of **Imam Al-Nawawi's Forty Hadiths**. Key features include vocalized Arabic Matn, academic authentication (Takhrij), relational transmission chains (`isnadChain`) with standardized narrator IDs (`narratorId`), extracted jurisprudential subjects (`coreFiqhTopics`), and pedagogical lessons.
+| Datei | Inhalt |
+|---|---|
+| `nawawi_40_complete.json` | Hadithe 1–40 in einer Datei |
+| `nawawi_40_batch_01.json` | Hadithe 1–10 |
+| `nawawi_40_batch_02.json` | Hadithe 11–20 |
+| `nawawi_40_batch_03.json` | Hadithe 21–30 |
+| `nawawi_40_batch_04.json` | Hadithe 31–40 |
+| `manifest.json` | Verzeichnis der Dateien mit dem Umfang jeder Datei |
+| `*.en.json`, `*.de.json`, `*.ru.json` | Englische, deutsche und russische Fassungen der obigen Dateien |
+| `nawawi_40_batch_0N.md`, `nawawi_40_developer_guide.md` | Beschreibung der Felder und Importregeln |
 
-> 📌 **Scholarly Note on Hadith Count:**  
-> The current release covers **40 hadiths** structured in 4 batches (10 hadiths each). The traditional compilation extends to 42 hadiths; hadiths 41 and 42 are currently undergoing authentication review before inclusion.
+## Download-Links
 
----
+### Gesamtdatei
 
-## ⚡ Direkte Abruf-Endpunkte (Direct Endpoints)
-
-### 1. Vollständige Gesamtausgabe (Complete 40 Hadiths in One File)
-* **jsDelivr CDN:**
+- jsDelivr CDN:
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_complete.json
   ```
-* **Raw GitHub:**
+- Raw GitHub:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi/nawawi_40_complete.json
   ```
 
-### 2. Aufgeteilte Pakete (Batches: 10 Hadiths Each)
+### Teile (je 10 Hadithe)
+
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_batch_01.json
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_batch_02.json
@@ -49,54 +52,73 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_batch_04.json
 ```
 
-### 3. Gesamtverzeichnis (Dynamic Discovery Manifest)
+### Verzeichnis (Manifest)
+
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/manifest.json
 ```
 
----
+## Datenformat
 
-## 📐 Struktur eines Hadith-Datensatzes (JSON Hadith Schema)
-
-Die Gesamtdatei ist ein JSON-Array, das die einzelnen Hadith-Objekte enthält:
+Jede Datei ist ein JSON-Array von Hadith-Objekten. Unten steht der erste Hadith, wie er in `nawawi_40_complete.de.json` vorkommt. Von den sechs Überlieferern der Kette sind nur der erste und der letzte gezeigt:
 
 ```json
 [
   {
     "hadithId": "nawawi_40_01",
     "number": 1,
-    "title": "Die Bedeutung der Absicht (Niyya)",
-    "matn": "عَنْ أَمِيرِ الْمُؤْمِنِينَ أَبِي حَفْصٍ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ...»",
-    "matn_translation": "[[hadith-translation:nawawi_40_01]]",
+    "title": "Die Taten sind entsprechend den Absichten",
+    "matn": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.",
+    "matn_translation": "Vom Führer der Gläubigen Abu Hafs 'Umar Ibn Al-Khattab - möge Allah mit ihm zufrieden sein -, wird überliefert, dass er sagte: „Ich hörte den Gesandten Allahs - Allahs Segen und Frieden auf ihm - sagen: ‚Die Taten sind nur entsprechend der Absichten und jedem (Menschen) gebührt nur das, was er beabsichtigte. Wer also seine Auswanderung zu Allah und Seinem Gesandten vollzog, dessen Auswanderung ist zu Allah und Seinem Gesandten (und wird entsprechend vergolten); und wer seine Auswanderung für einen Teil (einen Vorteil) des diesseitigen Lebens unternimmt oder (für) eine Frau, um sie zu heiraten, so ist seine Auswanderung zu dem, zu dem er ausgewandert ist (und wird entsprechend bewertet).‘“ (HadeethEnc.com — https://hadeethenc.com/de/browse/hadith/66511)",
     "primarySahabi": "Umar ibn al-Chattab (möge Allah mit ihm zufrieden sein)",
-    "takhrij": "Überliefert von al-Buchari und Muslim in ihren beiden Sahih-Werken",
-    "authenticity": "Authentisch (Sahih), übereinstimmend überliefert (Muttafaq alaih)",
+    "takhrij": "Überliefert von al-Buchari (1) und Muslim (1907); die hier aufgeführte Überlieferungskette stammt aus der Überlieferung von al-Buchari.",
+    "authenticity": "Authentisch (Sahih), übereinstimmend überliefert",
     "isnadChain": [
       {
-        "order": 1,
-        "narratorId": "sahabi_umar_ibn_alkhattab",
-        "name": "Umar ibn al-Chattab (möge Allah mit ihm zufrieden sein)",
-        "role": "Gefährte, Überlieferer des Hadith"
+        "step": 1,
+        "narratorId": "narr_001",
+        "name": "Abdullah ibn az-Zubair al-Humaidi",
+        "role": "Überlieferer",
+        "generation": "Nachfolger der Nachfolger (Atba' at-Tabi'in)",
+        "grade": "Vertrauenswürdig, Hafiz",
+        "deathYearHijri": 219,
+        "city": "Mekka"
+      },
+      {
+        "step": 6,
+        "narratorId": "narr_006",
+        "name": "Umar ibn al-Chattab ibn Nufail al-Quraschi",
+        "role": "Gefährte",
+        "generation": "Gefährten (Sahaba)",
+        "grade": "Ehrwürdiger Gefährte – Befehlshaber der Gläubigen",
+        "deathYearHijri": 23,
+        "city": "Medina"
       }
     ],
     "coreFiqhTopics": [
-      "Die Bedingung der Absicht (Niyya) bei gottesdienstlichen Handlungen",
-      "Aufrichtigkeit (Ichlas) und reine Ausrichtung der Absicht auf Allah, den Erhabenen"
+      "Absicht und Aufrichtigkeit",
+      "Auswanderung zu Allah und Seinem Gesandten",
+      "Taten der Herzen"
     ],
-    "briefMeaning": "Darlegung, dass Gültigkeit, Annahme und Lohn der Taten von der Rechtschaffenheit der Absicht abhängen.",
+    "briefMeaning": "Der Hadith verdeutlicht, dass die Gültigkeit und die Belohnung einer Tat von der Absicht und dem Ziel des Handelnden abhängen.",
     "pedagogicalPoints": [
-      "Die Absicht unterscheidet den Gottesdienst von der bloßen Gewohnheit",
-      "Die Auswanderung für Allah und Seinen Gesandten (Allahs Segen und Frieden auf ihm) ist ein gewaltiges Grundprinzip"
+      "Die Absicht ist die Grundlage für die Annahme einer Tat",
+      "Wer mit seiner Tat ein weltliches Ziel verfolgt, erhält nur das, was er beabsichtigt hat"
     ]
   }
 ]
 ```
 
----
+Die arabischen Dateien (`nawawi_40_complete.json` und die Teile) haben dieselben Felder ohne `matn_translation`. Die einzelnen Felder sind in [`nawawi_40_batch_01.de.md`](./nawawi_40_batch_01.de.md) und [`nawawi_40_developer_guide.de.md`](./nawawi_40_developer_guide.de.md) beschrieben.
 
-## 💻 Fertige Code-Beispiele zum Abruf (Ready Code Snippets)
+## Übersetzte Dateien und Hadith-Übersetzungen
 
-### 📱 Flutter / Dart
+In den übersetzten Dateien (`.en.json`, `.de.json`, `.ru.json`) bleibt der arabische Text in `matn` unverändert, und es kommt das Feld `matn_translation` hinzu. Die Übersetzung des Hadith in diesem Feld ist wörtlich von HadeethEnc.com übernommen; nach jeder Übersetzung stehen die Quelle und ihr Link. Hadith-Texte werden nie maschinell übersetzt. Wenn HadeethEnc keinen Text des Hadith in der jeweiligen Sprache hat, steht im Feld die Markierung `[[hadith-translation:nawawi_40_NN]]`; derzeit betrifft das die Hadithe 3, 6, 7, 14, 16, 26 und 32.
+
+## Code-Beispiele
+
+### Flutter / Dart
+
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -115,7 +137,8 @@ class NawawiHadithService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
+
 ```typescript
 const NAWAWI_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_complete.json';
 
@@ -132,7 +155,8 @@ getFortyHadiths().then(hadiths => {
 });
 ```
 
-### 🐍 Python
+### Python
+
 ```python
 import requests
 
@@ -145,6 +169,6 @@ hadiths = resp.json()
 print(f"Successfully loaded {len(hadiths)} hadiths.")
 ```
 
----
+## Lizenz
 
 Dieser Inhalt steht unter der Lizenz CC BY-NC 4.0, mit Ausnahme der in der Datei LICENSE genannten Bestandteile (Schriftart, Materialien Dritter, visuelle Identität, zusammengestellte Bilder). Einzelheiten finden sich in LICENSE und ATTRIBUTION.md.

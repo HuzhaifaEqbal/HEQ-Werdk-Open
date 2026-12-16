@@ -1,48 +1,42 @@
-# Recommended Quranic Quiz & Retention Algorithms for Developers
+# Suggested quiz and review algorithms
 
-> **Important Developer Notice:**  
-> The algorithms, formulas, and code samples presented in this document are **standard illustrative suggestions** offered to developers for building smart quiz engines and interactive review scheduling in Quranic applications.  
-> **These models do not represent or match the internal proprietary algorithms of the HEQ Werdk application**; rather, they are open reference solutions for making full use of the Quran Oasis (`quran_oasis`) node dataset.
-
----
+The algorithms, formulas and code in this file are suggestions for developers who build quizzes and review schedules on top of Quran Oasis (`quran_oasis`). They are not the algorithms used inside the HEQ Werdk app. Use them as a starting point and change them freely.
 
 ## Introduction
 
-Quran Oasis (`quran_oasis`) contains **1,137 interactive nodes** and **13,138 educational activities** covering the complete Noble Mushaf (114 Surahs distributed across 30 Ajzaa). To leverage this data for an intelligent testing and memorization-retention experience, we recommend implementing one or both of the following algorithms:
+Quran Oasis has 1,137 nodes and 13,138 activities covering the whole Mushaf (114 surahs in 30 ajzaa). Two algorithms are described here:
 
-1. **Algorithm 1:** Adaptive Spaced Repetition for scheduling reviews and strengthening memorization.
-2. **Algorithm 2:** Adaptive Quiz & Smart Distractor Generator for creating fair, dynamic quizzes while strictly upholding the Islamic legal rule (**strictly prohibiting the scrambling of Quranic words**).
+1. **Spaced repetition**, to schedule reviews and keep what has been memorized.
+2. **Quiz and distractor generation**, to build fair quizzes from the node data without scrambling the words of the Quran.
 
----
+## 1. Spaced repetition
 
-## 1. Recommended Algorithm 1: Quranic Spaced Repetition
+### Idea
 
-### Conceptual Overview
+This is the well-known SuperMemo (SM-2) algorithm, adapted to Quran memorization. It uses the forgetting curve to compute the next review date of each node (`nodeId`). The interval is capped at 30 days, so that every part is reviewed at least once a month, in line with the Prophetic guidance on completing the Quran regularly.
 
-This algorithm adapts the well-known **SuperMemo (SM-2)** algorithm to fit the unique nature of Quran memorization. It uses the forgetting curve to calculate the optimal review date for each Quranic node (`nodeId`), while capping the maximum interval at 30 days (to ensure regular monthly revision and completion of the Quran in line with Prophetic guidance).
+### Formulas
 
-### Suggested Formulas
+After a review or quiz on a node, the learner's performance gets a grade $q$ from 0 to 5 (5 = perfect recall without hesitation, 0 = could not recall).
 
-When the user completes reviewing or testing a Quranic node, their performance is graded with a score $q$ from 0 to 5 (where 5 = complete mastery without hesitation, 0 = complete difficulty):
-
-1. **Update Ease Factor ($EF$):**
+1. **New ease factor ($EF$):**
    $$
    EF' = \max\left(1.3, \; EF + \left(0.1 - (5 - q) \times (0.08 + (5 - q) \times 0.02)\right)\right)
    $$
-2. **Calculate Next Interval in Days ($I$):**
-   - If $q < 3$ (not yet mastered), reset repetition immediately:
+2. **Next interval in days ($I$):**
+   - If $q < 3$ (not yet memorized), start again:
      $$
      \text{Repetitions} = 0, \quad I = 1
      $$
-   - If $q \ge 3$ (mastered):
+   - If $q \ge 3$ (memorized):
      - First time ($n = 1$): $I_1 = 1 \text{ day}$
      - Second time ($n = 2$): $I_2 = 3 \text{ days}$
-     - Subsequent times ($n > 2$):
+     - Later ($n > 2$):
        $$
        I_n = \min\left(30, \; \text{round}(I_{n-1} \times EF')\right)
        $$
 
-### Dart (Flutter) Reference Implementation
+### Dart (Flutter) example
 ```dart
 class QuranReviewItem {
   final String nodeId;
@@ -90,32 +84,33 @@ class QuranReviewItem {
 }
 ```
 
----
+## 2. Quiz and distractor generation
 
-## 2. Recommended Algorithm 2: Adaptive Quiz & Distractor Generator
+### Idea
 
-### Conceptual Overview
+When testing a learner on a node or a surah, the wrong options (distractors) should be close enough to be a real test. Two rules apply:
 
-When testing a user's memorization of a node or Surah, smart and accurate distractors should be generated while strictly observing the following Islamic legal rules:
+1. **Respect for the Quran text:** ayahs and words are never mixed or scrambled.
+2. **Meaningful distractors:** instead of random unrelated words, take distractors from:
+   - words of similar pattern or spelling from the same surah or quarter (rub');
+   - similar ayah endings (for example `"عَلِيمٌ حَكِيمٌ"` and `"حَكِيمٌ عَلِيمٌ"` or `"غَفُورٌ رَحِيمٌ"`);
+   - the openings of nearby ayahs in the same surah, for next-ayah questions.
 
-1. **Upholding the Sanctity of the Quran:** Mixing or scrambling ayahs is strictly forbidden (No Scrambled Sentences).
-2. **Smart Distractors:** Rather than inserting unrelated random words, the algorithm selects distractors from:
-   - Words with similar morphological weight or script from the same Surah or quarter (rub').
-   - Similar ayah endings (e.g., `"عَلِيمٌ حَكِيمٌ"` vs. `"حَكِيمٌ عَلِيمٌ"` or `"غَفُورٌ رَحِيمٌ"`).
-   - Openings of neighboring ayahs in the same Surah for next-ayah recall questions.
+### Steps
 
-### Suggested Workflow
+1. **Choose the difficulty from the learner's level:**
+   - **Beginner:** blanks only at ayah endings and distinctive words, with 3 options.
+   - **Intermediate:** blanks in the middle of ayahs, with options from the same surah.
+   - **Advanced:** blanks at fine verbal similarities (mutashabihat), with options very close in grammar and spelling.
+2. **Build the questions from the node file:**
+   - Read the `activities` array of the node (`node_xxx.json`).
+   - Take each question and its correct answer.
+   - Take the other options from the node's `options` array or from nearby nodes.
 
-1. **Analyze the User's Skill Level:**
-   - **Beginner:** Blanks are limited to ayah endings and distinctive words, with 3 options only.
-   - **Intermediate:** Blanks in the middle of ayahs, with options drawn from the same Surah.
-   - **Advanced:** Blanks targeting subtle verbal similarities (mutashabihat), with options very close in grammatical inflection and script.
-2. **Dynamically Generate Questions from the Node JSON File:**
-   - Read the `activities` array inside the node (`node_xxx.json`).
-   - Extract the target question and separate the correct answer.
-   - Pull alternative words from the attached `options` array in the node or from adjacent nodes.
+### TypeScript / JavaScript example
 
-### TypeScript / JavaScript Reference Implementation
+`QuizActivity` below is an app-side model. Map the node activities (`fill_in_the_blank`, `next_ayah`, `next_ayah_sequence`) to it first.
+
 ```typescript
 interface QuizActivity {
   id: string;
@@ -161,10 +156,10 @@ export function buildAdaptiveQuiz(
 }
 ```
 
----
+Only the order of the answer options is shuffled; the ayah text is never changed.
 
-## Additional Developer Best Practices
+## Other tips
 
-1. **Offline-First Local Caching:** Cache Quranic node data locally (using SQLite or Hive in Flutter) on first fetch so reviews and quizzes work seamlessly offline.
-2. **Link Tafseer on Mistakes:** When a user misses a question on a particular ayah, offer to display its Tafseer from the chosen API to reinforce meaning before retrying.
-3. **Balanced Motivation:** Use points and daily streaks to encourage consistent daily Quran recitation and revision.
+1. **Work offline:** store the nodes locally after the first download (for example with SQLite or Hive in Flutter), so reviews and quizzes also work without a connection.
+2. **Show the tafseer after a mistake:** when a learner gets an ayah wrong, offer its tafseer from your chosen API before the next try, so the meaning helps the memory.
+3. **Keep motivation steady:** points and daily streaks can help learners keep up their daily portion.

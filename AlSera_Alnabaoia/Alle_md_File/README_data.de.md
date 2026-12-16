@@ -1,37 +1,34 @@
-# 📚 Leitfaden und Datenstruktur des Sira-Lernpfads (Seerah Learning Path Data)
-## (Seerah Chronological Learning Path Schema & Integration Guide)
+# Daten des Sira-Lernpfads
 
-> ### 📌 Hauptfunktionen und Aufgaben dieser Datei (File Functions & Scope):
-> * **Integrationsleitfaden für die Sira-Daten:** Dokumentation des Dateibaums und der acht Kapitel im Format UTF-8 JSON.
-> * **Datenschema (JSON Schema):** Details zur Lektionskennung (`lesson_id`), zu den Titeln und zum Array der alternierenden Schritte (`steps`).
-> * **Dokumentation der Fragetypen:** Multiple Choice, historische Szenarien, Lückentexte und Ordnen von Ereignissen.
-> * **Zielgruppe:** Backend-Entwickler, App-Entwickler und Data Engineers.
-
----
+Diese Datei beschreibt den Aufbau des Sira-Ordners, die Felder der JSON-Dateien, die Fragetypen und das Hinzufügen neuer Lektionen.
 
 ## Ordnerstruktur
 
 ```text
-Alsira_Alnabauia/
-├── promt_for_data.md                     # Ursprüngliche Projektvorgabe
-├── seerah_path_plan.md                   # Kursplan und redaktionelle Regeln
-├── README_data.md                        # Dieser Daten- und Integrationsleitfaden
-└── data/
-    ├── 01_makka_w_wlada_alrasul.json      # Mekka, Geburt, Familie und Jugend
-    ├── 02_alwahy_waldawa_fi_makka.json    # Offenbarung und mekkanische Mission
-    ├── 03_altamhid_lilhijra.json          # Kontakte zu Yathrib und Treueide
-    ├── 04_alhijra_wbina_almadina.json    # Hidschra und Gesellschaft in Medina
-    ├── 05_tathbit_almujtama_waldifaa.json # Schlachten, Verträge und Verteidigung
-    ├── 06_ittisaa_aldawa_wfath_makka.json # Ausbreitung, Feldzüge und Mekka
-    ├── 07_hajjat_alwadaa_walwufud.json   # Tabūk, Delegationen und Abschiedspilgerfahrt
-    └── 08_akhir_hayat_alrasul_wathar_alrisala.json # Letzte Krankheit und Vermächtnis
+AlSera_Alnabaoia/
+├── README.md                                   # Leitfaden des Ordners und Abruf-Links
+├── manifest.json                               # Verzeichnis der Kapitel und Lektionszahlen
+├── 01_makka_w_wlada_alrasul.json               # Mekka, Geburt, Familie und Jugend
+├── 02_alwahy_waldawa_fi_makka.json             # Offenbarung und der Ruf in Mekka
+├── 03_altamhid_lilhijra.json                   # Kontakte zu Yathrib und Treueide
+├── 04_alhijra_wbina_almadina.json              # Hidschra und Gesellschaft in Medina
+├── 05_tathbit_almujtama_waldifaa.json          # Schlachten, Verträge und Verteidigung
+├── 06_ittisaa_aldawa_wfath_makka.json          # Ausbreitung, Feldzüge und die Eroberung Mekkas
+├── 07_hajjat_alwadaa_walwufud.json             # Tabūk, Delegationen und Abschiedspilgerfahrt
+├── 08_akhir_hayat_alrasul_wathar_alrisala.json # Letzte Krankheit und Vermächtnis
+├── Alle_md_File/
+│   ├── README_data.md                          # Diese Datei
+│   └── seerah_path_plan.md                     # Plan der Kapitel und Lektionen, redaktionelle Regeln
+└── sira_asstes/                                # Ergänzende JSON-Dateien: Zusammenfassungen von Sira-Lehreinheiten, nach Zeitmarken gegliedert
 ```
 
-Dateinamen verwenden kleingeschriebene lateinische Transliteration, Ziffern und Unterstriche, um Unicode-Dateinamenprobleme auf Servern zu vermeiden. In den für die Nutzer sichtbaren Titeln und Lektionstexten wird die Zielsprache (im Original Arabisch) verwendet.
+Zu jeder JSON- und Markdown-Datei im Hauptordner und in `Alle_md_File/` gibt es übersetzte Fassungen mit demselben Namen und einer Sprachendung (`.en`, `.de`, `.ru`). Die übersetzten Dateien enthalten dieselben Lektionen mit denselben `lesson_id`-Werten und derselben Zahl von Schritten.
+
+Dateinamen verwenden kleingeschriebene lateinische Transliteration, Ziffern und Unterstriche, um Unicode-Probleme bei Dateinamen auf Servern zu vermeiden. Titel und Lektionstexte für die Lernenden stehen in der Sprache der jeweiligen Datei.
 
 ## Datenformat
 
-Jede Datei ist ein JSON-Array von Lektionen. Jede Lektion besitzt eine stabile `lesson_id`, einen `title` und ein geordnetes `steps`-Array. Die aktuellen Lektionen umfassen sechs Schritte, die zwischen `concept` und `question` abwechseln und mit einer Frage enden.
+Jede Datei ist ein JSON-Array von Lektionen. Jede Lektion besitzt eine stabile `lesson_id`, einen `title` und ein geordnetes `steps`-Array. Alle aktuellen Lektionen (59) haben sechs Schritte, die zwischen `concept` und `question` abwechseln und mit einer Frage enden.
 
 ```json
 {
@@ -64,19 +61,21 @@ Jede Datei ist ein JSON-Array von Lektionen. Jede Lektion besitzt eine stabile `
 - `scrambled_words`: `correct_order` in chronologischer Reihenfolge.
 - Jede Frage enthält `question_type`, `question_text` und `explanation`.
 
-## Quellen, Bilder und Überlieferungsprüfung
+## Quellen, Bilder und die Bewertung von Überlieferungen
 
-- Jede Erklärungskarte enthält ein `sources`-Array mit Quellenname und Link. Beim Hinzufügen von Inhalten sind direkte Hadithe, Koranstellen oder eine einschlägige Sira-Quellenseite zu bevorzugen.
-- Füge `image_url` nur dort hinzu, wo eine Karte oder Illustration dem Lernenden hilft, und verwende einen vereinbarten CDN-Platzhalter wie `{{CDN_IMAGE_BADR_MAP}}`. Ersetze Platzhalter, sobald die freigegebenen Assets verfügbar sind.
-- Stelle keinen ungesicherten Bericht als feststehende Tatsache dar. Wenn eine schwache Überlieferung zur redaktionellen Prüfung aufgenommen wird, setze die exakte Kennzeichnung **`رواية ضعيفة`** (schwache Überlieferung) unmittelbar neben ihren Text und gib, sofern verfügbar, die Quelle des Urteils über die Schwäche an. Die aktuellen Dateien vermeiden es, sich auf als schwach erkannte Überlieferungen zu stützen; umstrittene Einzelheiten werden vorsichtig dargestellt oder weggelassen.
-- Vermeide es, umstrittene genaue Daten als gesichert anzugeben. Nenne den bekannten Zeitraum und erläutere Unsicherheiten, wo dies nötig ist.
+- Jede Erklärungskarte enthält ein `sources`-Array mit Quellenname und Link. Beim Hinzufügen von Inhalten sind direkte Hadith- oder Koranbelege oder eine passende Seite einer Sira-Quelle vorzuziehen.
+- `image_url` wird nur dort hinzugefügt, wo eine Karte oder Illustration den Lernenden hilft. Die aktuellen Werte sind Platzhalter wie `{{CDN_IMAGE_BADR_MAP}}` (in 8 Karten); sie werden durch Bildlinks ersetzt, sobald die freigegebenen Bilder vorliegen.
+- Ein ungesicherter Bericht wird nicht als feststehende Tatsache dargestellt. Wird eine schwache Überlieferung zur Prüfung aufgenommen, steht unmittelbar neben ihrem Text die wörtliche Kennzeichnung **`رواية ضعيفة`** (schwache Überlieferung), und die Quelle des Urteils über die Schwäche wird, sofern verfügbar, angegeben. Die aktuellen Dateien stützen sich nicht auf als schwach bekannte Überlieferungen; umstrittene Einzelheiten werden vorsichtig dargestellt oder weggelassen.
+- Umstrittene genaue Daten werden nicht als gesichert angegeben. Genannt wird der bekannte Zeitraum, und Unsicherheiten werden bei Bedarf erläutert.
 
 ## Inhalte hinzufügen oder ändern
 
-1. Füge die Lektion in die passende chronologische Kapiteldatei ein und halte `lesson_id` projektweit eindeutig.
-2. Behalte 5–8 Schritte pro Lektion bei; verwende eine gerade Anzahl, wenn `concept`- und `question`-Karten ausgehend von einer `concept`-Karte abwechseln.
-3. Gib auf jeder Erklärungskarte Quellen an und variiere die Fragetypen innerhalb einer Lektion.
-4. Verwende kleingeschriebene lateinische Transliteration für neue Dateinamen und stabile IDs sowie die Zielsprache (im Original Arabisch) für lernendensichtbare Inhalte.
-5. Aktualisiere diese README und `seerah_path_plan.md`, wenn sich die Ordnerstruktur oder die Kapitelreihenfolge ändert.
+1. Die Lektion in die passende chronologische Kapiteldatei einfügen und `lesson_id` projektweit eindeutig halten.
+2. 5–8 Schritte pro Lektion; eine gerade Anzahl, wenn Erklärungs- und Fragekarten abwechseln und mit einer Erklärungskarte beginnen.
+3. Auf jeder Erklärungskarte Quellen angeben und die Fragetypen innerhalb einer Lektion variieren.
+4. Für neue Dateinamen und stabile IDs kleingeschriebene lateinische Transliteration verwenden, für Lerntexte die Sprache der Datei.
+5. Diese Datei und `seerah_path_plan.md` aktualisieren, wenn sich die Ordnerstruktur oder die Kapitelreihenfolge ändert.
 
-Die JSON-Dateien wurden nach der Generierung erfolgreich geparst. Integratoren können jede Datei als Lektions-Array laden und `steps` in der gespeicherten Reihenfolge darstellen.
+## Verwendung
+
+Jede Kapiteldatei kann als Array von Lektionen geladen werden; `steps` werden in der gespeicherten Reihenfolge dargestellt.

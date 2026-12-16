@@ -1,17 +1,8 @@
-# 🗺️ Plan and Curriculum of the Prophetic Seerah Oasis Pathway
-## (Seerah Curriculum Roadmap & Chronological Chapter Outline)
+# Seerah learning path plan
 
-> ### 📌 Core Functions and Scope of This File (File Functions & Scope):
-> * **Chronological Roadmap of the Prophetic Seerah:** Dividing the Seerah from Makkah before prophethood through the Farewell Pilgrimage, the passing of the Prophet (peace and blessings be upon him), and the legacy of the message.
-> * **Structure of the 8 Chapters and Lessons:** Defining lesson titles and key events for each chapter.
-> * **Scholarly Standards and Historical Verification:** Separating well-known narrations from disputed issues and relying on established reports.
-> * **Target Audience:** Prophetic Seerah curriculum authors, learning-path designers, and developers.
+A chronological learning path that accompanies the learner from the environment preceding the birth of the Prophet ﷺ to his passing, then reviews the impact of the message in building society. Events are presented as short lessons, with each lesson focusing on a specific event or theme, separating well-known reports from matters on which sources differ and refraining from asserting disputed dates with certainty.
 
----
-
-A progressive chronological learning pathway that accompanies the learner from the environment preceding the birth of the Prophet ﷺ to his passing, then reviews the impact of the message in building society. Events are presented as short lessons, with each lesson focusing on a specific event or theme, separating well-known reports from matters on which sources differ and refraining from asserting disputed dates with certainty.
-
-## Division of the Pathway into Chapters and Lessons
+## Chapters and lessons
 
 ### Chapter 1: Makkah Before Prophethood, Birth, and Upbringing
 1. Makkah and the Sacred House in the Time of Quraysh
@@ -88,15 +79,15 @@ A progressive chronological learning pathway that accompanies the learner from t
 4. The Guidance and Principles He Left for the Ummah
 5. Review of the Seerah Timeline and Its Key Milestones
 
-## Proposed Lesson Template
+## Lesson template
 
-- Each lesson consists of 6 cards by default, within the required range (5–8).
+- A lesson has 6 cards by default; 5 to 8 are allowed. All current lessons have 6 cards.
 - Cards alternate: explanation (`concept`) then question (`question`), beginning with an explanation and ending with a question; therefore, the count is even (6 or 8).
 - Questions vary across event ordering, multiple choice, fill-in-the-blanks, and scenarios. A scenario is used only when it has a clear historical basis and does not ask the learner to guess details not found in the sources.
 - Every explanation includes one or more sources with direct, verifiable links. No incident or saying is attributed to the Prophet ﷺ without an appropriate reference.
 - `image_url` is added where there is a genuine educational need, such as maps, using a unified placeholder value until approved image assets become available.
 
-## Ordering and Editorial Principles
+## Ordering and editorial rules
 
 1. The ordering is chronological, clearly highlighting the transition from Makkah to Madinah.
 2. Each lesson has a defined scope so that the same story is not repeated across multiple chapters; cross-reference an earlier lesson when needed instead of repeating content.
@@ -105,20 +96,19 @@ A progressive chronological learning pathway that accompanies the learner from t
 5. The context, cause, and outcome of each event are considered, using clear, accessible Arabic suited for short-form learning.
 6. Links and sources are reviewed before approving the data files.
 
-## Proposed File Organization When Starting Generation
+## Data files
+
+Each chapter is a separate JSON file that holds its lessons in order:
 
 ```text
-seerah_path_plan.md
-README_data.md
-data/
-  01_makka_w_wlada_alrasul.json
-  02_alwahy_waldawa_fi_makka.json
-  03_altamhid_lilhijra.json
-  04_alhijra_wbina_almadina.json
-  05_tathbit_almujtama_waldifaa.json
-  06_ittisaa_aldawa_wfath_makka.json
-  07_hajjat_alwadaa_walwufud.json
-  08_akhir_hayat_alrasul_wathar_alrisala.json
+01_makka_w_wlada_alrasul.json
+02_alwahy_waldawa_fi_makka.json
+03_altamhid_lilhijra.json
+04_alhijra_wbina_almadina.json
+05_tathbit_almujtama_waldifaa.json
+06_ittisaa_aldawa_wfath_makka.json
+07_hajjat_alwadaa_walwufud.json
+08_akhir_hayat_alrasul_wathar_alrisala.json
 ```
 
-File and folder names are written using only Latin letters, digits, and underscores to avoid encoding issues when fetching data from servers. Each data file represents a chapter and contains its lessons in order. `README_data.md` will explain the folder structure, JSON fields, numbering of chapters and lessons, how to add new files to the application, and how to flag narrations with the label `رواية ضعيفة` ("weak narration").
+File and folder names use only Latin letters, digits and underscores to avoid encoding issues when fetching data from servers. [`README_data.en.md`](README_data.en.md) explains the folder structure, the JSON fields, how to add new lessons, and how to flag narrations with the label `رواية ضعيفة` ("weak narration").

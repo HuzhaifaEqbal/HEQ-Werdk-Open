@@ -2,45 +2,56 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 🗺️ Geographische und interaktive Karte der Prophetischen Sira — Entwicklerleitfaden
-## (Interactive Seerah Geospatial Map & Battles Dataset — Developer Guide)
+# Karte der Prophetischen Sira
 
 > **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
 > **Direktlink (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/`  
-> **Globales schnelles CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
-> **Funktionen:** Breiten-/Längengrad-Koordinaten, Koranbezüge, Zeitstrahl, historische Zusammenfassungen
+> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
+> **Inhalt:** 28 Ereignisse in 3 Teilen, mit Koordinaten, Hidschra-Daten und zugehörigen Koranversen | **Format:** JSON (UTF-8)
 
 ---
 
-## 🌍 Überblick (Overview)
+## Überblick
 
-### 🇩🇪 Auf Deutsch
-In diesem Verzeichnis sind die Ereignisse und Feldzüge der Prophetischen Sira mitsamt ihren geographischen und räumlichen Daten zusammengestellt.
-Jedes Ereignis ist mit seinen Koordinaten (Breitengrad und Längengrad `latitude / longitude`), seinem Datum nach der Hidschra und einer historischen Zusammenfassung des Geschehens verknüpft sowie direkt mit den dazu herabgesandten Koranversen verbunden, damit Entwickler einfach und unkompliziert eine interaktive Karte der Sira in ihrer Anwendung (mit Flutter Mapbox, Google Maps oder Leaflet) erstellen können.
+Dieser Ordner enthält Ereignisse und Feldzüge der Prophetischen Sira mit ihren geographischen Daten. Zu jedem Ereignis gehören Koordinaten (`latitude`, `longitude`), ein Datum nach der Hidschra, eine Zusammenfassung, die Beteiligten, Etappen, Lehren, Quellen und die zugehörigen Koranverse (`quranicConnections`). Mit diesen Daten lässt sich eine interaktive Karte der Sira bauen, etwa mit Mapbox, Google Maps oder Leaflet.
 
-### 🇬🇧 In English
-This dataset delivers a verified geospatial and chronological index of major historical events and battles from the Prophetic Seerah. Each event is anchored with GPS coordinates (`latitude`, `longitude`), historical dates (Hijri year, month, and day), participants, and direct thematic connections to relevant Quranic verses (`quranicConnections`), empowering developers to build rich interactive maps using Flutter Mapbox, Google Maps, or Leaflet.
+Die Dateien der Teile sind auf Arabisch. Übersetzungen tragen denselben Namen mit Sprachendung: `.en.json`, `.de.json` und `.ru.json`; dasselbe gilt für das Manifest (`manifest.de.json` usw.).
 
 ---
 
-## ⚡ Direkte Abruf-Endpunkte (Direct Endpoints)
+## Dateien
 
-* **jsDelivr CDN:**
+| Datei | Ereignisse | Anzahl | Inhalt |
+|---|---|---|---|
+| `seerah_major_events_batch_01.json` | `seerah_001` – `seerah_008` | 8 | Wichtige Feldzüge und Ereignisse, von Badr bis Tabūk |
+| `seerah_major_events_batch_02.json` | `seerah_009` – `seerah_018` | 10 | Stationen in Mekka, die Hidschra und die Anfänge in Medina |
+| `seerah_major_events_batch_03.json` | `seerah_019` – `seerah_028` | 10 | Spätere Ereignisse in Medina, die Abschiedspilgerfahrt und das Ableben des Propheten ﷺ |
+| `manifest.json` | | | Verzeichnis der drei Teile |
+
+---
+
+## Abruf
+
+* **jsDelivr:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Raw GitHub:**
+* **GitHub (Raw):**
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Dynamisches Manifest:**
+* **Manifest:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/manifest.json
   ```
 
+Teil 2 und 3 folgen demselben Muster (`seerah_major_events_batch_02.json`, `seerah_major_events_batch_03.json`).
+
 ---
 
-## 📐 Datenstruktur eines geographischen Ereignisses (JSON Event Schema)
+## Datenformat
+
+Jede Datei ist ein Array von Ereignissen. Ein kurzes Beispiel:
 
 ```json
 {
@@ -70,9 +81,24 @@ This dataset delivers a verified geospatial and chronological index of major his
 }
 ```
 
+### Felder
+
+- `eventId`: Kennung des Ereignisses, von `seerah_001` bis `seerah_028`.
+- `title`: Name des Ereignisses.
+- `period`: `makki` oder `madani`.
+- `yearHijri`: Jahr nach der Hidschra. Negative Werte bei mekkanischen Ereignissen zählen die Jahre vor der Hidschra (zum Beispiel `-13` für den Beginn der Offenbarung).
+- `monthHijri`, `dayHijri`: Monat und Tag nach dem Hidschra-Kalender; `null`, wenn sie nicht gesichert sind (der Tag fehlt bei 20 Ereignissen, der Monat bei einem).
+- `location`: Name (`name`), heutige Region (`modernRegion`), Ländercode (`modernCountry`) und Koordinaten (`latitude`, `longitude`). Viele Koordinaten sind ungefähre Markierungen für das Gebiet; der Ortsname weist darauf hin (zum Beispiel „ungefähre Lage“).
+- `summary`: Zusammenfassung des Ereignisses.
+- `quranicConnections`: zugehörige Verse: Nummer und Name der Sure, erster und letzter Vers und der Bezug (`context`).
+- `participants`: muslimische Anführer (`muslimLeaders`), Anführer der Gegenseite (`opposingLeaders`) und Zahlen (`muslimCount`, `opposingCount`); die Zahlen sind `null`, wenn keine gesicherte Angabe vorliegt.
+- `timelineMilestones`: Etappen des Ereignisses in Reihenfolge, als Text.
+- `lessonsLearned`: Lehren aus dem Ereignis, als Text.
+- `sourceReferences`: Quellen, als Text mit Buch- oder Seitenname und Link.
+
 ---
 
-## 💻 Abruf- und Integrationscode für Flutter-Karten (Flutter / Dart)
+## Beispiel: Flutter / Dart
 
 ```dart
 import 'dart:convert';
@@ -92,6 +118,10 @@ class SeerahMapService {
 }
 ```
 
+Um alle Ereignisse zu laden, die Dateinamen aus `manifest.json` lesen und jeden Teil auf dieselbe Weise abrufen.
+
 ---
+
+## Lizenz
 
 Dieser Inhalt steht unter der Lizenz CC BY-NC 4.0, mit Ausnahme der in der Datei LICENSE genannten Bestandteile (Schriftart, Materialien Dritter, visuelle Identität, zusammengestellte Bilder). Einzelheiten finden sich in LICENSE und ATTRIBUTION.md.

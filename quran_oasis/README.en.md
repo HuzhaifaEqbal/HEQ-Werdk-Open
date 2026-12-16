@@ -2,72 +2,80 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# Quran Oasis — Developer & Micro-Hifz Data Integration Guide
-## (Quran Oasis Micro-Hifz Curriculum — Developer & API Integration Guide)
+# Quran Oasis: short memorization lessons
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw URL:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`  
-> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`  
-> **Script & Orthography:** Uthmanic Mushaf Script  
-> **Core Rule:** **STRICTLY NO SCRAMBLING**  
-> **Format:** JSON (UTF-8)  
-> **Full Activity Map:** [STRUCTURE_MAP.en.md](./STRUCTURE_MAP.en.md) (13,188 interactive activities covering all 30 Ajzaa)  
-> **Recommended Quiz & Retention Algorithms:** [RECOMMENDED_ALGORITHMS.en.md](./RECOMMENDED_ALGORITHMS.en.md)
+Quran Oasis (`quran_oasis/`) is an open set of short memorization (hifz) lessons for the whole Mushaf: 30 ajzaa, 114 surahs, 1,137 nodes and 13,138 activities. Each node covers a few ayahs and holds fill-in-the-blank and next-ayah activities for them.
 
----
+- Repository: [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- Raw files: `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`
+- CDN (jsDelivr): `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`
+- Script: Uthmani script of the Mushaf
+- Format: JSON (UTF-8)
+- Node-by-node map: [STRUCTURE_MAP.en.md](./STRUCTURE_MAP.en.md)
+- Suggested quiz and review algorithms: [RECOMMENDED_ALGORITHMS.en.md](./RECOMMENDED_ALGORITHMS.en.md)
 
-## Overview
+## How the nodes are built
 
-### How to Use Quranic Nodes
+The nodes were cut by the project's own chunking rules, so the number of nodes per surah and the length of each node vary.
 
-The nodes in this repository are structured according to the project's chunking algorithms; therefore, the number of nodes and the length of each node are not fixed across all Surahs and lessons.
+You can use the nodes as they are, or split the ayahs differently to suit your app. Each node is a separate file, so an app can fetch one node at a time instead of downloading the whole set.
 
-Developers can use the provided nodes as they are, or adapt the segmentation to match their application requirements and algorithms. Each node can be fetched independently in Flutter or any other framework instead of downloading all nodes at once.
+Tafseer is not stored in the node files, to avoid duplicating it. An app can fetch it on demand from a Tafseer API of its choice. In the examples below, `your_API_ForTafseer` is a placeholder for that API; the repository does not provide one.
 
-For verse interpretations (Tafseer), applications can fetch them on demand via an API chosen by the developer rather than storing duplicated commentary inside the node files. In the illustrative examples below, `your_API_ForTafseer` is used as a placeholder for the developer's chosen Tafseer endpoint, not a bundled service provided by this repository.
+> **Rule on the Quran text:** no activity scrambles or reorders the words or ayahs of the Quran, out of respect for the words of Allah. The activities are limited to filling in a missing word in its place and recognising the next ayah.
 
-> **Strict Islamic Legal Rule:** Any activity that scrambles or reorders the words or ayahs of the Noble Quran is strictly prohibited out of reverence for the sanctity of the speech of Allah Almighty. Approved activities are limited to in-place fill-in-the-blank exercises and identifying the next ayah.
+## Languages
 
----
+Every node file exists in four versions in the same folder:
 
-## Direct Endpoints
+| File | Language of the node texts |
+|---|---|
+| `node_112_01.json` | Arabic |
+| `node_112_01.en.json` | English |
+| `node_112_01.de.json` | German |
+| `node_112_01.ru.json` | Russian |
 
-### 1. Via GitHub Raw API
+The translated files have the same activities as the Arabic file. Only the node texts are translated: the title, the surah theme and the tutor notes. Quran words (answer options and ayah text) stay in Arabic in every language. The manifest also exists as `manifest.json`, `manifest.en.json`, `manifest.de.json` and `manifest.ru.json`.
+
+## How to fetch
+
+### GitHub raw files
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**Examples:**
+Examples:
 * First node of Surat an-Naba' (Juz 30):
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_078_01.json
   ```
-* Node of Surat al-Ikhlas (Juz 30):
+* Surat al-Ikhlas (Juz 30), English version:
   ```http
-  https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.json
+  https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.en.json
   ```
 
-### 2. Via jsDelivr CDN
+### jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**Example:**
+Example:
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/juz_30/node_112_01.json
 ```
 
-### 3. Dynamic Discovery Manifest
+### Manifest
+The manifest lists every juz folder with its surah range, node count and activity count.
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json
 ```
 
----
+## Node format
 
-## JSON Node Schema
+Example from `juz_30/node_112_01.en.json` (shortened; the file has 9 activities):
 
 ```json
 {
   "nodeId": "node_112_01",
-  "title": "Surat al-Ikhlas: The Attribute of the Most Merciful and Pure Monotheism in Essence and Attributes",
+  "title": "Surat al-Ikhlas: The Attributes of the Most Merciful and the Oneness of Essence and Attributes",
   "surahId": 112,
   "ayahStart": 1,
   "ayahEnd": 4,
@@ -96,21 +104,28 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manife
     }
   ],
   "tutorContext": {
-    "surahName": "الإخلاص",
+    "surahName": "al-Ikhlas",
     "juz": 30,
-    "theme": "بيان صفة الله تعالى وتوحيده الخالص: الأحد الصمد المنزه عن الولد والوالد والمكافئ والمثيل"
+    "theme": "Describing Allah the Exalted and His pure oneness: the One, the Self-Sufficient Master, far above having a son or a father, an equal or a like"
   }
 }
 ```
 
-> **Notes on Node Structure and `tutorContext`:**
-> - The core field in `tutorContext` is `theme`, which provides a concise thematic overview of the passage; some files also include descriptive fields such as `surahName` and `juz`.
-> - Voice challenge files (such as `node_078_09_voice.json`) follow a dedicated `voice_challenge` structure, with guidance embedded directly inside the activity itself.
-> - Verse interpretations (Tafseer) are not stored inside node files in order to avoid duplication and allow developers to choose their preferred external Tafseer API.
+Activity types:
 
----
+| `type` | What the learner does |
+|---|---|
+| `fill_in_the_blank` | Picks the missing word at `missingWordPosition` in ayah `ayahNumber` from `options`. |
+| `next_ayah` | Picks the ayah that follows `currentAyahNumber`; the wrong choices are given as ayah numbers (`wrongOptionsAyahNumbers`). |
+| `next_ayah_sequence` | Picks the ayah that follows `currentAyahNumber` from `options`, each with an `ayahNumber` and the opening words of that ayah. |
+| `voice_challenge` | Recites a whole surah from memory. Used once, in `juz_30/node_078_09_voice.json` (Surat an-Naba'). |
 
-## Ready Code Snippets
+Notes on `tutorContext`:
+- In most node files it is an object with `surahName`, `juz` and `theme` (a short summary of the passage).
+- In most files of Juz 30 it is a single text instead of an object.
+- Some files have no `tutorContext` (Juz 25, part of Juz 26). In the voice challenge file the guidance text sits inside the activity.
+
+## Code examples
 
 ### Flutter / Dart
 ```dart
@@ -185,18 +200,46 @@ node = fetch_quran_node("juz_30", "node_112_01.json")
 print("Surah ID:", node['surahId'], "Title:", node['title'])
 ```
 
----
+## Ajzaa
 
-## Ajzaa & Surahs Index
+Counts are taken from `manifest.json`. Surah ranges give the first and last surah in the folder.
 
-| Juz | Path | Surah Range | Approved Files | Activity Types |
-|---|---|---|---|---|
-| **Juz 'Amma (Juz 30)** | `juz_30/` | Surah 78 (An-Naba') to Surah 114 (An-Nas) | 108 files (107 memorization nodes + 1 voice challenge) | Fill-in-the-blank + next-ayah recall + voice challenge |
-| **Juz Tabarak (Juz 29)** | `juz_29/` | Surah 67 (Al-Mulk) to Surah 77 (Al-Mursalat) | 84 nodes | Fill-in-the-blank + next-ayah recall |
-| **Juz Alif-Lam-Meem (Juz 1)** | `juz_01/` | Surah 1 (Al-Fatihah) and beginning of Surah 2 (Al-Baqarah) | 30 nodes | Fill-in-the-blank + next-ayah recall |
+| Juz | Folder | Surahs | Nodes | Activities |
+|---|---|---|---:|---:|
+| 1 | `juz_01/` | 1 - 2 | 30 | 264 |
+| 2 | `juz_02/` | 2 | 24 | 198 |
+| 3 | `juz_03/` | 2 - 3 | 26 | 226 |
+| 4 | `juz_04/` | 3 - 4 | 27 | 235 |
+| 5 | `juz_05/` | 4 | 25 | 223 |
+| 6 | `juz_06/` | 4 - 5 | 23 | 197 |
+| 7 | `juz_07/` | 5 - 6 | 27 | 271 |
+| 8 | `juz_08/` | 6 - 7 | 24 | 260 |
+| 9 | `juz_09/` | 7 - 8 | 27 | 291 |
+| 10 | `juz_10/` | 8 - 9 | 22 | 232 |
+| 11 | `juz_11/` | 9 - 11 | 27 | 275 |
+| 12 | `juz_12/` | 11 - 12 | 29 | 311 |
+| 13 | `juz_13/` | 12 - 14 | 27 | 281 |
+| 14 | `juz_14/` | 15 - 16 | 39 | 415 |
+| 15 | `juz_15/` | 17 - 18 | 33 | 337 |
+| 16 | `juz_16/` | 18 - 20 | 46 | 492 |
+| 17 | `juz_17/` | 21 - 22 | 33 | 347 |
+| 18 | `juz_18/` | 23 - 25 | 35 | 369 |
+| 19 | `juz_19/` | 25 - 27 | 61 | 617 |
+| 20 | `juz_20/` | 27 - 29 | 31 | 311 |
+| 21 | `juz_21/` | 29 - 33 | 34 | 322 |
+| 22 | `juz_22/` | 33 - 36 | 34 | 304 |
+| 23 | `juz_23/` | 36 - 39 | 65 | 649 |
+| 24 | `juz_24/` | 39 - 41 | 33 | 317 |
+| 25 | `juz_25/` | 41 - 45 | 42 | 450 |
+| 26 | `juz_26/` | 46 - 50 | 35 | 450 |
+| 27 | `juz_27/` | 51 - 57 | 45 | 979 |
+| 28 | `juz_28/` | 58 - 66 | 41 | 759 |
+| 29 | `juz_29/` | 67 - 77 | 84 | 1,214 |
+| 30 | `juz_30/` | 78 - 114 | 108 | 1,542 |
+| **Total** | | **114 surahs** | **1,137** | **13,138** |
 
-> **Notice:** Remaining Juz folders in the repository are work-in-progress drafts not listed in the official index until their review and verification are complete.
+Juz 30 counts include the voice challenge file (`node_078_09_voice.json`, one activity) next to its 107 memorization nodes.
 
----
+## Licence
 
 This content is licensed under CC BY-NC 4.0, except as noted in `LICENSE` (font, third-party materials, visual identity, compiled images). See `LICENSE` and `ATTRIBUTION.md` for details.

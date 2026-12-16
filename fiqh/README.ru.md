@@ -2,46 +2,44 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# ⚖️ Раздел фикха и ежедневных видов поклонения — руководство разработчика и интеграции данных
-## (Interactive Fiqh & Worship Curriculum — Developer & API Integration Guide)
+# Фикх и ежедневные виды поклонения
 
-> **Репозиторий:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Прямая конечная точка Raw:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`  
-> **Глобальный быстрый CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`  
-> **Правовая школа (мазхаб):** Шафиитский мазхаб (принятое мнение в шафиитском фикхе с указанием первоисточников)  
-> **Формат:** 100% UTF-8 JSON | **Всего разделов:** 5 | **Всего файлов:** 31
+В этой папке лежат интерактивные уроки по фикху согласно **шафиитскому мазхабу**: очищение (тахарат), молитва (намаз) и пост (саум), в формате JSON.
 
----
+- **Репозиторий:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **Raw-адрес:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`
+- **Адрес CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`
+- **Мазхаб:** шафиитский (принятое мнение, с указанием источников)
+- **Формат:** JSON, UTF-8
+- **Объём:** 5 разделов и 31 файл, перечисленные в `manifest.json`
 
-## 🌍 Обзор (Overview)
+## Обзор
 
-### 🇷🇺 По-русски
-Курс по фикху предлагает доступную и документально подтверждённую учебную программу по вопросам очищения (тахарата), молитвы (намаза) и поста (саума) согласно **шафиитскому мазхабу**.
-Уроки построены по системе микрообучения (Micro-learning): каждая карточка объяснения (`concept`) содержит ясный текст и авторитетные ссылки на основополагающие труды шафиитов (такие как «Матн Аби Шуджа‘» и «Фатх аль-Кариб»), а к ней прилагаются интерактивные вопросы и жизненные сценарии (выбор ответа, ситуационные задачи, расстановка шагов). В конце каждого раздела расположен комплексный итоговый тест (`boss_level`).
-Файлы уроков можно запрашивать напрямую в формате JSON и подключать в приложение одним запросом.
+Уроки разбиты на короткие шаги. Каждая карточка объяснения (`concept`) содержит ясный текст и ссылки на признанные труды шафиитов (например, «Матн Аби Шуджа‘» и «Фатх аль-Кариб») со ссылками на библиотеку аш-Шамиля. За ними следуют прикладные вопросы из повседневной жизни: выбор ответа, ситуационные задачи, заполнение пропусков, расстановка шагов и сопоставление. Каждый раздел завершается итоговым тестом (`boss_level`).
 
-### 🇬🇧 In English
-The Interactive Fiqh & Daily Worship Curriculum is an open-access, verified Islamic jurisprudence educational dataset based on the authoritative **Shafi'i school of jurisprudence**. Built following the gamified micro-learning methodology, every lesson pairs concept cards—referenced with classical jurisprudential sources and electronic library links—with applied interactive questions (multiple choice, real-world case scenarios, fill-in-the-blanks, and step ordering), concluding with comprehensive Boss Level assessments.
+Файлы уроков можно загружать напрямую в формате JSON и использовать в любом приложении.
 
----
+## Языки
 
-## ⚡ Прямые ссылки для запросов (Direct Endpoints)
+Оригинал — арабский файл. Рядом с каждым файлом лежат переводы с окончаниями `.en.json`, `.de.json` и `.ru.json`. Переведённые названия находятся в `manifest.en.json`, `manifest.de.json` и `manifest.ru.json`.
 
-### 1. Через сервер GitHub Raw (Raw GitHub API)
+## Как загрузить
+
+### 1. Raw GitHub
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
 **Примеры:**
-* Очищение (Тахарат), урок 1:
+* Очищение (тахарат), урок 1:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/01_Taharah/01_water_and_purity.json
   ```
-* Молитва (Намаз), уровень 1, урок 1:
+* Молитва (намаз), уровень 1, урок 1:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/02_Salah/level_1/01_prayer_times_and_adhan.json
   ```
 
-### 2. Через облачную сеть доставки контента (jsDelivr CDN)
+### 2. jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
@@ -50,16 +48,14 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/04_Sawm/level_1/01_fasting_definition_and_conditions.json
 ```
 
-### 3. Динамический сводный манифест (Dynamic Discovery Manifest)
+### 3. Манифест
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 ```
 
----
+## Формат данных
 
-## 📐 Структуры данных (JSON Schemas)
-
-### 1. Карточка объяснения с источниками (Referenced Concept Step)
+### 1. Карточка объяснения с источниками
 ```json
 {
   "type": "concept",
@@ -80,7 +76,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 2. Карточка ситуационного вопроса (Scenario-based Question)
+### 2. Ситуационный вопрос
 ```json
 {
   "type": "question",
@@ -98,7 +94,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 3. Карточка заполнения пропусков перетаскиванием (Fill in the Blanks)
+### 3. Заполнение пропусков (перетаскиванием)
 ```json
 {
   "type": "question",
@@ -110,11 +106,11 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
----
+Все поля и типы вопросов описаны в [STRUCTURE_MAP.ru.md](STRUCTURE_MAP.ru.md).
 
-## 💻 Готовые фрагменты кода для запросов (Ready Code Snippets)
+## Примеры кода
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -143,7 +139,7 @@ class FiqhService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const FIQH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh';
 
@@ -158,7 +154,7 @@ getFiqhLesson('01_Taharah', '01_water_and_purity.json')
   .then(data => console.log('Loaded steps:', data.steps.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -176,18 +172,18 @@ data = fetch_fiqh_file("04_Sawm/level_1", "01_fasting_definition_and_conditions.
 print("Lesson title:", data['steps'][0]['title'])
 ```
 
----
+## Разделы и файлы
 
-## 🗂️ Реестр доступных разделов и файлов (Nodes & Files Registry)
+| Раздел | Путь | Файлов | Содержание |
+|--------|------|--------|------------|
+| **Очищение (тахарат)** | `01_Taharah/` | 6 файлов | Вода, малое омовение, нарушающие его действия, большое омовение, таяммум и итоговый тест |
+| **Молитва, уровень 1** | `02_Salah/level_1/` | 6 файлов | Времена молитв, условия, столпы, сунны, нарушающие действия и итоговый тест |
+| **Молитва, уровень 2** | `02_Salah/level_2/` | 6 файлов | Коллективная молитва, молитва путника, пятничная молитва, заупокойная и праздничные молитвы, суджуд ас-сахв и итоговый тест |
+| **Пост, уровень 1** | `04_Sawm/level_1/` | 6 файлов | Условия, видение месяца, намерение и столпы, сунны, нарушающие пост действия и итоговый тест |
+| **Пост, уровень 2** | `04_Sawm/level_2/` | 7 файлов | Уважительные причины, каффара, добровольный и запретный пост, и‘тикаф, обет, итоговый тест и дополнительный справочник |
 
-| Раздел (Node) | Путь (Path) | Количество файлов | Учебное содержание |
-|---------------|--------------|-------------|----------------|
-| **Очищение (Тахарат)** | `01_Taharah/` | 6 файлов | Вода, малое омовение, нарушающие его действия, большое омовение, таяммум и Boss Level |
-| **Молитва (уровень 1)** | `02_Salah/level_1/` | 6 файлов | Времена молитв, условия, столпы, сунны, нарушающие действия и Boss Level |
-| **Молитва (уровень 2)** | `02_Salah/level_2/` | 6 файлов | Коллективная молитва, молитва путника, пятничная молитва, заупокойная и праздничные молитвы, суджуд ас-сахв и Boss Level |
-| **Пост (уровень 1)** | `04_Sawm/level_1/` | 6 файлов | Условия, видение месяца, намерение и столпы, сунны, нарушающие пост действия и Boss Level |
-| **Пост (уровень 2)** | `04_Sawm/level_2/` | 7 файлов | Уважительные причины, каффара, добровольный и запретный пост, и‘тикаф, обет, Boss и дополнительный справочник |
+В папке также есть `03_Zakah/` (закят) и `05_Hajj/` (хадж и умра), по 6 файлов в каждой, только на арабском языке. Эти две папки пока не перечислены в `manifest.json`.
 
----
+## Лицензия
 
 Данный контент распространяется по лицензии CC BY-NC 4.0, за исключением позиций, указанных в файле LICENSE (шрифт, материалы третьих сторон, визуальная айдентика, составные изображения). Подробности в файлах LICENSE и ATTRIBUTION.md.

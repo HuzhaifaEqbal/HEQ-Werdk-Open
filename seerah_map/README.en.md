@@ -2,45 +2,56 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 🗺️ Interactive Geospatial Map of the Prophetic Seerah — Developer Guide
-## (Interactive Seerah Geospatial Map & Battles Dataset — Developer Guide)
+# Seerah map
 
 > **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
-> **Features:** Latitude/Longitude Coordinates, Quranic Connections, Timeline, Historical Summaries
+> **Raw link:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/`  
+> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
+> **Content:** 28 events in 3 batches, with coordinates, Hijri dates and related Quran verses | **Format:** JSON (UTF-8)
 
 ---
 
-## 🌍 Overview
+## Overview
 
-### Overview (Translated from Arabic)
-In this track, we have gathered the events and expeditions of the Prophetic Seerah along with their geographic and spatial data.
-Each event is linked to its coordinates (`latitude / longitude`), its Hijri date, and a historical summary of the event, with a direct connection to the Quranic verses revealed concerning it, so you can build an interactive Seerah map in your app using Flutter Mapbox, Google Maps, or Leaflet easily and without complexity.
+This folder holds events and expeditions from the Prophetic Seerah together with their geographic data. Each event has coordinates (`latitude`, `longitude`), a Hijri date, a summary, participants, milestones, lessons learned, sources, and the related Quran verses (`quranicConnections`). The data can be used to build an interactive Seerah map with tools such as Mapbox, Google Maps or Leaflet.
 
-### In English
-This dataset delivers a verified geospatial and chronological index of major historical events and battles from the Prophetic Seerah. Each event is anchored with GPS coordinates (`latitude`, `longitude`), historical dates (Hijri year, month, and day), participants, and direct thematic connections to relevant Quranic verses (`quranicConnections`), empowering developers to build rich interactive maps using Flutter Mapbox, Google Maps, or Leaflet.
+The batch files are in Arabic. Translations use the same names with a language suffix: `.en.json`, `.de.json` and `.ru.json`; the same applies to the manifest (`manifest.en.json` and so on).
 
 ---
 
-## ⚡ Direct Endpoints
+## Files
 
-* **jsDelivr CDN:**
+| File | Events | Count | Content |
+|---|---|---|---|
+| `seerah_major_events_batch_01.json` | `seerah_001` – `seerah_008` | 8 | Major expeditions and events, from Badr to Tabuk |
+| `seerah_major_events_batch_02.json` | `seerah_009` – `seerah_018` | 10 | Makkan milestones, the Hijrah and early Madinah |
+| `seerah_major_events_batch_03.json` | `seerah_019` – `seerah_028` | 10 | Later Madinah events, the Farewell Pilgrimage and the passing of the Prophet ﷺ |
+| `manifest.json` | | | Index of the three batches |
+
+---
+
+## How to fetch
+
+* **jsDelivr:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Raw GitHub:**
+* **GitHub (raw):**
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Dynamic Manifest:**
+* **Manifest:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/manifest.json
   ```
 
+Batches 2 and 3 follow the same pattern (`seerah_major_events_batch_02.json`, `seerah_major_events_batch_03.json`).
+
 ---
 
-## 📐 Geospatial Event Data Schema (JSON Event Schema)
+## Data format
+
+Each batch file is an array of events. A short example:
 
 ```json
 {
@@ -70,9 +81,24 @@ This dataset delivers a verified geospatial and chronological index of major his
 }
 ```
 
+### Fields
+
+- `eventId`: event ID, from `seerah_001` to `seerah_028`.
+- `title`: name of the event.
+- `period`: `makki` or `madani`.
+- `yearHijri`: Hijri year. Negative values for Makkan events count the years before the Hijrah (for example `-13` for the beginning of revelation).
+- `monthHijri`, `dayHijri`: Hijri month and day; `null` when they are not established (the day is missing in 20 events, the month in one).
+- `location`: name (`name`), modern region (`modernRegion`), country code (`modernCountry`) and coordinates (`latitude`, `longitude`). Many coordinates are approximate pins for the area; the place name says so (for example "approximate site").
+- `summary`: summary of the event.
+- `quranicConnections`: related verses: surah number and name, first and last verse, and how they relate (`context`).
+- `participants`: Muslim leaders (`muslimLeaders`), leaders of the other side (`opposingLeaders`) and numbers (`muslimCount`, `opposingCount`); the numbers are `null` when no figure is established.
+- `timelineMilestones`: stages of the event in order, as text.
+- `lessonsLearned`: lessons drawn from the event, as text.
+- `sourceReferences`: sources, as text with the book or site name and a link.
+
 ---
 
-## 💻 Fetch & Flutter Maps Integration Code (Flutter / Dart)
+## Example: Flutter / Dart
 
 ```dart
 import 'dart:convert';
@@ -92,6 +118,10 @@ class SeerahMapService {
 }
 ```
 
+To load all events, read the file names from `manifest.json` and fetch each batch the same way.
+
 ---
+
+## Licence
 
 This content is licensed under CC BY-NC 4.0, except as noted in the LICENSE file (fonts, third-party materials, visual identity, and compiled images). See LICENSE and ATTRIBUTION.md for details.

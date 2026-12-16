@@ -2,45 +2,56 @@
 >
 > هذا المحتوى مترجم بمساعدة الذكاء الاصطناعي ومراجَع جزئياً. إذا وجدت أي خطأ، تواصل معنا مباشرة لنصحّحه: support@heqwerdk.com
 
-# 🗺️ Интерактивная географическая карта пророческой Сиры — руководство разработчика
-## (Interactive Seerah Geospatial Map & Battles Dataset — Developer Guide)
+# Карта пророческой Сиры
 
 > **Репозиторий:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
 > **Прямая ссылка (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/`  
-> **Глобальная сеть доставки контента (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
-> **Возможности:** координаты широты и долготы, коранические связи, хронология, исторические сводки
+> **CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
+> **Содержание:** 28 событий в 3 частях, с координатами, датами по Хиджре и связанными аятами | **Формат:** JSON (UTF-8)
 
 ---
 
-## 🌍 Обзор (Overview)
+## Обзор
 
-### 🇷🇺 На русском языке
-В этом разделе собраны основные события и походы пророческой Сиры вместе с их географическими и пространственными данными.
-Каждое событие привязано к координатам (широта и долгота `latitude / longitude`), дате по Хиджре, историческому описанию события и прямой связи с ниспосланными в его контексте аятами Корана, что позволяет без лишних сложностей создать интерактивную карту Сиры в вашем приложении (на базе Flutter Mapbox, Google Maps или Leaflet).
+В этой папке собраны события и походы пророческой Сиры с их географическими данными. У каждого события есть координаты (`latitude`, `longitude`), дата по Хиджре, краткое описание, участники, этапы, уроки, источники и связанные аяты Корана (`quranicConnections`). На основе этих данных можно построить интерактивную карту Сиры, например с помощью Mapbox, Google Maps или Leaflet.
 
-### 🇬🇧 In English
-This dataset delivers a verified geospatial and chronological index of major historical events and battles from the Prophetic Seerah. Each event is anchored with GPS coordinates (`latitude`, `longitude`), historical dates (Hijri year, month, and day), participants, and direct thematic connections to relevant Quranic verses (`quranicConnections`), empowering developers to build rich interactive maps using Flutter Mapbox, Google Maps, or Leaflet.
+Файлы частей написаны на арабском языке. Переводы имеют те же имена с языковым суффиксом: `.en.json`, `.de.json` и `.ru.json`; то же относится к манифесту (`manifest.ru.json` и т. д.).
 
 ---
 
-## ⚡ Прямые точки доступа (Direct Endpoints)
+## Файлы
 
-* **jsDelivr CDN:**
+| Файл | События | Число | Содержание |
+|---|---|---|---|
+| `seerah_major_events_batch_01.json` | `seerah_001` – `seerah_008` | 8 | Основные походы и события, от Бадра до Табука |
+| `seerah_major_events_batch_02.json` | `seerah_009` – `seerah_018` | 10 | Мекканские вехи, Хиджра и начало жизни в Медине |
+| `seerah_major_events_batch_03.json` | `seerah_019` – `seerah_028` | 10 | Поздние мединские события, Прощальное паломничество и кончина Пророка ﷺ |
+| `manifest.json` | | | Указатель трёх частей |
+
+---
+
+## Как получить данные
+
+* **jsDelivr:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Raw GitHub:**
+* **GitHub (Raw):**
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Динамический манифест:**
+* **Манифест:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/manifest.json
   ```
 
+Части 2 и 3 доступны по тому же шаблону (`seerah_major_events_batch_02.json`, `seerah_major_events_batch_03.json`).
+
 ---
 
-## 📐 Структура данных географического события (JSON Event Schema)
+## Формат данных
+
+Каждый файл — это массив событий. Короткий пример:
 
 ```json
 {
@@ -70,9 +81,24 @@ This dataset delivers a verified geospatial and chronological index of major his
 }
 ```
 
+### Поля
+
+- `eventId`: идентификатор события, от `seerah_001` до `seerah_028`.
+- `title`: название события.
+- `period`: `makki` или `madani`.
+- `yearHijri`: год по Хиджре. Отрицательные значения у мекканских событий означают число лет до Хиджры (например, `-13` для начала откровения).
+- `monthHijri`, `dayHijri`: месяц и день по хиджре; `null`, если они точно не установлены (день отсутствует у 20 событий, месяц — у одного).
+- `location`: название (`name`), современный регион (`modernRegion`), код страны (`modernCountry`) и координаты (`latitude`, `longitude`). Многие координаты — примерные метки района; это указано в названии места (например, «примерное расположение»).
+- `summary`: краткое описание события.
+- `quranicConnections`: связанные аяты: номер и название суры, первый и последний аят и пояснение связи (`context`).
+- `participants`: предводители мусульман (`muslimLeaders`) и противной стороны (`opposingLeaders`) и численность (`muslimCount`, `opposingCount`); численность равна `null`, если надёжной цифры нет.
+- `timelineMilestones`: этапы события по порядку, в виде текста.
+- `lessonsLearned`: уроки события, в виде текста.
+- `sourceReferences`: источники, в виде текста с названием книги или сайта и ссылкой.
+
 ---
 
-## 💻 Пример кода и интеграции с картами Flutter (Flutter / Dart)
+## Пример: Flutter / Dart
 
 ```dart
 import 'dart:convert';
@@ -92,6 +118,10 @@ class SeerahMapService {
 }
 ```
 
+Чтобы загрузить все события, прочитайте имена файлов из `manifest.json` и загрузите каждую часть тем же способом.
+
 ---
+
+## Лицензия
 
 Этот контент распространяется по лицензии CC BY-NC 4.0, за исключением указанного в файле LICENSE (шрифт, материалы третьих сторон, визуальная айдентика, составные изображения). Подробности в LICENSE и ATTRIBUTION.md.
