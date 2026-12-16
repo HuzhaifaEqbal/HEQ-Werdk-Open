@@ -8,7 +8,7 @@
 ---
 
 ## 🎯 Einführung
-Die Koran-Oase (`quran_oasis`) umfasst **1.135 interaktive Knoten** und **13.188 Lernaktivitäten** über den gesamten Edlen Koran (114 Suren in 30 Dschuz'). Um diese Daten für eine intelligente Prüfungs- und Hifz-Wiederholungserfahrung zu nutzen, empfehlen wir Entwicklern eine oder beide der folgenden Algorithmen:
+Die Koran-Oase (`quran_oasis`) umfasst **1.137 interaktive Knoten** und **13.138 Lernaktivitäten** über den gesamten Edlen Koran (114 Suren in 30 Dschuz'). Um diese Daten für eine intelligente Prüfungs- und Hifz-Wiederholungserfahrung zu nutzen, empfehlen wir Entwicklern eine oder beide der folgenden Algorithmen:
 
 1. **Erster Algorithmus:** Adaptives verteiltes Lernen (Adaptive Spaced Repetition) zur Planung von Wiederholungen und Festigung des Auswendiggelernten.
 2. **Zweiter Algorithmus:** Adaptiver Quiz- und Distraktor-Generator (Adaptive Quiz & Distractor Generator) für faire, dynamische Tests unter strikter Einhaltung der religiösen Vorgabe (**absolutes Verbot der Wortvertauschung im Edlen Koran**).

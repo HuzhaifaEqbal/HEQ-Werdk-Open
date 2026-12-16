@@ -1041,7 +1041,7 @@ quran_oasis/
 ├── juz_02/   # al-Baqara (142 - 252) [24 Knoten, 198 Übungen]
 ├── juz_03/   # al-Baqara (253 - 286) + Āl ʿImrān (1 - 92) [26 Knoten, 226 Übungen]
 ├── juz_04/   # Āl ʿImrān (93 - 200) + an-Nisāʾ (1 - 23) [27 Knoten, 235 Übungen]
-└── juz_05/   # an-Nisāʾ (24 - 176) [31 Knoten, 275 Übungen]
+└── juz_05/   # an-Nisāʾ (24 - 147) [25 Knoten, 223 Übungen]
 ```
 
 ## 📋 Statistik für Dschuzʾ 1–5 nach Suren
@@ -1851,5 +1851,5 @@ quran_oasis/
 | **Dschuzʾ 28** | al-Mudschādala (1-22) – at-Tahrīm (1-12) [9 Suren] | 41 | 759 | 100 % abgeschlossen & geprüft ✅ |
 | **Dschuzʾ 29** | al-Mulk (1-30) – al-Mursalāt (1-50) [11 Suren] | 84 | 1,214 | 100 % abgeschlossen & geprüft ✅ |
 | **Dschuzʾ 30** | an-Nabaʾ (1-40) – an-Nās (1-6) [37 Suren] | 108 | 1,542 | 100 % abgeschlossen & geprüft ✅ |
-| **Vollständige Endsumme** | **Gesamter Edler Mushaf (114 Suren / 6,236 Verse)** | **1,135 Knoten** | **13,116 Übungen** | **100 % vollständig abgeschlossen (0 Fehler)** 🏆🌟 |
+| **Vollständige Endsumme** | **Gesamter Edler Mushaf (114 Suren / 6,236 Verse)** | **1.137 Knoten** | **13.138 Übungen** | **100 % vollständig abgeschlossen (0 Fehler)** 🏆🌟 |
 

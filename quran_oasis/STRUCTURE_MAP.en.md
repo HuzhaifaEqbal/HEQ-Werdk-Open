@@ -1041,7 +1041,7 @@ quran_oasis/
 ├── juz_02/   # Al-Baqarah (142 - 252) [24 nodes, 198 activities]
 ├── juz_03/   # Al-Baqarah (253 - 286) + Al 'Imran (1 - 92) [26 nodes, 226 activities]
 ├── juz_04/   # Al 'Imran (93 - 200) + An-Nisa' (1 - 23) [27 nodes, 235 activities]
-└── juz_05/   # An-Nisa' (24 - 176) [31 nodes, 275 activities]
+└── juz_05/   # An-Nisa' (24 - 147) [25 nodes, 223 activities]
 ```
 
 ## 📋 Statistics for Ajzaa 1 to 5 by Surah
@@ -1851,4 +1851,4 @@ quran_oasis/
 | **Juz 28** | Al-Mujadilah (1-22) to At-Tahrim (1-12) [9 surahs] | 41 | 759 | 100% Complete & Checked ✅ |
 | **Juz 29** | Al-Mulk (1-30) to Al-Mursalat (1-50) [11 surahs] | 84 | 1,214 | 100% Complete & Checked ✅ |
 | **Juz 30** | An-Naba' (1-40) to An-Nas (1-6) [37 surahs] | 108 | 1,542 | 100% Complete & Checked ✅ |
-| **Complete Grand Total** | **Complete Noble Mushaf (114 surahs / 6,236 ayahs)** | **1,135 nodes** | **13,116 activities** | **100% Complete & Verified (0 errors)** 🏆🌟 |
+| **Complete Grand Total** | **Complete Noble Mushaf (114 surahs / 6,236 ayahs)** | **1,137 nodes** | **13,138 activities** | **100% Complete & Verified (0 errors)** 🏆🌟 |

@@ -8,7 +8,7 @@
 
 ## Introduction
 
-Quran Oasis (`quran_oasis`) contains **1,135 interactive nodes** and **13,188 educational activities** covering the complete Noble Mushaf (114 Surahs distributed across 30 Ajzaa). To leverage this data for an intelligent testing and memorization-retention experience, we recommend implementing one or both of the following algorithms:
+Quran Oasis (`quran_oasis`) contains **1,137 interactive nodes** and **13,138 educational activities** covering the complete Noble Mushaf (114 Surahs distributed across 30 Ajzaa). To leverage this data for an intelligent testing and memorization-retention experience, we recommend implementing one or both of the following algorithms:
 
 1. **Algorithm 1:** Adaptive Spaced Repetition for scheduling reviews and strengthening memorization.
 2. **Algorithm 2:** Adaptive Quiz & Smart Distractor Generator for creating fair, dynamic quizzes while strictly upholding the Islamic legal rule (**strictly prohibiting the scrambling of Quranic words**).
