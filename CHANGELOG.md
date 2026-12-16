@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.1.0` | 2026-12-15 |
-| English | `translation-en-v1.1.0` | 2026-12-15 |
-| German | `translation-de-v1.0.0` | 2026-12-14 |
-| Russian | `translation-ru-v1.0.0` | 2026-12-14 |
+| Arabic data | `data-v1.2.0` | 2026-12-16 |
+| English | `translation-en-v1.2.0` | 2026-12-16 |
+| German | `translation-de-v1.1.0` | 2026-12-16 |
+| Russian | `translation-ru-v1.1.0` | 2026-12-16 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -15,6 +15,22 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.2.0 — 2026-12-16
+
+New example images for the fiqh lessons (purification, prayer, zakah, fasting, i'tikaf, hajj):
+
+- 123 images, redrawn in one unified 3D style:
+  - always the same character, with a featureless face covered by the HEQ Werdk strip;
+  - a transparent background;
+  - the lesson's own words on the cards, copied letter for letter (no generated text).
+- Served from `https://werdk-cdn.b-cdn.net/app-assets/v2/lessons/fiqh/001.webp` … `123.webp`. The `image_url` of every fiqh lesson now points there: 125 links in the Arabic files.
+- Only the `image_url` lines changed; the lesson texts did not.
+- The old images (v1) stay online, unchanged.
+
+## translation-en-v1.2.0 / translation-de-v1.1.0 / translation-ru-v1.1.0 — 2026-12-16
+
+- The same switch to the v2 images in the translated fiqh files: 95 links in each language. No translated text changed.
 
 ## data-v1.1.0 — 2026-12-15
 

@@ -22,10 +22,10 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.1.0` | 2026-12-15 | all Arabic datasets, now with Aqeedah, Hadith (3 levels), HEQ Lens, Zakah and Seerah episodes |
-| English (`translation-en`) | `translation-en-v1.1.0` | 2026-12-15 | 1470 files + `ui_strings/ar-en.json` (3791 strings) |
-| German (`translation-de`) | `translation-de-v1.0.0` | 2026-12-14 | 1301 files |
-| Russian (`translation-ru`) | `translation-ru-v1.0.0` | 2026-12-14 | 1301 files + `ui_strings/ar-ru.json` (3777 strings) |
+| Arabic data (`data`) | `data-v1.2.0` | 2026-12-16 | all Arabic datasets; the fiqh lessons now use the new 3D example images (v2) |
+| English (`translation-en`) | `translation-en-v1.2.0` | 2026-12-16 | 1470 files + `ui_strings/ar-en.json` (3791 strings) |
+| German (`translation-de`) | `translation-de-v1.1.0` | 2026-12-16 | 1301 files |
+| Russian (`translation-ru`) | `translation-ru-v1.1.0` | 2026-12-16 | 1301 files + `ui_strings/ar-ru.json` (3777 strings) |
 | HEQ Lens (`lens-translations`) | `lens-translations-v1.0.0` | 2026-12-15 | 273 files: [`heq_lens/`](heq_lens/) in English, German and Russian |
 
 Every release is a GitHub Release with its notes and a zip to download. **Every upload to this repository is a new release**, so any mistake can be traced to the version that brought it. See [`CHANGELOG.md`](CHANGELOG.md).
