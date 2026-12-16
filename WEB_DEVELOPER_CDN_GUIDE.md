@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/{VERSION}/{PATH}
 
 - `{PATH}` هو مسار الملف في المستودع كما هو، مثل `tajweed/manifest.json`. المسارات حساسة لحالة الأحرف (`ALnawoi` غير `alnawoi`).
 - `{VERSION}` اسم فرع أو وسم (tag):
-  - في الإنتاج ثبّت وسم إصدار، مثل `@data-v1.7.0`. بذلك لا يتغير الملف تحت تطبيقك إذا تغيرت بنية البيانات لاحقاً، ويبقى كاش jsDelivr ثابتاً.
+  - في الإنتاج ثبّت وسم إصدار، مثل `@data-v1.8.0`. بذلك لا يتغير الملف تحت تطبيقك إذا تغيرت بنية البيانات لاحقاً، ويبقى كاش jsDelivr ثابتاً.
   - في التطوير يمكنك استخدام `@main` للحصول على آخر نسخة.
 - الطلب `HTTPS GET`، والاستجابة `application/json` لملفات البيانات.
 
@@ -97,7 +97,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/{VERSION}/{PATH}
 
 - `{PATH}` is the file's path in the repository, for example `tajweed/manifest.json`. Paths are case-sensitive (`ALnawoi` is not `alnawoi`).
 - `{VERSION}` is a branch or a tag:
-  - In production, pin a release tag such as `@data-v1.7.0`. The file then does not change under your app if the data structure changes later, and the jsDelivr cache stays stable.
+  - In production, pin a release tag such as `@data-v1.8.0`. The file then does not change under your app if the data structure changes later, and the jsDelivr cache stays stable.
   - In development you can use `@main` to get the latest version.
 - Requests are `HTTPS GET`; data files are served as `application/json`.
 
@@ -157,7 +157,7 @@ The data and educational content are under CC BY-NC 4.0; the code in `scripts/` 
 | المجموعة / Dataset | الفهرس / Manifest | المحتوى | Content | اللغات / Languages |
 | :--- | :--- | :--- | :--- | :--- |
 | التجويد / Tajweed | [`tajweed/manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/manifest.json) | 10 أبواب، 50 درساً (4 دروس واختبار في كل باب) | 10 modules, 50 lessons (4 lessons and a test in each) | ar, en, de, ru |
-| الفقه الشافعي / Shafi'i fiqh | [`fiqh/manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json) | الطهارة، الصلاة (مستويان)، الصيام (مستويان): 31 ملفاً. ملفات الزكاة والحج موجودة في المجلد لكنها غير مدرجة في الفهرس بعد | Purification, prayer (2 levels), fasting (2 levels): 31 files. The Zakah and Hajj files are in the folder but not listed in the manifest yet | ar, en, de, ru (الزكاة والحج بالعربية فقط / Zakah and Hajj in Arabic only) |
+| الفقه الشافعي / Shafi'i fiqh | [`fiqh/manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json) | الطهارة، والصلاة (مستويان)، والزكاة، والصيام (مستويان)، والحج: 43 ملفاً | Purification, prayer (2 levels), zakah, fasting (2 levels), Hajj: 43 files | ar, en, de, ru |
 | واحة القرآن / Quran Oasis | [`quran_oasis/manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json) | عقد حفظ للمصحف كاملاً: 30 جزءاً، 114 سورة، 1,137 عقدة، 13,138 نشاطاً | Memorization nodes for the whole Quran: 30 juz, 114 surahs, 1,137 nodes, 13,138 activities | ar, en, de, ru |
 | السيرة النبوية / Seerah | [`AlSera_Alnabaoia/manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/manifest.json) | 8 أبواب زمنية، 59 درساً من المولد إلى الوفاة | 8 chronological chapters, 59 lessons from the birth to the passing of the Prophet ﷺ | ar, en, de, ru |
 | الأربعون النووية / Nawawi's Forty | [`ALnawoi/manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/manifest.json) | 40 حديثاً مع الأسانيد والتخريج (الحديثان 41 و42 قيد المراجعة) | 40 hadiths with chains and takhrij (hadiths 41 and 42 are under review) | ar, en, de, ru |
@@ -359,7 +359,7 @@ The data and educational content are under CC BY-NC 4.0; the code in `scripts/` 
 
 **الزكاة والحج | Zakah and Hajj (`fiqh/03_Zakah/`, `fiqh/05_Hajj/`)**
 
-ستة ملفات لكل منهما، بالعربية فقط، وغير مدرجة في `fiqh/manifest.json` بعد. Six files each, in Arabic only, not listed in `fiqh/manifest.json` yet.
+ستة ملفات لكل منهما، مدرجة في `fiqh/manifest.json` ومترجمة إلى الإنجليزية والألمانية والروسية. Six files each, listed in `fiqh/manifest.json` and translated into English, German and Russian.
 
 - الزكاة — Zakah: [`01_zakat_conditions_and_eligible_wealth.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/03_Zakah/01_zakat_conditions_and_eligible_wealth.json) · [`02_zakat_trade_goods_minerals_and_co_ownership.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/03_Zakah/02_zakat_trade_goods_minerals_and_co_ownership.json) · [`03_zakat_nisab_and_rates.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/03_Zakah/03_zakat_nisab_and_rates.json) · [`04_zakat_al_fitr.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/03_Zakah/04_zakat_al_fitr.json) · [`05_zakat_recipients_and_etiquettes.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/03_Zakah/05_zakat_recipients_and_etiquettes.json) · [`06_boss_level_zakat.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/03_Zakah/06_boss_level_zakat.json)
 - الحج — Hajj: [`01_hajj_conditions_and_pillars.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/05_Hajj/01_hajj_conditions_and_pillars.json) · [`02_hajj_miqats_and_duties.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/05_Hajj/02_hajj_miqats_and_duties.json) · [`03_hajj_prohibitions_and_penalties.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/05_Hajj/03_hajj_prohibitions_and_penalties.json) · [`04_hajj_fidyah_and_missed_or_blocked.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/05_Hajj/04_hajj_fidyah_and_missed_or_blocked.json) · [`05_hajj_udhiyah_aqiqah_and_visitation.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/05_Hajj/05_hajj_udhiyah_aqiqah_and_visitation.json) · [`06_boss_level_hajj.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/05_Hajj/06_boss_level_hajj.json)
@@ -617,7 +617,7 @@ fetchDataset('ALnawoi/nawawi_40_complete.json').then((hadiths) => {
 ```tsx
 import { useEffect, useState } from 'react';
 
-const BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@data-v1.7.0';
+const BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@data-v1.8.0';
 
 type Track = 'tajweed' | 'fiqh' | 'quran_oasis' | 'ALnawoi' | 'AlSera_Alnabaoia' | 'seerah_map';
 
@@ -649,7 +649,7 @@ import 'package:http/http.dart' as http;
 
 class HeqOpenData {
   static const String baseUrl =
-      'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@data-v1.7.0';
+      'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@data-v1.8.0';
 
   // Each seerah_map batch is a JSON array of events.
   static Future<List<dynamic>?> seerahEvents(int batch) async {

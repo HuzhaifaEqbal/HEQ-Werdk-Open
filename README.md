@@ -22,10 +22,10 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.7.0` | 2026-12-16 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat; Tafsir al-Muyassar |
-| English (`translation-en`) | `translation-en-v1.7.0` | 2026-12-16 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
-| German (`translation-de`) | `translation-de-v1.5.0` | 2026-12-16 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
-| Russian (`translation-ru`) | `translation-ru-v1.5.0` | 2026-12-16 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
+| Arabic data (`data`) | `data-v1.8.0` | 2026-12-16 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat; Tafsir al-Muyassar |
+| English (`translation-en`) | `translation-en-v1.8.0` | 2026-12-16 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
+| German (`translation-de`) | `translation-de-v1.6.0` | 2026-12-16 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
+| Russian (`translation-ru`) | `translation-ru-v1.6.0` | 2026-12-16 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
 | HEQ Lens (`lens-translations`) | `lens-translations-v1.0.0` | 2026-12-15 | 273 files: [`heq_lens/`](heq_lens/) in English, German and Russian |
 
 Every release is a GitHub Release with its notes and a zip to download. **Every upload to this repository is a new release**, so any mistake can be traced to the version that brought it. See [`CHANGELOG.md`](CHANGELOG.md).
@@ -176,7 +176,7 @@ Link to previous work (optional):
 | المسار (Path) | الوصف بالعربية | English Description | رابط الفهرس (Manifest) | الدليل الكامل (Guide) |
 |---|---|---|---|---|
 | [`/tajweed`](./tajweed/) | **10 أبواب و 50 ملف JSON** لأحكام ومخارج وصفات التجويد | 10 modules (50 files) covering phonetics, makharij, and rules | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/manifest.json) | [دليل التجويد](./tajweed/README.md) |
-| [`/fiqh`](./fiqh/) | **أحكام الطهارة والصلاة والزكاة والصيام** (معتمدة على المذهب الشافعي حالياً) | Fiqh dataset covering Taharah, Salah, Zakah and Sawm (Shafi'i madhhab) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json) | [دليل الفقه](./fiqh/README.md) |
+| [`/fiqh`](./fiqh/) | **أحكام الطهارة والصلاة والزكاة والصيام والحج** (على المذهب الشافعي) | Fiqh dataset covering Taharah, Salah, Zakah and Sawm (Shafi'i madhhab) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json) | [دليل الفقه](./fiqh/README.md) |
 | [/quran_oasis](./quran_oasis/) | **عقد قرآنية للحفظ المصغر** بالرسم العثماني (30 جزءاً، 114 سورة كاملة) | Complete 30-Juz bite-sized Quran memorization nodes | [manifest.json](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json) | [دليل القرآن](./quran_oasis/README.md) |
 | [`/quran/hafs`](./quran/hafs/) | **القرآن كاملاً برواية حفص عن عاصم** (نصوص، مضلعات إحداثيات 604 صفحة) | Complete Quran text & 604 page coordinate polygons (Hafs) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran/hafs/manifest.json) | [دليل المصحف](./quran/README.md) |
 | [`/quran/warsh`](./quran/warsh/) | **القرآن كاملاً برواية ورش عن نافع** (نصوص، مضلعات إحداثيات 604 صفحة) | Complete Quran text & 604 page coordinate polygons (Warsh) | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran/warsh/manifest.json) | [دليل المصحف](./quran/README.md) |
@@ -202,8 +202,8 @@ Link to previous work (optional):
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@{VERSION}/{DIRECTORY}/{PATH_TO_JSON}
   ```
-  > في التطبيقات المنشورة استعمل إصداراً محدداً، مثل `@data-v1.7.0`، بدلاً من `@main`، حتى لا تتغيّر البيانات عندك دون أن تقرّر ذلك.
-  > In a published app, pin a release such as `@data-v1.7.0` instead of `@main`, so the data does not change under you.
+  > في التطبيقات المنشورة استعمل إصداراً محدداً، مثل `@data-v1.8.0`، بدلاً من `@main`، حتى لا تتغيّر البيانات عندك دون أن تقرّر ذلك.
+  > In a published app, pin a release such as `@data-v1.8.0` instead of `@main`, so the data does not change under you.
 * **Raw GitHub:**
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/{DIRECTORY}/{PATH_TO_JSON}

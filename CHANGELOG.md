@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.7.0` | 2026-12-16 |
-| English | `translation-en-v1.7.0` | 2026-12-16 |
-| German | `translation-de-v1.5.0` | 2026-12-16 |
-| Russian | `translation-ru-v1.5.0` | 2026-12-16 |
+| Arabic data | `data-v1.8.0` | 2026-12-16 |
+| English | `translation-en-v1.8.0` | 2026-12-16 |
+| German | `translation-de-v1.6.0` | 2026-12-16 |
+| Russian | `translation-ru-v1.6.0` | 2026-12-16 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -15,6 +15,19 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.8.0 — 2026-12-16
+
+- `fiqh/manifest.json`: the Zakah (`03_Zakah/`) and Hajj (`05_Hajj/`) nodes were on disk but missing from the manifest; it now lists 7 nodes and 43 files.
+- `AlSera_Alnabaoia/`: seven `lesson_id` values normalised to lowercase Latin letters (one had a space, one had Arabic letters, five had capitals), for example `10_al isra_walmiraj` → `10_al_isra_walmiraj` and `02_tadبير_alrihla` → `02_tadbir_alrihla`. Lesson content did not change.
+- Documentation updated to match.
+
+## translation-en-v1.8.0 / translation-de-v1.6.0 / translation-ru-v1.6.0 — 2026-12-16
+
+- New: the Zakah and Hajj lessons in English, German and Russian (36 files). Verses and hadiths stay in Arabic with their marker; the verse markers are filled from QuranEnc in English and German.
+- `fiqh/04_Sawm/level_1` (English): the hadith «إني صائم» had been translated in two places; it now shows the Arabic with its marker, as in German and Russian.
+- `ALnawoi/manifest.en|de|ru.json`: the file links now point to the translated files (`nawawi_40_complete.en.json` …) instead of the Arabic ones.
+- The fiqh manifests and the Seerah `lesson_id` changes above, in the translated files.
 
 ## data-v1.7.0 — 2026-12-16
 
