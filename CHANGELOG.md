@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.2.0` | 2026-12-16 |
-| English | `translation-en-v1.2.0` | 2026-12-16 |
-| German | `translation-de-v1.1.0` | 2026-12-16 |
-| Russian | `translation-ru-v1.1.0` | 2026-12-16 |
+| Arabic data | `data-v1.3.0` | 2026-12-17 |
+| English | `translation-en-v1.3.0` | 2026-12-17 |
+| German | `translation-de-v1.2.0` | 2026-12-17 |
+| Russian | `translation-ru-v1.2.0` | 2026-12-17 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -15,6 +15,30 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.3.0 — 2026-12-17
+
+Fixes:
+
+- `ALnawoi/`: removed `seerah_major_events_batch_01` (Arabic, English, German, Russian). It was a copy of the file in `seerah_map/` placed there by mistake.
+- `quran_oasis/juz_05/`: removed six An-Nisa' nodes (`node_004_31` … `node_004_36`, ayahs 149–176). They belong to Juz 6, which already has them with the right ayahs (148–176); the copies in Juz 5 also skipped ayah 148 and repeated six `nodeId`s.
+- `quran_oasis/manifest`: the counts now come from the files: **1,137 nodes** and **13,138 activities** (it said 1,143 in one field and 1,135 in another). Juz 5: 25 nodes, 223 activities. The same numbers in `STRUCTURE_MAP` and `RECOMMENDED_ALGORITHMS`.
+- `heq_lens/index.json`: removed a byte-order mark that stopped strict JSON parsers.
+
+New:
+
+- `audio/surah_reciters.json`: all 206 full-surah reciters on the HEQ CDN (256 recitations and riwayat), with MP3Quran fallbacks. `audio/reciters.json` (10 reciters) is kept unchanged.
+- `audio/ayah_reciters.json`: 40 ayah-by-ayah reciters (Fares Abbad added) and 8 audio translations (was 5). The old fields (`reciter`, `type`) are kept; each entry now also has `base_url` and `ayah_url_template`.
+- `audio/adhans.json` (8 adhans), `audio/seerah_audio.json` (30 episodes), `library_books/books_manifest.json` (46 books).
+- `sources/islamhouse/`: the German Quran translation of QuranEnc (Bubenheim, v1.1.5) and the German hadiths of HadeethEnc (59 of the 75; the other 16 are not published in German yet). `scripts/refresh_islamhouse.cjs` now keeps them up to date too.
+
+## translation-en-v1.3.0 / translation-de-v1.2.0 / translation-ru-v1.2.0 — 2026-12-17
+
+- `quran_oasis/`: the surah names, the surah themes and the tutor notes are now translated (720 texts, 2,060 places in each language); before, only the node titles were. Quran words in the activities stay in Arabic.
+- Verse and hadith markers filled with the IslamHouse texts, word for word with their source after each one (`scripts/resolve_islamhouse_markers.cjs`): 448 in English, 354 in German, 66 in Russian (hadiths only: QuranEnc lists no Russian Quran translation yet). Markers with no published source stay as they are.
+- `ui_strings/ar-de.json`: the German app interface, 3,791 strings.
+- Catalog translations: `audio/*.en|de|ru.json` and `library_books/books_manifest.en|de|ru.json`.
+- The fixes above also removed the matching translated files (the `ALnawoi/` seerah copy and the six Juz 5 nodes).
 
 ## data-v1.2.0 — 2026-12-16
 

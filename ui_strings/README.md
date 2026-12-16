@@ -6,9 +6,10 @@
 
 > Этот материал переведён с помощью ИИ и частично проверен. Если вы нашли ошибку, напишите нам напрямую, чтобы мы её исправили: support@heqwerdk.com
 
-Dictionaries for the HEQ Werdk app interface. Each key is the Arabic UI text exactly as it appears in the app; the value is its English (`ar-en.json`) or Russian (`ar-ru.json`) translation. `{0}`, `{1}` are placeholders filled at run time.
+Dictionaries for the HEQ Werdk app interface. Each key is the Arabic UI text exactly as it appears in the app; the value is its English (`ar-en.json`), German (`ar-de.json`) or Russian (`ar-ru.json`) translation. `{0}`, `{1}` are placeholders filled at run time.
 
 - `ar-en.json`: 3791 strings
+- `ar-de.json`: 3791 strings (same keys and order as `ar-en.json`)
 - `ar-ru.json`: 3777 strings
 
 These are interface strings only. Quran verses and hadith texts are never translated here: wherever the app shows a meaning in another language it quotes a published source (see `sources/islamhouse/`).

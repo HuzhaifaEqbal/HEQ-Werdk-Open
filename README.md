@@ -22,10 +22,10 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.2.0` | 2026-12-16 | all Arabic datasets; the fiqh lessons now use the new 3D example images (v2) |
-| English (`translation-en`) | `translation-en-v1.2.0` | 2026-12-16 | 1470 files + `ui_strings/ar-en.json` (3791 strings) |
-| German (`translation-de`) | `translation-de-v1.1.0` | 2026-12-16 | 1301 files |
-| Russian (`translation-ru`) | `translation-ru-v1.1.0` | 2026-12-16 | 1301 files + `ui_strings/ar-ru.json` (3777 strings) |
+| Arabic data (`data`) | `data-v1.3.0` | 2026-12-17 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts |
+| English (`translation-en`) | `translation-en-v1.3.0` | 2026-12-17 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
+| German (`translation-de`) | `translation-de-v1.2.0` | 2026-12-17 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
+| Russian (`translation-ru`) | `translation-ru-v1.2.0` | 2026-12-17 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
 | HEQ Lens (`lens-translations`) | `lens-translations-v1.0.0` | 2026-12-15 | 273 files: [`heq_lens/`](heq_lens/) in English, German and Russian |
 
 Every release is a GitHub Release with its notes and a zip to download. **Every upload to this repository is a new release**, so any mistake can be traced to the version that brought it. See [`CHANGELOG.md`](CHANGELOG.md).
@@ -307,13 +307,25 @@ curl -s "https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Al
 
 ## 🎧 التلاوات آية بآية | Verse-by-Verse Recitations
 
-ملف [`audio/ayah_reciters.json`](./audio/ayah_reciters.json) فيه 44 مصحف آية بآية (حفص وورش) و5 ترجمات صوتية، كلها على سيرفر HEQ:
+ملف [`audio/ayah_reciters.json`](./audio/ayah_reciters.json) فيه 45 مصحف آية بآية لـ 40 قارئاً (حفص وورش، ومعهم فارس عباد) و8 ترجمات صوتية، كلها على سيرفر HEQ. لكل مصحف `base_url` و`ayah_url_template`:
 
 ```http
 https://heq-cdn.b-cdn.net/quran/{reciter}/{type}/{surah:03d}/{ayah:03d}.mp3
 ```
 
 مثال آية الكرسي بصوت الحصري: `https://heq-cdn.b-cdn.net/quran/al_husary/murattal/002/255.mp3`
+
+### فهارس الصوتيات والكتب | Audio and books catalogs
+
+| الملف · File | المحتوى · Content |
+| --- | --- |
+| [`audio/surah_reciters.json`](./audio/surah_reciters.json) | 206 قارئاً للسور الكاملة (256 مصحفاً ورواية) مع رابط احتياطي من MP3Quran · 206 full-surah reciters |
+| [`audio/ayah_reciters.json`](./audio/ayah_reciters.json) | 40 قارئاً آية بآية و8 ترجمات صوتية · ayah-by-ayah reciters and audio translations |
+| [`audio/adhans.json`](./audio/adhans.json) | 8 أذانات (2 للفجر) · 8 adhans |
+| [`audio/seerah_audio.json`](./audio/seerah_audio.json) | 30 حلقة صوتية للسيرة النبوية · 30 Seerah audio episodes |
+| [`library_books/books_manifest.json`](./library_books/books_manifest.json) | 46 كتاباً (PDF وJSON) · 46 books |
+
+كل فهرس له نسخة بالإنجليزية والألمانية والروسية (`.en.json` · `.de.json` · `.ru.json`). The older [`audio/reciters.json`](./audio/reciters.json) (10 reciters) stays as it is for apps that already use it.
 
 ---
 
