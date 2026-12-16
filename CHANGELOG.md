@@ -4,7 +4,7 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.8.0` | 2026-12-16 |
+| Arabic data | `data-v1.8.1` | 2026-12-16 |
 | English | `translation-en-v1.8.0` | 2026-12-16 |
 | German | `translation-de-v1.6.0` | 2026-12-16 |
 | Russian | `translation-ru-v1.6.0` | 2026-12-16 |
