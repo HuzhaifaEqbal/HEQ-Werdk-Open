@@ -1,6 +1,6 @@
 # بيان المصادر ونسب الحقوق | Data Sources & Attribution
 
-يلتزم فريق HEQ Werdk بالأمانة العلمية والتوثيق الدقيق لمصادر البيانات والوسائط المستخدمة في مشروع `HEQ-Werdk-Open`:
+مصادر البيانات والوسائط المستخدمة في `HEQ-Werdk-Open`، ومن يملك حقوقها:
 
 ---
 
@@ -31,5 +31,20 @@
 
 ---
 
-## 5. الوسائط والخلفيات والصور
+## 5. نصوص منقولة من مصادر منشورة (Third-party texts)
+تُنقل هذه النصوص حرفياً مع اسم مصدرها في ملفاتها، ولا تشملها رخصة المستودع، وتبقى على شروط أصحابها:
+
+| البيانات | المصدر |
+| --- | --- |
+| ترجمات معاني القرآن (الإنجليزية Saheeh International، والألمانية فرانك بوبنهايم) — `sources/islamhouse/quranenc/` | [QuranEnc.com](https://quranenc.com) (IslamHouse.com) |
+| الأحاديث مع شرحها بالإنجليزية والألمانية والروسية — `sources/islamhouse/hadeethenc/` | [HadeethEnc.com](https://hadeethenc.com) (IslamHouse.com) |
+| التفسير الميسر — `quran_tafseer/tafseer_muyassar/` | مجمع الملك فهد لطباعة المصحف الشريف، كما نشره [Quran.com](https://quran.com) |
+| معاني الكلمات بالإنجليزية مع النطق — `quran_word_by_word/` | [Quran.com](https://quran.com) |
+| المعاني الإنجليزية للأذكار — `adhkar/` | حصن المسلم، [hisnmuslim.com](https://www.hisnmuslim.com) |
+
+وفهارس الصوتيات في `audio/` تشير إلى ملفات على خادم HEQ، مع روابط احتياطية من [MP3Quran](https://mp3quran.net) و[AlAdhan](https://aladhan.com) حيث ذُكرت.
+
+---
+
+## 6. الوسائط والخلفيات والصور
 الصور الموجودة في images/reciters/ وwallper/ وأي صور مجمّعة من الإنترنت جُمعت من مصادر متاحة على الإنترنت وأُجريت عليها تعديلات من فريق HEQ Werdk. حقوق الصور الأصلية تعود لأصحابها، ولا تشملها رخصة CC BY-NC 4.0 الخاصة بالمستودع. إن كنت صاحب حق وترغب بإزالة صورة، راسلنا على info@heqwerdk.com وسنزيلها فوراً.

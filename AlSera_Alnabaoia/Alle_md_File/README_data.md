@@ -1,37 +1,34 @@
-# 📚 دليل وهيكل بيانات مسار السيرة النبوية (Seerah Learning Path Data)
-## (Seerah Chronological Learning Path Schema & Integration Guide)
+# بيانات مسار السيرة النبوية
 
-> ### 📌 الوظائف والمهام الأساسية لهذا الملف (File Functions & Scope):
-> * **دليل تكامل بيانات السيرة النبوية:** توثيق شجرة الملفات والدروس الثمانية في صيغة UTF-8 JSON.
-> * **مخطط البيانات (JSON Schema):** تفاصيل معرّف الدرس (`lesson_id`)، العناوين، ومصفوفة الخطوات المتناوبة (`steps`).
-> * **توثيق أنواع الأسئلة:** خيارات متعددة، سيناريوهات تاريخية، ملء الفراغات، وترتيب الأحداث.
-> * **الفئة المستهدفة:** مهندسو الواجهة الخلفية، مطورو التطبيقات، ومهندسو البيانات.
+يشرح هذا الملف بنية مجلد السيرة النبوية، وحقول ملفات JSON، وأنواع الأسئلة، وطريقة إضافة دروس جديدة.
 
----
-
-## Folder tree
+## شجرة المجلد
 
 ```text
-Alsira_Alnabauia/
-├── promt_for_data.md                     # Original project brief
-├── seerah_path_plan.md                   # Course plan and editorial rules
-├── README_data.md                        # This data and integration guide
-└── data/
-    ├── 01_makka_w_wlada_alrasul.json      # Mecca, birth, family and upbringing
-    ├── 02_alwahy_waldawa_fi_makka.json    # Revelation and Meccan mission
-    ├── 03_altamhid_lilhijra.json          # Yathrib contacts and pledges
-    ├── 04_alhijra_wbina_almadina.json    # Migration and Medina community
-    ├── 05_tathbit_almujtama_waldifaa.json # Battles, treaties and defense
-    ├── 06_ittisaa_aldawa_wfath_makka.json # Outreach, campaigns and Mecca
-    ├── 07_hajjat_alwadaa_walwufud.json   # Tabuk, delegations and final Hajj
-    └── 08_akhir_hayat_alrasul_wathar_alrisala.json # Final illness and legacy
+AlSera_Alnabaoia/
+├── README.md                                   # دليل المجلد وروابط الجلب
+├── manifest.json                               # فهرس الأبواب وعدد دروس كل باب
+├── 01_makka_w_wlada_alrasul.json               # مكة، المولد، الأسرة والنشأة
+├── 02_alwahy_waldawa_fi_makka.json             # الوحي والدعوة في مكة
+├── 03_altamhid_lilhijra.json                   # الاتصال بأهل يثرب والبيعات
+├── 04_alhijra_wbina_almadina.json              # الهجرة ومجتمع المدينة
+├── 05_tathbit_almujtama_waldifaa.json          # الغزوات والمعاهدات والدفاع
+├── 06_ittisaa_aldawa_wfath_makka.json          # اتساع الدعوة والسرايا وفتح مكة
+├── 07_hajjat_alwadaa_walwufud.json             # تبوك والوفود وحجة الوداع
+├── 08_akhir_hayat_alrasul_wathar_alrisala.json # المرض الأخير وأثر الرسالة
+├── Alle_md_File/
+│   ├── README_data.md                          # هذا الملف
+│   └── seerah_path_plan.md                     # خطة الأبواب والدروس وقواعد التحرير
+└── sira_asstes/                                # ملفات JSON مساندة: ملخصات حلقات دروس في السيرة مقسمة بحسب التوقيت
 ```
 
-File names use lowercase Latin transliteration, digits, and underscores to avoid Unicode filename issues on servers. Keep Arabic in the user-facing titles and lesson text.
+لكل ملف JSON ولكل ملف Markdown في الجذر وفي `Alle_md_File/` نسخ مترجمة بالاسم نفسه مع لاحقة اللغة (`.en` و`.de` و`.ru`). الملفات المترجمة تحمل الدروس نفسها بالمعرّفات (`lesson_id`) نفسها وعدد الخطوات نفسه.
 
-## Data shape
+تُكتب أسماء الملفات بحروف لاتينية صغيرة وأرقام وشرطة سفلية، تجنبًا لمشكلات ترميز أسماء الملفات على الخوادم. أما العناوين ونصوص الدروس التي يراها المتعلم فتُكتب بلغة الملف.
 
-Each file is a JSON array of lessons. Each lesson has a stable `lesson_id`, an Arabic `title`, and an ordered `steps` array. Current lessons have six steps, alternating `concept`, `question`, and ending with a question.
+## بنية البيانات
+
+كل ملف مصفوفة JSON من الدروس. لكل درس معرّف ثابت `lesson_id`، وعنوان `title`، ومصفوفة مرتبة من الخطوات `steps`. جميع الدروس الحالية (59 درسًا) فيها ست خطوات، تتناوب بين `concept` و`question`، وتنتهي بسؤال.
 
 ```json
 {
@@ -56,27 +53,29 @@ Each file is a JSON array of lessons. Each lesson has a stable `lesson_id`, an A
 }
 ```
 
-## Question fields
+## حقول الأسئلة
 
-- `multiple_choice`: `options` and zero-based `correct_answer_index`.
-- `scenario_based`: `scenario_text`, `options`, and zero-based `correct_answer_index`.
-- `fill_in_the_blanks`: `answer`.
-- `scrambled_words`: `correct_order` in chronological order.
-- Every question has `question_type`, `question_text`, and `explanation`.
+- `multiple_choice`: الحقل `options`، والحقل `correct_answer_index` ويبدأ العد فيه من الصفر.
+- `scenario_based`: الحقول `scenario_text` و`options` و`correct_answer_index` (يبدأ من الصفر).
+- `fill_in_the_blanks`: الحقل `answer`.
+- `scrambled_words`: الحقل `correct_order` بالترتيب الزمني الصحيح.
+- كل سؤال فيه `question_type` و`question_text` و`explanation`.
 
-## Sources, images, and narration review
+## المصادر والصور ودرجة الروايات
 
-- Every concept card includes a `sources` array with a source name and link. Prefer a direct hadith, Quran passage, or a relevant Seerah source page when adding material.
-- Add `image_url` only where a map or illustration helps the learner, using an agreed CDN placeholder such as `{{CDN_IMAGE_BADR_MAP}}`. Replace placeholders when the approved assets are available.
-- Do not present an unverified report as established fact. If a weak report is included for editorial review, put the exact label **`رواية ضعيفة`** immediately beside its text and cite the source of the weakness judgment when available. The current files avoid relying on identified weak reports; disputed details are described cautiously or omitted.
-- Avoid asserting disputed exact dates. State the well-known period and explain uncertainty where needed.
+- كل بطاقة شرح فيها مصفوفة `sources` تضم اسم المصدر ورابطه. عند إضافة مادة جديدة يُفضَّل الإحالة إلى الحديث أو الآية مباشرة، أو إلى صفحة مناسبة من كتب السيرة.
+- يُضاف الحقل `image_url` حين تفيد خريطة أو صورة المتعلم فقط. القيم الحالية عناصر نائبة مثل `{{CDN_IMAGE_BADR_MAP}}` (في 8 بطاقات)، وتُستبدل بروابط الصور حين تتوفر الصور المعتمدة.
+- لا يُعرض خبر غير ثابت على أنه حقيقة. إذا أُدرجت رواية ضعيفة للمراجعة، توضع بجانب نصها مباشرة العبارة الحرفية **`رواية ضعيفة`**، ويُذكر مصدر الحكم بالضعف متى توفر. الملفات الحالية لا تعتمد على روايات عُرف ضعفها؛ والتفاصيل المختلف فيها تُذكر بحذر أو تُترك.
+- لا يُجزم بالتواريخ الدقيقة المختلف فيها، بل تُذكر الفترة المشهورة ويُبيَّن الخلاف عند الحاجة.
 
-## Adding or changing content
+## إضافة المحتوى أو تعديله
 
-1. Add the lesson to the chronological door file, keeping `lesson_id` unique across the project.
-2. Keep 5–8 steps per lesson; use an even count if alternating concept and question cards from a concept card.
-3. Provide sources on every concept card and vary question types across a lesson.
-4. Use lowercase Latin transliteration for new file names and stable IDs; use Arabic for learner-facing content.
-5. Update this README and `seerah_path_plan.md` if the folder structure or door sequence changes.
+1. أضف الدرس إلى ملف الباب المناسب زمنيًا، مع إبقاء `lesson_id` فريدًا في المشروع كله.
+2. اجعل عدد الخطوات بين 5 و8 لكل درس؛ وإذا تناوبت بطاقات الشرح والأسئلة بدءًا ببطاقة شرح فليكن العدد زوجيًا.
+3. ضع مصادر في كل بطاقة شرح، ونوّع أنواع الأسئلة داخل الدرس.
+4. استعمل حروفًا لاتينية صغيرة لأسماء الملفات الجديدة والمعرّفات الثابتة، ولغة الملف لنصوص المتعلم.
+5. حدّث هذا الملف و`seerah_path_plan.md` إذا تغيرت بنية المجلد أو ترتيب الأبواب.
 
-The JSON files were parsed successfully after generation. Integrators can load each file as a lesson array and render `steps` in their stored order.
+## الاستخدام
+
+يمكن تحميل كل ملف باب على أنه مصفوفة دروس، وعرض `steps` بالترتيب المحفوظ.

@@ -1,57 +1,53 @@
-# 📖 واحة التجويد التفاعلية — دليل المطور واستدعاء البيانات
-## (Interactive Tajweed Curriculum — Developer & API Integration Guide)
+# التجويد
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/`  
-> **Format:** JSON (UTF-8) | **Total Modules:** 10 | **Total Files:** 50
+يحتوي هذا المجلد على منهج تجويد تفاعلي من **10 أبواب** و**50 ملف JSON**.
 
----
+- **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **الرابط الخام:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/`
+- **رابط CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/`
+- **الصيغة:** JSON بترميز UTF-8
+- **العدد:** 10 أبواب و50 ملفاً
 
-## 🌍 نظرة عامة (Overview)
+## نظرة عامة
 
-### 🇸🇦 بالعربية
-مسار التجويد بيوفرلك منهج عملي متكامل مكوّن من **10 أبواب تعليمية** و **50 ملف JSON**. صممنا الدروس بنظام التعليم المصغر (Micro-learning) مشان يكون التعلم خفيف وسلس؛ كل درس بيبدأ ببطاقة مفهوم (`concept`) مع أمثلة توضيحية، ووراها فوراً سؤال تفاعلي (`question`) لتثبيت الحكم، وكل باب بينتهي باختبار تقييمي كامل (`boss_level`).
+الدروس مقسمة إلى خطوات قصيرة. تبدأ كل فقرة ببطاقة مفهوم (`concept`) فيها شرح وأمثلة ومقطع صوتي للتلاوة، ويليها مباشرة سؤال تفاعلي (`question`) لتثبيت الحكم. وينتهي كل باب باختبار شامل (`boss_level`).
 
-### 🇬🇧 In English
-The Open Interactive Tajweed Curriculum provides an educational dataset consisting of **10 structured modules** and **50 JSON files**. Designed using a micro-learning pattern, each lesson alternates between bite-sized instructional concepts with audio references and immediate interactive quiz checkpoints. Every module concludes with a comprehensive "Boss Level" evaluation.
+## اللغات
 
----
+الملف العربي هو الأصل. بجانب كل ملف نسخ مترجمة بأسماء `.en.json` و`.de.json` و`.ru.json`، والعناوين المترجمة موجودة في `manifest.en.json` و`manifest.de.json` و`manifest.ru.json`.
 
-## ⚡ طرق الاستدعاء المباشر عبر الإنترنت (Direct Fetch Endpoints)
+## طرق الجلب
 
-You can consume these JSON datasets directly without downloading the repository using two reliable endpoints:
+يمكن جلب الملفات مباشرة دون تنزيل المستودع.
 
-### 1. عبر خادم GitHub الخام (Raw GitHub API)
+### 1. عبر GitHub الخام
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/{MODULE_NAME}/{FILE_NAME}
 ```
-**Example:**
+**مثال:**
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/tajweed/01_Basics_and_Makharij/01_intro_and_importance.json
 ```
 
-### 2. عبر شبكة التوزيع السريعة (jsDelivr CDN)
+### 2. عبر jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/{MODULE_NAME}/{FILE_NAME}
 ```
-**Example:**
+**مثال:**
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/01_Basics_and_Makharij/01_intro_and_importance.json
 ```
 
-### 3. الفهرس الديناميكي المجمع (Dynamic Discovery Manifest)
-To list all modules and files dynamically without hardcoding URLs in your app:
+### 3. الفهرس (manifest)
+لعرض كل الأبواب والملفات دون كتابة الروابط يدوياً في التطبيق:
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed/manifest.json
 ```
 
----
+## صيغة البيانات
 
-## 📐 هيكل البيانات (JSON Data Schemas)
-
-### 1. ملفات الدروس اليومية (Lesson Files: `01` to `04`)
-Each lesson file is a JSON Object with a `steps` array of 10 alternating items (5 concepts + 5 questions):
+### 1. ملفات الدروس (`01` إلى `04`)
+كل ملف درس كائن JSON فيه مصفوفة `steps` تتناوب فيها بطاقات المفهوم والأسئلة. عدد الخطوات 8 أو 10 (4 أو 5 مفاهيم، ومثلها أسئلة):
 
 ```json
 {
@@ -80,8 +76,8 @@ Each lesson file is a JSON Object with a `steps` array of 10 alternating items (
 }
 ```
 
-### 2. ملفات اختبار الزعيم الملكي (Boss Level Files: `05_boss_level_*.json`)
-Boss Level files are directly formatted as a JSON Array of 10 evaluation questions:
+### 2. ملفات الاختبار الشامل (`05_boss_level_*.json`)
+ملف الاختبار الشامل مصفوفة JSON مباشرة فيها 10 أسئلة:
 
 ```json
 [
@@ -96,11 +92,11 @@ Boss Level files are directly formatted as a JSON Array of 10 evaluation questio
 ]
 ```
 
----
+الوصف الكامل للحقول وقائمة الملفات في [STRUCTURE_MAP.md](STRUCTURE_MAP.md).
 
-## 💻 أكواد الاستدعاء الجاهزة (Ready Code Snippets)
+## أمثلة برمجية
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -129,7 +125,7 @@ class TajweedService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript / Node.js
+### JavaScript / TypeScript / Node.js
 ```typescript
 const BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/tajweed';
 
@@ -150,7 +146,7 @@ getTajweedLesson('01_Basics_and_Makharij', '01_intro_and_importance.json')
   .then(lesson => console.log('Loaded steps:', lesson.steps.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -168,33 +164,31 @@ lesson = load_tajweed_lesson("03_Nun_Sakinah_and_Tanween", "01_izhar_halqi.json"
 print(f"Loaded lesson with {len(lesson['steps'])} steps")
 ```
 
----
+## الأبواب
 
-## 🗂️ فهرس الأبواب والملفات (Directory Structure Index)
+| # | المعرّف | العنوان بالعربية | English Title | الملفات |
+|---|---------|------------------|---------------|---------|
+| 1 | `01_Basics_and_Makharij` | أساسيات ومخارج الحروف | Basics & Articulations | 4 دروس + اختبار شامل |
+| 2 | `02_Sifat_Al_Huroof` | صفات الحروف | Letter Characteristics | 4 دروس + اختبار شامل |
+| 3 | `03_Nun_Sakinah_and_Tanween` | النون الساكنة والتنوين | Nun Sakinah & Tanween | 4 دروس + اختبار شامل |
+| 4 | `04_Meem_Sakinah_and_Mushaddadah` | الميم الساكنة والمشددة | Meem Sakinah Rules | 4 دروس + اختبار شامل |
+| 5 | `05_Madd_Rules_Part_1` | أحكام المد (الجزء 1) | Madd Rules (Part 1) | 4 دروس + اختبار شامل |
+| 6 | `06_Madd_Rules_Part_2` | أحكام المد (الجزء 2) | Madd Rules (Part 2) | 4 دروس + اختبار شامل |
+| 7 | `07_Tafkheem_and_Tarqeeq` | التفخيم والترقيق | Tafkheem & Tarqeeq | 4 دروس + اختبار شامل |
+| 8 | `08_Relations_Between_Letters` | العلاقات بين الحروف | Letter Relationships | 4 دروس + اختبار شامل |
+| 9 | `09_Hamzat_and_Waqf` | الهمزات والوقف | Hamzah & Waqf | 4 دروس + اختبار شامل |
+| 10 | `10_Maqtoo_Mawsool_and_Conclusion` | المقطوع والموصول والخاتمة | Maqtoo, Mawsool & Conclusion | 4 دروس + اختبار شامل |
 
-| # | الباب (Module ID) | العنوان بالعربية | English Title | ملفات الدروس (Lessons) |
-|---|-------------------|-------------------|---------------|-------------------------|
-| 1 | `01_Basics_and_Makharij` | أساسيات ومخارج الحروف | Basics & Articulations | 4 دروس + Boss Level |
-| 2 | `02_Sifat_Al_Huroof` | صفات الحروف | Letter Characteristics | 4 دروس + Boss Level |
-| 3 | `03_Nun_Sakinah_and_Tanween` | النون الساكنة والتنوين | Nun Sakinah & Tanween | 4 دروس + Boss Level |
-| 4 | `04_Meem_Sakinah_and_Mushaddadah` | الميم الساكنة والمشددة | Meem Sakinah Rules | 4 دروس + Boss Level |
-| 5 | `05_Madd_Rules_Part_1` | أحكام المد (الجزء 1) | Madd Rules (Part 1) | 4 دروس + Boss Level |
-| 6 | `06_Madd_Rules_Part_2` | أحكام المد (الجزء 2) | Madd Rules (Part 2) | 4 دروس + Boss Level |
-| 7 | `07_Tafkheem_and_Tarqeeq` | التفخيم والترقيق | Tafkheem & Tarqeeq | 4 دروس + Boss Level |
-| 8 | `08_Relations_Between_Letters` | العلاقات بين الحروف | Letter Relationships | 4 دروس + Boss Level |
-| 9 | `09_Hamzat_and_Waqf` | الهمزات والوقف | Hamzah & Waqf | 4 دروس + Boss Level |
-| 10 | `10_Maqtoo_Mawsool_and_Conclusion` | المقطوع والموصول والخاتمة | Maqtoo, Mawsool & Conclusion | 4 دروس + Boss Level |
+## المصادر
 
-## 📚 المراجع العلمية المعتمدة لمنهج التجويد (Scholarly References)
+المحتوى العلمي على رواية حفص عن عاصم من طريق الشاطبية، ويستند إلى المتون والكتب المعتمدة:
+1. **المقدمة الجزرية (متن الجزرية)**: الإمام شمس الدين محمد بن محمد بن الجزري (ت 833 هـ).
+2. **تحفة الأطفال والغلمان في تجويد القرآن**: الشيخ سليمان بن حسين الجمزوري (ت بعد 1198 هـ).
+3. **التحديد في الإتقان والتسديد**: الإمام أبو عمرو عثمان بن سعيد الداني (ت 444 هـ).
+4. **غاية المريد في علم التجويد**: الشيخ عطية قابل نصر.
+5. **حق التلاوة**: الشيخ حسني شيخ عثمان.
+6. **أحكام قراءة القرآن الكريم**: الشيخ محمود خليل الحصري.
 
-المحتوى العلمي للتجويد مستنبط وفق رواية حفص عن عاصم من طريق الشاطبية، استناداً إلى أمهات المتون والكتب التراثية المعتمدة:
-1. **المقدمة الجزرية (متن الجزرية)** — الإمام شمس الدين محمد بن محمد بن الجزري (ت 833 هـ).
-2. **تحفة الأطفال والغلمان في تجويد القرآن** — الشيخ سليمان بن حسين الجمزوري (ت بعد 1198 هـ).
-3. **التحديد في الإتقان والتسديد** — الإمام أبو عمرو عثمان بن سعيد الداني (ت 444 هـ).
-4. **غاية المريد في علم التجويد** — الشيخ عطية قابل نصر.
-5. **حق التلاوة** — الشيخ حسني شيخ عثمان.
-6. **أحكام قراءة القرآن الكريم** — الشيخ محمود خليل الحصري.
-
----
+## الترخيص
 
 هذا المحتوى مرخّص وفق رخصة CC BY-NC 4.0، باستثناء ما هو مذكور في ملف LICENSE (الخط، مواد الأطراف الأخرى، الهوية البصرية، الصور المجمّعة). التفاصيل في LICENSE وATTRIBUTION.md.

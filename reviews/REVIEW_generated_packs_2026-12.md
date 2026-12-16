@@ -1,11 +1,11 @@
 # Review of the generated data packs (December 2026)
 
-> **بالعربية باختصار:** وصلتنا ثلاث حزم بيانات أعدّها نموذج ذكاء اصطناعي (Gemini). راجعناها قبل النشر:
+> **بالعربية باختصار:** وصلتنا ثلاث حزم بيانات أعدّها نموذج ذكاء اصطناعي. راجعناها قبل النشر:
 > - قبلنا نصوصنا: أسماء الله الحسنى ومعانيها وشرحها، و«الفضل» والعناوين، وأحداث السيرة، وفهارس الصوتيات والكتب، وقاموس الواجهة الألماني.
 > - لم ننشر أي ترجمة لآية أو حديث كتبها النموذج. استبدلناها بترجمات منشورة مع مصدرها (QuranEnc.com وحصن المسلم)، وما لم نجد له ترجمة منشورة بقيت مكانه علامة حتى نجد له مصدراً.
 > - النصوص العربية قارنّاها بحصن المسلم: الفروق إملائية (الرسم العثماني للآيات) أو تنظيمية (عدد المرات في حقل مستقل، وفصل صيغة الصباح عن المساء)، وذكر واحد برواية البخاري.
 
-Three data packs were prepared for this repository by an AI model (Gemini) and delivered as `HEQ_Generated_Packs_v1.0.0`. Nothing was published as delivered. This report says what we checked, what we kept, and what we changed, so every published file can be traced to this review and to the release that brought it (`data-v1.4.0`, `translation-en-v1.4.0`, `translation-de-v1.3.0`, `translation-ru-v1.3.0`). The original packs are kept by the HEQ Werdk team.
+Three data packs were prepared for this repository by an AI model and delivered as `HEQ_Generated_Packs_v1.0.0`. Nothing was published as delivered. This report says what we checked, what we kept, and what we changed, so every published file can be traced to this review and to the release that brought it (`data-v1.4.0`, `translation-en-v1.4.0`, `translation-de-v1.3.0`, `translation-ru-v1.3.0`). The original packs are kept by the HEQ Werdk team.
 
 ## Our rule
 

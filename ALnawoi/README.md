@@ -1,43 +1,46 @@
-# 📜 الأربعون النووية — دليل المطور واستدعاء البيانات
-## (An-Nawawi 40 Hadiths Dataset — Developer & API Integration Guide)
+# الأربعون النووية
 
-> **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **الرابط المباشر (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi/`  
-> **شبكة التوزيع (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/`  
-> **الصيغة:** JSON (UTF-8) | **عدد الأحاديث المعتمدة:** 40 حديثاً | **الميزات:** أسانيد، تخريج، وقضايا فقهية
+يحتوي هذا المجلد على أحاديث **الأربعين النووية** للإمام يحيى بن شرف النووي رحمه الله في ملفات JSON.
+لكل حديث: المتن العربي مشكولاً، والتخريج، والحكم، وسلسلة الإسناد (`isnadChain`) من شيخ صاحب المصدر إلى الصحابي، وموضوعات فقهية، وشرح موجز، وفوائد تربوية.
 
----
+- **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **الرابط المباشر (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi/`
+- **jsDelivr CDN:** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/`
+- **الصيغة:** JSON بترميز UTF-8
+- **عدد الأحاديث:** 40
 
-## 🌍 نظرة عامة (Overview)
+## عدد الأحاديث
 
-### 🇸🇦 بالعربية
-بهاد المسار جمعنالك أحاديث **الأربعين النووية** للإمام النووي رحمه الله بملفات JSON مرتبة ومهيكلة.
-كل حديث فيه المتن مشكول بالكامل، والتخريج، وسلسلة السند (`isnadChain`) من شيخ المصنف لعند الصحابي، ومفردات الكلمات الصعبة، والفوائد الفقهية والتربوية المستنبطة من كل حديث.
+يضم هذا الإصدار **40 حديثاً** (من 1 إلى 40)، في ملف واحد مجمّع وفي 4 دفعات (10 أحاديث في كل دفعة). المتن المشهور للأربعين النووية فيه 42 حديثاً، والحديثان 41 و42 قيد المراجعة الحديثية، ويُضافان إلى المستودع بعد اكتمالها.
 
-> 📌 **تنبيه بخصوص عدد الأحاديث:**  
-> هاد الإصدار فيه حالياً **40 حديثاً** موزعين على 4 دفعات (كل دفعة 10 أحاديث) أو بملف واحد مجمع. المتن المشهور فيه 42 حديث، ونحنا هسع عم ندقق الحديثين 41 و42 لنلحقهم بالمستودع بس نخلص مراجعتهم الحديثية.
+## الملفات
 
-### 🇬🇧 In English
-This dataset provides a structured digital edition of **Imam Al-Nawawi's Forty Hadiths**. Key features include vocalized Arabic Matn, academic authentication (Takhrij), relational transmission chains (`isnadChain`) with standardized narrator IDs (`narratorId`), extracted jurisprudential subjects (`coreFiqhTopics`), and pedagogical lessons.
+| الملف | المحتوى |
+|---|---|
+| `nawawi_40_complete.json` | الأحاديث 1–40 في ملف واحد |
+| `nawawi_40_batch_01.json` | الأحاديث 1–10 |
+| `nawawi_40_batch_02.json` | الأحاديث 11–20 |
+| `nawawi_40_batch_03.json` | الأحاديث 21–30 |
+| `nawawi_40_batch_04.json` | الأحاديث 31–40 |
+| `manifest.json` | فهرس الملفات ونطاق كل ملف |
+| `*.en.json`، `*.de.json`، `*.ru.json` | النسخ الإنجليزية والألمانية والروسية من الملفات السابقة |
+| `nawawi_40_batch_0N.md`، `nawawi_40_developer_guide.md` | شرح الحقول وقواعد الاستيراد |
 
-> 📌 **Scholarly Note on Hadith Count:**  
-> The current release covers **40 hadiths** structured in 4 batches (10 hadiths each). The traditional compilation extends to 42 hadiths; hadiths 41 and 42 are currently undergoing authentication review before inclusion.
+## روابط التحميل
 
----
+### الملف الكامل
 
-## ⚡ روابط الاستدعاء المباشر (Direct Endpoints)
-
-### 1. المتن الكامل الموحد (Complete 40 Hadiths in One File)
-* **jsDelivr CDN:**
+- jsDelivr CDN:
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_complete.json
   ```
-* **Raw GitHub:**
+- Raw GitHub:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/ALnawoi/nawawi_40_complete.json
   ```
 
-### 2. الدفعات المقسمة (Batches: 10 Hadiths Each)
+### الدفعات (10 أحاديث في كل دفعة)
+
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_batch_01.json
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_batch_02.json
@@ -45,16 +48,15 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_batch_04.json
 ```
 
-### 3. الفهرس المجمع (Dynamic Discovery Manifest)
+### الفهرس
+
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/manifest.json
 ```
 
----
+## بنية البيانات
 
-## 📐 هيكل سجل الحديث (JSON Hadith Schema)
-
-الملف الكامل عبارة عن مصفوفة JSON تحتوي على كائنات الأحاديث:
+كل ملف مصفوفة JSON من كائنات الأحاديث. هذا هو الحديث الأول كما في `nawawi_40_complete.json`، مع عرض أول راوٍ وآخر راوٍ فقط من رواة الإسناد الستة:
 
 ```json
 [
@@ -62,36 +64,56 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/manifest.j
     "hadithId": "nawawi_40_01",
     "number": 1,
     "title": "إنما الأعمال بالنيات",
-    "matn": "عَنْ أَمِيرِ الْمُؤْمِنِينَ أَبِي حَفْصٍ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ...»",
+    "matn": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.",
     "primarySahabi": "عمر بن الخطاب رضي الله عنه",
-    "takhrij": "رواه البخاري ومسلم في صحيحهما",
+    "takhrij": "أخرجه البخاري (1) ومسلم (1907)؛ وطريق السند المفصل هنا من رواية البخاري.",
     "authenticity": "صحيح متفق عليه",
     "isnadChain": [
       {
-        "order": 1,
-        "narratorId": "sahabi_umar_ibn_alkhattab",
-        "name": "عمر بن الخطاب رضي الله عنه",
-        "role": "الصحابي راوي الحديث"
+        "step": 1,
+        "narratorId": "narr_001",
+        "name": "عبد الله بن الزبير الحميدي",
+        "role": "راوٍ",
+        "generation": "أتباع التابعين",
+        "grade": "ثقة حافظ",
+        "deathYearHijri": 219,
+        "city": "مكة المكرمة"
+      },
+      {
+        "step": 6,
+        "narratorId": "narr_006",
+        "name": "عمر بن الخطاب بن نفيل القرشي",
+        "role": "صحابي",
+        "generation": "الصحابة",
+        "grade": "صحابي جليل - أمير المؤمنين",
+        "deathYearHijri": 23,
+        "city": "المدينة المنورة"
       }
     ],
     "coreFiqhTopics": [
-      "اشتراط النية في العبادات",
-      "الإخلاص وتجريد القصد لله تعالى"
+      "النية والإخلاص",
+      "الهجرة إلى الله ورسوله",
+      "أعمال القلوب"
     ],
-    "briefMeaning": "بيان أن صحة الأعمال وقبولها وثوابها مرتبط بصلاح النية والقصد.",
+    "briefMeaning": "يبيّن الحديث أن اعتبار العمل وثوابه تابعان لنية صاحبه ومقصده.",
     "pedagogicalPoints": [
-      "النية تميز العبادة عن العادة",
-      "الهجرة لله ورسوله أصل عظيم"
+      "النية أساس قبول العمل",
+      "من قصد بعمله غرضًا دنيويًا فله ما قصد"
     ]
   }
 ]
 ```
 
----
+شرح كل حقل في [`nawawi_40_batch_01.md`](./nawawi_40_batch_01.md) و[`nawawi_40_developer_guide.md`](./nawawi_40_developer_guide.md).
 
-## 💻 أكواد الاستدعاء الجاهزة (Ready Code Snippets)
+## الملفات المترجمة وترجمة الأحاديث
 
-### 📱 Flutter / Dart
+في الملفات المترجمة (`.en.json` و`.de.json` و`.ru.json`) يبقى المتن العربي في `matn` كما هو، ويُضاف حقل `matn_translation`. ترجمة الحديث في هذا الحقل منقولة بنصها من موقع HadeethEnc.com، ويُذكر المصدر ورابطه بعد كل ترجمة. نصوص الأحاديث لا تُترجم ترجمة آلية. إذا لم يكن لدى HadeethEnc نص للحديث بتلك اللغة، يبقى في الحقل الرمز `[[hadith-translation:nawawi_40_NN]]`؛ وهذا هو الحال حالياً في الأحاديث 3 و6 و7 و14 و16 و26 و32.
+
+## أمثلة الاستدعاء
+
+### Flutter / Dart
+
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -110,7 +132,8 @@ class NawawiHadithService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
+
 ```typescript
 const NAWAWI_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/ALnawoi/nawawi_40_complete.json';
 
@@ -127,7 +150,8 @@ getFortyHadiths().then(hadiths => {
 });
 ```
 
-### 🐍 Python
+### Python
+
 ```python
 import requests
 
@@ -140,6 +164,6 @@ hadiths = resp.json()
 print(f"Successfully loaded {len(hadiths)} hadiths.")
 ```
 
----
+## الترخيص
 
 هذا المحتوى مرخّص وفق رخصة CC BY-NC 4.0، باستثناء ما هو مذكور في ملف LICENSE (الخط، مواد الأطراف الأخرى، الهوية البصرية، الصور المجمّعة). التفاصيل في LICENSE وATTRIBUTION.md.

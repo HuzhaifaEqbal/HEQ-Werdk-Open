@@ -1,76 +1,72 @@
-# 🕋 واحة القرآن الكريم — دليل المطور واستدعاء بيانات الحفظ المصغر
-## (Quran Oasis Micro-Hifz Curriculum — Developer & API Integration Guide)
+# واحة القرآن: دروس حفظ قصيرة
 
-> **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **الرابط المباشر (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`  
-> **شبكة التوزيع (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`  
-> **الخط والرسم:** الرسم العثماني المصحفي  
-> **الضابط الأساسي:** **ممنوع البعثرة مطلقاً (STRICTLY NO SCRAMBLING)**  
-> **الصيغة:** JSON (UTF-8)  
-> **خريطة الأنشطة الشاملة:** [STRUCTURE_MAP.md](./STRUCTURE_MAP.md) (13,188 نشاطاً تفاعلياً تغطي الـ 30 جزءاً)  
-> **الخوارزميات المقترحة للاختبارات والمراجعة:** [RECOMMENDED_ALGORITHMS.md](./RECOMMENDED_ALGORITHMS.md)
+واحة القرآن (`quran_oasis/`) مجموعة مفتوحة من دروس الحفظ القصيرة تغطي المصحف كاملاً: 30 جزءاً و114 سورة و1,137 عقدة و13,138 نشاطاً. تغطي كل عقدة بضع آيات، وتضم أنشطة ملء الفراغ ومعرفة الآية التالية الخاصة بها.
 
----
+- المستودع: [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- الملفات الخام: `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`
+- شبكة التوزيع (jsDelivr): `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/`
+- الرسم: الرسم العثماني للمصحف
+- الصيغة: JSON (UTF-8)
+- خريطة العقد: [STRUCTURE_MAP.md](./STRUCTURE_MAP.md)
+- خوارزميات مقترحة للاختبار والمراجعة: [RECOMMENDED_ALGORITHMS.md](./RECOMMENDED_ALGORITHMS.md)
 
-## 🌍 نظرة عامة (Overview)
+## طريقة بناء العقد
 
-### 🇸🇦 بالعربية
-### طريقة استخدام العقد القرآنية
+قُسّمت العقد وفق قواعد التقسيم الخاصة بالمشروع، لذلك يختلف عدد العقد في كل سورة وطول كل عقدة.
 
-العقد الموجودة في هذا المستودع مبنية وفق خوارزميات المشروع، لذلك عدد العقد وطول كل عقدة مو ثابتين في جميع السور والدروس.
+يمكن استخدام العقد كما هي، أو تقسيم الآيات بطريقة أخرى تناسب التطبيق. كل عقدة ملف مستقل، فيستطيع التطبيق جلب عقدة واحدة في كل مرة بدلاً من تحميل المجموعة كلها.
 
-فينا نستخدم العقد الجاهزة كما هي، أو نعدّل طريقة تقسيمها حسب احتياجات التطبيق والخوارزمية المستخدمة. ويمكن استدعاء كل عقدة بشكل مستقل في Flutter أو أي إطار عمل آخر، بدل تحميل جميع العقد دفعة واحدة.
+لا يُخزَّن التفسير داخل ملفات العقد تجنباً للتكرار، ويمكن للتطبيق جلبه عند الحاجة من واجهة تفسير يختارها المطوّر. في الأمثلة أدناه يُستخدم الاسم `your_API_ForTafseer` بديلاً عن تلك الواجهة، والمستودع لا يوفّر واجهة تفسير.
 
-أما تفسير الآيات، فيمكن جلبه عند الحاجة من خلال API يختاره المطوّر، بدلاً من تخزين تفسير مكرر داخل ملفات العقد. في الأمثلة التوضيحية سنستخدم الاسم `your_API_ForTafseer` للدلالة على واجهة التفسير التي يحددها المطوّر؛ وهذا اسم بديل وليس API جاهزاً مقدّماً من المستودع.
+> **ضابط النص القرآني:** لا يوجد أي نشاط يبعثر كلمات القرآن أو آياته أو يعيد ترتيبها، تعظيماً لكلام الله تعالى. تقتصر الأنشطة على ملء الكلمة الناقصة في موضعها ومعرفة الآية التالية.
 
-> **قاعدة شرعية صارمة:** يُحظر تماماً أي نشاط لبعثرة أو إعادة ترتيب كلمات القرآن الكريم أو الآيات احتراماً لقدسية كلام الله عز وجل. الأنشطة المعتمدة تقتصر على ملء الفراغات الموضعية ومعرفة الآية التالية.
+## اللغات
 
-### 🇬🇧 In English
-### How to Use Quranic Nodes
+لكل ملف عقدة أربع نسخ في المجلد نفسه:
 
-The nodes in this repository are structured according to the project's chunking algorithms. Therefore, the number of nodes and the length of each node are not fixed across all Surahs and lessons.
+| الملف | لغة نصوص العقدة |
+|---|---|
+| `node_112_01.json` | العربية |
+| `node_112_01.en.json` | الإنجليزية |
+| `node_112_01.de.json` | الألمانية |
+| `node_112_01.ru.json` | الروسية |
 
-Developers can use the provided nodes as they are, or adapt the segmentation to match their application requirements and algorithms. Each node can be fetched independently in Flutter or other frameworks without downloading the full dataset at once.
+تحتوي الملفات المترجمة على الأنشطة نفسها الموجودة في الملف العربي. المترجَم هو نصوص العقدة فقط: العنوان وموضوع السورة وملاحظات المعلّم. أما ألفاظ القرآن (خيارات الإجابة ونص الآيات) فتبقى بالعربية في جميع اللغات. وللفهرس كذلك أربع نسخ: `manifest.json` و`manifest.en.json` و`manifest.de.json` و`manifest.ru.json`.
 
-For verse interpretations (Tafseer), applications can fetch them on-demand via a developer-selected API rather than duplicating text within node files. In illustrative examples, `your_API_ForTafseer` serves as a placeholder for the developer's chosen Tafseer endpoint, not a bundled service.
+## طريقة الجلب
 
-> **Sacred Rule:** Strictly no scrambled words or disordered verses are permitted in any activity, preserving the sanctity and exact order of the Noble Quran.
-
----
-
-## ⚡ روابط الاستدعاء المباشر (Direct Endpoints)
-
-### 1. عبر خادم GitHub الخام (Raw GitHub API)
+### ملفات GitHub الخام
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**أمثلة:**
-* عقدة النبأ الأولى (جزء 30):
+أمثلة:
+* العقدة الأولى من سورة النبأ (الجزء 30):
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_078_01.json
   ```
-* عقدة الإخلاص (جزء 30):
+* سورة الإخلاص (الجزء 30):
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/juz_30/node_112_01.json
   ```
 
-### 2. عبر شبكة التوزيع (jsDelivr CDN)
+### شبكة jsDelivr
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/{JUZ_FOLDER}/{NODE_FILE}
 ```
-**مثال:**
+مثال:
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/juz_30/node_112_01.json
 ```
 
-### 3. الفهرس المجمع (Dynamic Discovery Manifest)
+### الفهرس (manifest)
+يذكر الفهرس كل مجلد جزء مع نطاق سوره وعدد عقده وعدد أنشطته.
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manifest.json
 ```
 
----
+## بنية العقدة
 
-## 📐 هيكل بيانات العقدة القرآنية (JSON Node Schema)
+مثال من `juz_30/node_112_01.json` (مختصر؛ في الملف 9 أنشطة):
 
 ```json
 {
@@ -108,24 +104,32 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manife
     "juz": 30,
     "theme": "بيان صفة الله تعالى وتوحيده الخالص: الأحد الصمد المنزه عن الولد والوالد والمكافئ والمثيل"
   }
+}
 ```
 
-> 📌 **ملاحظات حول بنية العقدة و `tutorContext`:**
-> - الحقل الأساسي في `tutorContext` هو `theme` الذي يقدم فكرة موضوعية موجزة عن مقطع الآيات، وبعض الملفات تحتوي أيضاً على حقول وصفية إضافية مثل `surahName` و `juz`.
-> - ملفات التحديات الصوتية (مثل `node_078_09_voice.json`) تتبع بنية مخصصة بنوع `voice_challenge`، ويكون نص الإرشاد فيها مدمجاً داخل النشاط نفسه.
-> - تفاسير الآيات لا تُخزّن داخل ملفات العقد لتجنب التكرار ولإتاحة الحرية للمطوّر في اختيار مصدر التفسير المناسب عبر API خارجي.
+أنواع الأنشطة:
 
----
+| `type` | ما يفعله المتعلّم |
+|---|---|
+| `fill_in_the_blank` | يختار من `options` الكلمة الناقصة في الموضع `missingWordPosition` من الآية `ayahNumber`. |
+| `next_ayah` | يختار الآية التي تلي `currentAyahNumber`، والخيارات الخاطئة مذكورة بأرقام الآيات (`wrongOptionsAyahNumbers`). |
+| `next_ayah_sequence` | يختار الآية التي تلي `currentAyahNumber` من `options`، وكل خيار فيه `ayahNumber` والكلمات الأولى من تلك الآية. |
+| `voice_challenge` | يتلو سورة كاملة من حفظه. يرد مرة واحدة في `juz_30/node_078_09_voice.json` (سورة النبأ). |
 
-## 💻 أكواد الاستدعاء الجاهزة (Ready Code Snippets)
+ملاحظات حول `tutorContext`:
+- في أكثر ملفات العقد هو كائن فيه `surahName` و`juz` و`theme` (ملخص قصير لمقطع الآيات).
+- في أكثر ملفات الجزء 30 هو نص واحد بدلاً من كائن.
+- بعض الملفات لا تحتوي على `tutorContext` (الجزء 25 وبعض الجزء 26). وفي ملف التحدي الصوتي يأتي نص الإرشاد داخل النشاط نفسه.
 
-### 📱 Flutter / Dart
+## أمثلة برمجية
+
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class QuranOasisService {
-  static const String baseUrl = 
+  static const String baseUrl =
       'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis';
 
   // 1. Fetch Dynamic Manifest
@@ -159,7 +163,7 @@ class QuranOasisService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const QURAN_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis';
 
@@ -174,7 +178,7 @@ getQuranNode('juz_30', 'node_112_01.json')
   .then(data => console.log('Loaded node activities:', data.activities.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -192,18 +196,46 @@ node = fetch_quran_node("juz_30", "node_112_01.json")
 print("Surah ID:", node['surahId'], "Title:", node['title'])
 ```
 
----
+## الأجزاء
 
-## 🗂️ فهرس الأجزاء والسور (Ajzaa & Surahs Index)
+الأعداد مأخوذة من `manifest.json`. عمود السور يذكر أول سورة وآخر سورة في المجلد.
 
-| الجزء (Juz) | المسار (Path) | نطاق السور | عدد الملفات المعتمدة | نوع الأنشطة |
-|-------------|--------------|------------|----------------------|--------------|
-| **جزء عمّ (Juz 30)** | `juz_30/` | سورة 78 (النبأ) إلى سورة 114 (الناس) | 108 ملفات (107 عقد حفظ + 1 تحدي صوتي) | فراغات + تخمين الآية التالية + تحدي صوتي |
-| **جزء تبارك (Juz 29)** | `juz_29/` | سورة 67 (الملك) إلى سورة 77 (المرسلات) | 84 عقدة | فراغات + تخمين الآية التالية |
-| **جزء ألم (Juz 1)** | `juz_01/` | سورة 1 (الفاتحة) وبداية سورة 2 (البقرة) | 30 عقدة | فراغات + تخمين الآية التالية |
+| الجزء | المجلد | السور | العقد | الأنشطة |
+|---|---|---|---:|---:|
+| 1 | `juz_01/` | 1 - 2 | 30 | 264 |
+| 2 | `juz_02/` | 2 | 24 | 198 |
+| 3 | `juz_03/` | 2 - 3 | 26 | 226 |
+| 4 | `juz_04/` | 3 - 4 | 27 | 235 |
+| 5 | `juz_05/` | 4 | 25 | 223 |
+| 6 | `juz_06/` | 4 - 5 | 23 | 197 |
+| 7 | `juz_07/` | 5 - 6 | 27 | 271 |
+| 8 | `juz_08/` | 6 - 7 | 24 | 260 |
+| 9 | `juz_09/` | 7 - 8 | 27 | 291 |
+| 10 | `juz_10/` | 8 - 9 | 22 | 232 |
+| 11 | `juz_11/` | 9 - 11 | 27 | 275 |
+| 12 | `juz_12/` | 11 - 12 | 29 | 311 |
+| 13 | `juz_13/` | 12 - 14 | 27 | 281 |
+| 14 | `juz_14/` | 15 - 16 | 39 | 415 |
+| 15 | `juz_15/` | 17 - 18 | 33 | 337 |
+| 16 | `juz_16/` | 18 - 20 | 46 | 492 |
+| 17 | `juz_17/` | 21 - 22 | 33 | 347 |
+| 18 | `juz_18/` | 23 - 25 | 35 | 369 |
+| 19 | `juz_19/` | 25 - 27 | 61 | 617 |
+| 20 | `juz_20/` | 27 - 29 | 31 | 311 |
+| 21 | `juz_21/` | 29 - 33 | 34 | 322 |
+| 22 | `juz_22/` | 33 - 36 | 34 | 304 |
+| 23 | `juz_23/` | 36 - 39 | 65 | 649 |
+| 24 | `juz_24/` | 39 - 41 | 33 | 317 |
+| 25 | `juz_25/` | 41 - 45 | 42 | 450 |
+| 26 | `juz_26/` | 46 - 50 | 35 | 450 |
+| 27 | `juz_27/` | 51 - 57 | 45 | 979 |
+| 28 | `juz_28/` | 58 - 66 | 41 | 759 |
+| 29 | `juz_29/` | 67 - 77 | 84 | 1,214 |
+| 30 | `juz_30/` | 78 - 114 | 108 | 1,542 |
+| **المجموع** | | **114 سورة** | **1,137** | **13,138** |
 
-> 📌 **تنبيه:** باقي مجلدات الأجزاء الموجودة داخل المستودع تُعد مسودات عمل غير مدرجة في الفهرس الرسمي حتى تكتمل مراجعتها وتدقيقها.
+تشمل أعداد الجزء 30 ملف التحدي الصوتي (`node_078_09_voice.json`، نشاط واحد) إلى جانب 107 عقد حفظ.
 
----
+## الترخيص
 
 هذا المحتوى مرخّص وفق رخصة CC BY-NC 4.0، باستثناء ما هو مذكور في ملف LICENSE (الخط، مواد الأطراف الأخرى، الهوية البصرية، الصور المجمّعة). التفاصيل في LICENSE وATTRIBUTION.md.

@@ -1,42 +1,53 @@
-# 🗺️ خريطة السيرة النبوية الجغرافية والتفاعلية — دليل المطور
-## (Interactive Seerah Geospatial Map & Battles Dataset — Developer Guide)
+# خريطة السيرة النبوية
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
-> **Features:** Latitude/Longitude Coordinates, Quranic Connections, Timeline, Historical Summaries
-
----
-
-## 🌍 نظرة عامة (Overview)
-
-### 🇸🇦 بالعربية
-بهاد المسار جمعنالك أحداث وغزوات السيرة النبوية مع بياناتها الجغرافية والمكانية.
-كل حدث مربوط بإحداثياته (خط العرض وخط الطول `latitude / longitude`)، وتاريخه بالهجري، وملخص تاريخي عن الحدث، مع ربط مباشر بالآيات القرآنية اللي نزلت فيه، مشان تقدر تبني خريطة تفاعلية للسيرة بتطبيقك بـ (Flutter Mapbox أو Google Maps أو Leaflet) بسهولة وبلا تعقيد.
-
-### 🇬🇧 In English
-This dataset delivers a verified geospatial and chronological index of major historical events and battles from the Prophetic Seerah. Each event is anchored with GPS coordinates (`latitude`, `longitude`), historical dates (Hijri year, month, and day), participants, and direct thematic connections to relevant Quranic verses (`quranicConnections`), empowering developers to build rich interactive maps using Flutter Mapbox, Google Maps, or Leaflet.
+> **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
+> **الرابط المباشر (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/`  
+> **شبكة التوزيع (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/`  
+> **المحتوى:** 28 حدثًا في 3 دفعات، مع الإحداثيات والتاريخ الهجري والآيات المتصلة بكل حدث | **الصيغة:** JSON (UTF-8)
 
 ---
 
-## ⚡ روابط الاستدعاء المباشر (Direct Endpoints)
+## نظرة عامة
 
-* **jsDelivr CDN:**
+يضم هذا المجلد أحداثًا وغزوات من السيرة النبوية مع بياناتها الجغرافية. كل حدث مربوط بإحداثياته (`latitude` و`longitude`)، وتاريخه الهجري، وملخص عنه، والمشاركين فيه، ومراحله، والدروس المستفادة منه، ومصادره، والآيات القرآنية المتصلة به (`quranicConnections`). يمكن استعمال هذه البيانات لبناء خريطة تفاعلية للسيرة بأدوات مثل Mapbox أو Google Maps أو Leaflet.
+
+ملفات الدفعات بالعربية. وتوجد ترجمات بالأسماء نفسها مع لاحقة اللغة: `.en.json` و`.de.json` و`.ru.json`، وكذلك للفهرس (`manifest.en.json` وغيره).
+
+---
+
+## الملفات
+
+| الملف | الأحداث | العدد | المحتوى |
+|---|---|---|---|
+| `seerah_major_events_batch_01.json` | `seerah_001` – `seerah_008` | 8 | كبرى الغزوات والأحداث: من بدر إلى تبوك |
+| `seerah_major_events_batch_02.json` | `seerah_009` – `seerah_018` | 10 | محطات مكة والهجرة وبدايات المدينة |
+| `seerah_major_events_batch_03.json` | `seerah_019` – `seerah_028` | 10 | أحداث العهد المدني المتأخر وحجة الوداع ووفاة النبي ﷺ |
+| `manifest.json` | | | فهرس الدفعات الثلاث |
+
+---
+
+## روابط الجلب
+
+* **jsDelivr:**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Raw GitHub:**
+* **GitHub (Raw):**
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/seerah_map/seerah_major_events_batch_01.json
   ```
-* **Dynamic Manifest:**
+* **الفهرس (manifest):**
   ```http
   https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/seerah_map/manifest.json
   ```
 
+الدفعتان الثانية والثالثة بالنمط نفسه (`seerah_major_events_batch_02.json` و`seerah_major_events_batch_03.json`).
+
 ---
 
-## 📐 هيكل بيانات الحدث الجغرافي (JSON Event Schema)
+## بنية البيانات
+
+كل ملف دفعة مصفوفة من الأحداث. مثال مختصر:
 
 ```json
 {
@@ -66,9 +77,24 @@ This dataset delivers a verified geospatial and chronological index of major his
 }
 ```
 
+### الحقول
+
+- `eventId`: معرّف الحدث، من `seerah_001` إلى `seerah_028`.
+- `title`: اسم الحدث.
+- `period`: `makki` أو `madani`.
+- `yearHijri`: السنة الهجرية. القيم السالبة للأحداث المكية تعني عدد السنين قبل الهجرة (مثلًا `-13` لبدء الوحي).
+- `monthHijri` و`dayHijri`: الشهر واليوم الهجريان، وقيمتهما `null` حين لا يثبت تحديدهما (اليوم غير محدد في 20 حدثًا، والشهر في حدث واحد).
+- `location`: الاسم (`name`)، والمنطقة الحديثة (`modernRegion`)، ورمز الدولة (`modernCountry`)، والإحداثيات (`latitude` و`longitude`). كثير من الإحداثيات دبابيس تقريبية تمثل المنطقة، ويُذكر ذلك في اسم الموضع (مثل «موضع تقريبي»).
+- `summary`: ملخص الحدث.
+- `quranicConnections`: الآيات المتصلة بالحدث: رقم السورة واسمها، وأول آية وآخر آية، وبيان الصلة (`context`).
+- `participants`: القادة من المسلمين (`muslimLeaders`) ومن الطرف الآخر (`opposingLeaders`)، والأعداد (`muslimCount` و`opposingCount`)، وتكون الأعداد `null` حين لا يثبت رقم.
+- `timelineMilestones`: مراحل الحدث بالترتيب، نصوصًا.
+- `lessonsLearned`: دروس مستفادة، نصوصًا.
+- `sourceReferences`: المصادر، نصوصًا تضم اسم الكتاب أو الموقع ورابطه.
+
 ---
 
-## 💻 كود الاستدعاء والتكامل مع خرائط فلاتر (Flutter / Dart)
+## مثال: Flutter / Dart
 
 ```dart
 import 'dart:convert';
@@ -88,6 +114,10 @@ class SeerahMapService {
 }
 ```
 
+لجلب الأحداث كلها، اقرأ أسماء الملفات من `manifest.json` واجلب كل دفعة بالطريقة نفسها.
+
 ---
+
+## الترخيص
 
 هذا المحتوى مرخّص وفق رخصة CC BY-NC 4.0، باستثناء ما هو مذكور في ملف LICENSE (الخط، مواد الأطراف الأخرى، الهوية البصرية، الصور المجمّعة). التفاصيل في LICENSE وATTRIBUTION.md.

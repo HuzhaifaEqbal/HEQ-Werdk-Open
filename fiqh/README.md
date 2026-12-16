@@ -1,61 +1,57 @@
-# ⚖️ واحة الفقه والعبادات اليومية — دليل المطور واستدعاء البيانات
-## (Interactive Fiqh & Worship Curriculum — Developer & API Integration Guide)
+# الفقه والعبادات اليومية
 
-> **Repository:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
-> **Direct Raw Endpoint:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`  
-> **Global Fast CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`  
-> **Jurisprudence School (Madhhab):** Shafi'i (المعتمد في الفقه الشافعي مع توثيق المصادر)  
-> **Format:** 100% UTF-8 JSON | **Total Nodes:** 5 | **Total Files:** 31
+يحتوي هذا المجلد على دروس فقه تفاعلية على **المذهب الشافعي** في الطهارة والصلاة والصيام، بصيغة JSON.
 
----
+- **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
+- **الرابط الخام:** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/`
+- **رابط CDN (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/`
+- **المذهب:** الشافعي (القول المعتمد مع ذكر المصادر)
+- **الصيغة:** JSON بترميز UTF-8
+- **العدد:** 5 عقد و31 ملفاً مسجلة في `manifest.json`
 
-## 🌍 نظرة عامة (Overview)
+## نظرة عامة
 
-### 🇸🇦 بالعربية
-مسار الفقه هون بيقدملك منهج فقهي ميسر وموثق لمسائل الطهارة والصلاة والصيام على **المذهب الشافعي**.
-الدروس مقسمة بنظام تعليم مصغر (Micro-learning)؛ كل بطاقة شرح (`concept`) فيها نصوص واضحة ومراجع معتمدة من أمهات كتب الشافعية (مثل متن أبي شجاع وفتح القريب)، ومعها أسئلة وسيناريوهات تفاعلية من واقع الحياة (خيارات، سيناريوهات، ترتيب خطوات)، وبنهاية كل عقدة في اختبار تحدي شامل (`boss_level`).
-فيك تستدعي ملفات الدروس مباشرة كـ JSON وتدمجها بتطبيقك بضغطة زر.
+الدروس مقسمة إلى خطوات قصيرة. كل بطاقة شرح (`concept`) فيها نص واضح ومراجع من كتب الشافعية المعتمدة (مثل متن أبي شجاع وفتح القريب) مع روابطها في المكتبة الشاملة، وتليها أسئلة تطبيقية من واقع الحياة: اختيار من متعدد، وسيناريوهات، وملء فراغات، وترتيب خطوات، ومطابقة. وفي نهاية كل عقدة اختبار شامل (`boss_level`).
 
-### 🇬🇧 In English
-The Interactive Fiqh & Daily Worship Curriculum is an open-access, verified Islamic jurisprudence educational dataset based on the authoritative **Shafi'i school of jurisprudence**. Built following the gamified micro-learning methodology, every lesson pairs concept cards—referenced with classical jurisprudential sources and electronic library links—with applied interactive questions (multiple choice, real-world case scenarios, fill-in-the-blanks, and step ordering), concluding with comprehensive Boss Level assessments.
+يمكن جلب ملفات الدروس مباشرة بصيغة JSON واستعمالها في أي تطبيق.
 
----
+## اللغات
 
-## ⚡ روابط الاستدعاء المباشر (Direct Endpoints)
+الملف العربي هو الأصل. بجانب كل ملف نسخ مترجمة بأسماء `.en.json` و`.de.json` و`.ru.json`، والعناوين المترجمة موجودة في `manifest.en.json` و`manifest.de.json` و`manifest.ru.json`.
 
-### 1. عبر خادم GitHub الخام (Raw GitHub API)
+## طرق الجلب
+
+### 1. عبر GitHub الخام
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
-**Examples:**
-* Taharah Lesson 1:
+**أمثلة:**
+* الطهارة، الدرس الأول:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/01_Taharah/01_water_and_purity.json
   ```
-* Salah Level 1 Lesson 1:
+* الصلاة، المستوى الأول، الدرس الأول:
   ```http
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/fiqh/02_Salah/level_1/01_prayer_times_and_adhan.json
   ```
 
-### 2. عبر شبكة التوزيع السحابية (jsDelivr CDN)
+### 2. عبر jsDelivr CDN
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/{NODE_PATH}/{FILE_NAME}
 ```
-**Example:**
+**مثال:**
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/04_Sawm/level_1/01_fasting_definition_and_conditions.json
 ```
 
-### 3. الفهرس الديناميكي المجمع (Dynamic Discovery Manifest)
+### 3. الفهرس (manifest)
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 ```
 
----
+## صيغة البيانات
 
-## 📐 هياكل البيانات (JSON Schemas)
-
-### 1. بطاقة الشرح الموثقة بالمصادر (Referenced Concept Step)
+### 1. بطاقة شرح مع المصادر
 ```json
 {
   "type": "concept",
@@ -76,7 +72,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 2. بطاقة السؤال الاستنتاجي / السيناريو (Scenario-based Question)
+### 2. سؤال سيناريو
 ```json
 {
   "type": "question",
@@ -94,7 +90,7 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
-### 3. بطاقة ملء الفراغات بالسحب والإفلات (Fill in the Blanks)
+### 3. سؤال ملء الفراغات (بالسحب والإفلات)
 ```json
 {
   "type": "question",
@@ -106,11 +102,11 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh/manifest.json
 }
 ```
 
----
+الوصف الكامل للحقول وأنواع الأسئلة في [STRUCTURE_MAP.md](STRUCTURE_MAP.md).
 
-## 💻 أكواد الاستدعاء الجاهزة (Ready Code Snippets)
+## أمثلة برمجية
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -139,7 +135,7 @@ class FiqhService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const FIQH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/fiqh';
 
@@ -154,7 +150,7 @@ getFiqhLesson('01_Taharah', '01_water_and_purity.json')
   .then(data => console.log('Loaded steps:', data.steps.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -172,18 +168,18 @@ data = fetch_fiqh_file("04_Sawm/level_1", "01_fasting_definition_and_conditions.
 print("Lesson title:", data['steps'][0]['title'])
 ```
 
----
+## العقد والملفات
 
-## 🗂️ فهرس العقد والملفات المتاحة (Nodes & Files Registry)
+| العقدة | المسار | عدد الملفات | المحتوى |
+|--------|--------|-------------|---------|
+| **الطهارة** | `01_Taharah/` | 6 ملفات | المياه، الوضوء، النواقض، الغسل، التيمم، والاختبار الشامل |
+| **الصلاة (المستوى 1)** | `02_Salah/level_1/` | 6 ملفات | المواقيت، الشروط، الأركان، السنن، المبطلات، والاختبار الشامل |
+| **الصلاة (المستوى 2)** | `02_Salah/level_2/` | 6 ملفات | الجماعة، المسافر، الجمعة، الجنائز والعيدين، السهو، والاختبار الشامل |
+| **الصيام (المستوى 1)** | `04_Sawm/level_1/` | 6 ملفات | الشروط، الرؤية، النية والأركان، السنن، المفطرات، والاختبار الشامل |
+| **الصيام (المستوى 2)** | `04_Sawm/level_2/` | 7 ملفات | الأعذار، الكفارة، النوافل والمحرم، الاعتكاف، النذر، الاختبار الشامل، وملحق إثرائي |
 
-| العقدة (Node) | المسار (Path) | عدد الملفات | المحتوى العلمي |
-|---------------|--------------|-------------|----------------|
-| **الطهارة** | `01_Taharah/` | 6 ملفات | المياه، الوضوء، النواقض، الغسل، التيمم، و Boss Level |
-| **الصلاة (المستوى 1)** | `02_Salah/level_1/` | 6 ملفات | المواقيت، الشروط، الأركان، السنن، المبطلات، و Boss Level |
-| **الصلاة (المستوى 2)** | `02_Salah/level_2/` | 6 ملفات | الجماعة، المسافر، الجمعة، الجنائز والعيدين، السهو، و Boss Level |
-| **الصيام (المستوى 1)** | `04_Sawm/level_1/` | 6 ملفات | الشروط، الرؤية، النية والأركان، السنن، المفطرات، و Boss Level |
-| **الصيام (المستوى 2)** | `04_Sawm/level_2/` | 7 ملفات | الأعذار، الكفارة، النوافل والمحرم، الاعتكاف، النذر، Boss، وملحق إثرائي |
+يحتوي المجلد أيضاً على `03_Zakah/` (الزكاة) و`05_Hajj/` (الحج والعمرة)، في كل منهما 6 ملفات بالعربية فقط. هذان المجلدان غير مسجلين في `manifest.json` حالياً.
 
----
+## الترخيص
 
 هذا المحتوى مرخّص وفق رخصة CC BY-NC 4.0، باستثناء ما هو مذكور في ملف LICENSE (الخط، مواد الأطراف الأخرى، الهوية البصرية، الصور المجمّعة). التفاصيل في LICENSE وATTRIBUTION.md.

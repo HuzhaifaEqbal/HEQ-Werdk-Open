@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.6.0` | 2026-12-16 |
-| English | `translation-en-v1.6.0` | 2026-12-16 |
-| German | `translation-de-v1.4.0` | 2026-12-16 |
-| Russian | `translation-ru-v1.4.0` | 2026-12-16 |
+| Arabic data | `data-v1.7.0` | 2026-12-16 |
+| English | `translation-en-v1.7.0` | 2026-12-16 |
+| German | `translation-de-v1.5.0` | 2026-12-16 |
+| Russian | `translation-ru-v1.5.0` | 2026-12-16 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -15,6 +15,19 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.7.0 — 2026-12-16
+
+Documentation only; no data file changed.
+
+- Every Markdown file was reviewed and rewritten in plain language, without emoji, hype or notes meant for the people and tools that produced the data. Numbers and examples were checked against the JSON files and corrected where they were wrong (for example the quran_oasis counts per juz and surah, the hadith and Seerah schema examples, the HEQ Lens scope up to 3:135, the tajweed and fiqh step counts, the Zakah and Hajj lessons).
+- `WEB_DEVELOPER_CDN_GUIDE.md` rewritten: every dataset in the repository, links checked, release tags for pinning.
+- Removed files that were working notes, not documentation: the prompts for generating Seerah data, the fiqh agent handoff and media injection guides, the fiqh image prompt catalog, and the per-batch translation logs (`reviews/TRANSLATION_REPORT*`, `heq_lens/TRANSLATION_REPORT.md`). How the translations were made and checked is now summarised in [`reviews/README.md`](reviews/README.md).
+- `ATTRIBUTION.md`: the third-party texts (QuranEnc, HadeethEnc, Tafsir al-Muyassar, Quran.com, Hisn al-Muslim) and the audio fallbacks are listed.
+
+## translation-en-v1.7.0 / translation-de-v1.5.0 / translation-ru-v1.5.0 — 2026-12-16
+
+- The translated Markdown files (`*.en.md`, `*.de.md`, `*.ru.md`) rewritten the same way as the Arabic ones. No JSON file changed.
 
 ## data-v1.6.0 — 2026-12-16
 

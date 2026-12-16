@@ -1,27 +1,27 @@
-# 📜 واحة السيرة النبوية الشريفة — دليل المطور واستدعاء البيانات
-## (Prophetic Seerah Interactive Curriculum — Developer & API Integration Guide)
+# واحة السيرة النبوية
 
 > **المستودع:** [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)  
 > **الرابط المباشر (Raw):** `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/`  
-> **شبكة التوزيع (jsDelivr CDN):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
-> **الهيكل:** 8 أبواب زمنية تضم 59 درساً تفاعلياً | **الصيغة:** JSON (UTF-8)
+> **شبكة التوزيع (jsDelivr):** `https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/`  
+> **المحتوى:** 8 أبواب زمنية تضم 59 درسًا | **الصيغة:** JSON (UTF-8)
 
 ---
 
-## 🌍 نظرة عامة (Overview)
+## نظرة عامة
 
-### 🇸🇦 بالعربية
-مسار السيرة النبوية بيقدملك تسلسل زمني مرتب لحياة النبي ﷺ، مقسم لـ **8 أبواب زمنية** (بمجموع 59 درساً تفاعلياً) بتبدأ من أحوال مكة قبل البعثة والمولد والنشأة، ومروراً بالهجرة وبناء المدينة والغزوات، لعند حجة الوداع والوفاة ﷺ.
-كل درس فيه بطاقات شرح (`concept`) موثقة من مصادر السيرة المحققة (ابن هشام والرحيق المختوم)، ومعها أسئلة تفاعلية وسيناريوهات وترتيب للأحداث لتسهيل الفهم والحفظ.
+يعرض هذا المجلد سيرة النبي ﷺ في تسلسل زمني، مقسمة إلى **8 أبواب** تضم 59 درسًا. يبدأ المسار بأحوال مكة قبل البعثة والمولد والنشأة، ويمر بالهجرة وبناء المجتمع في المدينة والغزوات، وينتهي بحجة الوداع ووفاة النبي ﷺ.
 
-### 🇬🇧 In English
-The Prophetic Seerah Curriculum offers a chronological educational pathway through the life of Prophet Muhammad ﷺ, structured across **8 historical chapters** containing 59 interactive lessons from pre-Islamic Mecca to the Farewell Pilgrimage and the passing of the Prophet ﷺ. Concept cards include historical citations, followed by interactive exercises.
+يتكون كل درس من بطاقات شرح (`concept`) تذكر مصادرها من كتب السيرة المعتمدة (مثل سيرة ابن هشام والرحيق المختوم)، تليها أسئلة: اختيار من متعدد، وسيناريوهات، وملء فراغات، وترتيب أحداث.
+
+ملفات الأبواب بالعربية. وتوجد ترجمات بالأسماء نفسها مع لاحقة اللغة: `.en.json` و`.de.json` و`.ru.json`، وكذلك للفهرس (`manifest.en.json` وغيره).
+
+تفاصيل الحقول وطريقة إضافة المحتوى في [`Alle_md_File/README_data.md`](Alle_md_File/README_data.md)، وخطة الأبواب والدروس في [`Alle_md_File/seerah_path_plan.md`](Alle_md_File/seerah_path_plan.md).
 
 ---
 
-## ⚡ روابط الاستدعاء المباشر (Direct Endpoints)
+## روابط الجلب
 
-### 1. عبر خادم GitHub الخام (Raw GitHub API)
+### 1. من GitHub مباشرة (Raw)
 ```http
 https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnab
   https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/AlSera_Alnabaoia/04_alhijra_wbina_almadina.json
   ```
 
-### 2. عبر شبكة التوزيع السحابية (jsDelivr CDN)
+### 2. عبر jsDelivr
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{CHAPTER_FILE}
 ```
@@ -44,16 +44,16 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/{
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/01_makka_w_wlada_alrasul.json
 ```
 
-### 3. الفهرس المجمع (Dynamic Discovery Manifest)
+### 3. الفهرس (manifest)
 ```http
 https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/manifest.json
 ```
 
 ---
 
-## 📐 هيكل بيانات السيرة (JSON Schema)
+## بنية البيانات
 
-كل ملف باب يحتوي على مصفوفة دروس تفاعلية:
+كل ملف باب مصفوفة من الدروس. مثال مختصر:
 
 ```json
 [
@@ -91,9 +91,9 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia/m
 
 ---
 
-## 💻 أكواد الاستدعاء الجاهزة (Ready Code Snippets)
+## أمثلة برمجية
 
-### 📱 Flutter / Dart
+### Flutter / Dart
 ```dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
@@ -122,7 +122,7 @@ class SeerahService {
 }
 ```
 
-### 🌐 JavaScript / TypeScript
+### JavaScript / TypeScript
 ```typescript
 const SEERAH_BASE_URL = 'https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/AlSera_Alnabaoia';
 
@@ -137,7 +137,7 @@ getSeerahChapter('01_makka_w_wlada_alrasul.json')
   .then(lessons => console.log('Loaded lessons count:', lessons.length));
 ```
 
-### 🐍 Python
+### Python
 ```python
 import requests
 
@@ -157,20 +157,22 @@ print("Total lessons in migration chapter:", len(chapter))
 
 ---
 
-## 🗂️ فهرس الأبواب الزمنية (Chronological Chapters Index)
+## الأبواب
 
-| الباب (#) | اسم الملف (File) | العنوان بالعربية | English Title | عدد الدروس الفعلي |
+| الباب | الملف | العنوان | العنوان بالإنجليزية | عدد الدروس |
 |---|---|---|---|---|
-| 01 | `01_makka_w_wlada_alrasul.json` | مكة قبل البعثة والمولد والنشأة | Pre-Islamic Mecca, Birth & Upbringing | 8 دروس |
-| 02 | `02_alwahy_waldawa_fi_makka.json` | بدء الوحي والدعوة في مكة | Revelation & Meccan Call | 10 دروس |
-| 03 | `03_altamhid_lilhijra.json` | التمهيد للهجرة والبيعات | Preparations for Hijrah | 5 دروس |
-| 04 | `04_alhijra_wbina_almadina.json` | الهجرة وبناء المجتمع المدني | Migration & Establishing Medina | 8 دروس |
-| 05 | `05_tathbit_almujtama_waldifaa.json` | تثبيت المجتمع والدفاع عن الرسالة | Defending the Message & Battles | 9 دروس |
-| 06 | `06_ittisaa_aldawa_wfath_makka.json` | اتساع الدعوة وفتح مكة | Spread of Islam & Mecca Conquest | 8 دروس |
-| 07 | `07_hajjat_alwadaa_walwufud.json` | عام الوفود وحجة الوداع | Delegations & Farewell Pilgrimage | 6 دروس |
-| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | آخر حياة النبي ﷺ وأثر الرسالة | Final Days & Enduring Legacy | 5 دروس |
-| **المجموع** | **8 ملفات** | **مسار السيرة النبوية كاملاً** | **Complete Seerah Pathway** | **59 درساً** |
+| 01 | `01_makka_w_wlada_alrasul.json` | مكة قبل البعثة والمولد والنشأة | Pre-Islamic Mecca, Birth & Upbringing | 8 |
+| 02 | `02_alwahy_waldawa_fi_makka.json` | بدء الوحي والدعوة في مكة | Revelation & Meccan Call | 10 |
+| 03 | `03_altamhid_lilhijra.json` | التمهيد للهجرة والبيعات | Preparations for Hijrah | 5 |
+| 04 | `04_alhijra_wbina_almadina.json` | الهجرة وبناء المجتمع المدني | Migration & Establishing Medina | 8 |
+| 05 | `05_tathbit_almujtama_waldifaa.json` | تثبيت المجتمع والدفاع عن الرسالة | Defending the Message & Battles | 9 |
+| 06 | `06_ittisaa_aldawa_wfath_makka.json` | اتساع الدعوة وفتح مكة | Spread of Islam & Mecca Conquest | 8 |
+| 07 | `07_hajjat_alwadaa_walwufud.json` | عام الوفود وحجة الوداع | Delegations & Farewell Pilgrimage | 6 |
+| 08 | `08_akhir_hayat_alrasul_wathar_alrisala.json` | آخر حياة النبي ﷺ وأثر الرسالة | Final Days & Enduring Legacy | 5 |
+| **المجموع** | **8 ملفات** | | | **59** |
 
 ---
+
+## الترخيص
 
 هذا المحتوى مرخّص وفق رخصة CC BY-NC 4.0، باستثناء ما هو مذكور في ملف LICENSE (الخط، مواد الأطراف الأخرى، الهوية البصرية، الصور المجمّعة). التفاصيل في LICENSE وATTRIBUTION.md.

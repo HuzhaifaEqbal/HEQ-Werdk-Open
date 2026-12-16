@@ -4,9 +4,10 @@
 - `nawawi_40_complete.json`: ملف موحد للأحاديث 1–40.
 - `nawawi_40_batch_01.json` إلى `nawawi_40_batch_04.json`: أربع مصفوفات مستقلة، كل منها عشرة أحاديث.
 - ملفات `.md` المقابلة للدفعات تشرح النطاق والحقول.
+- لكل ملف من هذه الملفات نسخ مترجمة بالإنجليزية والألمانية والروسية (`.en.json` و`.de.json` و`.ru.json`).
 
 ## مخطط السجل
-كل عنصر JSON يحتوي المفاتيح التالية كما هي: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`.
+كل عنصر JSON يحتوي المفاتيح التالية كما هي: `hadithId`, `number`, `title`, `matn`, `primarySahabi`, `takhrij`, `authenticity`, `isnadChain`, `coreFiqhTopics`, `briefMeaning`, `pedagogicalPoints`. وفي الملفات المترجمة يُضاف المفتاح `matn_translation` بعد `matn`.
 
 عناصر `isnadChain` مرتبة من شيخ المصنف صعودًا إلى الصحابي، وبداخل كل راوٍ: `step`, `narratorId`, `name`, `role`, `generation`, `grade`, `deathYearHijri`, `city`. المعرّفات `narratorId` تربط عقد الرواة عند بناء رسم بياني؛ لا تعتمد على الاسم العربي وحده.
 
@@ -21,5 +22,6 @@
 
 ## مصادر المتون والتخريج
 - [مجموعة الأربعين النووية — Sunnah.com](https://sunnah.com/nawawi40)
-- [سنن ابن ماجه 3976، حديث «من حسن إسلام المرء»](https://hadithprophet.com/hadith-45294.html)
+- [سنن ابن ماجه 3976، حديث «من حسن إسلام المرء»](https://hadithprophet.com/hadith-45294.html) (الحديث 12)
+- ترجمات الأحاديث في `matn_translation`: منقولة بنصها من [HadeethEnc.com](https://hadeethenc.com)، ورابط كل حديث مذكور بعد ترجمته. نصوص الأحاديث لا تُترجم ترجمة آلية؛ وإذا لم تتوفر ترجمة في HadeethEnc بقي الرمز `[[hadith-translation:nawawi_40_NN]]`.
 - اعتمدت أسماء الكتب وأرقام الأحاديث الواردة في التخريج كما في النسخ الرقمية المشار إليها؛ أرقام الصفحات غير ثابتة بين الطبعات، لذلك لم تُستخدم.

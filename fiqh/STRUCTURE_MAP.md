@@ -1,55 +1,37 @@
-# 🗺️ خريطة وهيكل مسار الفقه والعبادات اليومية
-## (Fiqh Curriculum Structure Map & Interactive Node Registry)
+# خريطة مسار الفقه والعبادات اليومية
 
-> ### 📌 الوظائف والمهام الأساسية لهذا الملف (File Functions & Scope):
-> * **خريطة المجلدات والملفات الفقهية:** فهرسة العقد المكتملة (الطهارة، الصلاة بمستوييها، الصيام بمستوييه) والعقد المستقبلية (الزكاة والحج).
-> * **توثيق الدروس والـ Boss Level:** تصنيف ملفات الدروس المتناوبة (`01` إلى `05`) وملفات التحدي الملكي (`06`).
-> * **مخطط المنهج الشافعي المعتمد:** فهرس كل درس ومحتواه المعتمد وأدلته.
-> * **الفئة المستهدفة:** مهندسو الواجهة الخلفية، مطورو التطبيقات، ومهندسو المحتوى الفقهي.
+يصف هذا الملف مجلدات مسار الفقه وملفاته: بنية ملفات الدروس وملفات الاختبار الشامل (Boss Level)، والحقول المستخدمة، وقائمة كل درس وموضوعه وعدد خطواته.
 
----
+## المذهب
 
-## 📁 المسار الجذري
-```
-heq_werdk_backend/data/fiqh/
-```
+**المذهب الشافعي**، مع الإشارة إلى الخلاف الفقهي المعتبر داخل حقل `content` عند الحاجة.
 
----
-
-## ⚖️ المذهب المعتمد
-**المذهب الشافعي** — مع الإشارة للخلاف الفقهي المعتبر داخل حقل `content` عند الضرورة.
-
----
-
-## 🏗️ البنية العامة للمجلدات
+## بنية المجلدات
 
 ```
 fiqh/
-├── 01_Taharah/                 ← عقدة الطهارة (مكتملة ومحدثة تفاعلياً ✅)
-├── 02_Salah/                   ← عقدة الصلاة (مكتملة ومحدثة تفاعلياً ✅) #كلاود
-│   ├── level_1/                ← المستوى الأول (6 ملفات كاملة ✅)
-│   └── level_2/                ← المستوى الثاني (6 ملفات كاملة ✅)
-├── 03_Zakah/                   ← عقدة الزكاة (قيد التجهيز)
-├── 04_Sawm/                    ← عقدة الصيام (مكتملة ومحدثة تفاعلياً بمستوييها ✅) #جيميني
-│   ├── (المستوى الأول)         ← 6 ملفات كاملة (01→05 + Boss) ✅
-│   └── level_2/                ← المستوى الثاني (6 ملفات كاملة + ملحق إثرائي) ✅
-├── 05_Hajj/                    ← عقدة الحج والعمرة (قيد التوليد)
-├── AGENT_HANDOFF_GUIDE.md      ← وثيقة تسليم واستكمال العمل للوكلاء الذكياء 📜
+├── 01_Taharah/                 ← الطهارة (6 ملفات)
+├── 02_Salah/                   ← الصلاة
+│   ├── level_1/                ← المستوى الأول (6 ملفات)
+│   └── level_2/                ← المستوى الثاني (6 ملفات)
+├── 03_Zakah/                   ← الزكاة (6 ملفات، بالعربية فقط، غير مسجلة في manifest.json)
+├── 04_Sawm/                    ← الصيام
+│   ├── level_1/                ← المستوى الأول (6 ملفات)
+│   └── level_2/                ← المستوى الثاني (6 ملفات + ملحق إثرائي)
+├── 05_Hajj/                    ← الحج والعمرة (6 ملفات، بالعربية فقط، غير مسجلة في manifest.json)
+├── manifest.json
 └── STRUCTURE_MAP.md
 ```
 
 كل مجلد يحتوي على:
-- `01_*.json` → `05_*.json` : دروس Micro-learning تفاعلية
-- `06_boss_level_*.json` : اختبار ملكي شامل للعقدة
+- `01_*.json` إلى `05_*.json`: دروس تفاعلية قصيرة
+- `06_boss_level_*.json`: اختبار شامل للعقدة
 
-> ⚠️ **ملاحظة:** عدد ملفات الدروس قد يختلف بين العقدات حسب حجم المادة العلمية.
-> عقدة الطهارة مثلاً: 5 دروس + boss واحد = 6 ملفات.
+> **ملاحظة:** قد يختلف عدد ملفات الدروس بين العقد حسب حجم المادة العلمية. عقدة الطهارة مثلاً: 5 دروس + اختبار شامل واحد = 6 ملفات.
 
----
+## هيكل ملفات الدروس (01 إلى 05)
 
-## 📐 هيكل ملفات الدروس (01 → 05)
-
-> **نمط Micro-learning تفاعلي** — كل ملف = خطوات بالتناوب الإلزامي بين بطاقة شرح (`concept`) موثقة وبطاقة سؤال (`question`) بأحد الأنواع التفاعلية الأربعة.
+كل ملف درس كائن (`Object`) فيه مفتاح `steps`، وهو مصفوفة من الخطوات تتناوب فيها بطاقات الشرح الموثقة (`concept`) وبطاقات الأسئلة (`question`).
 
 ### 1. بطاقة الشرح الموثقة (Concept)
 ```json
@@ -68,9 +50,9 @@ fiqh/
 }
 ```
 
-### 2. أنواع بطاقات الأسئلة التفاعلية (Question Types)
+### 2. أنواع بطاقات الأسئلة
 
-#### أ) الخيارات المتعددة (Multiple Choice)
+#### أ) الاختيار من متعدد (Multiple Choice)
 ```json
 {
   "type": "question",
@@ -84,7 +66,7 @@ fiqh/
 ```
 
 #### ب) ملء الفراغات (Fill in the Blanks)
-يُطلب من المستخدم سحب الكلمات وإسقاطها في الفراغات (يُمثل الفراغ بـ `___`).
+يسحب المستخدم الكلمات ويضعها في الفراغات (يُمثَّل الفراغ بـ `___`).
 ```json
 {
   "type": "question",
@@ -96,8 +78,8 @@ fiqh/
 }
 ```
 
-#### ج) الكلمات المبعثرة / الترتيب (Scrambled Words / Ordering)
-يُطلب من المستخدم ترتيب الأفعال أو الخطوات فقهياً بشكل منطقي وصحيح.
+#### ج) الترتيب (Scrambled Words / Ordering)
+يرتب المستخدم الأفعال أو الخطوات ترتيباً فقهياً صحيحاً.
 ```json
 {
   "type": "question",
@@ -112,8 +94,8 @@ fiqh/
 }
 ```
 
-#### د) قصة أو سيناريو واقعي (Scenario Based)
-قصة قصيرة تضع المستخدم في موقف عملي فقهي ثم تطرح سؤالاً استنتاجياً.
+#### د) السيناريو (Scenario Based)
+قصة قصيرة تضع المستخدم في موقف فقهي عملي، ثم سؤال استنتاجي.
 ```json
 {
   "type": "question",
@@ -131,34 +113,46 @@ fiqh/
 }
 ```
 
----
+#### هـ) المطابقة (Matching)
+يصل المستخدم بين عناصر عمودين. يُستعمل هذا النوع في دروس الصلاة والزكاة والحج.
+```json
+{
+  "type": "question",
+  "question_type": "matching",
+  "question_text": "صل كل ... بحكمه ...",
+  "pairs": [
+    { "item": "النص الأيسر", "match": "النص الأيمن المطابق" }
+  ],
+  "explanation": "..."
+}
+```
+في ملفات الاختبار الشامل يُكتب هذا النوع بـ `"type": "matching"` مباشرة (بدون `question_type`).
 
-### جدول الحقول الشامل:
+### جدول الحقول
 
 | الحقل | النوع | خاص بـ | الوصف |
 |-------|-------|--------|-------|
-| `steps` | `Array` | الملف ككل | مصفوفة الخطوات التناوبية في الدرس |
+| `steps` | `Array` | الملف ككل | مصفوفة الخطوات المتناوبة في الدرس |
 | `type` | `"concept"` أو `"question"` | كلاهما | نوع الخطوة |
 | `title` | `String` | concept | عنوان بطاقة الشرح |
-| `content` | `String` | concept | الشرح الفقهي الدقيق (شافعي مع ذكر الخلاف إن وجد) |
+| `content` | `String` | concept | الشرح الفقهي (على المذهب الشافعي مع ذكر الخلاف إن وجد) |
 | `example` | `String` | concept | مثال فقهي تطبيقي أو حالة واقعية |
-| `image_url` | `String (URL/Token)` | concept / question | وسم صورة الـ CDN التوضيحية بصيغة `{{CDN_IMAGE_*}}` |
-| `sources` | `Array[Object]` | concept | قائمة المراجع الفقهية الموثقة `[{"book": "...", "link": "..."}]` |
-| `question_type` | `String` | question | أحد الأنواع: `multiple_choice` / `fill_in_the_blanks` / `scrambled_words` / `scenario_based` |
-| `question_text` | `String` | question | نص السؤال أو المطلوب في التحدي |
-| `scenario_text` | `String` | scenario_based | نص القصة أو الموقف العملي الفقهي |
-| `options` | `Array[String]` | multiple_choice / scenario_based | قائمة الخيارات المتاحة للمستخدم |
-| `correct_answer_index` | `Number (0..n)` | multiple_choice / scenario_based | فهرس الإجابة الصحيحة ضمن مصفوفة الخيارات |
-| `correct_words` | `Array[String]` | fill_in_the_blanks | الكلمات الصحيحة التي تسقط في الفراغات الممثلة بـ `___` بالترتيب |
-| `distractors` | `Array[String]` | fill_in_the_blanks | كلمات التمويه الإضافية غير الصحيحة |
-| `correct_order` | `Array[String]` | scrambled_words | الترتيب الصحيح للخطوات أو الكلمات المبعثرة |
-| `explanation` | `String` | question | الشرح الفقهي التوضيحي المفصل لسبب صحة الإجابة |
+| `image_url` | `String` | concept / question | رابط صورة توضيحية على الـ CDN، أو عنصر نائب بصيغة `{{CDN_IMAGE_*}}` حيث لم تُضَف الصورة بعد |
+| `sources` | `Array[Object]` | concept | قائمة المراجع الفقهية `[{"book": "...", "link": "..."}]` |
+| `question_type` | `String` | question | أحد الأنواع: `multiple_choice` / `fill_in_the_blanks` / `scrambled_words` / `scenario_based` / `matching` |
+| `question_text` | `String` | question | نص السؤال أو المطلوب |
+| `scenario_text` | `String` | scenario_based | نص القصة أو الموقف العملي |
+| `options` | `Array[String]` | multiple_choice / scenario_based | الخيارات المعروضة على المستخدم |
+| `correct_answer_index` | `Number (0..n)` | multiple_choice / scenario_based | رقم الإجابة الصحيحة في مصفوفة الخيارات |
+| `correct_words` | `Array[String]` | fill_in_the_blanks | الكلمات الصحيحة للفراغات `___` بالترتيب |
+| `distractors` | `Array[String]` | fill_in_the_blanks | كلمات تمويه غير صحيحة |
+| `correct_order` | `Array[String]` | scrambled_words | الترتيب الصحيح للخطوات |
+| `pairs` | `Array[Object]` | matching | أزواج المطابقة `[{"item": "...", "match": "..."}]` |
+| `explanation` | `String` | question | شرح سبب صحة الإجابة |
 
----
+## هيكل ملفات الاختبار الشامل (Boss Level)
 
-## 📐 هيكل ملفات Boss Level
-
-> **اختبار ملكي شامل** — يغطي جميع دروس العقدة — يُقرأ كـ `Array` مباشر بدون كائن رئيسي.
+يغطي الاختبار جميع دروس العقدة، ويُقرأ مصفوفةً (`Array`) مباشرة بدون كائن رئيسي.
 
 ```json
 [
@@ -174,133 +168,111 @@ fiqh/
 ]
 ```
 
-> ⚠️ **تنبيه للمطور:**
-> - ملفات الدروس (01→05): تُقرأ كـ `Object` له مفتاح `steps`
-> - ملفات Boss: تُقرأ كـ `Array` مباشر — لا يوجد object رئيسي
+في ملفات الاختبار الشامل كلها، قيمة image_url حالياً عنصر نائب بصيغة {{CDN_IMAGE_*}} وليست رابط صورة.
 
----
+> **للمطور:**
+> - ملفات الدروس (01 إلى 05): كائن (`Object`) بمفتاح `steps`
+> - ملفات الاختبار الشامل: مصفوفة (`Array`) مباشرة بدون كائن رئيسي
 
-## 📚 قائمة الملفات الكاملة
+## قائمة الملفات
 
-### 📂 01 — عقدة الطهارة ✅ مكتملة ومحدثة تفاعلياً 100%
+### 01: الطهارة
 
-| الملف | الموضوع | Steps | التنويع التفاعلي | النوع |
-|-------|---------|-------|------------------|-------|
-| `01_water_and_purity.json` | أنواع المياه وأحكام النجاسات والاستنجاء | 10 | Multiple Choice + Scenario + Fill in Blanks + Scrambled + توثيق | Micro-learning |
-| `02_wudu_fard_and_sunnah.json` | فرائض الوضوء الستة وسننه | 10 | Multiple Choice + Scenario + Fill in Blanks + Scrambled + توثيق | Micro-learning |
-| `03_nullifiers_of_wudu.json` | نواقض الوضوء الأربعة | 8 | Multiple Choice + Scenario + Fill in Blanks + Scrambled + توثيق | Micro-learning |
-| `04_ghusl_and_major_purification.json` | موجبات الغسل وأركانه وسننه | 6 | Scenario + Fill in Blanks + Scrambled + توثيق | Micro-learning |
-| `05_tayammum_and_wiping.json` | المسح على الخفين والتيمم | 6 | Scenario + Fill in Blanks + Scrambled + توثيق | Micro-learning |
-| `06_boss_level_taharah.json` | 🏆 الاختبار الملكي — عقدة الطهارة | 5 أسئلة | Multiple Choice شامل مع صور CDN | Boss Level |
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_water_and_purity.json` | أنواع المياه وأحكام النجاسات والاستنجاء | 10 | Multiple Choice + Scenario + Fill in Blanks + Scrambled + توثيق | درس |
+| `02_wudu_fard_and_sunnah.json` | فرائض الوضوء الستة وسننه | 10 | Multiple Choice + Scenario + Fill in Blanks + Scrambled + توثيق | درس |
+| `03_nullifiers_of_wudu.json` | نواقض الوضوء الأربعة | 8 | Multiple Choice + Scenario + Fill in Blanks + Scrambled + توثيق | درس |
+| `04_ghusl_and_major_purification.json` | موجبات الغسل وأركانه وسننه | 6 | Scenario + Fill in Blanks + Scrambled + توثيق | درس |
+| `05_tayammum_and_wiping.json` | المسح على الخفين والتيمم | 6 | Scenario + Fill in Blanks + Scrambled + توثيق | درس |
+| `06_boss_level_taharah.json` | الاختبار الشامل: الطهارة | 5 أسئلة | Multiple Choice | Boss Level |
 
----
+### 02: الصلاة (المستوى الأول)
 
-### 📂 02 — عقدة الصلاة ✅ مكتملة ومحدثة تفاعلياً 100% #كلاود
+المسار: `fiqh/02_Salah/level_1/`
 
-> **ملاحظة بنيوية:** عقدة الصلاة تحتوي على مجلد فرعي `level_1/` لأن المحتوى مقسم إلى مستويات.
-> المسار: `fiqh/02_Salah/level_1/`
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_prayer_times_and_adhan.json` | مواقيت الصلوات الخمس وأحكام الأذان والإقامة والقضاء | 11 | Multiple Choice + توثيق | درس |
+| `02_conditions_of_prayer.json` | شروط صحة الصلاة (ستر العورة، طهارة الخبث، القبلة، دخول الوقت) | 11 | Multiple Choice + توثيق | درس |
+| `03_pillars_and_sunnahs.json` | أركان الصلاة وسننها (القيام، النية، التكبير، الفاتحة، الركوع، السجود، الترتيب) | 12 | Multiple Choice + Matching + توثيق | درس |
+| `04_abd_hayat_and_sujood.json` | سنن الأبعاض (التشهد الأول، القنوت) وسنن الهيئات وأحكام سجود السهو | 12 | Multiple Choice + Matching + توثيق | درس |
+| `05_nullifiers_and_disliked_acts.json` | مبطلات الصلاة ومكروهاتها ومستحبات الخشوع ومكفرات الذنوب | 13 | Multiple Choice + Matching + توثيق | درس |
+| `06_boss_level_salah.json` | الاختبار الشامل: الصلاة (المستوى الأول) | 10 أسئلة | Multiple Choice + Matching | Boss Level |
 
-| الملف | الموضوع | Steps | التنويع التفاعلي | النوع |
-|-------|---------|-------|------------------|-------|
-| `01_prayer_times_and_adhan.json` | مواقيت الصلوات الخمس وأحكام الأذان والإقامة والقضاء | 11 | Multiple Choice + توثيق | Micro-learning |
-| `02_conditions_of_prayer.json` | شروط صحة الصلاة (ستر العورة، طهارة الخبث، القبلة، دخول الوقت) | 11 | Multiple Choice + توثيق | Micro-learning |
-| `03_pillars_and_sunnahs.json` | أركان الصلاة وسننها (القيام، النية، التكبير، الفاتحة، الركوع، السجود، الترتيب) | 12 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `04_abd_hayat_and_sujood.json` | سنن الأبعاض (التشهد الأول، القنوت) وسنن الهيئات وأحكام سجود السهو | 12 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `05_nullifiers_and_disliked_acts.json` | مبطلات الصلاة ومكروهاتها ومستحبات الخشوع ومكفرات الذنوب | 13 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `06_boss_level_salah.json` | 🏆 الامتحان الملكي الشامل — عقدة الصلاة (المستوى الأول) | 10 أسئلة | Multiple Choice + Matching شامل مع صور CDN | Boss Level |
+أسئلة المطابقة (`matching`) في هذا المستوى: 4 في الدروس و1 في الاختبار الشامل، والباقي اختيار من متعدد.
 
-#### أنواع الأسئلة المستخدمة في عقدة الصلاة:
+### 02: الصلاة (المستوى الثاني)
 
-| النوع | الوصف | عدد الاستخدامات |
-|-------|-------|----------------|
-| `multiple_choice` | خيارات متعددة كلاسيكية | الأغلبية |
-| `matching` | مطابقة/توصيل بين عمودين (`pairs`) | 5 أسئلة في الدروس + 1 في Boss |
+المسار: `fiqh/02_Salah/level_2/`. يغطي موضوعات الصلاة المتقدمة: الجماعة، والمسافر، والجمعة، والصلوات الخاصة، وسجود السهو والتلاوة والشكر.
 
-> ⚠️ **ملاحظة للمطور:** نوع `matching` غير مذكور في `GEMINI_DATA_STRUCTURING_GUIDE.md` الأصلي لكنه مُستخدم في البيانات الخام. الهيكل:
-> ```json
-> {
->   "type": "question",
->   "question_type": "matching",
->   "question_text": "صل كل ... بحكمه ...",
->   "pairs": [
->     { "item": "النص الأيسر", "match": "النص الأيمن المطابق" }
->   ],
->   "explanation": "..."
-> }
-> ```
-> في ملف Boss Level، الـ `matching` يستخدم `"type": "matching"` مباشرة (بدون `question_type`).
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_congregational_prayer_and_imamate.json` | صلاة الجماعة وشروط صحة الاقتداء والإمامة | 8 | Multiple Choice + Matching + توثيق | درس |
+| `02_traveler_prayer.json` | صلاة المسافر (القصر والجمع وشروطهما وجمع المطر) | 8 | Multiple Choice + Matching + توثيق | درس |
+| `03_friday_prayer.json` | صلاة الجمعة (شروطها، أركان الخطبتين، إدراك المسبوق) | 8 | Multiple Choice + Matching + توثيق | درس |
+| `04_special_prayers_and_funerals.json` | صلاة العيدين والكسوف والاستسقاء والجنازة | 8 | Multiple Choice + Matching + توثيق | درس |
+| `05_prostrations_sahw_tilawah_shukr.json` | أحكام سجود السهو وأسبابه، وسجود التلاوة، وسجود الشكر | 6 | Multiple Choice + Matching + توثيق | درس |
+| `06_boss_level_salah_l2.json` | الاختبار الشامل: الصلاة (المستوى الثاني) | 10 أسئلة | Multiple Choice + Matching | Boss Level |
 
-#### التحويلات التي أُجريت على البيانات الخام:
+### 03: الزكاة
 
-| التحويل | التفاصيل |
-|---------|----------|
-| `fill_in_the_blank` → `multiple_choice` | الأسئلة الأصلية استخدمت `options` + `correct_answer_index` (بنية MC فعلياً) |
-| `concept_illustration` → `concept` | تم تحويلها لبطاقات شرح عادية مع إضافة `sources` و `image_url` |
-| إضافة `sources` | أُضيفت مراجع شافعية موثقة لكل بطاقة concept (متن أبي شجاع، فتح القريب، كفاية الأخيار، منهاج الطالبين) |
-| إضافة `image_url` | أُضيفت وسوم CDN بصيغة `{{CDN_IMAGE_SALAH_*}}` |
+المسار: `fiqh/03_Zakah/`. الملفات بالعربية فقط وغير مسجلة في `manifest.json` حالياً.
 
----
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_zakat_conditions_and_eligible_wealth.json` | شروط وجوب الزكاة والأموال التي تجب فيها وزكاة الأنعام | 6 | Multiple Choice + Matching + توثيق | درس |
+| `02_zakat_trade_goods_minerals_and_co_ownership.json` | زكاة عروض التجارة والركاز والمعدن وأحكام الخلطة | 6 | Multiple Choice + Matching + توثيق | درس |
+| `03_zakat_nisab_and_rates.json` | أنصبة النقدين والزروع والثمار والأنعام | 6 | Multiple Choice + Matching + توثيق | درس |
+| `04_zakat_al_fitr.json` | زكاة الفطر: شروطها ومقدارها وأوقات إخراجها | 6 | Multiple Choice + Matching + توثيق | درس |
+| `05_zakat_recipients_and_etiquettes.json` | مصارف الزكاة الثمانية وشروط توزيعها وآداب إخراجها | 6 | Multiple Choice + Matching + توثيق | درس |
+| `06_boss_level_zakat.json` | الاختبار الشامل: الزكاة | 10 أسئلة | Multiple Choice + Matching | Boss Level |
 
-### 📂 02 — عقدة الصلاة (المستوى الثاني) ✅ مكتملة ومحدثة تفاعلياً 100% #كلاود
+### 04: الصيام (المستوى الأول)
 
-> **المسار:** `fiqh/02_Salah/level_2/`
-> يغطي المستوى الثاني موضوعات الصلاة المتقدمة (الجماعة، المسافر، الجمعة، الصلوات الخاصة، وسجود السهو والتلاوة والشكر).
+المسار: `fiqh/04_Sawm/level_1/`. يغطي أساسيات الصوم وشروطه وأركانه ومبطلاته في المذهب الشافعي.
 
-| الملف | الموضوع | Steps | التنويع التفاعلي | النوع |
-|-------|---------|-------|------------------|-------|
-| `01_congregational_prayer_and_imamate.json` | صلاة الجماعة وشروط صحة الاقتداء والإمامة | 8 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `02_traveler_prayer.json` | صلاة المسافر (القصر والجمع وشروطهما وجمع المطر) | 8 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `03_friday_prayer.json` | صلاة الجمعة (شروطها، أركان الخطبتين، إدراك المسبوق) | 8 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `04_special_prayers_and_funerals.json` | صلاة العيدين والكسوف والاستسقاء والجنازة | 8 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `05_prostrations_sahw_tilawah_shukr.json` | أحكام سجود السهو وأسبابه، وسجود التلاوة، وسجود الشكر | 6 | Multiple Choice + Matching + توثيق | Micro-learning |
-| `06_boss_level_salah_l2.json` | 🏆 الامتحان الملكي الشامل — عقدة الصلاة (المستوى الثاني) | 10 أسئلة | Multiple Choice + Matching شامل مع صور CDN | Boss Level |
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_fasting_definition_and_conditions.json` | تعريف الصيام وحكمه وشروط وجوبه وصحته وصوم الصبي | 8 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `02_moon_sighting_and_laylat_al_qadr.json` | ثبوت شهر رمضان ورؤية المنفرد ويوم الشك وليلة القدر | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `03_fasting_intention_and_abstinence.json` | أركان الصوم (النية وتبييتها، وصوم النفل، والإمساك) | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `04_fasting_sunnahs_and_etiquette.json` | سنن الصيام (السحور، تعجيل الفطر، كف اللسان، الجود) | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `05_fasting_invalidators_and_disliked_acts.json` | مبطلات الصوم (المنافذ المفتوحة، القيء، الجماع) ومكروهاته | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `06_boss_level_sawm.json` | الاختبار الشامل: الصيام (المستوى الأول) | 10 أسئلة | Multiple Choice + Scenario | Boss Level |
 
-#### التحويلات التي أُجريت على البيانات الخام (المستوى الثاني):
+### 04: الصيام (المستوى الثاني)
 
-| التحويل | التفاصيل |
-|---------|----------|
-| `fill_in_the_blank` → `multiple_choice` | الأسئلة الأصلية استخدمت `options` + `correct_answer_index` (بنية MC فعلياً) |
-| إضافة `sources` | مراجع شافعية موثقة بصيغة `{"book": "...", "link": "..."}` |
-| إضافة `image_url` | وسوم CDN بصيغة `{{CDN_IMAGE_SALAH_*}}` |
+المسار: `fiqh/04_Sawm/level_2/`. يغطي المسائل المتقدمة: الأعذار، والكفارة الكبرى، وصوم التطوع والمحرم، والاعتكاف، والنذور.
 
----
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_fasting_excuses_and_redemption.json` | الأعذار المبيحة للفطر والقضاء والفدية (المرض، السفر، الحامل والمرضع، الهرم) | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `02_fasting_expiation_and_holding_time.json` | الكفارة الكبرى (موجباتها، ترتيب خصالها) والإمساك لحرمة الوقت | 6 | Multiple Choice + Scrambled + Scenario + توثيق | درس |
+| `03_fasting_voluntary_and_prohibited_days.json` | صوم التطوع والأيام المحرمة والمكروهة وصوم النصف الثاني من شعبان | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `04_fasting_i'tikaf_sunnah_and_invalidators.json` | أحكام الاعتكاف، أركانه، مبطلاته، وما يعفى عنه، ومستحباته ومكروهاته | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `05_fasting_vows_and_continuity_rules.json` | أحكام النذر المطلق والمشروط، انقطاع التتابع بالعذر وبغيره، واشتراط الصوم | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | درس |
+| `06_boss_level_sawm_l2.json` | الاختبار الشامل: الصيام (المستوى الثاني) | 10 أسئلة | Multiple Choice موثق | Boss Level |
+| `fasting_enrichment_misconceptions.json` | ملحق إثرائي: مفاهيم خاطئة ومستحبات في الصوم | 19 بطاقة | 3 فئات (ليست مفطرة، مفطرة أو مكروهة، أهم السنن) | ملحق |
 
-### 📂 04 — عقدة الصيام (المستوى الأول) ✅ مكتملة ومحدثة تفاعلياً 100% #جيميني
+بنية الملحق الإثرائي مختلفة: كائن فيه `enrichment_id` و`enrichment_title` و`categories`، وكل فئة فيها `category_id` و`category_title` و`cards`.
 
-> **المسار:** `fiqh/04_Sawm/`
-> يغطي المستوى الأول أساسيات وشروط وأركان ومبطلات الصوم في المذهب الشافعي.
+### 05: الحج والعمرة
 
-| الملف | الموضوع | Steps | التنويع التفاعلي | النوع |
-|-------|---------|-------|------------------|-------|
-| `01_fasting_definition_and_conditions.json` | تعريف الصيام وحكمه وشروط وجوبه وصحته وصوم الصبي | 8 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `02_moon_sighting_and_laylat_al_qadr.json` | ثبوت شهر رمضان ورؤية المنفرد ويوم الشك وليلة القدر | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `03_fasting_intention_and_abstinence.json` | أركان الصوم (النية وتبييتها، وصوم النفل، والإمساك) | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `04_fasting_sunnahs_and_etiquette.json` | سنن الصيام (السحور، تعجيل الفطر، كف اللسان، الجود) | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `05_fasting_invalidators_and_disliked_acts.json` | مبطلات الصوم (المنافذ المفتوحة، القيء، الجماع) ومكروهاته | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `06_boss_level_sawm.json` | 🏆 الامتحان الملكي الشامل — عقدة الصيام (المستوى الأول) | 10 أسئلة | Multiple Choice + Scenario شامل مع صور CDN | Boss Level |
+المسار: `fiqh/05_Hajj/`. الملفات بالعربية فقط وغير مسجلة في `manifest.json` حالياً.
 
----
+| الملف | الموضوع | الخطوات | أنواع الأسئلة | النوع |
+|-------|---------|---------|---------------|-------|
+| `01_hajj_conditions_and_pillars.json` | شروط وجوب الحج والعمرة وأركانهما | 6 | Multiple Choice + Matching + توثيق | درس |
+| `02_hajj_miqats_and_duties.json` | المواقيت الزمانية والمكانية وواجبات الحج ورمي الجمار والمبيت بمنى | 6 | Multiple Choice + Matching + توثيق | درس |
+| `03_hajj_prohibitions_and_penalties.json` | محظورات الإحرام وفدية الأذى | 6 | Multiple Choice + Matching + توثيق | درس |
+| `04_hajj_fidyah_and_missed_or_blocked.json` | الدماء الواجبة في النسك وأحكام الفوات والإحصار | 6 | Multiple Choice + Matching + توثيق | درس |
+| `05_hajj_udhiyah_aqiqah_and_visitation.json` | الأضحية والعقيقة وزيارة المدينة المنورة والمسجد النبوي | 6 | Multiple Choice + Matching + توثيق | درس |
+| `06_boss_level_hajj.json` | الاختبار الشامل: الحج والعمرة | 10 أسئلة | Multiple Choice + Matching | Boss Level |
 
-### 📂 04 — عقدة الصيام (المستوى الثاني) ✅ مكتملة ومحدثة تفاعلياً 100% #جيميني
+## القراءة في الكود (Dart)
 
-> **المسار:** `fiqh/04_Sawm/level_2/`
-> يغطي المستوى الثاني المسائل المتقدمة: الأعذار، الكفارة الكبرى، صوم التطوع والمحرم، الاعتكاف، والنذور.
-
-| الملف | الموضوع | Steps | التنويع التفاعلي | النوع |
-|-------|---------|-------|------------------|-------|
-| `01_fasting_excuses_and_redemption.json` | الأعذار المبيحة للفطر والقضاء والفدية (المرض، السفر، الحامل والمرضع، الهرم) | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `02_fasting_expiation_and_holding_time.json` | الكفارة الكبرى (موجباتها، ترتيب خصالها) والإمساك لحرمة الوقت | 6 | Multiple Choice + Scrambled + Scenario + توثيق | Micro-learning |
-| `03_fasting_voluntary_and_prohibited_days.json` | صوم التطوع والأيام المحرمة والمكروهة وصوم النصف الثاني من شعبان | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `04_fasting_i'tikaf_sunnah_and_invalidators.json` | أحكام الاعتكاف، أركانه، مبطلاته، وما يعفى عنه، ومستحباته ومكروهاته | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `05_fasting_vows_and_continuity_rules.json` | أحكام النذر المطلق والمشروط، انقطاع التتابع بالعذر وبغيره، واشتراط الصوم | 6 | Multiple Choice + Fill in Blanks + Scenario + توثيق | Micro-learning |
-| `06_boss_level_sawm_l2.json` | 🏆 الامتحان الملكي الشامل — عقدة الصيام (المستوى الثاني) | 10 أسئلة | Multiple Choice شامل وموثق مع صور CDN | Boss Level |
-| `fasting_enrichment_misconceptions.json` | 💎 الملحق الإثرائي: مفاهيم خاطئة ومستحبات في الصوم (21 بطاقة نوعية) | 21 بطاقة | 3 فئات (ليست مفطرة، مفطرة/مكروهة، أهم السنن) | إثرائي |
-
----
-
-## ⚙️ كيفية القراءة في الكود (Dart)
-
-### قراءة درس عادي مع التعامل مع الأنواع التفاعلية الأربعة:
+### قراءة درس عادي مع أنواع الأسئلة:
 ```dart
 // lib/services/fiqh_service.dart
 import 'dart:convert';
@@ -359,7 +331,7 @@ for (var step in steps) {
 }
 ```
 
-### قراءة Boss Level:
+### قراءة الاختبار الشامل:
 ```dart
 final jsonStr = await rootBundle.loadString('data/fiqh/01_Taharah/06_boss_level_taharah.json');
 final questions = jsonDecode(jsonStr) as List; // Array مباشر
@@ -374,49 +346,28 @@ for (var q in questions) {
 }
 ```
 
----
-
-## 📊 إحصائيات المسار (الحالية)
+## الإحصاءات
 
 | الإحصاء | القيمة |
-|---------|-------|
-| العقدات الكاملة والمحدثة | 3 من 5 (الطهارة ✅، الصلاة ✅ مستويين، الصيام ✅ مستويين + إثرائي) |
-| إجمالي الملفات الحالية | 31 ملف (6 طهارة + 6 صلاة L1 + 6 صلاة L2 + 6 صيام L1 + 7 صيام L2) |
-| إجمالي Steps الحالية | ~201 step + 21 بطاقة إثرائية |
-| أنواع الأسئلة المفعلة | 5 أنواع (Multiple Choice, Fill in Blanks, Scrambled, Scenario, Matching) |
-| أسئلة Boss الحالية | 45 سؤال (5 طهارة + 10 صلاة L1 + 10 صلاة L2 + 10 صيام L1 + 10 صيام L2) ✅ |
-| المذهب المعتمد | الشافعي |
+|---------|--------|
+| العقد المسجلة في `manifest.json` | 5 (الطهارة، الصلاة بمستوييها، الصيام بمستوييه) |
+| الملفات المسجلة في `manifest.json` | 31 ملفاً (6 طهارة + 6 صلاة م1 + 6 صلاة م2 + 6 صيام م1 + 7 صيام م2) |
+| خطوات الدروس في هذه الملفات | 199 خطوة + 19 بطاقة إثرائية |
+| أسئلة الاختبارات الشاملة في هذه الملفات | 45 سؤالاً (5 طهارة + 10 صلاة م1 + 10 صلاة م2 + 10 صيام م1 + 10 صيام م2) |
+| ملفات إضافية بالعربية فقط | 12 ملفاً (6 زكاة + 6 حج)، فيها 60 خطوة و20 سؤالاً شاملاً |
+| أنواع الأسئلة | 5 (Multiple Choice, Fill in Blanks, Scrambled, Scenario, Matching) |
+| المذهب | الشافعي |
 
----
+## المصادر
 
-## ⚠️ ملاحظات مهمة للمطور
+تستشهد بطاقات الشرح بكتب الشافعية، وأكثرها وروداً: متن أبي شجاع (غاية الاختصار)، وكفاية الأخيار، ومنهاج الطالبين للنووي، وفتح القريب المجيب. كل مرجع في حقل `sources` معه رابطه في المكتبة الشاملة.
 
-> **1. الهيكل التفاعلي الجديد:**
-> تم تطبيق الدليل الصارم `GEMINI_DATA_STRUCTURING_GUIDE.md` بإلزامية إضافة المراجع `sources` لكل بطاقة مفهوم، وإدراج صور الـ CDN، مع التنويع الكامل بين الأسئلة التفاعلية الأربعة بدلاً من الاقتصار على الخيارات المتعددة.
+## ملاحظات
 
-> **2. البيانات الدينية حساسة جداً:**
-> كل الأحكام مبنية على المذهب الشافعي. أي تعديل يستوجب مراجعة متخصص فقهي. الخلافات المذهبية مُشار إليها صراحةً في حقل `content` بعلامة [ملاحظة].
+1. **البيانات دينية:** كل الأحكام على المذهب الشافعي، وأي تعديل يحتاج إلى مراجعة متخصص في الفقه. ويُذكر الخلاف المذهبي، حيث وُجد، في حقل `content`.
+2. **نوعا الملفات:** الدروس (01 إلى 05) بصيغة `{ "steps": [...] }`، والاختبار الشامل بصيغة `[...]` مباشرة.
+3. **الترتيب تراكمي:** كل عقدة تبني على ما قبلها، فالطهارة أساس الصلاة. لا تغيّر الترتيب.
 
-> **3. الفرق بين نوعي الملفات:**
-> دروس (01→05): `{ "steps": [...] }` ← Object بمفتاح steps
-> Boss Level: `[...]` ← Array مباشر بدون Object رئيسي
+## ملفات ذات صلة
 
-> **4. الترتيب التعليمي تراكمي:**
-> كل عقدة تبني على ما قبلها. الطهارة أساس الصلاة، لا تغيّر الترتيب.
-
----
-
-## 🔗 ملفات مرجعية أخرى في المشروع
-
-| الملف | الموضوع |
-|-------|---------|
-| `GEMINI_DATA_STRUCTURING_GUIDE.md` | دليل الذكاء الاصطناعي لإعادة هيكلة البيانات الفقهية (النسخة المحدثة) |
-| `heq_werdk_backend/data/fiqh/FIQH_MEDIA_INJECTION_GUIDE.md` | دليل الذكاء الاصطناعي لحقن الوسائط (الصور والصوتيات الحية) |
-| `data/tajweed/STRUCTURE_MAP.md` | خريطة مسار التجويد |
-| `FIQH_CONTENT_PROMPT.md` | برومتات توليد المحتوى |
-| `MASCOT_ANIMATIONS_GUIDE.md` | دليل تميمة التطبيق |
-| `DESIGN_3D_GUIDE.md` | دليل الأصول ثلاثية الأبعاد |
-
----
-
-*آخر تحديث: سبتمبر 2026 — HEQ Werdk Content Team | عقدة الصلاة: #كلاود (Claude)*
+- [خريطة مسار التجويد](../tajweed/STRUCTURE_MAP.md)
