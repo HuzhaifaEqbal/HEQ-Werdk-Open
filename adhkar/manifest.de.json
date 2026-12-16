@@ -1,0 +1,148 @@
+{
+  "pack_id": "adhkar_and_asma",
+  "project": "HEQ-Werdk-Open",
+  "version": "1.0.0",
+  "language": "de",
+  "generated_by": "Agent 1 — Adhkar & Asma Specialist (Gemini 4 Neon)",
+  "generated_at": "2026-12-16T13:40:02Z",
+  "title": "Adhkar, Duas & Asma ul Husna Datenpaket — HEQ-Werdk-Open",
+  "description": "Offenes, authentisches mehrsprachiges islamisches Datenpaket (Arabisch, Englisch, Deutsch, Russisch) mit Morgen-, Abend-, Schlaf- & Aufwach- sowie Nachgebets-Adhkar, Koran- & Propheten-Bittgebeten und den 99 Schönsten Namen Allahs.",
+  "languages": [
+    "ar",
+    "en",
+    "de",
+    "ru"
+  ],
+  "dataset_count": 6,
+  "total_records_per_language": 222,
+  "total_json_files": 28,
+  "datasets": [
+    {
+      "id": "adhkar_morning",
+      "title": "Morgen-Adhkar (Morgengedenken)",
+      "file": "adhkar_morning.de.json",
+      "record_count": 25,
+      "size_bytes": 28390,
+      "all_languages": {
+        "ar": "adhkar_morning.json",
+        "en": "adhkar_morning.en.json",
+        "de": "adhkar_morning.de.json",
+        "ru": "adhkar_morning.ru.json"
+      }
+    },
+    {
+      "id": "adhkar_evening",
+      "title": "Abend-Adhkar (Abendgedenken)",
+      "file": "adhkar_evening.de.json",
+      "record_count": 24,
+      "size_bytes": 29269,
+      "all_languages": {
+        "ar": "adhkar_evening.json",
+        "en": "adhkar_evening.en.json",
+        "de": "adhkar_evening.de.json",
+        "ru": "adhkar_evening.ru.json"
+      }
+    },
+    {
+      "id": "adhkar_sleep_and_waking",
+      "title": "Adhkar vor dem Schlafen und beim Aufwachen",
+      "file": "adhkar_sleep_and_waking.de.json",
+      "record_count": 17,
+      "size_bytes": 28020,
+      "all_languages": {
+        "ar": "adhkar_sleep_and_waking.json",
+        "en": "adhkar_sleep_and_waking.en.json",
+        "de": "adhkar_sleep_and_waking.de.json",
+        "ru": "adhkar_sleep_and_waking.ru.json"
+      }
+    },
+    {
+      "id": "adhkar_after_prayer",
+      "title": "Adhkar nach dem Pflichtgebet",
+      "file": "adhkar_after_prayer.de.json",
+      "record_count": 13,
+      "size_bytes": 14122,
+      "all_languages": {
+        "ar": "adhkar_after_prayer.json",
+        "en": "adhkar_after_prayer.en.json",
+        "de": "adhkar_after_prayer.de.json",
+        "ru": "adhkar_after_prayer.ru.json"
+      }
+    },
+    {
+      "id": "quranic_and_prophetic_duas",
+      "title": "Authentische Koran- und Propheten-Bittgebete (Duas)",
+      "file": "quranic_and_prophetic_duas.de.json",
+      "record_count": 44,
+      "size_bytes": 47282,
+      "all_languages": {
+        "ar": "quranic_and_prophetic_duas.json",
+        "en": "quranic_and_prophetic_duas.en.json",
+        "de": "quranic_and_prophetic_duas.de.json",
+        "ru": "quranic_and_prophetic_duas.ru.json"
+      }
+    },
+    {
+      "id": "asma_ul_husna",
+      "title": "Asma ul Husna — Die 99 Schönsten Namen Allahs",
+      "file": "asma_ul_husna.de.json",
+      "record_count": 99,
+      "size_bytes": 50245,
+      "all_languages": {
+        "ar": "asma_ul_husna.json",
+        "en": "asma_ul_husna.en.json",
+        "de": "asma_ul_husna.de.json",
+        "ru": "asma_ul_husna.ru.json"
+      }
+    }
+  ],
+  "schema_notes": {
+    "encoding": "UTF-8 (ohne BOM) unter vollständiger Bewahrung arabischer Vokalisierung (Taschkil) und wortgetreuer Uthmani-Koranschrift.",
+    "naming_convention": "Arabisch: <name>.json | Englisch: <name>.en.json | Deutsch: <name>.de.json | Russisch: <name>.ru.json",
+    "arabic_preservation": "Jeder Datensatz in jeder übersetzten Datei bewahrt den vokalisierten arabischen Originaltext im Feld `arabic`.",
+    "adhkar_fields": [
+      "id",
+      "section",
+      "title",
+      "arabic",
+      "translation (en/de/ru)",
+      "repeat",
+      "repeat_label",
+      "virtue",
+      "note (optional)",
+      "source_ar",
+      "reference"
+    ],
+    "duas_fields": [
+      "id",
+      "category (quranic|prophetic)",
+      "topic",
+      "title",
+      "arabic",
+      "translation (en/de/ru)",
+      "virtue",
+      "surah_number",
+      "ayah_range",
+      "source_ar",
+      "reference"
+    ],
+    "asma_fields": [
+      "number (1-99)",
+      "arabic",
+      "transliteration",
+      "meaning",
+      "explanation",
+      "quranic_evidence",
+      "source_ar",
+      "reference"
+    ]
+  },
+  "authentic_sources": [
+    "Al-Quran Al-Karim (Uthmani Script via api.alquran.cloud: quran-uthmani, en.sahih, de.bubenheim, ru.kuliev)",
+    "Hisn al-Muslim by Sa'id ibn 'Ali ibn Wahf al-Qahtani (hisnmuslim.com API & rn0x/Adhkar-json)",
+    "Sahih al-Bukhari & Sahih Muslim",
+    "Sunan Abi Dawud, Jami' at-Tirmidhi, Sunan an-Nasa'i, Sunan Ibn Majah, Musnad Ahmad",
+    "Aladhan Asma al-Husna Reference API (verified & corrected against Quran and Sunan at-Tirmidhi 3507)",
+    "Read-only reference: heq_werdk_app/assets/data/adhkar_morning_evening.json"
+  ]
+}
