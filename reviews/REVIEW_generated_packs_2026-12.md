@@ -52,4 +52,19 @@ Our own texts (titles, explanations, notes) may be translated with the help of A
 
 The pack's own Markdown reports were not published: they describe how the files were generated and hold notes meant for us.
 
+---
+
+# Phase 6 packs (`HEQ_Generated_Packs_Phase6_v1.0.0`)
+
+> **بالعربية باختصار:** نشرنا المتشابهات اللفظية بعد مطابقة كل آياتها (2,553 موضعاً) مع نص حفص في المستودع. وأوقفنا التفسير الميسر ومعاني الكلمات وأسباب النزول والترجمة الروسية حتى تُصلَح: الحزمة حذفت أسماء المصادر عمداً، والتفسير الميسر لم يطابق نسخة مستقلة في 4 من 40 آية فحصناها (إحداها تفسير آية أخرى)، ومعاني الكلمات بلا مصدر معروف، ودرجات أحاديث أسباب النزول بلا أرقام أحاديث يمكن التحقق منها.
+
+| Pack | Decision | Why |
+| --- | --- | --- |
+| `mutashabihat` → `quran_mutashabihat/` | **Published** (`data-v1.5.0`) | Computed from the Quran text itself. Every ayah it quotes (2,553 places) matches `quran/hafs/` letter for letter. The translations translate only labels. The pack's vague credit ("open authoritative references") was replaced by the real one: computed from `quran/hafs/` (King Fahd Complex). |
+| Tafsir al-Muyassar | **Held** | The pack removed the name of its source. Compared with an independent copy, 35 of 40 sampled ayat match exactly. 1:7, 87:11 and 106:3 differ in wording, and 15:51 carries the tafsir of another ayah. It will be rebuilt from one named source and credited to the King Fahd Complex. |
+| Word-by-word meanings and Gharib (77,429 words) | **Held** | Word meanings are Quran meanings. The pack names no source for the English, German and Russian meanings or the Arabic Gharib, so their license and accuracy cannot be checked. |
+| Asbab al-Nuzul (168 entries) | **Held** | Every entry is graded sahih or hasan, but none gives a hadith number, so no grade can be checked. The entries will be published once each one names its hadith (book and number) and the grades are verified. |
+| QuranEnc Russian (`russian_rwwad` v1.0.1) | **Held** | QuranEnc does not list this translation publicly yet. We will publish it once IslamHouse confirms. |
+| QuranEnc German (`german_bubenheim` v1.1.5) | Not needed | Already in `sources/islamhouse/` since `data-v1.3.0`. |
+
 Found a mistake? support@heqwerdk.com

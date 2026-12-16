@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.4.0` | 2026-12-16 |
-| English | `translation-en-v1.4.0` | 2026-12-16 |
-| German | `translation-de-v1.3.0` | 2026-12-16 |
-| Russian | `translation-ru-v1.3.0` | 2026-12-16 |
+| Arabic data | `data-v1.5.0` | 2026-12-16 |
+| English | `translation-en-v1.5.0` | 2026-12-16 |
+| German | `translation-de-v1.4.0` | 2026-12-16 |
+| Russian | `translation-ru-v1.4.0` | 2026-12-16 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -15,6 +15,15 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.5.0 — 2026-12-16
+
+- New `quran_mutashabihat/`: the verbally similar ayat of the whole Quran, computed from `quran/hafs/`: 95 groups of identical ayat (738 pairs) and 336 groups of very similar ayat (747 pairs), with the words that differ, an index, and one lookup file per surah. Every ayah quoted (2,553 places) matches `quran/hafs/` letter for letter.
+- Reviewed before publishing; the other Phase 6 packs (Tafsir al-Muyassar, word-by-word meanings and Gharib, Asbab al-Nuzul, the Russian QuranEnc translation) are held until they are fixed, see [`reviews/REVIEW_generated_packs_2026-12.md`](reviews/REVIEW_generated_packs_2026-12.md).
+
+## translation-en-v1.5.0 / translation-de-v1.4.0 / translation-ru-v1.4.0 — 2026-12-16
+
+- `quran_mutashabihat/` in English, German and Russian: the labels and descriptions are translated; the Quran text stays in Arabic.
 
 ## data-v1.4.0 — 2026-12-16
 

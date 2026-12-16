@@ -22,10 +22,10 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.4.0` | 2026-12-16 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3 |
-| English (`translation-en`) | `translation-en-v1.4.0` | 2026-12-16 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
-| German (`translation-de`) | `translation-de-v1.3.0` | 2026-12-16 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
-| Russian (`translation-ru`) | `translation-ru-v1.3.0` | 2026-12-16 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
+| Arabic data (`data`) | `data-v1.5.0` | 2026-12-16 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat |
+| English (`translation-en`) | `translation-en-v1.5.0` | 2026-12-16 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
+| German (`translation-de`) | `translation-de-v1.4.0` | 2026-12-16 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
+| Russian (`translation-ru`) | `translation-ru-v1.4.0` | 2026-12-16 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
 | HEQ Lens (`lens-translations`) | `lens-translations-v1.0.0` | 2026-12-15 | 273 files: [`heq_lens/`](heq_lens/) in English, German and Russian |
 
 Every release is a GitHub Release with its notes and a zip to download. **Every upload to this repository is a new release**, so any mistake can be traced to the version that brought it. See [`CHANGELOG.md`](CHANGELOG.md).
@@ -187,6 +187,7 @@ Link to previous work (optional):
 | [`/hadith_oasis`](./hadith_oasis/) | **واحة الحديث بثلاثة مستويات** (الأربعون النووية، الآداب، أحاديث الأحكام) مع الراوي والتخريج والمفردات | Hadith oasis in three levels (Nawawi 40, manners, rulings), with narrator, references and vocabulary | — | [خريطة البنية](./hadith_oasis/STRUCTURE_MAP_HADITH.md) |
 | [`/heq_lens`](./heq_lens/) | **نظارة القرآن:** القرآن كلمة كلمة مع شواهد تفسيرية حرفية (الفاتحة، البقرة، آل عمران حتى 92، المعوذتان) + ترجمات EN/DE/RU | HEQ Lens: the Quran word by word with verbatim tafsir excerpts, plus EN/DE/RU | [`manifest.json`](https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/heq_lens/manifest.json) | [دليل النظارة](./heq_lens/README.md) |
 | [`/library_books`](./library_books/) | **متون المكتبة** (العقيدة الواسطية) وفهرس الكتب | Library texts (Al-Aqeedah al-Wasitiyyah) and the books catalog | — | — |
+| [`/quran_mutashabihat`](./quran_mutashabihat/) | **المتشابهات اللفظية** في القرآن كله: الآيات المتطابقة والمتقاربة مع الكلمات المختلفة، وملف لكل سورة | Verbally similar ayat across the Quran, with the differing words and a file per surah | — | — |
 | [`/adhkar`](./adhkar/) | **الأذكار والأدعية وأسماء الله الحسنى**: الصباح والمساء والنوم وبعد الصلاة، 44 دعاءً قرآنياً ونبوياً، والأسماء الـ 99 | Adhkar, duas and the 99 Names of Allah (meanings quoted from Hisn al-Muslim and QuranEnc, see [`reviews/REVIEW_generated_packs_2026-12.md`](reviews/REVIEW_generated_packs_2026-12.md)) | — | — |
 | [`/age-interfaces`](./age-interfaces/) | **ثلاث واجهات حسب العمر** في التطبيق: لماذا، ولماذا نسأل عن العمر، والمسؤولية | The app's three age-based interfaces: why, the birth year, responsibility | — | [الصفحة](./age-interfaces/README.md) |
 
