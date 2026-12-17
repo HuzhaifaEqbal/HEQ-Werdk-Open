@@ -22,7 +22,7 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.8.1` | 2026-12-16 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat; Tafsir al-Muyassar |
+| Arabic data (`data`) | `data-v1.8.2` | 2026-12-17 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat; Tafsir al-Muyassar |
 | English (`translation-en`) | `translation-en-v1.8.0` | 2026-12-16 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
 | German (`translation-de`) | `translation-de-v1.6.0` | 2026-12-16 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
 | Russian (`translation-ru`) | `translation-ru-v1.6.0` | 2026-12-16 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |

@@ -4,7 +4,7 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.8.1` | 2026-12-16 |
+| Arabic data | `data-v1.8.2` | 2026-12-17 |
 | English | `translation-en-v1.8.0` | 2026-12-16 |
 | German | `translation-de-v1.6.0` | 2026-12-16 |
 | Russian | `translation-ru-v1.6.0` | 2026-12-16 |
@@ -15,6 +15,14 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 > Translations: translated with the help of AI and partly reviewed. Report a mistake to support@heqwerdk.com and we will correct it in the next version.
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
+
+## data-v1.8.2 — 2026-12-17
+
+- age-interfaces/README.md: real screenshots of the three interfaces (youth 16, teens 8, elders 9, and the birth-year gate), served from the HEQ Werdk CDN; the "screenshots will be added later" notes removed.
+
+## data-v1.8.1 — 2026-12-16
+
+- Spelling slips fixed in the Arabic Zakah and Hajj lessons: «(ضأن ومَعْز)», «فدفع», «إتيانها», «الترفّه», «العجفاء», «تفاؤلاً» (10 places in 6 files). The same fixes were made on the HEQ Werdk server.
 
 ## data-v1.8.0 — 2026-12-16
 

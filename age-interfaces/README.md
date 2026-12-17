@@ -41,20 +41,91 @@ One verified content, three ways of presenting and teaching it.
 
 ### الواجهات من داخل التطبيق
 
-بوابة البداية واختيار الشكل: الصور تُضاف لاحقاً.
+بوابة البداية: سنة الميلاد.
 
-الشاشة الرئيسية لكل واجهة:
+<p align="center"><img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/gate/01.webp" width="230" alt="بوابة البداية: سنة الميلاد"></p>
+
+شاشات من كل واجهة:
+
+#### الشباب (18–35)
 
 <p align="center">
-  <img src="images/youth_prayer.jpg" width="230" alt="الشباب: الصلاة">
-  <img src="images/teen_today.jpg" width="230" alt="اليافعون: «اليوم»">
-  <img src="images/elder_quran.jpg" width="230" alt="الكبار: «القرآن»">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/01.webp" width="190" alt="مواقيت الصلاة والعدّ التنازلي">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/02.webp" width="190" alt="الواحات التعليمية">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/03.webp" width="190" alt="نظارة القرآن">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/04.webp" width="190" alt="الدرس ومثاله التوضيحي">
 </p>
-<p align="center"><sub>الشباب: الصلاة · اليافعون: «اليوم» · الكبار: «القرآن»</sub></p>
+<p align="center"><sub>مواقيت الصلاة والعدّ التنازلي · الواحات التعليمية · نظارة القرآن · الدرس ومثاله التوضيحي</sub></p>
 
-القرآن، قارئ نصي لليافعين والكبار: الرسم العثماني من مصدر موثّق، مرسوماً على الخلفية مباشرة. حجم الخط حر، ويعمل دون إنترنت بعد أول قراءة، وفيه فهرس وعلامات ووضع ليلي. وبلمس آية: استماع آية بآية، والتفسير الميسّر بمصدره، وعلامة، ونسخ، ومشاركة على HEQ Link لمن عمره 18 فأكثر. وفي الإنجليزية والروسية تُعرض ترجمة المعاني من [QuranEnc.com](https://quranenc.com) كما هي. الصور تُضاف لاحقاً.
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/05.webp" width="190" alt="شاشة الأستاذ: المثال مع الشرح الصوتي">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/06.webp" width="190" alt="الاختبار الملكي: التسميع الصوتي">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/07.webp" width="190" alt="المقياس الكوني">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/08.webp" width="190" alt="لست وحدك: المتعلمون حول العالم">
+</p>
+<p align="center"><sub>شاشة الأستاذ: المثال مع الشرح الصوتي · الاختبار الملكي: التسميع الصوتي · المقياس الكوني · لست وحدك: المتعلمون حول العالم</sub></p>
 
-التسميع الصوتي: يتابع التطبيق القارئ كلمة بكلمة، و«النظارة» تُظهر الآيات أو تخفيها. المطابقة واحدة في الواجهات الثلاث، وتتسامح مع أخطاء التعرّف الصوتي الشائعة، دون أي تغيير في النص المعروض. الصور تُضاف لاحقاً.
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/09.webp" width="190" alt="الدوري وجوائز الموسم">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/10.webp" width="190" alt="لوحة المتصدرين">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/11.webp" width="190" alt="خزانة العلوم الإسلامية">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/12.webp" width="190" alt="تحكّم القارئ">
+</p>
+<p align="center"><sub>الدوري وجوائز الموسم · لوحة المتصدرين · خزانة العلوم الإسلامية · تحكّم القارئ</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/13.webp" width="190" alt="مشاركة ورد اليوم على HEQ Link">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/14.webp" width="190" alt="الملف الشخصي">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/15.webp" width="190" alt="مظهر الدرس: اللون وطريقة عرض المثال">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/16.webp" width="190" alt="تغيير شكل الواجهة من الإعدادات">
+</p>
+<p align="center"><sub>مشاركة ورد اليوم على HEQ Link · الملف الشخصي · مظهر الدرس: اللون وطريقة عرض المثال · تغيير شكل الواجهة من الإعدادات</sub></p>
+
+#### اليافعون (16–17)
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/01.webp" width="190" alt="اليوم: المهمات والشعلة والصلوات">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/02.webp" width="190" alt="القرآن">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/03.webp" width="190" alt="مسار التعلّم">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/04.webp" width="190" alt="التسميع الصوتي">
+</p>
+<p align="center"><sub>اليوم: المهمات والشعلة والصلوات · القرآن · مسار التعلّم · التسميع الصوتي</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/05.webp" width="190" alt="الكون">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/06.webp" width="190" alt="أنا">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/07.webp" width="190" alt="الدرس ومثاله التوضيحي">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/08.webp" width="190" alt="القارئ النصي: ليلي، سورة متصلة">
+</p>
+<p align="center"><sub>الكون · أنا · الدرس ومثاله التوضيحي · القارئ النصي: ليلي، سورة متصلة</sub></p>
+
+#### الكبار (36+)
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/01.webp" width="190" alt="الرئيسية: الورد والصلاة والأذكار">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/02.webp" width="190" alt="الصلاة">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/03.webp" width="190" alt="الأذكار">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/04.webp" width="190" alt="الاستماع">
+</p>
+<p align="center"><sub>الرئيسية: الورد والصلاة والأذكار · الصلاة · الأذكار · الاستماع</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/05.webp" width="190" alt="التسميع بخط كبير">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/06.webp" width="190" alt="إعدادات الصلاة والمؤذن">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/07.webp" width="190" alt="الإعدادات: حجم الخط والمظهر">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/08.webp" width="190" alt="الدرس بخط كبير ومثاله">
+</p>
+<p align="center"><sub>التسميع بخط كبير · إعدادات الصلاة والمؤذن · الإعدادات: حجم الخط والمظهر · الدرس بخط كبير ومثاله</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/09.webp" width="190" alt="القارئ النصي: حجم الخط وطريقة العرض">
+</p>
+<p align="center"><sub>القارئ النصي: حجم الخط وطريقة العرض</sub></p>
+
+
+القرآن، قارئ نصي لليافعين والكبار: الرسم العثماني من مصدر موثّق، مرسوماً على الخلفية مباشرة. حجم الخط حر، ويعمل دون إنترنت بعد أول قراءة، وفيه فهرس وعلامات ووضع ليلي. وبلمس آية: استماع آية بآية، والتفسير الميسّر بمصدره، وعلامة، ونسخ، ومشاركة على HEQ Link لمن عمره 18 فأكثر. وفي الإنجليزية والروسية تُعرض ترجمة المعاني من [QuranEnc.com](https://quranenc.com) كما هي. صوره ضمن شاشات اليافعين والكبار أعلاه.
+
+التسميع الصوتي: يتابع التطبيق القارئ كلمة بكلمة، و«النظارة» تُظهر الآيات أو تخفيها. المطابقة واحدة في الواجهات الثلاث، وتتسامح مع أخطاء التعرّف الصوتي الشائعة، دون أي تغيير في النص المعروض. صوره ضمن شاشات كل واجهة أعلاه.
 
 ### أسئلة شائعة عن الحجم والاتصال
 
@@ -107,20 +178,91 @@ The age is a self-declaration made by the user. We rely on it as given and do no
 
 ### Inside the app
 
-First-open gate and choosing the look: screenshots will be added later.
+First-open gate: the birth year.
 
-The home screen of each interface:
+<p align="center"><img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/gate/01.webp" width="230" alt="First-open gate: birth year"></p>
+
+Screens from each interface:
+
+#### Youth (18–35)
 
 <p align="center">
-  <img src="images/youth_prayer.jpg" width="230" alt="Youth: prayer">
-  <img src="images/teen_today.jpg" width="230" alt="Teens: «Today»">
-  <img src="images/elder_quran.jpg" width="230" alt="Elders: «Quran»">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/01.webp" width="190" alt="Prayer times and countdown">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/02.webp" width="190" alt="The learning oases">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/03.webp" width="190" alt="Quran lens">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/04.webp" width="190" alt="A lesson and its example">
 </p>
-<p align="center"><sub>Youth: prayer · Teens: «Today» · Elders: «Quran»</sub></p>
+<p align="center"><sub>Prayer times and countdown · The learning oases · Quran lens · A lesson and its example</sub></p>
 
-Quran, a text reader for teens and elders: Uthmani script from a verified source, drawn directly on the background. Free text size, works offline after the first read, with an index, bookmarks and night mode. Tap an ayah to listen ayah by ayah, read the Al-Muyassar tafsir with its source, bookmark, copy, or share on HEQ Link (18+). In English and Russian, the translation of the meanings is quoted verbatim from [QuranEnc.com](https://quranenc.com). Screenshots will be added later.
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/05.webp" width="190" alt="Teacher screen: example with voice">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/06.webp" width="190" alt="Royal test: voice recitation">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/07.webp" width="190" alt="Cosmic scale">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/08.webp" width="190" alt="You are not alone">
+</p>
+<p align="center"><sub>Teacher screen: example with voice · Royal test: voice recitation · Cosmic scale · You are not alone</sub></p>
 
-Recitation: the app follows the reader word by word, and the «glasses» show or hide the ayat. Matching is the same in all three interfaces and tolerates common speech-recognition mistakes, without changing the displayed text. Screenshots will be added later.
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/09.webp" width="190" alt="League and season prizes">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/10.webp" width="190" alt="Leaderboard">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/11.webp" width="190" alt="Islamic sciences library">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/12.webp" width="190" alt="Reader controls">
+</p>
+<p align="center"><sub>League and season prizes · Leaderboard · Islamic sciences library · Reader controls</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/13.webp" width="190" alt="Sharing today's werd on HEQ Link">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/14.webp" width="190" alt="Profile">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/15.webp" width="190" alt="Lesson look: colour and example style">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/youth/youth/16.webp" width="190" alt="Changing the look in settings">
+</p>
+<p align="center"><sub>Sharing today's werd on HEQ Link · Profile · Lesson look: colour and example style · Changing the look in settings</sub></p>
+
+#### Teens (16–17)
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/01.webp" width="190" alt="Today: missions, streak and prayers">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/02.webp" width="190" alt="Quran">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/03.webp" width="190" alt="Learning path">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/04.webp" width="190" alt="Voice recitation">
+</p>
+<p align="center"><sub>Today: missions, streak and prayers · Quran · Learning path · Voice recitation</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/05.webp" width="190" alt="Cosmos">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/teen/06.webp" width="190" alt="Me">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/07.webp" width="190" alt="A lesson and its example">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/teen/08.webp" width="190" alt="Text Quran reader: night, continuous surah">
+</p>
+<p align="center"><sub>Cosmos · Me · A lesson and its example · Text Quran reader: night, continuous surah</sub></p>
+
+#### Elders (36+)
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/01.webp" width="190" alt="Home: werd, prayer and adhkar">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/02.webp" width="190" alt="Prayer">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/03.webp" width="190" alt="Adhkar">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/04.webp" width="190" alt="Listen">
+</p>
+<p align="center"><sub>Home: werd, prayer and adhkar · Prayer · Adhkar · Listen</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/05.webp" width="190" alt="Recitation in large text">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/06.webp" width="190" alt="Prayer and muezzin settings">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/elder/07.webp" width="190" alt="Settings: text size and look">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/08.webp" width="190" alt="A lesson in large text">
+</p>
+<p align="center"><sub>Recitation in large text · Prayer and muezzin settings · Settings: text size and look · A lesson in large text</sub></p>
+
+<p align="center">
+  <img src="https://werdk-cdn.b-cdn.net/site-assets/v1/age/elder/09.webp" width="190" alt="Text Quran reader: text size and layout">
+</p>
+<p align="center"><sub>Text Quran reader: text size and layout</sub></p>
+
+
+Quran, a text reader for teens and elders: Uthmani script from a verified source, drawn directly on the background. Free text size, works offline after the first read, with an index, bookmarks and night mode. Tap an ayah to listen ayah by ayah, read the Al-Muyassar tafsir with its source, bookmark, copy, or share on HEQ Link (18+). In English and Russian, the translation of the meanings is quoted verbatim from [QuranEnc.com](https://quranenc.com). See the teen and elder screens above.
+
+Recitation: the app follows the reader word by word, and the «glasses» show or hide the ayat. Matching is the same in all three interfaces and tolerates common speech-recognition mistakes, without changing the displayed text. Its screens are among each interface's screens above.
 
 ### Size and connection FAQ
 
