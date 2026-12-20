@@ -1,6 +1,6 @@
 # Quran Oasis structure map
 
-This file lists the memorization nodes of `quran_oasis/`: for each surah the node ID, file name, thematic section, ayah range and number of activities, followed by totals per surah and per juz. The whole set has 1,137 nodes and 13,138 activities in 30 ajzaa and 114 surahs; `manifest.json` gives the counts per juz.
+This file lists the memorization nodes of `quran_oasis/`: for each surah the node ID, file name, thematic section, ayah range and number of activities, followed by totals per surah and per juz. The whole set has 1,137 nodes and 13,133 activities in 30 ajzaa and 114 surahs; `manifest.json` gives the counts per juz.
 
 Notes:
 - The sections are not in Mushaf order. Juz 30 comes first, then Juz 29 down to Juz 25, then Juz 1 to 5, then surah by surah from Surat al-Ma'idah to Surat Fussilat. The table at the end lists all 30 ajzaa in order.
@@ -1431,16 +1431,16 @@ quran_oasis/
 ## File Path for Surat Al-'Ankabut (Distributed across Ajzaa 20 and 21)
 ```
 quran_oasis/
-├── juz_20/   # Al-'Ankabut (1 - 45) [9 nodes, 81 activities]
+├── juz_20/   # Al-'Ankabut (1 - 45) [9 nodes, 80 activities]
 └── juz_21/   # Al-'Ankabut (46 - 69) [5 nodes, 43 activities]
 ```
 
 ## Statistics for Surat Al-'Ankabut (29)
 | Juz | Ayah Range | Ayahs | Nodes | Activities (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Juz 20 (juz_20)** | 1 - 45 | 45 | 9 | 81 (45 blanks + 36 next-ayah) | Verified |
+| **Juz 20 (juz_20)** | 1 - 45 | 45 | 9 | 80 (44 blanks + 36 next-ayah) | Verified |
 | **Juz 21 (juz_21)** | 46 - 69 | 24 | 5 | 43 (24 blanks + 19 next-ayah) | Verified |
-| **Total Surat Al-'Ankabut** | **1 - 69** | **69 ayahs** | **14 nodes** | **124 activities** | **Verified** |
+| **Total Surat Al-'Ankabut** | **1 - 69** | **69 ayahs** | **14 nodes** | **123 activities** | **Verified** |
 
 ---
 
@@ -1449,14 +1449,14 @@ quran_oasis/
 ## File Path for Surat Ar-Rum (Entirely within Juz 21)
 ```
 quran_oasis/
-└── juz_21/   # Ar-Rum (1 - 60) [11 nodes, 109 activities]
+└── juz_21/   # Ar-Rum (1 - 60) [11 nodes, 108 activities]
 ```
 
 ## Statistics for Surat Ar-Rum (30)
 | Juz | Ayah Range | Ayahs | Nodes | Activities (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Juz 21 (juz_21)** | 1 - 60 | 60 | 11 | 109 (60 blanks + 49 next-ayah) | Verified |
-| **Total Surat Ar-Rum** | **1 - 60** | **60 ayahs** | **11 nodes** | **109 interactive activities** | **Verified** |
+| **Juz 21 (juz_21)** | 1 - 60 | 60 | 11 | 108 (59 blanks + 49 next-ayah) | Verified |
+| **Total Surat Ar-Rum** | **1 - 60** | **60 ayahs** | **11 nodes** | **108 interactive activities** | **Verified** |
 
 ---
 
@@ -1481,14 +1481,14 @@ quran_oasis/
 ## File Path for Surat As-Sajdah (Entirely within Juz 21)
 ```
 quran_oasis/
-└── juz_21/   # As-Sajdah (1 - 30) [6 nodes, 54 activities]
+└── juz_21/   # As-Sajdah (1 - 30) [6 nodes, 53 activities]
 ```
 
 ## Statistics for Surat As-Sajdah (32)
 | Juz | Ayah Range | Ayahs | Nodes | Activities (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Juz 21 (juz_21)** | 1 - 30 | 30 | 6 | 54 (30 blanks + 24 next-ayah) | Verified |
-| **Total Surat As-Sajdah** | **1 - 30** | **30 ayahs** | **6 nodes** | **54 activities** | **Verified** |
+| **Juz 21 (juz_21)** | 1 - 30 | 30 | 6 | 53 (29 blanks + 24 next-ayah) | Verified |
+| **Total Surat As-Sajdah** | **1 - 30** | **30 ayahs** | **6 nodes** | **53 activities** | **Verified** |
 
 ---
 
@@ -1547,16 +1547,16 @@ quran_oasis/
 ## File Path for Surat Ya-Sin
 ```
 quran_oasis/
-├── juz_22/   # Ya-Sin (1 - 27) [5 nodes, 49 activities]
+├── juz_22/   # Ya-Sin (1 - 27) [5 nodes, 48 activities]
 └── juz_23/   # Ya-Sin (28 - 83) [10 nodes, 102 activities]
 ```
 
 ## Statistics for Surat Ya-Sin (36)
 | Juz | Ayah Range | Ayahs | Nodes | Activities (FITB + Sequence) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Juz 22 (juz_22)** | 1 - 27 | 27 | 5 | 49 (27 blanks + 22 next-ayah) | Verified |
+| **Juz 22 (juz_22)** | 1 - 27 | 27 | 5 | 48 (26 blanks + 22 next-ayah) | Verified |
 | **Juz 23 (juz_23)** | 28 - 83 | 56 | 10 | 102 (56 blanks + 46 next-ayah) | Verified |
-| **Total Surat Ya-Sin** | **1 - 83** | **83 ayahs** | **15 nodes** | **151 activities** | **Verified** |
+| **Total Surat Ya-Sin** | **1 - 83** | **83 ayahs** | **15 nodes** | **150 activities** | **Verified** |
 
 ---
 
@@ -1631,16 +1631,16 @@ quran_oasis/
 ## File Path for Surat Fussilat
 ```
 quran_oasis/
-├── juz_24/   # Fussilat (1 - 46) [9 nodes, 83 activities]
+├── juz_24/   # Fussilat (1 - 46) [9 nodes, 82 activities]
 └── juz_25/   # Fussilat (47 - 54) [4 nodes, 36 activities]
 ```
 
 ## Statistics for Surat Fussilat (41)
 | Juz | Ayah Range | Ayahs | Nodes | Activities (FITB + Sequence) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Juz 24 (juz_24)** | 1 - 46 | 46 | 9 | 83 (46 blanks + 37 next-ayah) | Verified |
+| **Juz 24 (juz_24)** | 1 - 46 | 46 | 9 | 82 (45 blanks + 37 next-ayah) | Verified |
 | **Juz 25 (juz_25)** | 47 - 54 | 8 | 4 | 36 (24 blanks + 12 next-ayah) | Verified |
-| **Total Surat Fussilat** | **1 - 54** | **54 ayahs** | **13 nodes** | **119 activities** | **Verified** |
+| **Total Surat Fussilat** | **1 - 54** | **54 ayahs** | **13 nodes** | **118 activities** | **Verified** |
 
 ---
 
@@ -1667,15 +1667,15 @@ quran_oasis/
 | **Juz 17** | Al-Anbiya' (1-112), Al-Hajj (1-78) | 33 | 347 | Complete |
 | **Juz 18** | Al-Mu'minun (1-118), An-Nur (1-64), Al-Furqan (1-20) | 35 | 369 | Complete |
 | **Juz 19** | Al-Furqan (21-77), Ash-Shu'ara' (1-227), An-Naml (1-55) | 61 | 617 | Complete |
-| **Juz 20** | An-Naml (56-93), Al-Qasas (1-88), Al-'Ankabut (1-45) | 31 | 311 | Complete |
-| **Juz 21** | Al-'Ankabut (46-69), Ar-Rum (1-60), Luqman (1-34), As-Sajdah (1-30), Al-Ahzab (1-30) | 34 | 322 | Complete |
-| **Juz 22** | Al-Ahzab (31-73), Saba' (1-54), Fatir (1-45), Ya-Sin (1-27) | 34 | 304 | Complete |
+| **Juz 20** | An-Naml (56-93), Al-Qasas (1-88), Al-'Ankabut (1-45) | 31 | 310 | Complete |
+| **Juz 21** | Al-'Ankabut (46-69), Ar-Rum (1-60), Luqman (1-34), As-Sajdah (1-30), Al-Ahzab (1-30) | 34 | 320 | Complete |
+| **Juz 22** | Al-Ahzab (31-73), Saba' (1-54), Fatir (1-45), Ya-Sin (1-27) | 34 | 303 | Complete |
 | **Juz 23** | Ya-Sin (28-83), As-Saffat (1-182), Sad (1-88), Az-Zumar (1-31) | 65 | 649 | Complete |
-| **Juz 24** | Az-Zumar (32-75), Ghafir (1-85), Fussilat (1-46) | 33 | 317 | Complete |
+| **Juz 24** | Az-Zumar (32-75), Ghafir (1-85), Fussilat (1-46) | 33 | 316 | Complete |
 | **Juz 25** | Fussilat (47-54), Ash-Shura (1-53), Az-Zukhruf (1-89), Ad-Dukhan (1-59), Al-Jathiyah (1-37) | 42 | 450 | Complete |
 | **Juz 26** | Al-Ahqaf (1-35), Muhammad (1-38), Al-Fath (1-29), Al-Hujurat (1-18), Qaf (1-45) | 35 | 450 | Complete |
 | **Juz 27** | Adh-Dhariyat (1-60), At-Tur (1-49), An-Najm (1-62), Al-Qamar (1-55), Ar-Rahman (1-78), Al-Waqi'ah (1-96), Al-Hadid (1-29) | 45 | 979 | Complete |
 | **Juz 28** | Al-Mujadilah (1-22) to At-Tahrim (1-12) [9 surahs] | 41 | 759 | Complete |
 | **Juz 29** | Al-Mulk (1-30) to Al-Mursalat (1-50) [11 surahs] | 84 | 1,214 | Complete |
 | **Juz 30** | An-Naba' (1-40) to An-Nas (1-6) [37 surahs] | 108 | 1,542 | Complete |
-| **Complete Grand Total** | **Complete Noble Mushaf (114 surahs / 6,236 ayahs)** | **1,137 nodes** | **13,138 activities** | **Verified** |
+| **Complete Grand Total** | **Complete Noble Mushaf (114 surahs / 6,236 ayahs)** | **1,137 nodes** | **13,133 activities** | **Verified** |

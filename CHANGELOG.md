@@ -4,10 +4,10 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 
 | Package | Current version | Date |
 | --- | --- | --- |
-| Arabic data | `data-v1.8.2` | 2026-12-17 |
-| English | `translation-en-v1.8.0` | 2026-12-16 |
-| German | `translation-de-v1.6.0` | 2026-12-16 |
-| Russian | `translation-ru-v1.6.0` | 2026-12-16 |
+| Arabic data | `data-v1.9.0` | 2026-12-20 |
+| English | `translation-en-v1.9.0` | 2026-12-20 |
+| German | `translation-de-v1.7.0` | 2026-12-20 |
+| Russian | `translation-ru-v1.7.0` | 2026-12-20 |
 | HEQ Lens translations | `lens-translations-v1.0.0` | 2026-12-15 |
 
 **Every upload to this repository is a new release**, so a mistake can always be traced to the version that brought it.
@@ -16,7 +16,7 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
 
-## Unreleased — 2026-12-20
+## data-v1.9.0 — 2026-12-20
 
 Quran oasis exercises (`quran_oasis/juz_*/node_*.json`, and the same activities in the `.en`, `.de` and `.ru` node files) checked against the HEQ Werdk app's own rules: `options[0]` is the right word; words are counted from 1 over `text_uthmani` split on any whitespace, without the ayah number, with a pause mark joined to the word before it; words are compared after the app's Arabic normalising. The Quran text did not change.
 
@@ -25,11 +25,17 @@ Quran oasis exercises (`quran_oasis/juz_*/node_*.json`, and the same activities 
   - 32: `options[0]` is the same word in another spelling (for example «مِهَادًا» / «مِهَٰدٗا»), so it now takes the spelling of `text_uthmani` and the position points to it.
   - 696: `options[0]` is not in the ayah, so it is now the word at the position, as written in `text_uthmani`. The wrong options of these exercises are written from `text_uthmani` too, so the right one does not stand out by its spelling.
   - 1 moved to the ayah of the same node that holds its word (`node_040_01`, ayah 1 → 3).
-  - 5 removed: a position 0 in a one-word ayah (الٓمٓ, يسٓ, حمٓ), with a word found in no ayah of the node (`node_029_01`, `node_030_01`, `node_032_01`, `node_036_01`, `node_041_01`).
+  - 5 removed: a position 0 in a one-word ayah (الٓمٓ, يسٓ, حمٓ), with a word found in no ayah of the node (`node_029_01`, `node_030_01`, `node_032_01`, `node_036_01`, `node_041_01`). `quran_oasis/manifest.json` counts them: `total_activities` is now 13,133 (juz 20, 21, 22 and 24).
   - Wrong options that equal the right word, or each other, after normalising were replaced by words of 3 or more letters from other ayahs of the same surah.
 - `next_ayah_sequence` (1,862) is the same exercise as `next_ayah`, so it now uses the `next_ayah` shape: `wrongOptionsAyahNumbers` holds the ayah numbers of its wrong options, and the opening-words `options` are gone. The type `next_ayah_sequence` no longer exists.
 - `next_ayah`: wrong options that are not in the surah (ayahs 61 and 62 of Adh-Dhariyat, which has 60), that repeat the current ayah, or that have the same text as another option, were replaced by the nearest other ayah (40 exercises).
 - `quran_oasis/README*.md` and `RECOMMENDED_ALGORITHMS*.md`: the word-counting rule and `options[0]` are written in the activity table; `next_ayah_sequence` removed.
+- Activity counts in `quran_oasis/README*.md`, `STRUCTURE_MAP*.md`, `RECOMMENDED_ALGORITHMS*.md` and `WEB_DEVELOPER_CDN_GUIDE.md` lowered by the 5 removed activities: 13,133 in all (juz 20, 21, 22 and 24; surahs 29, 30, 32, 36 and 41).
+
+## translation-en-v1.9.0 / translation-de-v1.7.0 / translation-ru-v1.7.0 — 2026-12-20
+
+- The Quran oasis fixes of data-v1.9.0, in the translated node files `quran_oasis/juz_*/node_*.en|de|ru.json`: the same exercises (they hold the Arabic words and ayah numbers), so every exercise points to the right word, and `next_ayah_sequence` now uses the `next_ayah` shape. The translated titles and texts did not change. `quran_oasis/manifest.en|de|ru.json`: `total_activities` is now 13,133.
+- `quran_oasis/README.en|de|ru.md` and `RECOMMENDED_ALGORITHMS.en|de|ru.md`: the word-counting rule and `options[0]` in the activity table; `next_ayah_sequence` removed. The activity counts there and in `STRUCTURE_MAP.en|de|ru.md` are now 13,133 in all.
 
 ## data-v1.8.2 — 2026-12-17
 

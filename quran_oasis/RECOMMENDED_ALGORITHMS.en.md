@@ -4,7 +4,7 @@ The algorithms, formulas and code in this file are suggestions for developers wh
 
 ## Introduction
 
-Quran Oasis has 1,137 nodes and 13,138 activities covering the whole Mushaf (114 surahs in 30 ajzaa). Two algorithms are described here:
+Quran Oasis has 1,137 nodes and 13,133 activities covering the whole Mushaf (114 surahs in 30 ajzaa). Two algorithms are described here:
 
 1. **Spaced repetition**, to schedule reviews and keep what has been memorized.
 2. **Quiz and distractor generation**, to build fair quizzes from the node data without scrambling the words of the Quran.

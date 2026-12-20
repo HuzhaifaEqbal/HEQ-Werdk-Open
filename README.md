@@ -22,10 +22,10 @@ The Arabic data is the source. English, German and Russian files sit next to eac
 
 | الحزمة · Package | الإصدار الحالي · Current version | التاريخ · Date | الملفات · Files |
 | --- | --- | --- | --- |
-| Arabic data (`data`) | `data-v1.8.2` | 2026-12-17 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat; Tafsir al-Muyassar |
-| English (`translation-en`) | `translation-en-v1.8.0` | 2026-12-16 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
-| German (`translation-de`) | `translation-de-v1.6.0` | 2026-12-16 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
-| Russian (`translation-ru`) | `translation-ru-v1.6.0` | 2026-12-16 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
+| Arabic data (`data`) | `data-v1.9.0` | 2026-12-20 | all Arabic datasets; full audio and books catalogs (206 surah reciters, 40 ayah reciters, adhans, Seerah audio, 46 books); German IslamHouse texts; adhkar, duas and the 99 Names of Allah; Seerah map batches 2-3; Quran mutashabihat; Tafsir al-Muyassar |
+| English (`translation-en`) | `translation-en-v1.9.0` | 2026-12-20 | 1468 files + `ui_strings/ar-en.json` (3791 strings) |
+| German (`translation-de`) | `translation-de-v1.7.0` | 2026-12-20 | 1299 files + `ui_strings/ar-de.json` (3791 strings) |
+| Russian (`translation-ru`) | `translation-ru-v1.7.0` | 2026-12-20 | 1299 files + `ui_strings/ar-ru.json` (3777 strings) |
 | HEQ Lens (`lens-translations`) | `lens-translations-v1.0.0` | 2026-12-15 | 273 files: [`heq_lens/`](heq_lens/) in English, German and Russian |
 
 Every release is a GitHub Release with its notes and a zip to download. **Every upload to this repository is a new release**, so any mistake can be traced to the version that brought it. See [`CHANGELOG.md`](CHANGELOG.md).

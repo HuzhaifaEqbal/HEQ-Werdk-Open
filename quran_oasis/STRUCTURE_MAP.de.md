@@ -1,6 +1,6 @@
 # Strukturkarte der Koran-Oase
 
-Diese Datei führt die Lernknoten von `quran_oasis/` auf: für jede Sure Knoten-ID, Dateiname, thematischer Abschnitt, Versbereich und Zahl der Übungen, danach Summen je Sure und je Dschuzʾ. Der ganze Datensatz umfasst 1.137 Knoten und 13.138 Übungen in 30 Dschuzʾ und 114 Suren; `manifest.json` nennt die Zahlen je Dschuzʾ.
+Diese Datei führt die Lernknoten von `quran_oasis/` auf: für jede Sure Knoten-ID, Dateiname, thematischer Abschnitt, Versbereich und Zahl der Übungen, danach Summen je Sure und je Dschuzʾ. Der ganze Datensatz umfasst 1.137 Knoten und 13.133 Übungen in 30 Dschuzʾ und 114 Suren; `manifest.json` nennt die Zahlen je Dschuzʾ.
 
 Hinweise:
 - Die Abschnitte folgen nicht der Reihenfolge des Mushaf. Zuerst kommt Dschuzʾ 30, dann Dschuzʾ 29 bis 25, dann Dschuzʾ 1 bis 5, dann Sure für Sure von Sure al-Māʾida bis Sure Fussilat. Die Tabelle am Ende führt alle 30 Dschuzʾ der Reihe nach auf.
@@ -1431,16 +1431,16 @@ quran_oasis/
 ## Dateipfad für Sure al-ʿAnkabūt (aufgeteilt auf Dschuzʾ 20 und 21)
 ```
 quran_oasis/
-├── juz_20/   # al-ʿAnkabūt (1 - 45) [9 Knoten, 81 Übungen]
+├── juz_20/   # al-ʿAnkabūt (1 - 45) [9 Knoten, 80 Übungen]
 └── juz_21/   # al-ʿAnkabūt (46 - 69) [5 Knoten, 43 Übungen]
 ```
 
 ## Statistik für Sure al-ʿAnkabūt (29)
 | Dschuzʾ | Versbereich | Verse | Knoten | Übungen (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dschuzʾ 20 (juz_20)** | 1 - 45 | 45 | 9 | 81 (45 Lücken + 36 Nächster Vers) | Geprüft |
+| **Dschuzʾ 20 (juz_20)** | 1 - 45 | 45 | 9 | 80 (44 Lücken + 36 Nächster Vers) | Geprüft |
 | **Dschuzʾ 21 (juz_21)** | 46 - 69 | 24 | 5 | 43 (24 Lücken + 19 Nächster Vers) | Geprüft |
-| **Gesamt Sure al-ʿAnkabūt** | **1 - 69** | **69 Verse** | **14 Knoten** | **124 Übungen** | **Geprüft** |
+| **Gesamt Sure al-ʿAnkabūt** | **1 - 69** | **69 Verse** | **14 Knoten** | **123 Übungen** | **Geprüft** |
 
 ---
 
@@ -1449,14 +1449,14 @@ quran_oasis/
 ## Dateipfad für Sure ar-Rūm (vollständig in Dschuzʾ 21)
 ```
 quran_oasis/
-└── juz_21/   # ar-Rūm (1 - 60) [11 Knoten, 109 Übungen]
+└── juz_21/   # ar-Rūm (1 - 60) [11 Knoten, 108 Übungen]
 ```
 
 ## Statistik für Sure ar-Rūm (30)
 | Dschuzʾ | Versbereich | Verse | Knoten | Übungen (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dschuzʾ 21 (juz_21)** | 1 - 60 | 60 | 11 | 109 (60 Lücken + 49 Nächster Vers) | Geprüft |
-| **Gesamt Sure ar-Rūm** | **1 - 60** | **60 Verse** | **11 Knoten** | **109 interaktive Übungen** | **Geprüft** |
+| **Dschuzʾ 21 (juz_21)** | 1 - 60 | 60 | 11 | 108 (59 Lücken + 49 Nächster Vers) | Geprüft |
+| **Gesamt Sure ar-Rūm** | **1 - 60** | **60 Verse** | **11 Knoten** | **108 interaktive Übungen** | **Geprüft** |
 
 ---
 
@@ -1481,14 +1481,14 @@ quran_oasis/
 ## Dateipfad für Sure as-Sadschda (vollständig in Dschuzʾ 21)
 ```
 quran_oasis/
-└── juz_21/   # as-Sadschda (1 - 30) [6 Knoten, 54 Übungen]
+└── juz_21/   # as-Sadschda (1 - 30) [6 Knoten, 53 Übungen]
 ```
 
 ## Statistik für Sure as-Sadschda (32)
 | Dschuzʾ | Versbereich | Verse | Knoten | Übungen (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dschuzʾ 21 (juz_21)** | 1 - 30 | 30 | 6 | 54 (30 Lücken + 24 Nächster Vers) | Geprüft |
-| **Gesamt Sure as-Sadschda** | **1 - 30** | **30 Verse** | **6 Knoten** | **54 Übungen** | **Geprüft** |
+| **Dschuzʾ 21 (juz_21)** | 1 - 30 | 30 | 6 | 53 (29 Lücken + 24 Nächster Vers) | Geprüft |
+| **Gesamt Sure as-Sadschda** | **1 - 30** | **30 Verse** | **6 Knoten** | **53 Übungen** | **Geprüft** |
 
 ---
 
@@ -1547,16 +1547,16 @@ quran_oasis/
 ## Dateipfad für Sure Yā-Sīn
 ```
 quran_oasis/
-├── juz_22/   # Yā-Sīn (1 - 27) [5 Knoten, 49 Übungen]
+├── juz_22/   # Yā-Sīn (1 - 27) [5 Knoten, 48 Übungen]
 └── juz_23/   # Yā-Sīn (28 - 83) [10 Knoten, 102 Übungen]
 ```
 
 ## Statistik für Sure Yā-Sīn (36)
 | Dschuzʾ | Versbereich | Verse | Knoten | Übungen (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dschuzʾ 22 (juz_22)** | 1 - 27 | 27 | 5 | 49 (27 Lücken + 22 Nächster Vers) | Geprüft |
+| **Dschuzʾ 22 (juz_22)** | 1 - 27 | 27 | 5 | 48 (26 Lücken + 22 Nächster Vers) | Geprüft |
 | **Dschuzʾ 23 (juz_23)** | 28 - 83 | 56 | 10 | 102 (56 Lücken + 46 Nächster Vers) | Geprüft |
-| **Gesamt Sure Yā-Sīn** | **1 - 83** | **83 Verse** | **15 Knoten** | **151 Übungen** | **Geprüft** |
+| **Gesamt Sure Yā-Sīn** | **1 - 83** | **83 Verse** | **15 Knoten** | **150 Übungen** | **Geprüft** |
 
 ---
 
@@ -1631,16 +1631,16 @@ quran_oasis/
 ## Dateipfad für Sure Fussilat
 ```
 quran_oasis/
-├── juz_24/   # Fussilat (1 - 46) [9 Knoten, 83 Übungen]
+├── juz_24/   # Fussilat (1 - 46) [9 Knoten, 82 Übungen]
 └── juz_25/   # Fussilat (47 - 54) [4 Knoten, 36 Übungen]
 ```
 
 ## Statistik für Sure Fussilat (41)
 | Dschuzʾ | Versbereich | Verse | Knoten | Übungen (FITB + NextAyah) | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dschuzʾ 24 (juz_24)** | 1 - 46 | 46 | 9 | 83 (46 Lücken + 37 Nächster Vers) | Geprüft |
+| **Dschuzʾ 24 (juz_24)** | 1 - 46 | 46 | 9 | 82 (45 Lücken + 37 Nächster Vers) | Geprüft |
 | **Dschuzʾ 25 (juz_25)** | 47 - 54 | 8 | 4 | 36 (24 Lücken + 12 Nächster Vers) | Geprüft |
-| **Gesamt Sure Fussilat** | **1 - 54** | **54 Verse** | **13 Knoten** | **119 Übungen** | **Geprüft** |
+| **Gesamt Sure Fussilat** | **1 - 54** | **54 Verse** | **13 Knoten** | **118 Übungen** | **Geprüft** |
 
 ---
 
@@ -1667,15 +1667,15 @@ quran_oasis/
 | **Dschuzʾ 17** | al-Anbiyāʾ (1-112), al-Haddsch (1-78) | 33 | 347 | Vollständig |
 | **Dschuzʾ 18** | al-Muʾminūn (1-118), an-Nūr (1-64), al-Furqān (1-20) | 35 | 369 | Vollständig |
 | **Dschuzʾ 19** | al-Furqān (21-77), asch-Schuʿarāʾ (1-227), an-Naml (1-55) | 61 | 617 | Vollständig |
-| **Dschuzʾ 20** | an-Naml (56-93), al-Qasas (1-88), al-ʿAnkabūt (1-45) | 31 | 311 | Vollständig |
-| **Dschuzʾ 21** | al-ʿAnkabūt (46-69), ar-Rūm (1-60), Luqmān (1-34), as-Sadschda (1-30), al-Ahzāb (1-30) | 34 | 322 | Vollständig |
-| **Dschuzʾ 22** | al-Ahzāb (31-73), Sabaʾ (1-54), Fātir (1-45), Yā-Sīn (1-27) | 34 | 304 | Vollständig |
+| **Dschuzʾ 20** | an-Naml (56-93), al-Qasas (1-88), al-ʿAnkabūt (1-45) | 31 | 310 | Vollständig |
+| **Dschuzʾ 21** | al-ʿAnkabūt (46-69), ar-Rūm (1-60), Luqmān (1-34), as-Sadschda (1-30), al-Ahzāb (1-30) | 34 | 320 | Vollständig |
+| **Dschuzʾ 22** | al-Ahzāb (31-73), Sabaʾ (1-54), Fātir (1-45), Yā-Sīn (1-27) | 34 | 303 | Vollständig |
 | **Dschuzʾ 23** | Yā-Sīn (28-83), as-Sāffāt (1-182), Sād (1-88), az-Zumar (1-31) | 65 | 649 | Vollständig |
-| **Dschuzʾ 24** | az-Zumar (32-75), Ghāfir (1-85), Fussilat (1-46) | 33 | 317 | Vollständig |
+| **Dschuzʾ 24** | az-Zumar (32-75), Ghāfir (1-85), Fussilat (1-46) | 33 | 316 | Vollständig |
 | **Dschuzʾ 25** | Fussilat (47-54), asch-Schūrā (1-53), az-Zuchruf (1-89), ad-Duchān (1-59), al-Dschāthiya (1-37) | 42 | 450 | Vollständig |
 | **Dschuzʾ 26** | al-Ahqāf (1-35), Muhammad (1-38), al-Fath (1-29), al-Hudschurāt (1-18), Qāf (1-45) | 35 | 450 | Vollständig |
 | **Dschuzʾ 27** | adh-Dhāriyāt (1-60), at-Tūr (1-49), an-Nadschm (1-62), al-Qamar (1-55), ar-Rahmān (1-78), al-Wāqiʿa (1-96), al-Hadīd (1-29) | 45 | 979 | Vollständig |
 | **Dschuzʾ 28** | al-Mudschādala (1-22) – at-Tahrīm (1-12) [9 Suren] | 41 | 759 | Vollständig |
 | **Dschuzʾ 29** | al-Mulk (1-30) – al-Mursalāt (1-50) [11 Suren] | 84 | 1,214 | Vollständig |
 | **Dschuzʾ 30** | an-Nabaʾ (1-40) – an-Nās (1-6) [37 Suren] | 108 | 1,542 | Vollständig |
-| **Vollständige Endsumme** | **Gesamter Edler Mushaf (114 Suren / 6,236 Verse)** | **1.137 Knoten** | **13.138 Übungen** | **Geprüft** |
+| **Vollständige Endsumme** | **Gesamter Edler Mushaf (114 Suren / 6,236 Verse)** | **1.137 Knoten** | **13.133 Übungen** | **Geprüft** |

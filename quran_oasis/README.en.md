@@ -4,7 +4,7 @@
 
 # Quran Oasis: short memorization lessons
 
-Quran Oasis (`quran_oasis/`) is an open set of short memorization (hifz) lessons for the whole Mushaf: 30 ajzaa, 114 surahs, 1,137 nodes and 13,138 activities. Each node covers a few ayahs and holds fill-in-the-blank and next-ayah activities for them.
+Quran Oasis (`quran_oasis/`) is an open set of short memorization (hifz) lessons for the whole Mushaf: 30 ajzaa, 114 surahs, 1,137 nodes and 13,133 activities. Each node covers a few ayahs and holds fill-in-the-blank and next-ayah activities for them.
 
 - Repository: [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
 - Raw files: `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`
@@ -224,18 +224,18 @@ Counts are taken from `manifest.json`. Surah ranges give the first and last sura
 | 17 | `juz_17/` | 21 - 22 | 33 | 347 |
 | 18 | `juz_18/` | 23 - 25 | 35 | 369 |
 | 19 | `juz_19/` | 25 - 27 | 61 | 617 |
-| 20 | `juz_20/` | 27 - 29 | 31 | 311 |
-| 21 | `juz_21/` | 29 - 33 | 34 | 322 |
-| 22 | `juz_22/` | 33 - 36 | 34 | 304 |
+| 20 | `juz_20/` | 27 - 29 | 31 | 310 |
+| 21 | `juz_21/` | 29 - 33 | 34 | 320 |
+| 22 | `juz_22/` | 33 - 36 | 34 | 303 |
 | 23 | `juz_23/` | 36 - 39 | 65 | 649 |
-| 24 | `juz_24/` | 39 - 41 | 33 | 317 |
+| 24 | `juz_24/` | 39 - 41 | 33 | 316 |
 | 25 | `juz_25/` | 41 - 45 | 42 | 450 |
 | 26 | `juz_26/` | 46 - 50 | 35 | 450 |
 | 27 | `juz_27/` | 51 - 57 | 45 | 979 |
 | 28 | `juz_28/` | 58 - 66 | 41 | 759 |
 | 29 | `juz_29/` | 67 - 77 | 84 | 1,214 |
 | 30 | `juz_30/` | 78 - 114 | 108 | 1,542 |
-| **Total** | | **114 surahs** | **1,137** | **13,138** |
+| **Total** | | **114 surahs** | **1,137** | **13,133** |
 
 Juz 30 counts include the voice challenge file (`node_078_09_voice.json`, one activity) next to its 107 memorization nodes.
 

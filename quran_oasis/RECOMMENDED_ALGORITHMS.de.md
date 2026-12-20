@@ -4,7 +4,7 @@ Die Algorithmen, Formeln und Codebeispiele in dieser Datei sind Vorschläge für
 
 ## Einführung
 
-Die Koran-Oase umfasst 1.137 Knoten und 13.138 Übungen für den gesamten Mushaf (114 Suren in 30 Dschuzʾ). Hier werden zwei Algorithmen beschrieben:
+Die Koran-Oase umfasst 1.137 Knoten und 13.133 Übungen für den gesamten Mushaf (114 Suren in 30 Dschuzʾ). Hier werden zwei Algorithmen beschrieben:
 
 1. **Verteiltes Wiederholen (Spaced Repetition)**, um Wiederholungen zu planen und das Gelernte zu festigen.
 2. **Erzeugung von Quizfragen und Distraktoren**, um aus den Knotendaten faire Quizze zu bauen, ohne die Wörter des Korans zu vertauschen.

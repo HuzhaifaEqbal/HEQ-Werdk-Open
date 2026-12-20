@@ -4,7 +4,7 @@
 
 # Koran-Oase: kurze Lektionen zum Auswendiglernen
 
-Die Koran-Oase (`quran_oasis/`) ist eine offene Sammlung kurzer Lektionen zum Auswendiglernen (Hifz) für den gesamten Mushaf: 30 Dschuzʾ, 114 Suren, 1.137 Knoten und 13.138 Übungen. Jeder Knoten umfasst einige Verse und enthält dazu Lückenübungen und Übungen zum nächsten Vers.
+Die Koran-Oase (`quran_oasis/`) ist eine offene Sammlung kurzer Lektionen zum Auswendiglernen (Hifz) für den gesamten Mushaf: 30 Dschuzʾ, 114 Suren, 1.137 Knoten und 13.133 Übungen. Jeder Knoten umfasst einige Verse und enthält dazu Lückenübungen und Übungen zum nächsten Vers.
 
 - Repository: [https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open](https://github.com/HuzhaifaEqbal/HEQ-Werdk-Open)
 - Rohdateien: `https://raw.githubusercontent.com/HuzhaifaEqbal/HEQ-Werdk-Open/main/quran_oasis/`
@@ -224,18 +224,18 @@ Die Zahlen stammen aus `manifest.json`. Die Spalte Suren nennt die erste und die
 | 17 | `juz_17/` | 21 - 22 | 33 | 347 |
 | 18 | `juz_18/` | 23 - 25 | 35 | 369 |
 | 19 | `juz_19/` | 25 - 27 | 61 | 617 |
-| 20 | `juz_20/` | 27 - 29 | 31 | 311 |
-| 21 | `juz_21/` | 29 - 33 | 34 | 322 |
-| 22 | `juz_22/` | 33 - 36 | 34 | 304 |
+| 20 | `juz_20/` | 27 - 29 | 31 | 310 |
+| 21 | `juz_21/` | 29 - 33 | 34 | 320 |
+| 22 | `juz_22/` | 33 - 36 | 34 | 303 |
 | 23 | `juz_23/` | 36 - 39 | 65 | 649 |
-| 24 | `juz_24/` | 39 - 41 | 33 | 317 |
+| 24 | `juz_24/` | 39 - 41 | 33 | 316 |
 | 25 | `juz_25/` | 41 - 45 | 42 | 450 |
 | 26 | `juz_26/` | 46 - 50 | 35 | 450 |
 | 27 | `juz_27/` | 51 - 57 | 45 | 979 |
 | 28 | `juz_28/` | 58 - 66 | 41 | 759 |
 | 29 | `juz_29/` | 67 - 77 | 84 | 1.214 |
 | 30 | `juz_30/` | 78 - 114 | 108 | 1.542 |
-| **Gesamt** | | **114 Suren** | **1.137** | **13.138** |
+| **Gesamt** | | **114 Suren** | **1.137** | **13.133** |
 
 Die Zahlen für Dschuzʾ 30 enthalten neben den 107 Lernknoten die Datei der Rezitationsübung (`node_078_09_voice.json`, eine Übung).
 
