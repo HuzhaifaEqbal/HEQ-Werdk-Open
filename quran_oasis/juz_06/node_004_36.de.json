@@ -10,34 +10,21 @@
       "ayahNumber": 173,
       "missingWordPosition": 13,
       "options": [
-        "أَبْنَآئِكُمُ",
-        "ٱلْكَلَـٰلَةِ ۚ",
-        "فَتُهَاجِرُوا۟",
-        "وَٱسْتَكْبَرُوا۟"
+        "ٱسۡتَنكَفُواْ",
+        "ٱلۡكَلَٰلَةِۚ",
+        "فَتُهَاجِرُواْ",
+        "بُطُونِهِمۡ"
       ],
       "activityId": "act_004_36_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 173,
       "correctNextAyahNumber": 174,
-      "options": [
-        {
-          "ayahNumber": 62,
-          "text": "فَكَيْفَ إِذَآ أَصَـٰبَتْهُم"
-        },
-        {
-          "ayahNumber": 142,
-          "text": "إِنَّ ٱلْمُنَـٰفِقِينَ يُخَـٰدِعُونَ"
-        },
-        {
-          "ayahNumber": 95,
-          "text": "لَّا يَسْتَوِى ٱلْقَـٰعِدُونَ"
-        },
-        {
-          "ayahNumber": 174,
-          "text": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        62,
+        142,
+        95
       ],
       "activityId": "act_004_36_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 174,
       "missingWordPosition": 5,
       "options": [
-        "فِىٓ",
-        "قَوْمٍ",
-        "مِنَ",
-        "مِّن"
+        "بُرۡهَٰنٞ",
+        "قَوۡمِۭ",
+        "تَبَيَّنَ",
+        "وَٱبۡتَلُواْ"
       ],
       "activityId": "act_004_36_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 174,
       "correctNextAyahNumber": 175,
-      "options": [
-        {
-          "ayahNumber": 175,
-          "text": "فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 135,
-          "text": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "وَمَن يَعْصِ ٱللَّهَ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "وَءَاتُوا۟ ٱلْيَتَـٰمَىٰٓ أَمْوَٰلَهُمْ ۖ"
-        }
+      "wrongOptionsAyahNumbers": [
+        135,
+        14,
+        2
       ],
       "activityId": "act_004_36_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 175,
       "missingWordPosition": 8,
       "options": [
-        "جَهَنَّمُ ۖ",
-        "وَصَّيْنَا",
-        "أَمْوَٰلَ",
-        "رَحْمَةٍۢ"
+        "فِي",
+        "وَصَّيۡنَا",
+        "أَمۡوَٰلَ",
+        "مَّوَاضِعِهِۦ"
       ],
       "activityId": "act_004_36_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 175,
       "correctNextAyahNumber": 176,
-      "options": [
-        {
-          "ayahNumber": 46,
-          "text": "مِّنَ ٱلَّذِينَ هَادُوا۟"
-        },
-        {
-          "ayahNumber": 99,
-          "text": "فَأُو۟لَـٰٓئِكَ عَسَى ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 176,
-          "text": "يَسْتَفْتُونَكَ قُلِ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "وَلَا تَنكِحُوا۟ مَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        46,
+        99,
+        22
       ],
       "activityId": "act_004_36_06"
     },
@@ -118,10 +79,10 @@
       "ayahNumber": 176,
       "missingWordPosition": 26,
       "options": [
-        "غُلْفٌۢ ۚ",
-        "كَانَتَا",
-        "مَّرِيدًۭا",
-        "ٱلْجَهْرَ"
+        "فَإِن",
+        "مَّرِيدٗا",
+        "ٱلۡجَهۡرَ",
+        "بِٱلۡعَدۡلِۚ"
       ],
       "activityId": "act_004_36_07"
     }

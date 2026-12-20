@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 37,
-      "missingWordPosition": 17,
+      "missingWordPosition": 18,
       "options": [
         "ٱلظَّـٰلِمُونَ",
         "يَأْتَمِرُونَ",
@@ -18,33 +18,20 @@
       "activityId": "act_028_07_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 37,
       "correctNextAyahNumber": 38,
-      "options": [
-        {
-          "ayahNumber": 38,
-          "text": "وَقَالَ فِرْعَوْنُ يَـٰٓأَيُّهَا"
-        },
-        {
-          "ayahNumber": 80,
-          "text": "وَقَالَ ٱلَّذِينَ أُوتُوا۟"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "فَٱلْتَقَطَهُۥٓ ءَالُ فِرْعَوْنَ"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "وَقَالَتِ ٱمْرَأَتُ فِرْعَوْنَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        80,
+        8,
+        9
       ],
       "activityId": "act_028_07_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 38,
-      "missingWordPosition": 26,
+      "missingWordPosition": 27,
       "options": [
         "ٱلْكَـٰذِبِينَ",
         "يُصَدِّقُنِىٓ ۖ",
@@ -54,33 +41,20 @@
       "activityId": "act_028_07_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 38,
       "correctNextAyahNumber": 39,
-      "options": [
-        {
-          "ayahNumber": 39,
-          "text": "وَٱسْتَكْبَرَ هُوَ وَجُنُودُهُۥ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "فَأَخَذْنَـٰهُ وَجُنُودَهُۥ فَنَبَذْنَـٰهُمْ"
-        },
-        {
-          "ayahNumber": 34,
-          "text": "وَأَخِى هَـٰرُونُ هُوَ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "ٱسْلُكْ يَدَكَ فِى"
-        }
+      "wrongOptionsAyahNumbers": [
+        40,
+        34,
+        32
       ],
       "activityId": "act_028_07_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 39,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَٱسْتَكْبَرَ",
         "ٱسْتَـْٔجِرْهُ ۖ",
@@ -90,33 +64,20 @@
       "activityId": "act_028_07_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 39,
       "correctNextAyahNumber": 40,
-      "options": [
-        {
-          "ayahNumber": 40,
-          "text": "فَأَخَذْنَـٰهُ وَجُنُودَهُۥ فَنَبَذْنَـٰهُمْ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "وَنُمَكِّنَ لَهُمْ فِى"
-        },
-        {
-          "ayahNumber": 42,
-          "text": "وَأَتْبَعْنَـٰهُمْ فِى هَـٰذِهِ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "ٱسْلُكْ يَدَكَ فِى"
-        }
+      "wrongOptionsAyahNumbers": [
+        6,
+        42,
+        32
       ],
       "activityId": "act_028_07_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 40,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "وَجُنُودَهُۥ",
         "ٱلرِّعَآءُ ۖ",
@@ -126,33 +87,20 @@
       "activityId": "act_028_07_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 40,
       "correctNextAyahNumber": 41,
-      "options": [
-        {
-          "ayahNumber": 41,
-          "text": "وَجَعَلْنَـٰهُمْ أَئِمَّةًۭ يَدْعُونَ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "فَرَدَدْنَـٰهُ إِلَىٰٓ أُمِّهِۦ"
-        },
-        {
-          "ayahNumber": 7,
-          "text": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ"
-        },
-        {
-          "ayahNumber": 47,
-          "text": "وَلَوْلَآ أَن تُصِيبَهُم"
-        }
+      "wrongOptionsAyahNumbers": [
+        13,
+        7,
+        47
       ],
       "activityId": "act_028_07_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 41,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَجَعَلْنَـٰهُمْ",
         "ٱلصَّـٰبِرُونَ",
@@ -162,33 +110,20 @@
       "activityId": "act_028_07_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 41,
       "correctNextAyahNumber": 42,
-      "options": [
-        {
-          "ayahNumber": 42,
-          "text": "وَأَتْبَعْنَـٰهُمْ فِى هَـٰذِهِ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "وَنُمَكِّنَ لَهُمْ فِى"
-        },
-        {
-          "ayahNumber": 79,
-          "text": "فَخَرَجَ عَلَىٰ قَوْمِهِۦ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "فَأَخَذْنَـٰهُ وَجُنُودَهُۥ فَنَبَذْنَـٰهُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        6,
+        79,
+        40
       ],
       "activityId": "act_028_07_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 42,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "ٱلْمَقْبُوحِينَ",
         "يَسْتَصْرِخُهُۥ ۚ",

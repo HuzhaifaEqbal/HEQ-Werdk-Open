@@ -10,34 +10,21 @@
       "ayahNumber": 113,
       "missingWordPosition": 5,
       "options": [
-        "ٱلْمُحْضَرِينَ",
-        "ذُرِّيَّتِهِمَا",
-        "بِٱلْمُجْرِمِينَ",
-        "يَسَّمَّعُونَ"
+        "وَمِن",
+        "بِٱلۡمُجۡرِمِينَ",
+        "يَسَّمَّعُونَ",
+        "وَنَٰدَيۡنَٰهُ"
       ],
       "activityId": "act_037_20_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 113,
       "correctNextAyahNumber": 114,
-      "options": [
-        {
-          "ayahNumber": 120,
-          "text": "سَلَـٰمٌ عَلَىٰ مُوسَىٰ"
-        },
-        {
-          "ayahNumber": 114,
-          "text": "وَلَقَدْ مَنَنَّا عَلَىٰ"
-        },
-        {
-          "ayahNumber": 61,
-          "text": "لِمِثْلِ هَـٰذَا فَلْيَعْمَلِ"
-        },
-        {
-          "ayahNumber": 65,
-          "text": "طَلْعُهَا كَأَنَّهُۥ رُءُوسُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        120,
+        61,
+        65
       ],
       "activityId": "act_037_20_02"
     },
@@ -46,41 +33,28 @@
       "ayahNumber": 114,
       "missingWordPosition": 2,
       "options": [
-        "وَهُمْ",
-        "نُوحٍۢ",
+        "مَنَنَّا",
+        "نُوحٞ",
         "عَلَىٰ",
         "لَكُنَّا"
       ],
       "activityId": "act_037_20_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 114,
       "correctNextAyahNumber": 115,
-      "options": [
-        {
-          "ayahNumber": 47,
-          "text": "لَا فِيهَا غَوْلٌۭ"
-        },
-        {
-          "ayahNumber": 129,
-          "text": "وَتَرَكْنَا عَلَيْهِ فِى"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "عَلَىٰ سُرُرٍۢ مُّتَقَـٰبِلِينَ"
-        },
-        {
-          "ayahNumber": 115,
-          "text": "وَنَجَّيْنَـٰهُمَا وَقَوْمَهُمَا مِنَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        47,
+        129,
+        44
       ],
       "activityId": "act_037_20_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 115,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "مِنَ",
         "وَلَا",
@@ -90,26 +64,13 @@
       "activityId": "act_037_20_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 115,
       "correctNextAyahNumber": 116,
-      "options": [
-        {
-          "ayahNumber": 159,
-          "text": "سُبْحَـٰنَ ٱللَّهِ عَمَّا"
-        },
-        {
-          "ayahNumber": 77,
-          "text": "وَجَعَلْنَا ذُرِّيَّتَهُۥ هُمُ"
-        },
-        {
-          "ayahNumber": 116,
-          "text": "وَنَصَرْنَـٰهُمْ فَكَانُوا۟ هُمُ"
-        },
-        {
-          "ayahNumber": 90,
-          "text": "فَتَوَلَّوْا۟ عَنْهُ مُدْبِرِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        159,
+        77,
+        90
       ],
       "activityId": "act_037_20_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 116,
       "missingWordPosition": 2,
       "options": [
-        "لَّمْ",
-        "قَدْ",
+        "فَكَانُواْ",
         "إِنَّا",
-        "هُمُ"
+        "إِلَيۡهِ",
+        "حَلِيمٖ"
       ],
       "activityId": "act_037_20_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 116,
       "correctNextAyahNumber": 117,
-      "options": [
-        {
-          "ayahNumber": 52,
-          "text": "يَقُولُ أَءِنَّكَ لَمِنَ"
-        },
-        {
-          "ayahNumber": 70,
-          "text": "فَهُمْ عَلَىٰٓ ءَاثَـٰرِهِمْ"
-        },
-        {
-          "ayahNumber": 132,
-          "text": "إِنَّهُۥ مِنْ عِبَادِنَا"
-        },
-        {
-          "ayahNumber": 117,
-          "text": "وَءَاتَيْنَـٰهُمَا ٱلْكِتَـٰبَ ٱلْمُسْتَبِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        52,
+        70,
+        132
       ],
       "activityId": "act_037_20_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 117,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "ٱلْكِتَـٰبَ",
         "وَعِظَـٰمًا",

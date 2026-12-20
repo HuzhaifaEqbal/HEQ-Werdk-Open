@@ -109,7 +109,7 @@ class QuranReviewItem {
 
 ### Пример на TypeScript / JavaScript
 
-`QuizActivity` здесь — модель приложения. Задания узла (`fill_in_the_blank`, `next_ayah`, `next_ayah_sequence`) сначала нужно привести к ней.
+`QuizActivity` здесь — модель приложения. Задания узла (`fill_in_the_blank`, `next_ayah`) сначала нужно привести к ней.
 
 ```typescript
 interface QuizActivity {

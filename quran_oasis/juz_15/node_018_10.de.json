@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 55,
-      "missingWordPosition": 8,
+      "missingWordPosition": 9,
       "options": [
         "وَيَسْتَغْفِرُوا۟",
         "بِٱلْأَخْسَرِينَ",
@@ -18,33 +18,20 @@
       "activityId": "act_018_10_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 55,
       "correctNextAyahNumber": 56,
-      "options": [
-        {
-          "ayahNumber": 56,
-          "text": "وَمَا نُرْسِلُ ٱلْمُرْسَلِينَ"
-        },
-        {
-          "ayahNumber": 36,
-          "text": "وَمَآ أَظُنُّ ٱلسَّاعَةَ"
-        },
-        {
-          "ayahNumber": 24,
-          "text": "إِلَّآ أَن يَشَآءَ"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        36,
+        24,
+        16
       ],
       "activityId": "act_018_10_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 56,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "ٱلْمُرْسَلِينَ",
         "يَسْتَجِيبُوا۟",
@@ -54,33 +41,20 @@
       "activityId": "act_018_10_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 56,
       "correctNextAyahNumber": 57,
-      "options": [
-        {
-          "ayahNumber": 57,
-          "text": "وَمَنْ أَظْلَمُ مِمَّن"
-        },
-        {
-          "ayahNumber": 86,
-          "text": "حَتَّىٰٓ إِذَا بَلَغَ"
-        },
-        {
-          "ayahNumber": 90,
-          "text": "حَتَّىٰٓ إِذَا بَلَغَ مَطْلِعَ"
-        },
-        {
-          "ayahNumber": 91,
-          "text": "كَذَٰلِكَ وَقَدْ أَحَطْنَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        86,
+        90,
+        91
       ],
       "activityId": "act_018_10_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 57,
-      "missingWordPosition": 20,
+      "missingWordPosition": 21,
       "options": [
         "ءَاذَانِهِمْ",
         "ٱسْتَطْعَمَآ",
@@ -90,33 +64,20 @@
       "activityId": "act_018_10_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 57,
       "correctNextAyahNumber": 58,
-      "options": [
-        {
-          "ayahNumber": 58,
-          "text": "وَرَبُّكَ ٱلْغَفُورُ ذُو"
-        },
-        {
-          "ayahNumber": 92,
-          "text": "ثُمَّ أَتْبَعَ سَبَبًا"
-        },
-        {
-          "ayahNumber": 93,
-          "text": "حَتَّىٰٓ إِذَا بَلَغَ"
-        },
-        {
-          "ayahNumber": 96,
-          "text": "ءَاتُونِى زُبَرَ ٱلْحَدِيدِ ۖ"
-        }
+      "wrongOptionsAyahNumbers": [
+        92,
+        93,
+        96
       ],
       "activityId": "act_018_10_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 58,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "ٱلرَّحْمَةِ ۖ",
         "ٱلسَّفِينَةِ",
@@ -126,33 +87,20 @@
       "activityId": "act_018_10_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 58,
       "correctNextAyahNumber": 59,
-      "options": [
-        {
-          "ayahNumber": 59,
-          "text": "وَتِلْكَ ٱلْقُرَىٰٓ أَهْلَكْنَـٰهُمْ"
-        },
-        {
-          "ayahNumber": 99,
-          "text": "۞ وَتَرَكْنَا بَعْضَهُمْ يَوْمَئِذٍۢ"
-        },
-        {
-          "ayahNumber": 100,
-          "text": "وَعَرَضْنَا جَهَنَّمَ يَوْمَئِذٍۢ"
-        },
-        {
-          "ayahNumber": 105,
-          "text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ كَفَرُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        99,
+        100,
+        105
       ],
       "activityId": "act_018_10_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 59,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "أَهْلَكْنَـٰهُمْ",
         "ٱلْأَوَّلِينَ",

@@ -115,9 +115,8 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manife
 
 | `type` | Что делает ученик |
 |---|---|
-| `fill_in_the_blank` | Выбирает из `options` пропущенное слово в позиции `missingWordPosition` аята `ayahNumber`. |
+| `fill_in_the_blank` | Выбирает из `options` пропущенное слово в позиции `missingWordPosition` аята `ayahNumber`. Правильный ответ — `options[0]`, поэтому перемешайте варианты перед показом. Позиция считается с 1 по словам `text_uthmani`: разделите аят по любому пробельному символу (номер аята отделён неразрывным пробелом U+00A0), отбросьте номер аята и присоедините знак паузы (например, ۖ ۗ ۞) к предыдущему слову; в начале аята он отбрасывается. |
 | `next_ayah` | Выбирает аят, который следует за `currentAyahNumber`; неверные варианты указаны номерами аятов (`wrongOptionsAyahNumbers`). |
-| `next_ayah_sequence` | Выбирает аят, который следует за `currentAyahNumber`, из `options`; у каждого варианта есть `ayahNumber` и первые слова этого аята. |
 | `voice_challenge` | Читает наизусть целую суру. Встречается один раз, в `juz_30/node_078_09_voice.json` (сура «Ан-Наба»). |
 
 Примечания о `tutorContext`:

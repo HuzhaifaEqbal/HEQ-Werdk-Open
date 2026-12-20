@@ -10,34 +10,21 @@
       "ayahNumber": 28,
       "missingWordPosition": 15,
       "options": [
-        "وَلَعَلَّكُمْ",
+        "مَا",
         "وَٱلنَّهَارِ",
-        "رَزَقْنَـٰكُمْ",
-        "يَصَّدَّعُونَ"
+        "يَصَّدَّعُونَ",
+        "كَفَرُواْ"
       ],
       "activityId": "act_030_06_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 28,
       "correctNextAyahNumber": 29,
-      "options": [
-        {
-          "ayahNumber": 32,
-          "text": "مِنَ ٱلَّذِينَ فَرَّقُوا۟"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "بَلِ ٱتَّبَعَ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 24,
-          "text": "وَمِنْ ءَايَـٰتِهِۦ يُرِيكُمُ"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "ٱللَّهُ يَبْدَؤُا۟ ٱلْخَلْقَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        32,
+        24,
+        11
       ],
       "activityId": "act_030_06_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 29,
       "missingWordPosition": 8,
       "options": [
-        "أَيْدِى",
+        "فَمَن",
         "وَمَا",
-        "يَهْدِى",
-        "ٱلْخَلْقَ"
+        "ٱلۡخَلۡقَ",
+        "بِلِقَآيِٕ"
       ],
       "activityId": "act_030_06_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 29,
       "correctNextAyahNumber": 30,
-      "options": [
-        {
-          "ayahNumber": 22,
-          "text": "وَمِنْ ءَايَـٰتِهِۦ خَلْقُ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "غُلِبَتِ ٱلرُّومُ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "فَسُبْحَـٰنَ ٱللَّهِ حِينَ"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "فَأَقِمْ وَجْهَكَ لِلدِّينِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        22,
+        2,
+        17
       ],
       "activityId": "act_030_06_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 30,
       "missingWordPosition": 11,
       "options": [
-        "مِّنْهُ",
-        "أُوتُوا۟",
-        "تَبْدِيلَ",
-        "قَوْمِهِمْ"
+        "لَا",
+        "أُوتُواْ",
+        "قَوۡمِهِمۡ",
+        "يَبۡسُطُ"
       ],
       "activityId": "act_030_06_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 30,
       "correctNextAyahNumber": 31,
-      "options": [
-        {
-          "ayahNumber": 52,
-          "text": "فَإِنَّكَ لَا تُسْمِعُ"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "وَأَمَّا ٱلَّذِينَ كَفَرُوا۟"
-        },
-        {
-          "ayahNumber": 31,
-          "text": "۞ مُنِيبِينَ إِلَيْهِ وَٱتَّقُوهُ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "فَأَقِمْ وَجْهَكَ لِلدِّينِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        52,
+        16,
+        43
       ],
       "activityId": "act_030_06_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 31,
       "missingWordPosition": 4,
       "options": [
-        "مُّسْلِمُونَ",
-        "يَمْهَدُونَ",
-        "ٱلصَّلَوٰةَ",
-        "أَنفُسِهِم ۗ"
+        "وَأَقِيمُواْ",
+        "يَمۡهَدُونَ",
+        "أَنفُسِهِمۗ",
+        "ٱلۡكَٰفِرِينَ"
       ],
       "activityId": "act_030_06_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 31,
       "correctNextAyahNumber": 32,
-      "options": [
-        {
-          "ayahNumber": 56,
-          "text": "وَقَالَ ٱلَّذِينَ أُوتُوا۟"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "وَلَئِنْ أَرْسَلْنَا رِيحًۭا"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "مِنَ ٱلَّذِينَ فَرَّقُوا۟"
-        },
-        {
-          "ayahNumber": 59,
-          "text": "كَذَٰلِكَ يَطْبَعُ ٱللَّهُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        56,
+        51,
+        59
       ],
       "activityId": "act_030_06_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 32,
       "missingWordPosition": 5,
       "options": [
-        "إِلَيْهِ",
-        "شِيَعًۭا ۖ",
-        "ٱلْقُرْبَىٰ",
-        "رَوْضَةٍۢ"
+        "وَكَانُواْ",
+        "ٱلۡقُرۡبَىٰ",
+        "رَوۡضَةٖ",
+        "يَأۡتِيَ"
       ],
       "activityId": "act_030_06_09"
     }

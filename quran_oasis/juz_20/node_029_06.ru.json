@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 25,
-      "missingWordPosition": 14,
+      "missingWordPosition": 15,
       "options": [
         "ٱلْقِيَـٰمَةِ",
         "لَكَـٰذِبُونَ",
@@ -18,33 +18,20 @@
       "activityId": "act_029_06_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 25,
       "correctNextAyahNumber": 26,
-      "options": [
-        {
-          "ayahNumber": 16,
-          "text": "وَإِبْرَٰهِيمَ إِذْ قَالَ"
-        },
-        {
-          "ayahNumber": 26,
-          "text": "۞ فَـَٔامَنَ لَهُۥ لُوطٌۭ ۘ"
-        },
-        {
-          "ayahNumber": 54,
-          "text": "يَسْتَعْجِلُونَكَ بِٱلْعَذَابِ وَإِنَّ"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "وَلَمَّآ أَن جَآءَتْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        16,
+        54,
+        33
       ],
       "activityId": "act_029_06_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 26,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "إِلَىٰ",
         "أَهْلَ",
@@ -54,26 +41,13 @@
       "activityId": "act_029_06_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 26,
       "correctNextAyahNumber": 27,
-      "options": [
-        {
-          "ayahNumber": 33,
-          "text": "وَلَمَّآ أَن جَآءَتْ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "وَتِلْكَ ٱلْأَمْثَـٰلُ نَضْرِبُهَا"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ"
-        },
-        {
-          "ayahNumber": 36,
-          "text": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        33,
+        43,
+        36
       ],
       "activityId": "act_029_06_04"
     },
@@ -82,41 +56,28 @@
       "ayahNumber": 27,
       "missingWordPosition": 8,
       "options": [
-        "مُسْتَبْصِرِينَ",
-        "رَّبِّهِۦ ۖ",
-        "وَٱلْكِتَـٰبَ",
-        "ٱلسَّيِّـَٔاتِ"
+        "ٱلنُّبُوَّةَ",
+        "رَّبِّهِۦۚ",
+        "ٱلسَّيِّـَٔاتِ",
+        "فَلَيَعۡلَمَنَّ"
       ],
       "activityId": "act_029_06_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 27,
       "correctNextAyahNumber": 28,
-      "options": [
-        {
-          "ayahNumber": 30,
-          "text": "قَالَ رَبِّ ٱنصُرْنِى"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَلَيَحْمِلُنَّ أَثْقَالَهُمْ وَأَثْقَالًۭا"
-        },
-        {
-          "ayahNumber": 28,
-          "text": "وَلُوطًا إِذْ قَالَ"
-        },
-        {
-          "ayahNumber": 10,
-          "text": "وَمِنَ ٱلنَّاسِ مَن"
-        }
+      "wrongOptionsAyahNumbers": [
+        30,
+        13,
+        10
       ],
       "activityId": "act_029_06_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 28,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "ٱلْفَـٰحِشَةَ",
         "ٱلْفَحْشَآءِ",
@@ -126,33 +87,20 @@
       "activityId": "act_029_06_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 28,
       "correctNextAyahNumber": 29,
-      "options": [
-        {
-          "ayahNumber": 2,
-          "text": "أَحَسِبَ ٱلنَّاسُ أَن"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "وَلَقَدْ أَرْسَلْنَا نُوحًا"
-        },
-        {
-          "ayahNumber": 41,
-          "text": "مَثَلُ ٱلَّذِينَ ٱتَّخَذُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        2,
+        14,
+        41
       ],
       "activityId": "act_029_06_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 29,
-      "missingWordPosition": 11,
+      "missingWordPosition": 12,
       "options": [
         "جَوَابَ",
         "أَحَسِبَ",

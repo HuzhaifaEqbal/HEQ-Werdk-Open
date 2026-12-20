@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 25,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "إِحْدَىٰهُمَا",
         "بِٱلْعُصْبَةِ",
@@ -18,33 +18,20 @@
       "activityId": "act_028_05_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 25,
       "correctNextAyahNumber": 26,
-      "options": [
-        {
-          "ayahNumber": 26,
-          "text": "قَالَتْ إِحْدَىٰهُمَا يَـٰٓأَبَتِ"
-        },
-        {
-          "ayahNumber": 41,
-          "text": "وَجَعَلْنَـٰهُمْ أَئِمَّةًۭ يَدْعُونَ"
-        },
-        {
-          "ayahNumber": 42,
-          "text": "وَأَتْبَعْنَـٰهُمْ فِى هَـٰذِهِ"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "وَمَا كُنتَ بِجَانِبِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        41,
+        42,
+        44
       ],
       "activityId": "act_028_05_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 26,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "إِحْدَىٰهُمَا",
         "زِينَتِهِۦ ۖ",
@@ -54,33 +41,20 @@
       "activityId": "act_028_05_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 26,
       "correctNextAyahNumber": 27,
-      "options": [
-        {
-          "ayahNumber": 27,
-          "text": "قَالَ إِنِّىٓ أُرِيدُ"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "قَالَ رَبِّ إِنِّى"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "قَالَ رَبِّ إِنِّى قَتَلْتُ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "قَالَ ٱلَّذِينَ حَقَّ"
-        }
+      "wrongOptionsAyahNumbers": [
+        16,
+        33,
+        63
       ],
       "activityId": "act_028_05_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 27,
-      "missingWordPosition": 28,
+      "missingWordPosition": 29,
       "options": [
         "ٱلصَّـٰلِحِينَ",
         "فَيَقُولُوا۟",
@@ -90,33 +64,20 @@
       "activityId": "act_028_05_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 27,
       "correctNextAyahNumber": 28,
-      "options": [
-        {
-          "ayahNumber": 28,
-          "text": "قَالَ ذَٰلِكَ بَيْنِى"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "قَالَ سَنَشُدُّ عَضُدَكَ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "قَالَ رَبِّ بِمَآ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "قَالَ ٱلَّذِينَ حَقَّ"
-        }
+      "wrongOptionsAyahNumbers": [
+        35,
+        17,
+        63
       ],
       "activityId": "act_028_05_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 28,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "ٱلْأَجَلَيْنِ",
         "لِلْمُتَّقِينَ",
@@ -126,33 +87,20 @@
       "activityId": "act_028_05_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 28,
       "correctNextAyahNumber": 29,
-      "options": [
-        {
-          "ayahNumber": 29,
-          "text": "۞ فَلَمَّا قَضَىٰ مُوسَى"
-        },
-        {
-          "ayahNumber": 36,
-          "text": "فَلَمَّا جَآءَهُم مُّوسَىٰ"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "وَقَالَ مُوسَىٰ رَبِّىٓ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "وَلَقَدْ ءَاتَيْنَا مُوسَى"
-        }
+      "wrongOptionsAyahNumbers": [
+        36,
+        37,
+        43
       ],
       "activityId": "act_028_05_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 29,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "۞ فَلَمَّا",
         "بِٱلْهُدَىٰ",
@@ -162,33 +110,20 @@
       "activityId": "act_028_05_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 29,
       "correctNextAyahNumber": 30,
-      "options": [
-        {
-          "ayahNumber": 30,
-          "text": "فَلَمَّآ أَتَىٰهَا نُودِىَ"
-        },
-        {
-          "ayahNumber": 48,
-          "text": "فَلَمَّا جَآءَهُمُ ٱلْحَقُّ"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "فَلَمَّآ أَنْ أَرَادَ"
-        },
-        {
-          "ayahNumber": 36,
-          "text": "فَلَمَّا جَآءَهُم مُّوسَىٰ"
-        }
+      "wrongOptionsAyahNumbers": [
+        48,
+        19,
+        36
       ],
       "activityId": "act_028_05_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 30,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "ٱلْمُبَـٰرَكَةِ",
         "مَفَاتِحَهُۥ",

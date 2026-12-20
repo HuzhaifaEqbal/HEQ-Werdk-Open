@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 54,
-      "missingWordPosition": 11,
+      "missingWordPosition": 12,
       "options": [
         "ثُمَّ",
         "بَشَرٌۭ",
@@ -18,33 +18,20 @@
       "activityId": "act_030_11_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 54,
       "correctNextAyahNumber": 55,
-      "options": [
-        {
-          "ayahNumber": 55,
-          "text": "وَيَوْمَ تَقُومُ ٱلسَّاعَةُ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "ٱللَّهُ ٱلَّذِى خَلَقَكُمْ"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "أَوَلَمْ يَتَفَكَّرُوا۟ فِىٓ"
-        },
-        {
-          "ayahNumber": 38,
-          "text": "فَـَٔاتِ ذَا ٱلْقُرْبَىٰ"
-        }
+      "wrongOptionsAyahNumbers": [
+        40,
+        8,
+        38
       ],
       "activityId": "act_030_11_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 55,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "لَبِثُوا۟",
         "يَخْلُقُ",
@@ -54,26 +41,13 @@
       "activityId": "act_030_11_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 55,
       "correctNextAyahNumber": 56,
-      "options": [
-        {
-          "ayahNumber": 50,
-          "text": "فَٱنظُرْ إِلَىٰٓ ءَاثَـٰرِ"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "أَوَلَمْ يَرَوْا۟ أَنَّ"
-        },
-        {
-          "ayahNumber": 56,
-          "text": "وَقَالَ ٱلَّذِينَ أُوتُوا۟"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "فَأَقِمْ وَجْهَكَ لِلدِّينِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        50,
+        37,
+        30
       ],
       "activityId": "act_030_11_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 56,
       "missingWordPosition": 10,
       "options": [
-        "فَتَرَى",
+        "ٱللَّهِ",
         "إِلَىٰ",
-        "قُوَّةٍۢ",
-        "ٱلَّذِى"
+        "قُوَّةٗ",
+        "ٱلَّذِي"
       ],
       "activityId": "act_030_11_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 56,
       "correctNextAyahNumber": 57,
-      "options": [
-        {
-          "ayahNumber": 46,
-          "text": "وَمِنْ ءَايَـٰتِهِۦٓ أَن"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "فَسُبْحَـٰنَ ٱللَّهِ حِينَ"
-        },
-        {
-          "ayahNumber": 57,
-          "text": "فَيَوْمَئِذٍۢ لَّا يَنفَعُ"
-        },
-        {
-          "ayahNumber": 21,
-          "text": "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        46,
+        17,
+        21
       ],
       "activityId": "act_030_11_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 57,
       "missingWordPosition": 4,
       "options": [
-        "بِهَا ۖ",
-        "ظَلَمُوا۟",
-        "دَعْوَةًۭ",
-        "ٱلْحَىِّ"
+        "ٱلَّذِينَ",
+        "ظَلَمُوٓاْ",
+        "دَعۡوَةٗ",
+        "ٱلۡحَيَّ"
       ],
       "activityId": "act_030_11_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 57,
       "correctNextAyahNumber": 58,
-      "options": [
-        {
-          "ayahNumber": 39,
-          "text": "وَمَآ ءَاتَيْتُم مِّن"
-        },
-        {
-          "ayahNumber": 54,
-          "text": "۞ ٱللَّهُ ٱلَّذِى خَلَقَكُم"
-        },
-        {
-          "ayahNumber": 56,
-          "text": "وَقَالَ ٱلَّذِينَ أُوتُوا۟"
-        },
-        {
-          "ayahNumber": 58,
-          "text": "وَلَقَدْ ضَرَبْنَا لِلنَّاسِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        39,
+        54,
+        56
       ],
       "activityId": "act_030_11_08"
     },
@@ -154,34 +102,21 @@
       "ayahNumber": 58,
       "missingWordPosition": 10,
       "options": [
-        "وَلَهُۥ",
-        "غَلَبِهِمْ",
-        "لَدَيْهِمْ",
-        "جِئْتَهُم"
+        "وَلَئِن",
+        "غَلَبِهِمۡ",
+        "لَدَيۡهِمۡ",
+        "ٱلۡمُفۡلِحُونَ"
       ],
       "activityId": "act_030_11_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 58,
       "correctNextAyahNumber": 59,
-      "options": [
-        {
-          "ayahNumber": 41,
-          "text": "ظَهَرَ ٱلْفَسَادُ فِى"
-        },
-        {
-          "ayahNumber": 59,
-          "text": "كَذَٰلِكَ يَطْبَعُ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 54,
-          "text": "۞ ٱللَّهُ ٱلَّذِى خَلَقَكُم"
-        },
-        {
-          "ayahNumber": 57,
-          "text": "فَيَوْمَئِذٍۢ لَّا يَنفَعُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        41,
+        54,
+        57
       ],
       "activityId": "act_030_11_10"
     },
@@ -190,34 +125,21 @@
       "ayahNumber": 59,
       "missingWordPosition": 3,
       "options": [
-        "أَنَّ",
+        "ٱللَّهُ",
         "عَلَىٰ",
-        "يَرَوْا۟",
-        "تُرَابٍۢ"
+        "يَرَوۡاْ",
+        "تُرَابٖ"
       ],
       "activityId": "act_030_11_11"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 59,
       "correctNextAyahNumber": 60,
-      "options": [
-        {
-          "ayahNumber": 60,
-          "text": "فَٱصْبِرْ إِنَّ وَعْدَ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "ٱللَّهُ ٱلَّذِى خَلَقَكُمْ"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "مَن كَفَرَ فَعَلَيْهِ"
-        },
-        {
-          "ayahNumber": 21,
-          "text": "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        40,
+        44,
+        21
       ],
       "activityId": "act_030_11_12"
     },
@@ -226,10 +148,10 @@
       "ayahNumber": 60,
       "missingWordPosition": 4,
       "options": [
-        "قُوَّةًۭ",
+        "ٱللَّهِ",
         "خَلَقَ",
         "فَإِذَآ",
-        "حَقٌّۭ ۖ"
+        "حَنِيفٗاۚ"
       ],
       "activityId": "act_030_11_13"
     }

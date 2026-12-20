@@ -10,34 +10,21 @@
       "ayahNumber": 59,
       "missingWordPosition": 5,
       "options": [
-        "أَفَمَن",
-        "بِهَا",
+        "فَكَذَّبۡتَ",
         "تَلِينُ",
-        "وَعْدَ"
+        "وَعۡدَ",
+        "ٱلۡمُسۡلِمِينَ"
       ],
       "activityId": "act_039_12_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 59,
       "correctNextAyahNumber": 60,
-      "options": [
-        {
-          "ayahNumber": 68,
-          "text": "وَنُفِخَ فِى ٱلصُّورِ"
-        },
-        {
-          "ayahNumber": 69,
-          "text": "وَأَشْرَقَتِ ٱلْأَرْضُ بِنُورِ"
-        },
-        {
-          "ayahNumber": 60,
-          "text": "وَيَوْمَ ٱلْقِيَـٰمَةِ تَرَى"
-        },
-        {
-          "ayahNumber": 75,
-          "text": "وَتَرَى ٱلْمَلَـٰٓئِكَةَ حَآفِّينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        68,
+        69,
+        75
       ],
       "activityId": "act_039_12_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 60,
       "missingWordPosition": 6,
       "options": [
-        "كَذَّبَ",
+        "عَلَى",
         "لِلنَّاسِ",
         "ٱللَّهِ",
-        "مِّنْهُ"
+        "مِّنۡهُ"
       ],
       "activityId": "act_039_12_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 60,
       "correctNextAyahNumber": 61,
-      "options": [
-        {
-          "ayahNumber": 2,
-          "text": "إِنَّآ أَنزَلْنَآ إِلَيْكَ"
-        },
-        {
-          "ayahNumber": 65,
-          "text": "وَلَقَدْ أُوحِىَ إِلَيْكَ"
-        },
-        {
-          "ayahNumber": 61,
-          "text": "وَيُنَجِّى ٱللَّهُ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "فَأَصَابَهُمْ سَيِّـَٔاتُ مَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        2,
+        65,
+        51
       ],
       "activityId": "act_039_12_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 61,
       "missingWordPosition": 6,
       "options": [
-        "يَأْتِيهِ",
-        "يَمَسُّهُمُ",
-        "بِوَجْهِهِۦ",
-        "ٱللَّهُ ۖ"
+        "لَا",
+        "بِوَجۡهِهِۦ",
+        "ٱللَّهِ",
+        "مُّضِلٍّۗ"
       ],
       "activityId": "act_039_12_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 61,
       "correctNextAyahNumber": 62,
-      "options": [
-        {
-          "ayahNumber": 53,
-          "text": "۞ قُلْ يَـٰعِبَادِىَ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 62,
-          "text": "ٱللَّهُ خَـٰلِقُ كُلِّ"
-        },
-        {
-          "ayahNumber": 7,
-          "text": "إِن تَكْفُرُوا۟ فَإِنَّ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "خَلَقَكُم مِّن نَّفْسٍۢ"
-        }
+      "wrongOptionsAyahNumbers": [
+        53,
+        7,
+        6
       ],
       "activityId": "act_039_12_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 62,
       "missingWordPosition": 4,
       "options": [
-        "وَمَن",
+        "شَيۡءٖۖ",
         "وَهُوَ",
-        "أَجْرُ",
+        "أَجۡرُ",
         "إِنَّمَا"
       ],
       "activityId": "act_039_12_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 62,
       "correctNextAyahNumber": 63,
-      "options": [
-        {
-          "ayahNumber": 36,
-          "text": "أَلَيْسَ ٱللَّهُ بِكَافٍ"
-        },
-        {
-          "ayahNumber": 47,
-          "text": "وَلَوْ أَنَّ لِلَّذِينَ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "لَّهُۥ مَقَالِيدُ ٱلسَّمَـٰوَٰتِ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "مَن يَأْتِيهِ عَذَابٌۭ"
-        }
+      "wrongOptionsAyahNumbers": [
+        36,
+        47,
+        40
       ],
       "activityId": "act_039_12_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 63,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "كَفَرُوا۟",
         "بِذَاتِ",

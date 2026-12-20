@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 19,
-      "missingWordPosition": 19,
+      "missingWordPosition": 20,
       "options": [
         "وَأَدْخِلْنِى",
         "وَأُوتِينَا",
@@ -18,26 +18,13 @@
       "activityId": "act_027_04_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 19,
       "correctNextAyahNumber": 20,
-      "options": [
-        {
-          "ayahNumber": 20,
-          "text": "وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "فَمَكَثَ غَيْرَ بَعِيدٍۢ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "وَصَدَّهَا مَا كَانَت"
-        },
-        {
-          "ayahNumber": 74,
-          "text": "وَإِنَّ رَبَّكَ لَيَعْلَمُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        22,
+        43,
+        74
       ],
       "activityId": "act_027_04_02"
     },
@@ -54,33 +41,20 @@
       "activityId": "act_027_04_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 20,
       "correctNextAyahNumber": 21,
-      "options": [
-        {
-          "ayahNumber": 21,
-          "text": "لَأُعَذِّبَنَّهُۥ عَذَابًۭا شَدِيدًا"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "إِنِّى وَجَدتُّ ٱمْرَأَةًۭ"
-        },
-        {
-          "ayahNumber": 24,
-          "text": "وَجَدتُّهَا وَقَوْمَهَا يَسْجُدُونَ"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "۞ قَالَ سَنَنظُرُ أَصَدَقْتَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        23,
+        24,
+        27
       ],
       "activityId": "act_027_04_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 21,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "لَأَا۟ذْبَحَنَّهُۥٓ",
         "وَلَنُخْرِجَنَّهُم",
@@ -90,33 +64,20 @@
       "activityId": "act_027_04_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 21,
       "correctNextAyahNumber": 22,
-      "options": [
-        {
-          "ayahNumber": 22,
-          "text": "فَمَكَثَ غَيْرَ بَعِيدٍۢ"
-        },
-        {
-          "ayahNumber": 20,
-          "text": "وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ"
-        },
-        {
-          "ayahNumber": 28,
-          "text": "ٱذْهَب بِّكِتَـٰبِى هَـٰذَا"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "قَالَتْ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        20,
+        28,
+        29
       ],
       "activityId": "act_027_04_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 22,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "وَجِئْتُكَ",
         "ءَأَشْكُرُ",
@@ -126,33 +87,20 @@
       "activityId": "act_027_04_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 22,
       "correctNextAyahNumber": 23,
-      "options": [
-        {
-          "ayahNumber": 23,
-          "text": "إِنِّى وَجَدتُّ ٱمْرَأَةًۭ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "قَالَتْ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟"
-        },
-        {
-          "ayahNumber": 21,
-          "text": "لَأُعَذِّبَنَّهُۥ عَذَابًۭا شَدِيدًا"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "وَجَحَدُوا۟ بِهَا وَٱسْتَيْقَنَتْهَآ"
-        }
+      "wrongOptionsAyahNumbers": [
+        29,
+        21,
+        14
       ],
       "activityId": "act_027_04_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 23,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "تَمْلِكُهُمْ",
         "أَخْرِجُوٓا۟",
@@ -162,33 +110,20 @@
       "activityId": "act_027_04_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 23,
       "correctNextAyahNumber": 24,
-      "options": [
-        {
-          "ayahNumber": 24,
-          "text": "وَجَدتُّهَا وَقَوْمَهَا يَسْجُدُونَ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "قَالَتْ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "قَالُوا۟ نَحْنُ أُو۟لُوا۟"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "وَإِنِّى مُرْسِلَةٌ إِلَيْهِم"
-        }
+      "wrongOptionsAyahNumbers": [
+        32,
+        33,
+        35
       ],
       "activityId": "act_027_04_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 24,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَجَدتُّهَا",
         "أَفْتُونِى",

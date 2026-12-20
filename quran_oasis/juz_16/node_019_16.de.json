@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 89,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "جِئْتُمْ",
         "أَطَّلَعَ",
@@ -18,33 +18,20 @@
       "activityId": "act_019_16_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 89,
       "correctNextAyahNumber": 90,
-      "options": [
-        {
-          "ayahNumber": 90,
-          "text": "تَكَادُ ٱلسَّمَـٰوَٰتُ يَتَفَطَّرْنَ"
-        },
-        {
-          "ayahNumber": 65,
-          "text": "رَّبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ"
-        },
-        {
-          "ayahNumber": 88,
-          "text": "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَـٰنُ"
-        },
-        {
-          "ayahNumber": 94,
-          "text": "لَّقَدْ أَحْصَىٰهُمْ وَعَدَّهُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        65,
+        88,
+        94
       ],
       "activityId": "act_019_16_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 90,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "ٱلسَّمَـٰوَٰتُ",
         "عَلَيْهِمْ ۖ",
@@ -54,33 +41,20 @@
       "activityId": "act_019_16_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 90,
       "correctNextAyahNumber": 91,
-      "options": [
-        {
-          "ayahNumber": 91,
-          "text": "أَن دَعَوْا۟ لِلرَّحْمَـٰنِ"
-        },
-        {
-          "ayahNumber": 96,
-          "text": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 93,
-          "text": "إِن كُلُّ مَن"
-        },
-        {
-          "ayahNumber": 92,
-          "text": "وَمَا يَنۢبَغِى لِلرَّحْمَـٰنِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        96,
+        93,
+        92
       ],
       "activityId": "act_019_16_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 91,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "لِلرَّحْمَـٰنِ",
         "فَأَشَارَتْ",
@@ -90,33 +64,20 @@
       "activityId": "act_019_16_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 91,
       "correctNextAyahNumber": 92,
-      "options": [
-        {
-          "ayahNumber": 92,
-          "text": "وَمَا يَنۢبَغِى لِلرَّحْمَـٰنِ"
-        },
-        {
-          "ayahNumber": 64,
-          "text": "وَمَا نَتَنَزَّلُ إِلَّا"
-        },
-        {
-          "ayahNumber": 96,
-          "text": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 65,
-          "text": "رَّبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        64,
+        96,
+        65
       ],
       "activityId": "act_019_16_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 92,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "لِلرَّحْمَـٰنِ",
         "فَٱتَّخَذَتْ",
@@ -126,33 +87,20 @@
       "activityId": "act_019_16_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 92,
       "correctNextAyahNumber": 93,
-      "options": [
-        {
-          "ayahNumber": 93,
-          "text": "إِن كُلُّ مَن"
-        },
-        {
-          "ayahNumber": 91,
-          "text": "أَن دَعَوْا۟ لِلرَّحْمَـٰنِ"
-        },
-        {
-          "ayahNumber": 96,
-          "text": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 75,
-          "text": "قُلْ مَن كَانَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        91,
+        96,
+        75
       ],
       "activityId": "act_019_16_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 93,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "ٱلسَّمَـٰوَٰتِ",
         "لَأُوتَيَنَّ",

@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 103,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "أَكْثَرُهُم",
         "يَشْعُرُونَ",
@@ -18,33 +18,20 @@
       "activityId": "act_026_18_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 103,
       "correctNextAyahNumber": 104,
-      "options": [
-        {
-          "ayahNumber": 104,
-          "text": "وَإِنَّ رَبَّكَ لَهُوَ"
-        },
-        {
-          "ayahNumber": 159,
-          "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ"
-        },
-        {
-          "ayahNumber": 175,
-          "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ"
-        },
-        {
-          "ayahNumber": 10,
-          "text": "وَإِذْ نَادَىٰ رَبُّكَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        159,
+        175,
+        10
       ],
       "activityId": "act_026_18_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 104,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "ٱلْعَزِيزُ",
         "يَفْعَلُونَ",
@@ -54,33 +41,20 @@
       "activityId": "act_026_18_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 104,
       "correctNextAyahNumber": 105,
-      "options": [
-        {
-          "ayahNumber": 105,
-          "text": "كَذَّبَتْ قَوْمُ نُوحٍ"
-        },
-        {
-          "ayahNumber": 160,
-          "text": "كَذَّبَتْ قَوْمُ لُوطٍ"
-        },
-        {
-          "ayahNumber": 141,
-          "text": "كَذَّبَتْ ثَمُودُ ٱلْمُرْسَلِينَ"
-        },
-        {
-          "ayahNumber": 123,
-          "text": "كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        160,
+        141,
+        123
       ],
       "activityId": "act_026_18_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 105,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "ٱلْمُرْسَلِينَ",
         "يَسْتَعْجِلُونَ",
@@ -90,33 +64,20 @@
       "activityId": "act_026_18_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 105,
       "correctNextAyahNumber": 106,
-      "options": [
-        {
-          "ayahNumber": 106,
-          "text": "إِذْ قَالَ لَهُمْ"
-        },
-        {
-          "ayahNumber": 142,
-          "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ"
-        },
-        {
-          "ayahNumber": 161,
-          "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ لُوطٌ"
-        },
-        {
-          "ayahNumber": 124,
-          "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ هُودٌ"
-        }
+      "wrongOptionsAyahNumbers": [
+        142,
+        161,
+        124
       ],
       "activityId": "act_026_18_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 106,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "أَخُوهُمْ",
         "شَـٰفِعِينَ",
@@ -126,33 +87,20 @@
       "activityId": "act_026_18_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 106,
       "correctNextAyahNumber": 107,
-      "options": [
-        {
-          "ayahNumber": 107,
-          "text": "إِنِّى لَكُمْ رَسُولٌ"
-        },
-        {
-          "ayahNumber": 143,
-          "text": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌۭ"
-        },
-        {
-          "ayahNumber": 135,
-          "text": "إِنِّىٓ أَخَافُ عَلَيْكُمْ"
-        },
-        {
-          "ayahNumber": 216,
-          "text": "فَإِنْ عَصَوْكَ فَقُلْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        143,
+        135,
+        216
       ],
       "activityId": "act_026_18_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 107,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "رَسُولٌ",
         "أَعْلَمُ",
@@ -162,33 +110,20 @@
       "activityId": "act_026_18_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 107,
       "correctNextAyahNumber": 108,
-      "options": [
-        {
-          "ayahNumber": 108,
-          "text": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ"
-        },
-        {
-          "ayahNumber": 213,
-          "text": "فَلَا تَدْعُ مَعَ"
-        },
-        {
-          "ayahNumber": 93,
-          "text": "مِن دُونِ ٱللَّهِ"
-        },
-        {
-          "ayahNumber": 89,
-          "text": "إِلَّا مَنْ أَتَى"
-        }
+      "wrongOptionsAyahNumbers": [
+        213,
+        93,
+        89
       ],
       "activityId": "act_026_18_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 108,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "وَأَطِيعُونِ",
         "وَٱلْمَغْرِبِ",

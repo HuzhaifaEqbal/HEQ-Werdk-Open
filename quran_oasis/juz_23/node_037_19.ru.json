@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 108,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "عَلَيْهِ",
         "وَإِذَا",
@@ -18,33 +18,20 @@
       "activityId": "act_037_19_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 108,
       "correctNextAyahNumber": 109,
-      "options": [
-        {
-          "ayahNumber": 17,
-          "text": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ"
-        },
-        {
-          "ayahNumber": 109,
-          "text": "سَلَـٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ"
-        },
-        {
-          "ayahNumber": 10,
-          "text": "إِلَّا مَنْ خَطِفَ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "فَٱلزَّٰجِرَٰتِ زَجْرًۭا"
-        }
+      "wrongOptionsAyahNumbers": [
+        17,
+        10,
+        2
       ],
       "activityId": "act_037_19_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 109,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "عَلَىٰٓ",
         "بِهِۦ ۖ",
@@ -54,26 +41,13 @@
       "activityId": "act_037_19_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 109,
       "correctNextAyahNumber": 110,
-      "options": [
-        {
-          "ayahNumber": 104,
-          "text": "وَنَـٰدَيْنَـٰهُ أَن يَـٰٓإِبْرَٰهِيمُ"
-        },
-        {
-          "ayahNumber": 141,
-          "text": "فَسَاهَمَ فَكَانَ مِنَ"
-        },
-        {
-          "ayahNumber": 110,
-          "text": "كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
-        },
-        {
-          "ayahNumber": 157,
-          "text": "فَأْتُوا۟ بِكِتَـٰبِكُمْ إِن"
-        }
+      "wrongOptionsAyahNumbers": [
+        104,
+        141,
+        157
       ],
       "activityId": "act_037_19_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 110,
       "missingWordPosition": 1,
       "options": [
-        "عَظِيمٍۢ",
-        "لَّازِبٍۭ",
-        "إِنَّهُمْ",
-        "نَجْزِى"
+        "كَذَٰلِكَ",
+        "لَّازِبِۭ",
+        "إِنَّهُم",
+        "نَجۡزِي"
       ],
       "activityId": "act_037_19_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 110,
       "correctNextAyahNumber": 111,
-      "options": [
-        {
-          "ayahNumber": 111,
-          "text": "إِنَّهُۥ مِنْ عِبَادِنَا"
-        },
-        {
-          "ayahNumber": 20,
-          "text": "وَقَالُوا۟ يَـٰوَيْلَنَا هَـٰذَا"
-        },
-        {
-          "ayahNumber": 71,
-          "text": "وَلَقَدْ ضَلَّ قَبْلَهُمْ"
-        },
-        {
-          "ayahNumber": 176,
-          "text": "أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        20,
+        71,
+        176
       ],
       "activityId": "act_037_19_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 111,
       "missingWordPosition": 2,
       "options": [
-        "نَفْعَلُ",
+        "مِنۡ",
         "وَكُنَّا",
         "عِبَادِنَا",
-        "مُّكْرَمُونَ"
+        "مُّكۡرَمُونَ"
       ],
       "activityId": "act_037_19_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 111,
       "correctNextAyahNumber": 112,
-      "options": [
-        {
-          "ayahNumber": 112,
-          "text": "وَبَشَّرْنَـٰهُ بِإِسْحَـٰقَ نَبِيًّۭا"
-        },
-        {
-          "ayahNumber": 109,
-          "text": "سَلَـٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ"
-        },
-        {
-          "ayahNumber": 71,
-          "text": "وَلَقَدْ ضَلَّ قَبْلَهُمْ"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "إِنَّهُمْ كَانُوٓا۟ إِذَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        109,
+        71,
+        35
       ],
       "activityId": "act_037_19_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 112,
       "missingWordPosition": 2,
       "options": [
-        "وَصَدَّقَ",
-        "ٱلْكَرْبِ",
-        "نَبِيًّۭا",
-        "كَأَنَّهُۥ"
+        "بِإِسۡحَٰقَ",
+        "ٱلۡكَرۡبِ",
+        "كَأَنَّهُۥ",
+        "وَأَبۡصِرۡهُمۡ"
       ],
       "activityId": "act_037_19_09"
     }

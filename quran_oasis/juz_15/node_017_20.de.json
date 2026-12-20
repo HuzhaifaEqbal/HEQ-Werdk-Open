@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 107,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "تُؤْمِنُوٓا۟ ۚ",
         "وَقُرْءَانًۭا",
@@ -18,33 +18,20 @@
       "activityId": "act_017_20_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 107,
       "correctNextAyahNumber": 108,
-      "options": [
-        {
-          "ayahNumber": 108,
-          "text": "وَيَقُولُونَ سُبْحَـٰنَ رَبِّنَآ"
-        },
-        {
-          "ayahNumber": 1,
-          "text": "سُبْحَـٰنَ ٱلَّذِىٓ أَسْرَىٰ"
-        },
-        {
-          "ayahNumber": 57,
-          "text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ يَدْعُونَ"
-        },
-        {
-          "ayahNumber": 50,
-          "text": "۞ قُلْ كُونُوا۟ حِجَارَةً"
-        }
+      "wrongOptionsAyahNumbers": [
+        1,
+        57,
+        50
       ],
       "activityId": "act_017_20_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 108,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَيَقُولُونَ",
         "وَيَزِيدُهُمْ",
@@ -54,33 +41,20 @@
       "activityId": "act_017_20_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 108,
       "correctNextAyahNumber": 109,
-      "options": [
-        {
-          "ayahNumber": 109,
-          "text": "وَيَخِرُّونَ لِلْأَذْقَانِ يَبْكُونَ"
-        },
-        {
-          "ayahNumber": 48,
-          "text": "ٱنظُرْ كَيْفَ ضَرَبُوا۟"
-        },
-        {
-          "ayahNumber": 47,
-          "text": "نَّحْنُ أَعْلَمُ بِمَا"
-        },
-        {
-          "ayahNumber": 46,
-          "text": "وَجَعَلْنَا عَلَىٰ قُلُوبِهِمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        48,
+        47,
+        46
       ],
       "activityId": "act_017_20_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 109,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "لِلْأَذْقَانِ",
         "وَيَقُولُونَ",
@@ -90,33 +64,20 @@
       "activityId": "act_017_20_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 109,
       "correctNextAyahNumber": 110,
-      "options": [
-        {
-          "ayahNumber": 110,
-          "text": "قُلِ ٱدْعُوا۟ ٱللَّهَ"
-        },
-        {
-          "ayahNumber": 56,
-          "text": "قُلِ ٱدْعُوا۟ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 107,
-          "text": "قُلْ ءَامِنُوا۟ بِهِۦٓ"
-        },
-        {
-          "ayahNumber": 100,
-          "text": "قُل لَّوْ أَنتُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        56,
+        107,
+        100
       ],
       "activityId": "act_017_20_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 110,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "ٱلرَّحْمَـٰنَ ۖ",
         "وَٱلْأَرْضِ ۗ",
@@ -126,33 +87,20 @@
       "activityId": "act_017_20_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 110,
       "correctNextAyahNumber": 111,
-      "options": [
-        {
-          "ayahNumber": 111,
-          "text": "وَقُلِ ٱلْحَمْدُ لِلَّهِ"
-        },
-        {
-          "ayahNumber": 80,
-          "text": "وَقُل رَّبِّ أَدْخِلْنِى"
-        },
-        {
-          "ayahNumber": 81,
-          "text": "وَقُلْ جَآءَ ٱلْحَقُّ"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "وَقُل لِّعِبَادِى يَقُولُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        80,
+        81,
+        53
       ],
       "activityId": "act_017_20_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 111,
-      "missingWordPosition": 20,
+      "missingWordPosition": 21,
       "options": [
         "تَكْبِيرًۢا",
         "مَسْطُورًۭا",

@@ -16,6 +16,21 @@ Each package has its own version, like the IslamHouse translations: the Arabic d
 >
 > IslamHouse texts in `sources/islamhouse/` are quoted verbatim from QuranEnc.com and HadeethEnc.com, keep their own versions, and are not AI translations.
 
+## Unreleased — 2026-12-20
+
+Quran oasis exercises (`quran_oasis/juz_*/node_*.json`, and the same activities in the `.en`, `.de` and `.ru` node files) checked against the HEQ Werdk app's own rules: `options[0]` is the right word; words are counted from 1 over `text_uthmani` split on any whitespace, without the ayah number, with a pause mark joined to the word before it; words are compared after the app's Arabic normalising. The Quran text did not change.
+
+- `fill_in_the_blank` (8,074): 2,127 pointed to another word and 200 had a position past the end of the ayah.
+  - 1,593: `options[0]` is in the ayah, so `missingWordPosition` now points to it.
+  - 32: `options[0]` is the same word in another spelling (for example «مِهَادًا» / «مِهَٰدٗا»), so it now takes the spelling of `text_uthmani` and the position points to it.
+  - 696: `options[0]` is not in the ayah, so it is now the word at the position, as written in `text_uthmani`. The wrong options of these exercises are written from `text_uthmani` too, so the right one does not stand out by its spelling.
+  - 1 moved to the ayah of the same node that holds its word (`node_040_01`, ayah 1 → 3).
+  - 5 removed: a position 0 in a one-word ayah (الٓمٓ, يسٓ, حمٓ), with a word found in no ayah of the node (`node_029_01`, `node_030_01`, `node_032_01`, `node_036_01`, `node_041_01`).
+  - Wrong options that equal the right word, or each other, after normalising were replaced by words of 3 or more letters from other ayahs of the same surah.
+- `next_ayah_sequence` (1,862) is the same exercise as `next_ayah`, so it now uses the `next_ayah` shape: `wrongOptionsAyahNumbers` holds the ayah numbers of its wrong options, and the opening-words `options` are gone. The type `next_ayah_sequence` no longer exists.
+- `next_ayah`: wrong options that are not in the surah (ayahs 61 and 62 of Adh-Dhariyat, which has 60), that repeat the current ayah, or that have the same text as another option, were replaced by the nearest other ayah (40 exercises).
+- `quran_oasis/README*.md` and `RECOMMENDED_ALGORITHMS*.md`: the word-counting rule and `options[0]` are written in the activity table; `next_ayah_sequence` removed.
+
 ## data-v1.8.2 — 2026-12-17
 
 - age-interfaces/README.md: real screenshots of the three interfaces (youth 16, teens 8, elders 9, and the birth-year gate), served from the HEQ Werdk CDN; the "screenshots will be added later" notes removed.

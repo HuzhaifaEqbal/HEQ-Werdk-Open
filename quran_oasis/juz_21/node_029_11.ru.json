@@ -10,34 +10,21 @@
       "ayahNumber": 51,
       "missingWordPosition": 7,
       "options": [
-        "فَكَذَّبُوهُ",
+        "يُتۡلَىٰ",
         "فَإِنَّمَا",
-        "ٱلْكِتَـٰبَ",
-        "عَلَيْهِمْ ۚ"
+        "ٱلۡكِتَٰبِ",
+        "أُنزِلَ"
       ],
       "activityId": "act_029_11_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 51,
       "correctNextAyahNumber": 52,
-      "options": [
-        {
-          "ayahNumber": 52,
-          "text": "قُلْ كَفَىٰ بِٱللَّهِ"
-        },
-        {
-          "ayahNumber": 65,
-          "text": "فَإِذَا رَكِبُوا۟ فِى"
-        },
-        {
-          "ayahNumber": 58,
-          "text": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "أَمْ حَسِبَ ٱلَّذِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        65,
+        58,
+        4
       ],
       "activityId": "act_029_11_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 52,
       "missingWordPosition": 10,
       "options": [
-        "نَجَّىٰهُمْ",
-        "ٱلْعِلْمَ ۚ",
-        "وَمَأْوَىٰكُمُ",
-        "وَٱلْأَرْضِ ۗ"
+        "ٱلسَّمَٰوَٰتِ",
+        "ٱلۡعِلۡمَۚ",
+        "وَمَأۡوَىٰكُمُ",
+        "وَٱلۡأَرۡضَ"
       ],
       "activityId": "act_029_11_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 52,
       "correctNextAyahNumber": 53,
-      "options": [
-        {
-          "ayahNumber": 4,
-          "text": "أَمْ حَسِبَ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "أَوَلَمْ يَكْفِهِمْ أَنَّآ"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "وَيَسْتَعْجِلُونَكَ بِٱلْعَذَابِ ۚ وَلَوْلَآ"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "وَلَيَعْلَمَنَّ ٱللَّهُ ٱلَّذِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        4,
+        51,
+        11
       ],
       "activityId": "act_029_11_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 53,
       "missingWordPosition": 5,
       "options": [
-        "أَنفُسَهُمْ",
-        "ٱلْقَرْيَةِ",
-        "ٱلْقِيَـٰمَةِ",
-        "لَّجَآءَهُمُ"
+        "مُّسَمّٗى",
+        "ٱلۡقَرۡيَةِۖ",
+        "ٱلۡقِيَٰمَةِ",
+        "وَبَيۡنَكُمۡ"
       ],
       "activityId": "act_029_11_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 53,
       "correctNextAyahNumber": 54,
-      "options": [
-        {
-          "ayahNumber": 54,
-          "text": "يَسْتَعْجِلُونَكَ بِٱلْعَذَابِ وَإِنَّ"
-        },
-        {
-          "ayahNumber": 42,
-          "text": "إِنَّ ٱللَّهَ يَعْلَمُ"
-        },
-        {
-          "ayahNumber": 61,
-          "text": "وَلَئِن سَأَلْتَهُم مَّنْ"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "خَلَقَ ٱللَّهُ ٱلسَّمَـٰوَٰتِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        42,
+        61,
+        44
       ],
       "activityId": "act_029_11_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 54,
       "missingWordPosition": 3,
       "options": [
-        "مَآءًۭ",
+        "وَإِنَّ",
         "جَهَنَّمَ",
-        "عَلَيْهِ",
-        "أَهْلَهَا"
+        "عَلَيۡهِ",
+        "أَهۡلَهَا"
       ],
       "activityId": "act_029_11_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 54,
       "correctNextAyahNumber": 55,
-      "options": [
-        {
-          "ayahNumber": 45,
-          "text": "ٱتْلُ مَآ أُوحِىَ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟"
-        },
-        {
-          "ayahNumber": 55,
-          "text": "يَوْمَ يَغْشَىٰهُمُ ٱلْعَذَابُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        45,
+        29,
+        9
       ],
       "activityId": "act_029_11_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 55,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "تَحْتِ",
         "بِكُلِّ",

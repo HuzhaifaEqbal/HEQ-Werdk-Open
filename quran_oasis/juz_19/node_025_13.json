@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 68,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَٱلَّذِينَ",
         "يَعْبُدُونَ",
@@ -18,33 +18,20 @@
       "activityId": "act_025_13_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 68,
       "correctNextAyahNumber": 69,
-      "options": [
-        {
-          "ayahNumber": 69,
-          "text": "يُضَـٰعَفْ لَهُ ٱلْعَذَابُ"
-        },
-        {
-          "ayahNumber": 39,
-          "text": "وَكُلًّۭا ضَرَبْنَا لَهُ"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "يَوْمَ يَرَوْنَ ٱلْمَلَـٰٓئِكَةَ"
-        },
-        {
-          "ayahNumber": 71,
-          "text": "وَمَن تَابَ وَعَمِلَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        39,
+        22,
+        71
       ],
       "activityId": "act_025_13_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 69,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "ٱلْعَذَابُ",
         "يَـٰوَيْلَتَىٰ",
@@ -54,33 +41,20 @@
       "activityId": "act_025_13_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 69,
       "correctNextAyahNumber": 70,
-      "options": [
-        {
-          "ayahNumber": 70,
-          "text": "إِلَّا مَن تَابَ"
-        },
-        {
-          "ayahNumber": 3,
-          "text": "وَٱتَّخَذُوا۟ مِن دُونِهِۦٓ"
-        },
-        {
-          "ayahNumber": 71,
-          "text": "وَمَن تَابَ وَعَمِلَ"
-        },
-        {
-          "ayahNumber": 56,
-          "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا"
-        }
+      "wrongOptionsAyahNumbers": [
+        3,
+        71,
+        56
       ],
       "activityId": "act_025_13_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 70,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "فَأُو۟لَـٰٓئِكَ",
         "يَقْتُلُونَ",
@@ -90,33 +64,20 @@
       "activityId": "act_025_13_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 70,
       "correctNextAyahNumber": 71,
-      "options": [
-        {
-          "ayahNumber": 71,
-          "text": "وَمَن تَابَ وَعَمِلَ"
-        },
-        {
-          "ayahNumber": 69,
-          "text": "يُضَـٰعَفْ لَهُ ٱلْعَذَابُ"
-        },
-        {
-          "ayahNumber": 75,
-          "text": "أُو۟لَـٰٓئِكَ يُجْزَوْنَ ٱلْغُرْفَةَ"
-        },
-        {
-          "ayahNumber": 66,
-          "text": "إِنَّهَا سَآءَتْ مُسْتَقَرًّۭا"
-        }
+      "wrongOptionsAyahNumbers": [
+        69,
+        75,
+        66
       ],
       "activityId": "act_025_13_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 71,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "فَإِنَّهُۥ",
         "أَسْـَٔلُكُمْ",
@@ -126,33 +87,20 @@
       "activityId": "act_025_13_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 71,
       "correctNextAyahNumber": 72,
-      "options": [
-        {
-          "ayahNumber": 72,
-          "text": "وَٱلَّذِينَ لَا يَشْهَدُونَ"
-        },
-        {
-          "ayahNumber": 68,
-          "text": "وَٱلَّذِينَ لَا يَدْعُونَ"
-        },
-        {
-          "ayahNumber": 74,
-          "text": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا"
-        },
-        {
-          "ayahNumber": 73,
-          "text": "وَٱلَّذِينَ إِذَا ذُكِّرُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        68,
+        74,
+        73
       ],
       "activityId": "act_025_13_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 72,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَٱلَّذِينَ",
         "يَنفَعُهُمْ",

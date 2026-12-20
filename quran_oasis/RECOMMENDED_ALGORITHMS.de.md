@@ -109,7 +109,7 @@ Wenn ein Lernender zu einem Knoten oder einer Sure geprüft wird, sollten die fa
 
 ### Beispiel in TypeScript / JavaScript
 
-`QuizActivity` ist hier ein Modell der App. Die Übungen des Knotens (`fill_in_the_blank`, `next_ayah`, `next_ayah_sequence`) müssen zuerst darauf abgebildet werden.
+`QuizActivity` ist hier ein Modell der App. Die Übungen des Knotens (`fill_in_the_blank`, `next_ayah`) müssen zuerst darauf abgebildet werden.
 
 ```typescript
 interface QuizActivity {

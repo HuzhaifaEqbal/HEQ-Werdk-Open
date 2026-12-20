@@ -115,9 +115,8 @@ Activity types:
 
 | `type` | What the learner does |
 |---|---|
-| `fill_in_the_blank` | Picks the missing word at `missingWordPosition` in ayah `ayahNumber` from `options`. |
+| `fill_in_the_blank` | Picks the missing word at `missingWordPosition` in ayah `ayahNumber` from `options`. The right answer is `options[0]`, so shuffle the options before showing them. The position counts from 1 over the words of `text_uthmani`: split on any whitespace (the ayah number is separated by a no-break space, U+00A0), drop the ayah number, and join a pause mark (such as ۖ ۗ ۞) to the word before it; at the start of the ayah it is dropped. |
 | `next_ayah` | Picks the ayah that follows `currentAyahNumber`; the wrong choices are given as ayah numbers (`wrongOptionsAyahNumbers`). |
-| `next_ayah_sequence` | Picks the ayah that follows `currentAyahNumber` from `options`, each with an `ayahNumber` and the opening words of that ayah. |
 | `voice_challenge` | Recites a whole surah from memory. Used once, in `juz_30/node_078_09_voice.json` (Surat an-Naba'). |
 
 Notes on `tutorContext`:

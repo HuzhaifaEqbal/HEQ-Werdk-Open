@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 48,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "بِهِم",
         "مِّنْهُ",
@@ -18,26 +18,13 @@
       "activityId": "act_039_10_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 48,
       "correctNextAyahNumber": 49,
-      "options": [
-        {
-          "ayahNumber": 46,
-          "text": "قُلِ ٱللَّهُمَّ فَاطِرَ"
-        },
-        {
-          "ayahNumber": 49,
-          "text": "فَإِذَا مَسَّ ٱلْإِنسَـٰنَ"
-        },
-        {
-          "ayahNumber": 73,
-          "text": "وَسِيقَ ٱلَّذِينَ ٱتَّقَوْا۟"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "أَمَّنْ هُوَ قَـٰنِتٌ"
-        }
+      "wrongOptionsAyahNumbers": [
+        46,
+        73,
+        9
       ],
       "activityId": "act_039_10_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 49,
       "missingWordPosition": 10,
       "options": [
-        "ٱلَّتِى",
-        "قَالَ",
-        "لَّهُ",
-        "يَهِيجُ"
+        "مِّنَّا",
+        "يَهِيجُ",
+        "وَإِن",
+        "ءَايَٰتِي"
       ],
       "activityId": "act_039_10_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 49,
       "correctNextAyahNumber": 50,
-      "options": [
-        {
-          "ayahNumber": 19,
-          "text": "أَفَمَنْ حَقَّ عَلَيْهِ"
-        },
-        {
-          "ayahNumber": 50,
-          "text": "قَدْ قَالَهَا ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 12,
-          "text": "وَأُمِرْتُ لِأَنْ أَكُونَ"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "قُل لِّلَّهِ ٱلشَّفَـٰعَةُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        19,
+        12,
+        44
       ],
       "activityId": "act_039_10_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 50,
       "missingWordPosition": 6,
       "options": [
-        "ٱلْأَنفُسَ",
+        "فَمَآ",
         "جُلُودُ",
-        "إِلَىٰٓ",
-        "أَغْنَىٰ"
+        "إِلَى",
+        "تَشۡكُرُواْ"
       ],
       "activityId": "act_039_10_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 50,
       "correctNextAyahNumber": 51,
-      "options": [
-        {
-          "ayahNumber": 71,
-          "text": "وَسِيقَ ٱلَّذِينَ كَفَرُوٓا۟"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "فَأَصَابَهُمْ سَيِّـَٔاتُ مَا"
-        },
-        {
-          "ayahNumber": 26,
-          "text": "فَأَذَاقَهُمُ ٱللَّهُ ٱلْخِزْىَ"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "لِيُكَفِّرَ ٱللَّهُ عَنْهُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        71,
+        26,
+        35
       ],
       "activityId": "act_039_10_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 51,
       "missingWordPosition": 7,
       "options": [
-        "وَٱلْأَرْضُ",
-        "مُمْسِكَـٰتُ",
-        "ٱلْمُتَّقِينَ",
-        "هَـٰٓؤُلَآءِ"
+        "مِنۡ",
+        "مُمۡسِكَٰتُ",
+        "ٱلۡمُتَّقِينَ",
+        "جَآءَتۡكَ"
       ],
       "activityId": "act_039_10_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 51,
       "correctNextAyahNumber": 52,
-      "options": [
-        {
-          "ayahNumber": 74,
-          "text": "وَقَالُوا۟ ٱلْحَمْدُ لِلَّهِ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "مَن يَأْتِيهِ عَذَابٌۭ"
-        },
-        {
-          "ayahNumber": 52,
-          "text": "أَوَلَمْ يَعْلَمُوٓا۟ أَنَّ"
-        },
-        {
-          "ayahNumber": 58,
-          "text": "أَوْ تَقُولَ حِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        74,
+        40,
+        58
       ],
       "activityId": "act_039_10_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 52,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "يَشَآءُ",
         "أَصْحَـٰبِ",

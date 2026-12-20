@@ -10,34 +10,21 @@
       "ayahNumber": 6,
       "missingWordPosition": 14,
       "options": [
-        "وَلَوْ",
+        "كِتَٰبِ",
         "قَالَت",
-        "ٱللَّهِ",
-        "هَـٰذَا"
+        "ٱللَّهَ",
+        "هَٰذَا"
       ],
       "activityId": "act_033_02_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 6,
       "correctNextAyahNumber": 7,
-      "options": [
-        {
-          "ayahNumber": 18,
-          "text": "۞ قَدْ يَعْلَمُ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "وَلَوْ دُخِلَتْ عَلَيْهِم"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "هُوَ ٱلَّذِى يُصَلِّى"
-        },
-        {
-          "ayahNumber": 7,
-          "text": "وَإِذْ أَخَذْنَا مِنَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        18,
+        14,
+        43
       ],
       "activityId": "act_033_02_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 7,
       "missingWordPosition": 8,
       "options": [
-        "ٱتَّقَيْتُنَّ",
-        "وَإِبْرَٰهِيمَ",
+        "نُّوحٖ",
         "لِّيُعَذِّبَ",
-        "ٱلنِّسَآءِ ۚ"
+        "ٱلنِّسَآءِ",
+        "مُوسَىٰ"
       ],
       "activityId": "act_033_02_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 7,
       "correctNextAyahNumber": 8,
-      "options": [
-        {
-          "ayahNumber": 8,
-          "text": "لِّيَسْـَٔلَ ٱلصَّـٰدِقِينَ عَن"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "يَسْـَٔلُكَ ٱلنَّاسُ عَنِ"
-        },
-        {
-          "ayahNumber": 61,
-          "text": "مَّلْعُونِينَ ۖ أَيْنَمَا ثُقِفُوٓا۟"
-        },
-        {
-          "ayahNumber": 48,
-          "text": "وَلَا تُطِعِ ٱلْكَـٰفِرِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        63,
+        61,
+        48
       ],
       "activityId": "act_033_02_04"
     },
@@ -82,9 +56,9 @@
       "ayahNumber": 8,
       "missingWordPosition": 4,
       "options": [
-        "سَدِيدًۭا",
+        "صِدۡقِهِمۡۚ",
         "خَالِكَ",
-        "تَطْهِيرًۭا",
+        "تَطۡهِيرٗا",
         "وَأَعَدَّ"
       ],
       "activityId": "act_033_02_05"

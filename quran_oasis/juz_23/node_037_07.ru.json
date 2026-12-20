@@ -10,41 +10,28 @@
       "ayahNumber": 37,
       "missingWordPosition": 2,
       "options": [
-        "بِقَلْبٍۢ",
-        "بِٱلْحَقِّ",
-        "ذِكْرًۭا",
-        "إِلَـٰهَكُمْ"
+        "جَآءَ",
+        "ذِكۡرًا",
+        "إِلَٰهَكُمۡ",
+        "ٱلَّذِي"
       ],
       "activityId": "act_037_07_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 37,
       "correctNextAyahNumber": 38,
-      "options": [
-        {
-          "ayahNumber": 38,
-          "text": "إِنَّكُمْ لَذَآئِقُوا۟ ٱلْعَذَابِ"
-        },
-        {
-          "ayahNumber": 92,
-          "text": "مَا لَكُمْ لَا"
-        },
-        {
-          "ayahNumber": 136,
-          "text": "ثُمَّ دَمَّرْنَا ٱلْـَٔاخَرِينَ"
-        },
-        {
-          "ayahNumber": 117,
-          "text": "وَءَاتَيْنَـٰهُمَا ٱلْكِتَـٰبَ ٱلْمُسْتَبِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        92,
+        136,
+        117
       ],
       "activityId": "act_037_07_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 38,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "ٱلْعَذَابِ",
         "ءَايَةًۭ",
@@ -54,33 +41,20 @@
       "activityId": "act_037_07_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 38,
       "correctNextAyahNumber": 39,
-      "options": [
-        {
-          "ayahNumber": 118,
-          "text": "وَهَدَيْنَـٰهُمَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
-        },
-        {
-          "ayahNumber": 39,
-          "text": "وَمَا تُجْزَوْنَ إِلَّا"
-        },
-        {
-          "ayahNumber": 122,
-          "text": "إِنَّهُمَا مِنْ عِبَادِنَا"
-        },
-        {
-          "ayahNumber": 84,
-          "text": "إِذْ جَآءَ رَبَّهُۥ"
-        }
+      "wrongOptionsAyahNumbers": [
+        118,
+        122,
+        84
       ],
       "activityId": "act_037_07_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 39,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "إِلَّا",
         "أَنَّ",
@@ -90,26 +64,13 @@
       "activityId": "act_037_07_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 39,
       "correctNextAyahNumber": 40,
-      "options": [
-        {
-          "ayahNumber": 40,
-          "text": "إِلَّا عِبَادَ ٱللَّهِ"
-        },
-        {
-          "ayahNumber": 84,
-          "text": "إِذْ جَآءَ رَبَّهُۥ"
-        },
-        {
-          "ayahNumber": 175,
-          "text": "وَأَبْصِرْهُمْ فَسَوْفَ يُبْصِرُونَ"
-        },
-        {
-          "ayahNumber": 7,
-          "text": "وَحِفْظًۭا مِّن كُلِّ"
-        }
+      "wrongOptionsAyahNumbers": [
+        84,
+        175,
+        7
       ],
       "activityId": "act_037_07_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 40,
       "missingWordPosition": 2,
       "options": [
-        "يَوْمِ",
-        "رِزْقٌۭ",
-        "ضَلَّ",
-        "ٱللَّهِ"
+        "عِبَادَ",
+        "رِزۡقٞ",
+        "ٱللَّهِ",
+        "ٱلۡمَلَٰٓئِكَةَ"
       ],
       "activityId": "act_037_07_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 40,
       "correctNextAyahNumber": 41,
-      "options": [
-        {
-          "ayahNumber": 165,
-          "text": "وَإِنَّا لَنَحْنُ ٱلصَّآفُّونَ"
-        },
-        {
-          "ayahNumber": 117,
-          "text": "وَءَاتَيْنَـٰهُمَا ٱلْكِتَـٰبَ ٱلْمُسْتَبِينَ"
-        },
-        {
-          "ayahNumber": 41,
-          "text": "أُو۟لَـٰٓئِكَ لَهُمْ رِزْقٌۭ"
-        },
-        {
-          "ayahNumber": 159,
-          "text": "سُبْحَـٰنَ ٱللَّهِ عَمَّا"
-        }
+      "wrongOptionsAyahNumbers": [
+        165,
+        117,
+        159
       ],
       "activityId": "act_037_07_08"
     },
@@ -154,34 +102,21 @@
       "ayahNumber": 41,
       "missingWordPosition": 2,
       "options": [
-        "مِّنْ",
-        "أَكْثَرُ",
-        "رِزْقٌۭ",
-        "كِدتَّ"
+        "لَهُمۡ",
+        "أَكۡثَرُ",
+        "كِدتَّ",
+        "وَٱلۡأَرۡضِ"
       ],
       "activityId": "act_037_07_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 41,
       "correctNextAyahNumber": 42,
-      "options": [
-        {
-          "ayahNumber": 42,
-          "text": "فَوَٰكِهُ ۖ وَهُم مُّكْرَمُونَ"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "قَالَ قَآئِلٌۭ مِّنْهُمْ"
-        },
-        {
-          "ayahNumber": 110,
-          "text": "كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
-        },
-        {
-          "ayahNumber": 77,
-          "text": "وَجَعَلْنَا ذُرِّيَّتَهُۥ هُمُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        51,
+        110,
+        77
       ],
       "activityId": "act_037_07_10"
     },
@@ -190,10 +125,10 @@
       "ayahNumber": 42,
       "missingWordPosition": 1,
       "options": [
-        "لَهُۥ",
-        "لَا",
-        "قُلْ",
-        "وَهُم"
+        "فَوَٰكِهُ",
+        "وَهُمۡ",
+        "ٱلطَّرۡفِ",
+        "لَّازِبِۭ"
       ],
       "activityId": "act_037_07_11"
     }

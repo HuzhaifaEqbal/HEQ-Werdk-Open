@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 143,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "رَسُولٌ",
         "إِنَّمَآ",
@@ -18,33 +18,20 @@
       "activityId": "act_026_25_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 143,
       "correctNextAyahNumber": 144,
-      "options": [
-        {
-          "ayahNumber": 144,
-          "text": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ"
-        },
-        {
-          "ayahNumber": 213,
-          "text": "فَلَا تَدْعُ مَعَ"
-        },
-        {
-          "ayahNumber": 93,
-          "text": "مِن دُونِ ٱللَّهِ"
-        },
-        {
-          "ayahNumber": 89,
-          "text": "إِلَّا مَنْ أَتَى"
-        }
+      "wrongOptionsAyahNumbers": [
+        213,
+        93,
+        89
       ],
       "activityId": "act_026_25_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 144,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "وَأَطِيعُونِ",
         "بِمُعَذَّبِينَ",
@@ -54,33 +41,20 @@
       "activityId": "act_026_25_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 144,
       "correctNextAyahNumber": 145,
-      "options": [
-        {
-          "ayahNumber": 145,
-          "text": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ"
-        },
-        {
-          "ayahNumber": 127,
-          "text": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ"
-        },
-        {
-          "ayahNumber": 164,
-          "text": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ"
-        },
-        {
-          "ayahNumber": 180,
-          "text": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        127,
+        164,
+        180
       ],
       "activityId": "act_026_25_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 145,
-      "missingWordPosition": 10,
+      "missingWordPosition": 11,
       "options": [
         "ٱلْعَـٰلَمِينَ",
         "فَأَصْبَحُوا۟",
@@ -90,33 +64,20 @@
       "activityId": "act_026_25_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 145,
       "correctNextAyahNumber": 146,
-      "options": [
-        {
-          "ayahNumber": 146,
-          "text": "أَتُتْرَكُونَ فِى مَا"
-        },
-        {
-          "ayahNumber": 207,
-          "text": "مَآ أَغْنَىٰ عَنْهُم"
-        },
-        {
-          "ayahNumber": 225,
-          "text": "أَلَمْ تَرَ أَنَّهُمْ"
-        },
-        {
-          "ayahNumber": 226,
-          "text": "وَأَنَّهُمْ يَقُولُونَ مَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        207,
+        225,
+        226
       ],
       "activityId": "act_026_25_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 146,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "أَتُتْرَكُونَ",
         "فَعَقَرُوهَا",
@@ -126,33 +87,20 @@
       "activityId": "act_026_25_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 146,
       "correctNextAyahNumber": 147,
-      "options": [
-        {
-          "ayahNumber": 147,
-          "text": "فِى جَنَّـٰتٍۢ وَعُيُونٍۢ"
-        },
-        {
-          "ayahNumber": 57,
-          "text": "فَأَخْرَجْنَـٰهُم مِّن جَنَّـٰتٍۢ"
-        },
-        {
-          "ayahNumber": 152,
-          "text": "ٱلَّذِينَ يُفْسِدُونَ فِى"
-        },
-        {
-          "ayahNumber": 139,
-          "text": "فَكَذَّبُوهُ فَأَهْلَكْنَـٰهُمْ ۗ إِنَّ"
-        }
+      "wrongOptionsAyahNumbers": [
+        57,
+        152,
+        139
       ],
       "activityId": "act_026_25_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 147,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "وَعُيُونٍۢ",
         "فَقُولَآ",

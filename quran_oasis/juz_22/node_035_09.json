@@ -10,34 +10,21 @@
       "ayahNumber": 41,
       "missingWordPosition": 10,
       "options": [
-        "عَذَابِهَا ۚ",
-        "كَفَرُوا۟ ۖ",
-        "أَمْسَكَهُمَا",
-        "أُو۟لَـٰٓئِكَ"
+        "إِنۡ",
+        "كَفَرُواْ",
+        "أُوْلَٰٓئِكَ",
+        "بَيۡنَ"
       ],
       "activityId": "act_035_09_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 41,
       "correctNextAyahNumber": 42,
-      "options": [
-        {
-          "ayahNumber": 14,
-          "text": "إِن تَدْعُوهُمْ لَا"
-        },
-        {
-          "ayahNumber": 26,
-          "text": "ثُمَّ أَخَذْتُ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 18,
-          "text": "وَلَا تَزِرُ وَازِرَةٌۭ"
-        },
-        {
-          "ayahNumber": 42,
-          "text": "وَأَقْسَمُوا۟ بِٱللَّهِ جَهْدَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        14,
+        26,
+        18
       ],
       "activityId": "act_035_09_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 42,
       "missingWordPosition": 9,
       "options": [
-        "وَهُمْ",
-        "لَآ",
-        "مِنْ",
-        "وَمَا"
+        "أَهۡدَىٰ",
+        "وَمَا",
+        "تَجِدَ",
+        "إِلَيۡكَ"
       ],
       "activityId": "act_035_09_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 42,
       "correctNextAyahNumber": 43,
-      "options": [
-        {
-          "ayahNumber": 1,
-          "text": "ٱلْحَمْدُ لِلَّهِ فَاطِرِ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "ٱسْتِكْبَارًۭا فِى ٱلْأَرْضِ"
-        },
-        {
-          "ayahNumber": 5,
-          "text": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّ"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "وَٱللَّهُ خَلَقَكُم مِّن"
-        }
+      "wrongOptionsAyahNumbers": [
+        1,
+        5,
+        11
       ],
       "activityId": "act_035_09_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 43,
       "missingWordPosition": 13,
       "options": [
-        "لَئِن",
+        "يَنظُرُونَ",
         "ٱلظِّلُّ",
-        "خَـٰلِقٍ",
+        "خَٰلِقٍ",
         "إِلَّا"
       ],
       "activityId": "act_035_09_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 43,
       "correctNextAyahNumber": 44,
-      "options": [
-        {
-          "ayahNumber": 2,
-          "text": "مَّا يَفْتَحِ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "وَمَا ذَٰلِكَ عَلَى"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "أَوَلَمْ يَسِيرُوا۟ فِى"
-        },
-        {
-          "ayahNumber": 34,
-          "text": "وَقَالُوا۟ ٱلْحَمْدُ لِلَّهِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        2,
+        17,
+        34
       ],
       "activityId": "act_035_09_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 44,
       "missingWordPosition": 14,
       "options": [
-        "ٱلْحَزَنَ ۖ",
-        "أُخْرَىٰ ۚ",
-        "ٱلصَّلَوٰةَ",
-        "قُوَّةًۭ ۚ"
+        "مِنۡهُمۡ",
+        "أُخۡرَىٰۚ",
+        "ٱلصَّلَوٰةَۚ",
+        "ذَهَبٖ"
       ],
       "activityId": "act_035_09_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 44,
       "correctNextAyahNumber": 45,
-      "options": [
-        {
-          "ayahNumber": 28,
-          "text": "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ"
-        },
-        {
-          "ayahNumber": 45,
-          "text": "وَلَوْ يُؤَاخِذُ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "مَّا يَفْتَحِ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 39,
-          "text": "هُوَ ٱلَّذِى جَعَلَكُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        28,
+        2,
+        39
       ],
       "activityId": "act_035_09_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 45,
       "missingWordPosition": 13,
       "options": [
-        "كَفَرُوا۟ ۖ",
-        "حَسَرَٰتٍ ۚ",
-        "يُؤَخِّرُهُمْ",
-        "يُذْهِبْكُمْ"
+        "وَلَٰكِن",
+        "حَسَرَٰتٍۚ",
+        "يُذۡهِبۡكُمۡ",
+        "بِعِبَادِهِۦ"
       ],
       "activityId": "act_035_09_09"
     }

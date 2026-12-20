@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 1,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "ٱلْمُؤْمِنُونَ",
         "بِمَبْعُوثِينَ",
@@ -18,33 +18,20 @@
       "activityId": "act_023_01_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 1,
       "correctNextAyahNumber": 2,
-      "options": [
-        {
-          "ayahNumber": 2,
-          "text": "ٱلَّذِينَ هُمْ فِى"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "ٱلَّذِينَ يَرِثُونَ ٱلْفِرْدَوْسَ"
-        },
-        {
-          "ayahNumber": 57,
-          "text": "إِنَّ ٱلَّذِينَ هُم"
-        },
-        {
-          "ayahNumber": 3,
-          "text": "وَٱلَّذِينَ هُمْ عَنِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        11,
+        57,
+        3
       ],
       "activityId": "act_023_01_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 2,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "صَلَاتِهِمْ",
         "ءَاتَيْنَا",
@@ -54,33 +41,20 @@
       "activityId": "act_023_01_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 2,
       "correctNextAyahNumber": 3,
-      "options": [
-        {
-          "ayahNumber": 3,
-          "text": "وَٱلَّذِينَ هُمْ عَنِ"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ"
-        },
-        {
-          "ayahNumber": 5,
-          "text": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "وَٱلَّذِينَ هُمْ لِأَمَـٰنَـٰتِهِمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        4,
+        5,
+        8
       ],
       "activityId": "act_023_01_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 3,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَٱلَّذِينَ",
         "أَخَذْنَـٰهُم",
@@ -90,33 +64,20 @@
       "activityId": "act_023_01_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 3,
       "correctNextAyahNumber": 4,
-      "options": [
-        {
-          "ayahNumber": 4,
-          "text": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "وَٱلَّذِينَ هُمْ عَلَىٰ"
-        },
-        {
-          "ayahNumber": 58,
-          "text": "وَٱلَّذِينَ هُم بِـَٔايَـٰتِ"
-        },
-        {
-          "ayahNumber": 59,
-          "text": "وَٱلَّذِينَ هُم بِرَبِّهِمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        9,
+        58,
+        59
       ],
       "activityId": "act_023_01_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 4,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَٱلَّذِينَ",
         "أَزْوَٰجِهِمْ",
@@ -126,33 +87,20 @@
       "activityId": "act_023_01_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 4,
       "correctNextAyahNumber": 5,
-      "options": [
-        {
-          "ayahNumber": 5,
-          "text": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ"
-        },
-        {
-          "ayahNumber": 3,
-          "text": "وَٱلَّذِينَ هُمْ عَنِ"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "وَٱلَّذِينَ هُمْ لِأَمَـٰنَـٰتِهِمْ"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "وَٱلَّذِينَ هُمْ عَلَىٰ"
-        }
+      "wrongOptionsAyahNumbers": [
+        3,
+        8,
+        9
       ],
       "activityId": "act_023_01_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 5,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "لِفُرُوجِهِمْ",
         "ءَابَآءَهُمُ",
@@ -162,33 +110,20 @@
       "activityId": "act_023_01_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 5,
       "correctNextAyahNumber": 6,
-      "options": [
-        {
-          "ayahNumber": 6,
-          "text": "إِلَّا عَلَىٰٓ أَزْوَٰجِهِمْ"
-        },
-        {
-          "ayahNumber": 25,
-          "text": "إِنْ هُوَ إِلَّا"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "إِنْ هِىَ إِلَّا"
-        },
-        {
-          "ayahNumber": 38,
-          "text": "إِنْ هُوَ إِلَّا رَجُلٌ"
-        }
+      "wrongOptionsAyahNumbers": [
+        25,
+        37,
+        38
       ],
       "activityId": "act_023_01_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 6,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "أَزْوَٰجِهِمْ",
         "أَنسَوْكُمْ",

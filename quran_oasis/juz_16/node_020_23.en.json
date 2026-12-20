@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 131,
-      "missingWordPosition": 12,
+      "missingWordPosition": 13,
       "options": [
         "لِنَفْتِنَهُمْ",
         "ٱلْقَيُّومِ ۖ",
@@ -18,33 +18,20 @@
       "activityId": "act_020_23_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 131,
       "correctNextAyahNumber": 132,
-      "options": [
-        {
-          "ayahNumber": 132,
-          "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ"
-        },
-        {
-          "ayahNumber": 133,
-          "text": "وَقَالُوا۟ لَوْلَا يَأْتِينَا"
-        },
-        {
-          "ayahNumber": 134,
-          "text": "وَلَوْ أَنَّآ أَهْلَكْنَـٰهُم"
-        },
-        {
-          "ayahNumber": 135,
-          "text": "قُلْ كُلٌّۭ مُّتَرَبِّصٌۭ"
-        }
+      "wrongOptionsAyahNumbers": [
+        133,
+        134,
+        135
       ],
       "activityId": "act_020_23_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 132,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "بِٱلصَّلَوٰةِ",
         "أَنجَيْنَـٰكُم",
@@ -54,33 +41,20 @@
       "activityId": "act_020_23_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 132,
       "correctNextAyahNumber": 133,
-      "options": [
-        {
-          "ayahNumber": 133,
-          "text": "وَقَالُوا۟ لَوْلَا يَأْتِينَا"
-        },
-        {
-          "ayahNumber": 131,
-          "text": "وَلَا تَمُدَّنَّ عَيْنَيْكَ"
-        },
-        {
-          "ayahNumber": 122,
-          "text": "ثُمَّ ٱجْتَبَـٰهُ رَبُّهُۥ"
-        },
-        {
-          "ayahNumber": 121,
-          "text": "فَأَكَلَا مِنْهَا فَبَدَتْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        131,
+        122,
+        121
       ],
       "activityId": "act_020_23_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 133,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَقَالُوا۟",
         "۞ وَعَنَتِ",
@@ -90,33 +64,20 @@
       "activityId": "act_020_23_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 133,
       "correctNextAyahNumber": 134,
-      "options": [
-        {
-          "ayahNumber": 134,
-          "text": "وَلَوْ أَنَّآ أَهْلَكْنَـٰهُم"
-        },
-        {
-          "ayahNumber": 12,
-          "text": "إِنِّىٓ أَنَا۠ رَبُّكَ"
-        },
-        {
-          "ayahNumber": 73,
-          "text": "إِنَّآ ءَامَنَّا بِرَبِّنَا"
-        },
-        {
-          "ayahNumber": 47,
-          "text": "فَأْتِيَاهُ فَقُولَآ إِنَّا"
-        }
+      "wrongOptionsAyahNumbers": [
+        12,
+        73,
+        47
       ],
       "activityId": "act_020_23_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 134,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "أَهْلَكْنَـٰهُم",
         "بِجُنُودِهِۦ",
@@ -126,33 +87,20 @@
       "activityId": "act_020_23_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 134,
       "correctNextAyahNumber": 135,
-      "options": [
-        {
-          "ayahNumber": 135,
-          "text": "قُلْ كُلٌّۭ مُّتَرَبِّصٌۭ"
-        },
-        {
-          "ayahNumber": 132,
-          "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ"
-        },
-        {
-          "ayahNumber": 116,
-          "text": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ"
-        },
-        {
-          "ayahNumber": 111,
-          "text": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ"
-        }
+      "wrongOptionsAyahNumbers": [
+        132,
+        116,
+        111
       ],
       "activityId": "act_020_23_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 135,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "فَتَرَبَّصُوا۟ ۖ",
         "فَنَسِيتَهَا ۖ",

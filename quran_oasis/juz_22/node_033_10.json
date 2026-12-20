@@ -10,41 +10,28 @@
       "ayahNumber": 47,
       "missingWordPosition": 4,
       "options": [
-        "يَأْتِ",
-        "مِّنَ",
-        "لَكَ",
-        "ٱتَّقِ"
+        "لَهُم",
+        "ٱتَّقِ",
+        "ٱذۡكُرُواْ",
+        "وَأُوْلُواْ"
       ],
       "activityId": "act_033_10_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 47,
       "correctNextAyahNumber": 48,
-      "options": [
-        {
-          "ayahNumber": 67,
-          "text": "وَقَالُوا۟ رَبَّنَآ إِنَّآ"
-        },
-        {
-          "ayahNumber": 45,
-          "text": "يَـٰٓأَيُّهَا ٱلنَّبِىُّ إِنَّآ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "وَإِن كُنتُنَّ تُرِدْنَ"
-        },
-        {
-          "ayahNumber": 48,
-          "text": "وَلَا تُطِعِ ٱلْكَـٰفِرِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        67,
+        45,
+        29
       ],
       "activityId": "act_033_10_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 48,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "وَتَوَكَّلْ",
         "كَبِيرًۭا",
@@ -54,33 +41,20 @@
       "activityId": "act_033_10_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 48,
       "correctNextAyahNumber": 49,
-      "options": [
-        {
-          "ayahNumber": 49,
-          "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "مَّا جَعَلَ ٱللَّهُ"
-        },
-        {
-          "ayahNumber": 34,
-          "text": "وَٱذْكُرْنَ مَا يُتْلَىٰ"
-        },
-        {
-          "ayahNumber": 73,
-          "text": "لِّيُعَذِّبَ ٱللَّهُ ٱلْمُنَـٰفِقِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        4,
+        34,
+        73
       ],
       "activityId": "act_033_10_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 49,
-      "missingWordPosition": 12,
+      "missingWordPosition": 13,
       "options": [
         "فَمَا",
         "عَنِ",
@@ -90,33 +64,20 @@
       "activityId": "act_033_10_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 49,
       "correctNextAyahNumber": 50,
-      "options": [
-        {
-          "ayahNumber": 54,
-          "text": "إِن تُبْدُوا۟ شَيْـًٔا"
-        },
-        {
-          "ayahNumber": 50,
-          "text": "يَـٰٓأَيُّهَا ٱلنَّبِىُّ إِنَّآ"
-        },
-        {
-          "ayahNumber": 26,
-          "text": "وَأَنزَلَ ٱلَّذِينَ ظَـٰهَرُوهُم"
-        },
-        {
-          "ayahNumber": 70,
-          "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        54,
+        26,
+        70
       ],
       "activityId": "act_033_10_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 50,
-      "missingWordPosition": 28,
+      "missingWordPosition": 12,
       "options": [
         "يَمِينُكَ",
         "مُّؤْمِنَةً",
@@ -126,26 +87,13 @@
       "activityId": "act_033_10_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 50,
       "correctNextAyahNumber": 51,
-      "options": [
-        {
-          "ayahNumber": 42,
-          "text": "وَسَبِّحُوهُ بُكْرَةًۭ وَأَصِيلًا"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "تَحِيَّتُهُمْ يَوْمَ يَلْقَوْنَهُۥ"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "۞ تُرْجِى مَن تَشَآءُ"
-        },
-        {
-          "ayahNumber": 49,
-          "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        42,
+        44,
+        49
       ],
       "activityId": "act_033_10_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 51,
       "missingWordPosition": 18,
       "options": [
-        "زَوْجَكَ",
-        "تَقَرَّ",
-        "وَكَفَى",
-        "يَقُولُ"
+        "أَن",
+        "وَكَفَىٰ",
+        "يَقُولُ",
+        "أَوۡلِيَآئِكُم"
       ],
       "activityId": "act_033_10_09"
     }

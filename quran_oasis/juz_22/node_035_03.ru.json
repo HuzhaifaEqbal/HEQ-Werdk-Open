@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 11,
-      "missingWordPosition": 16,
+      "missingWordPosition": 17,
       "options": [
         "إِلَّا",
         "حَرِيرٌۭ",
@@ -18,26 +18,13 @@
       "activityId": "act_035_03_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 11,
       "correctNextAyahNumber": 12,
-      "options": [
-        {
-          "ayahNumber": 12,
-          "text": "وَمَا يَسْتَوِى ٱلْبَحْرَانِ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "ثُمَّ أَوْرَثْنَا ٱلْكِتَـٰبَ"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "أَلَمْ تَرَ أَنَّ"
-        },
-        {
-          "ayahNumber": 1,
-          "text": "ٱلْحَمْدُ لِلَّهِ فَاطِرِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        32,
+        27,
+        1
       ],
       "activityId": "act_035_03_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 12,
       "missingWordPosition": 13,
       "options": [
-        "بِٱلْحَقِّ",
-        "ٱلْحَرُورُ",
-        "تَأْكُلُونَ",
-        "أُجَاجٌۭ ۖ"
+        "كُلّٖ",
+        "ٱلۡحَرُورُ",
+        "ٱلنَّاسُ",
+        "مِنۡهُ"
       ],
       "activityId": "act_035_03_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 12,
       "correctNextAyahNumber": 13,
-      "options": [
-        {
-          "ayahNumber": 22,
-          "text": "وَمَا يَسْتَوِى ٱلْأَحْيَآءُ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "يُولِجُ ٱلَّيْلَ فِى"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "أَفَمَن زُيِّنَ لَهُۥ"
-        },
-        {
-          "ayahNumber": 18,
-          "text": "وَلَا تَزِرُ وَازِرَةٌۭ"
-        }
+      "wrongOptionsAyahNumbers": [
+        22,
+        8,
+        18
       ],
       "activityId": "act_035_03_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 13,
       "missingWordPosition": 13,
       "options": [
-        "تَشْكُرُونَ",
-        "جُدَدٌۢ",
-        "لِأَجَلٍۢ",
-        "ٱللَّهُ"
+        "يَجۡرِي",
+        "جُدَدُۢ",
+        "ٱللَّهَ",
+        "وَأَقَامُواْ"
       ],
       "activityId": "act_035_03_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 13,
       "correctNextAyahNumber": 14,
-      "options": [
-        {
-          "ayahNumber": 34,
-          "text": "وَقَالُوا۟ ٱلْحَمْدُ لِلَّهِ"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "ٱلَّذِىٓ أَحَلَّنَا دَارَ"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "إِنْ أَنتَ إِلَّا"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "إِن تَدْعُوهُمْ لَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        34,
+        35,
+        23
       ],
       "activityId": "act_035_03_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 14,
       "missingWordPosition": 10,
       "options": [
-        "وَمِنْهُمْ",
-        "وَيَوْمَ",
-        "مُخْتَلِفٌ",
-        "يَخْشَوْنَ"
+        "لَكُمۡۖ",
+        "مُّخۡتَلِفٌ",
+        "يَخۡشَوۡنَ",
+        "لَهُمۡ"
       ],
       "activityId": "act_035_03_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 14,
       "correctNextAyahNumber": 15,
-      "options": [
-        {
-          "ayahNumber": 19,
-          "text": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ"
-        },
-        {
-          "ayahNumber": 15,
-          "text": "۞ يَـٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "إِن يَشَأْ يُذْهِبْكُمْ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "وَمَا ذَٰلِكَ عَلَى"
-        }
+      "wrongOptionsAyahNumbers": [
+        19,
+        16,
+        17
       ],
       "activityId": "act_035_03_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 15,
       "missingWordPosition": 5,
       "options": [
-        "وَيَهْدِى",
-        "أُجُورَهُمْ",
-        "لَكُمْ ۖ",
-        "ٱللَّهِ ۖ"
+        "إِلَى",
+        "أُجُورَهُمۡ",
+        "لَكُمۡ",
+        "ٱللَّهَ"
       ],
       "activityId": "act_035_03_09"
     }

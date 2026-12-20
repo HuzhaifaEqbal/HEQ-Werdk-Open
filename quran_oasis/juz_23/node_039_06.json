@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 27,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "ٱلْقُرْءَانِ",
         "خَـٰلِدِينَ",
@@ -18,26 +18,13 @@
       "activityId": "act_039_06_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 27,
       "correctNextAyahNumber": 28,
-      "options": [
-        {
-          "ayahNumber": 28,
-          "text": "قُرْءَانًا عَرَبِيًّا غَيْرَ"
-        },
-        {
-          "ayahNumber": 70,
-          "text": "وَوُفِّيَتْ كُلُّ نَفْسٍۢ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "قُلْ إِنِّىٓ أَخَافُ"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "وَٱلَّذِى جَآءَ بِٱلصِّدْقِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        70,
+        13,
+        33
       ],
       "activityId": "act_039_06_02"
     },
@@ -46,41 +33,28 @@
       "ayahNumber": 28,
       "missingWordPosition": 4,
       "options": [
-        "ٱتَّقُوا۟",
-        "نِعْمَةًۭ",
-        "عِوَجٍۢ",
-        "حَتَّىٰٓ"
+        "ذِي",
+        "نِعۡمَةٗ",
+        "حَتَّىٰٓ",
+        "مَكَانَتِكُمۡ"
       ],
       "activityId": "act_039_06_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 28,
       "correctNextAyahNumber": 29,
-      "options": [
-        {
-          "ayahNumber": 13,
-          "text": "قُلْ إِنِّىٓ أَخَافُ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "ضَرَبَ ٱللَّهُ مَثَلًۭا"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "ٱللَّهُ نَزَّلَ أَحْسَنَ"
-        },
-        {
-          "ayahNumber": 10,
-          "text": "قُلْ يَـٰعِبَادِ ٱلَّذِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        13,
+        23,
+        10
       ],
       "activityId": "act_039_06_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 29,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "لِّرَجُلٍ",
         "رَبِّكُمْ",
@@ -90,26 +64,13 @@
       "activityId": "act_039_06_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 29,
       "correctNextAyahNumber": 30,
-      "options": [
-        {
-          "ayahNumber": 75,
-          "text": "وَتَرَى ٱلْمَلَـٰٓئِكَةَ حَآفِّينَ"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "إِنَّكَ مَيِّتٌۭ وَإِنَّهُم"
-        },
-        {
-          "ayahNumber": 71,
-          "text": "وَسِيقَ ٱلَّذِينَ كَفَرُوٓا۟"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "لِيُكَفِّرَ ٱللَّهُ عَنْهُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        75,
+        71,
+        35
       ],
       "activityId": "act_039_06_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 30,
       "missingWordPosition": 2,
       "options": [
-        "تَحْتِهَا",
-        "وَإِنَّهُم",
-        "ٱجْتَنَبُوا۟",
-        "ٱلْحَدِيثِ"
+        "مَيِّتٞ",
+        "ٱجۡتَنَبُواْ",
+        "ٱلۡحَدِيثِ",
+        "جُلُودُ"
       ],
       "activityId": "act_039_06_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 30,
       "correctNextAyahNumber": 31,
-      "options": [
-        {
-          "ayahNumber": 31,
-          "text": "ثُمَّ إِنَّكُمْ يَوْمَ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "۞ فَمَنْ أَظْلَمُ مِمَّن"
-        },
-        {
-          "ayahNumber": 20,
-          "text": "لَـٰكِنِ ٱلَّذِينَ ٱتَّقَوْا۟"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "خَلَقَكُم مِّن نَّفْسٍۢ"
-        }
+      "wrongOptionsAyahNumbers": [
+        32,
+        20,
+        6
       ],
       "activityId": "act_039_06_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 31,
       "missingWordPosition": 3,
       "options": [
-        "لِلظَّـٰلِمِينَ",
-        "لَٱفْتَدَوْا۟",
-        "تَخْتَصِمُونَ",
-        "ٱلْقِيَـٰمَةِ"
+        "يَوۡمَ",
+        "لَٱفۡتَدَوۡاْ",
+        "ٱلۡقِيَٰمَةِۗ",
+        "وَهُمۡ"
       ],
       "activityId": "act_039_06_09"
     }

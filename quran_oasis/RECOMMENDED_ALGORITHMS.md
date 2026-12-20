@@ -109,7 +109,7 @@ class QuranReviewItem {
 
 ### مثال بلغة TypeScript / JavaScript
 
-`QuizActivity` في المثال نموذج خاص بالتطبيق، فيلزم أولاً تحويل أنشطة العقدة (`fill_in_the_blank` و`next_ayah` و`next_ayah_sequence`) إليه.
+`QuizActivity` في المثال نموذج خاص بالتطبيق، فيلزم أولاً تحويل أنشطة العقدة (`fill_in_the_blank` و`next_ayah`) إليه.
 
 ```typescript
 interface QuizActivity {

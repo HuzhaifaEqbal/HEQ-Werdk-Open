@@ -10,41 +10,28 @@
       "ayahNumber": 69,
       "missingWordPosition": 5,
       "options": [
-        "أُو۟لَـٰٓئِكَ",
+        "عِلۡمِۭ",
         "عَطَآؤُنَا",
-        "بِٱلْمَلَإِ",
-        "قَـٰصِرَٰتُ"
+        "قَٰصِرَٰتُ",
+        "ٱلۡكِفۡلِۖ"
       ],
       "activityId": "act_038_13_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 69,
       "correctNextAyahNumber": 70,
-      "options": [
-        {
-          "ayahNumber": 62,
-          "text": "وَقَالُوا۟ مَا لَنَا"
-        },
-        {
-          "ayahNumber": 70,
-          "text": "إِن يُوحَىٰٓ إِلَىَّ"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "أَمْ عِندَهُمْ خَزَآئِنُ"
-        },
-        {
-          "ayahNumber": 73,
-          "text": "فَسَجَدَ ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        62,
+        9,
+        73
       ],
       "activityId": "act_038_13_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 70,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "أَنَّمَآ",
         "جَآءَهُم",
@@ -54,26 +41,13 @@
       "activityId": "act_038_13_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 70,
       "correctNextAyahNumber": 71,
-      "options": [
-        {
-          "ayahNumber": 83,
-          "text": "إِلَّا عِبَادَكَ مِنْهُمُ"
-        },
-        {
-          "ayahNumber": 85,
-          "text": "لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ"
-        },
-        {
-          "ayahNumber": 71,
-          "text": "إِذْ قَالَ رَبُّكَ"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "جُندٌۭ مَّا هُنَالِكَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        83,
+        85,
+        11
       ],
       "activityId": "act_038_13_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 71,
       "missingWordPosition": 4,
       "options": [
-        "تَبِعَكَ",
-        "إِنِّى",
+        "لِلۡمَلَٰٓئِكَةِ",
+        "إِنِّيٓ",
         "فِيهِ",
-        "فَوَاقٍۢ"
+        "فَوَاقٖ"
       ],
       "activityId": "act_038_13_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 71,
       "correctNextAyahNumber": 72,
-      "options": [
-        {
-          "ayahNumber": 72,
-          "text": "فَإِذَا سَوَّيْتُهُۥ وَنَفَخْتُ"
-        },
-        {
-          "ayahNumber": 55,
-          "text": "هَـٰذَا ۚ وَإِنَّ لِلطَّـٰغِينَ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "بَلِ ٱلَّذِينَ كَفَرُوا۟"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "ٱصْبِرْ عَلَىٰ مَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        55,
+        2,
+        17
       ],
       "activityId": "act_038_13_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 72,
       "missingWordPosition": 5,
       "options": [
-        "وَّلَاتَ",
-        "رَبِّ",
-        "زَاغَتْ",
-        "رُّوحِى"
+        "مِن",
+        "زَاغَتۡ",
+        "وَعَزَّنِي",
+        "مُقَرَّنِينَ"
       ],
       "activityId": "act_038_13_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 72,
       "correctNextAyahNumber": 73,
-      "options": [
-        {
-          "ayahNumber": 73,
-          "text": "فَسَجَدَ ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "إِنَّ هَـٰذَآ أَخِى"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "هَـٰذَا مَا تُوعَدُونَ"
-        },
-        {
-          "ayahNumber": 41,
-          "text": "وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        23,
+        53,
+        41
       ],
       "activityId": "act_038_13_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 73,
       "missingWordPosition": 2,
       "options": [
-        "مَنَاصٍۢ",
-        "وَنَفَخْتُ",
-        "كُلُّهُمْ",
-        "وَٰحِدَةًۭ"
+        "ٱلۡمَلَٰٓئِكَةُ",
+        "وَنَفَخۡتُ",
+        "وَٰحِدَةٗ",
+        "ٱلۡقَهَّارُ"
       ],
       "activityId": "act_038_13_09"
     }

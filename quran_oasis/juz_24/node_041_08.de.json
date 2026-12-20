@@ -10,41 +10,28 @@
       "ayahNumber": 36,
       "missingWordPosition": 5,
       "options": [
-        "ٱلْعَزِيزِ",
-        "فَٱسْتَعِذْ",
-        "يَسْـَٔمُ",
-        "بِظَلَّـٰمٍۢ"
+        "نَزۡغٞ",
+        "يَسۡـَٔمُ",
+        "بِظَلَّٰمٖ",
+        "قُوَّةًۖ"
       ],
       "activityId": "act_041_08_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 36,
       "correctNextAyahNumber": 37,
-      "options": [
-        {
-          "ayahNumber": 37,
-          "text": "وَمِنْ ءَايَـٰتِهِ ٱلَّيْلُ"
-        },
-        {
-          "ayahNumber": 54,
-          "text": "أَلَآ إِنَّهُمْ فِى"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "مَّا يُقَالُ لَكَ"
-        },
-        {
-          "ayahNumber": 18,
-          "text": "وَنَجَّيْنَا ٱلَّذِينَ ءَامَنُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        54,
+        43,
+        18
       ],
       "activityId": "act_041_08_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 37,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "وَلَا",
         "أَلَآ",
@@ -54,26 +41,13 @@
       "activityId": "act_041_08_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 37,
       "correctNextAyahNumber": 38,
-      "options": [
-        {
-          "ayahNumber": 54,
-          "text": "أَلَآ إِنَّهُمْ فِى"
-        },
-        {
-          "ayahNumber": 38,
-          "text": "فَإِنِ ٱسْتَكْبَرُوا۟ فَٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 45,
-          "text": "وَلَقَدْ ءَاتَيْنَا مُوسَى"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "قُلْ إِنَّمَآ أَنَا۠"
-        }
+      "wrongOptionsAyahNumbers": [
+        54,
+        45,
+        6
       ],
       "activityId": "act_041_08_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 38,
       "missingWordPosition": 5,
       "options": [
-        "وَنَذِيرًۭا",
-        "يُسَبِّحُونَ",
-        "أَحْيَاهَا",
-        "تَشْتَهِىٓ"
+        "رَبِّكَ",
+        "أَحۡيَاهَا",
+        "تَشۡتَهِيٓ",
+        "وَهُوَ"
       ],
       "activityId": "act_041_08_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 38,
       "correctNextAyahNumber": 39,
-      "options": [
-        {
-          "ayahNumber": 23,
-          "text": "وَذَٰلِكُمْ ظَنُّكُمُ ٱلَّذِى"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "إِنَّ ٱلَّذِينَ يُلْحِدُونَ"
-        },
-        {
-          "ayahNumber": 39,
-          "text": "وَمِنْ ءَايَـٰتِهِۦٓ أَنَّكَ"
-        },
-        {
-          "ayahNumber": 1,
-          "text": "حمٓ"
-        }
+      "wrongOptionsAyahNumbers": [
+        23,
+        40,
+        1
       ],
       "activityId": "act_041_08_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 39,
       "missingWordPosition": 11,
       "options": [
-        "مِرْيَةٍۢ",
-        "عَـٰمِلُونَ",
-        "وَرَبَتْ ۚ",
-        "وَلَوْلَا"
+        "ٱهۡتَزَّتۡ",
+        "عَٰمِلُونَ",
+        "وَلَوۡلَا",
+        "ٱلۡأَسۡفَلِينَ"
       ],
       "activityId": "act_041_08_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 39,
       "correctNextAyahNumber": 40,
-      "options": [
-        {
-          "ayahNumber": 6,
-          "text": "قُلْ إِنَّمَآ أَنَا۠"
-        },
-        {
-          "ayahNumber": 18,
-          "text": "وَنَجَّيْنَا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "إِنَّ ٱلَّذِينَ يُلْحِدُونَ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "فَإِنْ أَعْرَضُوا۟ فَقُلْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        6,
+        18,
+        13
       ],
       "activityId": "act_041_08_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 40,
       "missingWordPosition": 14,
       "options": [
-        "نَحْنُ",
+        "أَم",
         "وَهُم",
-        "مَّن",
-        "أَم"
+        "لِجُلُودِهِمۡ",
+        "أَنَا۠"
       ],
       "activityId": "act_041_08_09"
     }

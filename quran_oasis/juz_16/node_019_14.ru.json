@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 79,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "ٱلْعَذَابِ",
         "أَيْدِينَا",
@@ -18,33 +18,20 @@
       "activityId": "act_019_14_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 79,
       "correctNextAyahNumber": 80,
-      "options": [
-        {
-          "ayahNumber": 80,
-          "text": "وَنَرِثُهُۥ مَا يَقُولُ"
-        },
-        {
-          "ayahNumber": 66,
-          "text": "وَيَقُولُ ٱلْإِنسَـٰنُ أَءِذَا"
-        },
-        {
-          "ayahNumber": 31,
-          "text": "وَجَعَلَنِى مُبَارَكًا أَيْنَ"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "مَا كَانَ لِلَّهِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        66,
+        31,
+        35
       ],
       "activityId": "act_019_14_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 80,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "وَيَأْتِينَا",
         "ٱلشَّيْطَـٰنَ ۖ",
@@ -54,33 +41,20 @@
       "activityId": "act_019_14_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 80,
       "correctNextAyahNumber": 81,
-      "options": [
-        {
-          "ayahNumber": 81,
-          "text": "وَٱتَّخَذُوا۟ مِن دُونِ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَحَنَانًۭا مِّن لَّدُنَّا"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "فَخَرَجَ عَلَىٰ قَوْمِهِۦ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "يَرِثُنِى وَيَرِثُ مِنْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        13,
+        11,
+        6
       ],
       "activityId": "act_019_14_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 81,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَٱتَّخَذُوا۟",
         "ٱلْأَحْزَابُ",
@@ -90,33 +64,20 @@
       "activityId": "act_019_14_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 81,
       "correctNextAyahNumber": 82,
-      "options": [
-        {
-          "ayahNumber": 82,
-          "text": "كَلَّا ۚ سَيَكْفُرُونَ بِعِبَادَتِهِمْ"
-        },
-        {
-          "ayahNumber": 79,
-          "text": "كَلَّا ۚ سَنَكْتُبُ مَا"
-        },
-        {
-          "ayahNumber": 97,
-          "text": "فَإِنَّمَا يَسَّرْنَـٰهُ بِلِسَانِكَ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "ذِكْرُ رَحْمَتِ رَبِّكَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        79,
+        97,
+        2
       ],
       "activityId": "act_019_14_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 82,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "بِعِبَادَتِهِمْ",
         "فَسَيَعْلَمُونَ",
@@ -126,33 +87,20 @@
       "activityId": "act_019_14_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 82,
       "correctNextAyahNumber": 83,
-      "options": [
-        {
-          "ayahNumber": 83,
-          "text": "أَلَمْ تَرَ أَنَّآ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "إِنَّا نَحْنُ نَرِثُ"
-        },
-        {
-          "ayahNumber": 67,
-          "text": "أَوَلَا يَذْكُرُ ٱلْإِنسَـٰنُ"
-        },
-        {
-          "ayahNumber": 7,
-          "text": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        40,
+        67,
+        7
       ],
       "activityId": "act_019_14_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 83,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "ٱلشَّيَـٰطِينَ",
         "ٱلْمِحْرَابِ",

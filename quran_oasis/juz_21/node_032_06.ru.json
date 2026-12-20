@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 26,
-      "missingWordPosition": 8,
+      "missingWordPosition": 9,
       "options": [
         "ٱلْقُرُونِ",
         "فَذُوقُوا۟",
@@ -18,33 +18,20 @@
       "activityId": "act_032_06_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 26,
       "correctNextAyahNumber": 27,
-      "options": [
-        {
-          "ayahNumber": 30,
-          "text": "فَأَعْرِضْ عَنْهُمْ وَٱنتَظِرْ"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "أَوَلَمْ يَرَوْا۟ أَنَّا"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "أَمَّا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 1,
-          "text": "الٓمٓ"
-        }
+      "wrongOptionsAyahNumbers": [
+        30,
+        19,
+        1
       ],
       "activityId": "act_032_06_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 27,
-      "missingWordPosition": 8,
+      "missingWordPosition": 9,
       "options": [
         "فَنُخْرِجُ",
         "يَرْجِعُونَ",
@@ -54,33 +41,20 @@
       "activityId": "act_032_06_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 27,
       "correctNextAyahNumber": 28,
-      "options": [
-        {
-          "ayahNumber": 4,
-          "text": "ٱللَّهُ ٱلَّذِى خَلَقَ"
-        },
-        {
-          "ayahNumber": 28,
-          "text": "وَيَقُولُونَ مَتَىٰ هَـٰذَا"
-        },
-        {
-          "ayahNumber": 21,
-          "text": "وَلَنُذِيقَنَّهُم مِّنَ ٱلْعَذَابِ"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "وَمَنْ أَظْلَمُ مِمَّن"
-        }
+      "wrongOptionsAyahNumbers": [
+        4,
+        21,
+        22
       ],
       "activityId": "act_032_06_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 28,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "ٱلْفَتْحُ",
         "يَدْعُونَ",
@@ -90,26 +64,13 @@
       "activityId": "act_032_06_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 28,
       "correctNextAyahNumber": 29,
-      "options": [
-        {
-          "ayahNumber": 23,
-          "text": "وَلَقَدْ ءَاتَيْنَا مُوسَى"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "وَمَنْ أَظْلَمُ مِمَّن"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "قُلْ يَوْمَ ٱلْفَتْحِ"
-        },
-        {
-          "ayahNumber": 7,
-          "text": "ٱلَّذِىٓ أَحْسَنَ كُلَّ"
-        }
+      "wrongOptionsAyahNumbers": [
+        23,
+        22,
+        7
       ],
       "activityId": "act_032_06_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 29,
       "missingWordPosition": 6,
       "options": [
-        "إِنَّمَا",
-        "كَفَرُوٓا۟",
-        "ٱلْفَتْحِ",
-        "يُبْصِرُونَ"
+        "ٱلَّذِينَ",
+        "ٱلۡفَتۡحُ",
+        "يُبۡصِرُونَ",
+        "لِقَآءَ"
       ],
       "activityId": "act_032_06_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 29,
       "correctNextAyahNumber": 30,
-      "options": [
-        {
-          "ayahNumber": 20,
-          "text": "وَأَمَّا ٱلَّذِينَ فَسَقُوا۟"
-        },
-        {
-          "ayahNumber": 18,
-          "text": "أَفَمَن كَانَ مُؤْمِنًۭا"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "فَأَعْرِضْ عَنْهُمْ وَٱنتَظِرْ"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "أَوَلَمْ يَرَوْا۟ أَنَّا"
-        }
+      "wrongOptionsAyahNumbers": [
+        20,
+        18,
+        27
       ],
       "activityId": "act_032_06_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 30,
       "missingWordPosition": 2,
       "options": [
-        "رَبِّكُمْ",
+        "عَنۡهُمۡ",
         "وَٱلنَّاسِ",
-        "أَحْسَنَ",
-        "وَٱنتَظِرْ"
+        "أَحۡسَنَ",
+        "قَلِيلٗا"
       ],
       "activityId": "act_032_06_09"
     }

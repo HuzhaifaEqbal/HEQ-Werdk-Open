@@ -10,34 +10,21 @@
       "ayahNumber": 74,
       "missingWordPosition": 3,
       "options": [
-        "عَلَيْكَ",
-        "وَكَانَ",
+        "ٱسۡتَكۡبَرَ",
         "قَدَّمَ",
-        "ظَلَمَكَ"
+        "ظَلَمَكَ",
+        "قِطَّنَا"
       ],
       "activityId": "act_038_14_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 74,
       "correctNextAyahNumber": 75,
-      "options": [
-        {
-          "ayahNumber": 40,
-          "text": "وَإِنَّ لَهُۥ عِندَنَا"
-        },
-        {
-          "ayahNumber": 68,
-          "text": "أَنتُمْ عَنْهُ مُعْرِضُونَ"
-        },
-        {
-          "ayahNumber": 75,
-          "text": "قَالَ يَـٰٓإِبْلِيسُ مَا"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "وَقَالُوا۟ رَبَّنَا عَجِّل"
-        }
+      "wrongOptionsAyahNumbers": [
+        40,
+        68,
+        16
       ],
       "activityId": "act_038_14_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 75,
       "missingWordPosition": 8,
       "options": [
-        "لَزُلْفَىٰ",
-        "مُّنذِرٌۭ",
-        "بِيَدَىَّ ۖ",
-        "وَثَمُودُ"
+        "خَلَقۡتُ",
+        "مُّنذِرٞ",
+        "وَثَمُودُ",
+        "قَبۡلَ"
       ],
       "activityId": "act_038_14_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 75,
       "correctNextAyahNumber": 76,
-      "options": [
-        {
-          "ayahNumber": 76,
-          "text": "قَالَ أَنَا۠ خَيْرٌۭ"
-        },
-        {
-          "ayahNumber": 62,
-          "text": "وَقَالُوا۟ مَا لَنَا"
-        },
-        {
-          "ayahNumber": 64,
-          "text": "إِنَّ ذَٰلِكَ لَحَقٌّۭ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "فَقَالَ إِنِّىٓ أَحْبَبْتُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        62,
+        64,
+        32
       ],
       "activityId": "act_038_14_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 76,
       "missingWordPosition": 4,
       "options": [
-        "بِٱلسُّوقِ",
-        "فَٱلْحَقُّ",
-        "سَمِعْنَا",
-        "خَلَقْتَنِى"
+        "مِّنۡهُ",
+        "فَٱلۡحَقُّ",
+        "سَمِعۡنَا",
+        "وَلَقَدۡ"
       ],
       "activityId": "act_038_14_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 76,
       "correctNextAyahNumber": 77,
-      "options": [
-        {
-          "ayahNumber": 77,
-          "text": "قَالَ فَٱخْرُجْ مِنْهَا"
-        },
-        {
-          "ayahNumber": 45,
-          "text": "وَٱذْكُرْ عِبَـٰدَنَآ إِبْرَٰهِيمَ"
-        },
-        {
-          "ayahNumber": 41,
-          "text": "وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "أَتَّخَذْنَـٰهُمْ سِخْرِيًّا أَمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        45,
+        41,
+        63
       ],
       "activityId": "act_038_14_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 77,
       "missingWordPosition": 2,
       "options": [
-        "رَبِّكَ",
-        "رَحْمَةِ",
-        "جُندٌۭ",
-        "مِنْهَا"
+        "فَٱخۡرُجۡ",
+        "رَحۡمَةِ",
+        "جُندٞ",
+        "ٱلۡأَخۡيَارِ"
       ],
       "activityId": "act_038_14_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 77,
       "correctNextAyahNumber": 78,
-      "options": [
-        {
-          "ayahNumber": 67,
-          "text": "قُلْ هُوَ نَبَؤٌا۟"
-        },
-        {
-          "ayahNumber": 72,
-          "text": "فَإِذَا سَوَّيْتُهُۥ وَنَفَخْتُ"
-        },
-        {
-          "ayahNumber": 78,
-          "text": "وَإِنَّ عَلَيْكَ لَعْنَتِىٓ"
-        },
-        {
-          "ayahNumber": 15,
-          "text": "وَمَا يَنظُرُ هَـٰٓؤُلَآءِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        67,
+        72,
+        15
       ],
       "activityId": "act_038_14_08"
     },
@@ -154,7 +102,7 @@
       "ayahNumber": 78,
       "missingWordPosition": 3,
       "options": [
-        "نَجْعَلُ",
+        "لَعۡنَتِيٓ",
         "لَّنَا",
         "إِلَىٰ",
         "مَنَعَكَ"

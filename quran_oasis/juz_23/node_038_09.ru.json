@@ -10,34 +10,21 @@
       "ayahNumber": 49,
       "missingWordPosition": 3,
       "options": [
-        "ٱلصَّـٰفِنَـٰتُ",
-        "لِلْمُتَّقِينَ",
-        "ٱلْمِحْرَابَ",
-        "بِفَـٰكِهَةٍۢ"
+        "وَإِنَّ",
+        "ٱلۡمِحۡرَابَ",
+        "بِفَٰكِهَةٖ",
+        "أَنَابَ"
       ],
       "activityId": "act_038_09_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 49,
       "correctNextAyahNumber": 50,
-      "options": [
-        {
-          "ayahNumber": 50,
-          "text": "جَنَّـٰتِ عَدْنٍۢ مُّفَتَّحَةًۭ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَثَمُودُ وَقَوْمُ لُوطٍۢ"
-        },
-        {
-          "ayahNumber": 46,
-          "text": "إِنَّآ أَخْلَصْنَـٰهُم بِخَالِصَةٍۢ"
-        },
-        {
-          "ayahNumber": 38,
-          "text": "وَءَاخَرِينَ مُقَرَّنِينَ فِى"
-        }
+      "wrongOptionsAyahNumbers": [
+        13,
+        46,
+        38
       ],
       "activityId": "act_038_09_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 50,
       "missingWordPosition": 2,
       "options": [
-        "ٱلْأَشْرَارِ",
-        "ٱلْـَٔالِهَةَ",
-        "مُّفَتَّحَةًۭ",
-        "أَهْلَكْنَا"
+        "عَدۡنٖ",
+        "ٱلۡأٓلِهَةَ",
+        "أَهۡلَكۡنَا",
+        "نَجۡعَلُ"
       ],
       "activityId": "act_038_09_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 50,
       "correctNextAyahNumber": 51,
-      "options": [
-        {
-          "ayahNumber": 22,
-          "text": "إِذْ دَخَلُوا۟ عَلَىٰ"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "وَعَجِبُوٓا۟ أَن جَآءَهُم"
-        },
-        {
-          "ayahNumber": 67,
-          "text": "قُلْ هُوَ نَبَؤٌا۟"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "مُتَّكِـِٔينَ فِيهَا يَدْعُونَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        22,
+        4,
+        67
       ],
       "activityId": "act_038_09_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 51,
       "missingWordPosition": 3,
       "options": [
-        "قَالُوا۟",
-        "ضِغْثًۭا",
-        "فِيهَا",
-        "شَكٍّۢ"
+        "يَدۡعُونَ",
+        "ضِغۡثٗا",
+        "رَبِّكَ",
+        "أَقُولُ"
       ],
       "activityId": "act_038_09_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 51,
       "correctNextAyahNumber": 52,
-      "options": [
-        {
-          "ayahNumber": 52,
-          "text": "۞ وَعِندَهُمْ قَـٰصِرَٰتُ ٱلطَّرْفِ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ"
-        },
-        {
-          "ayahNumber": 26,
-          "text": "يَـٰدَاوُۥدُ إِنَّا جَعَلْنَـٰكَ"
-        },
-        {
-          "ayahNumber": 86,
-          "text": "قُلْ مَآ أَسْـَٔلُكُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        43,
+        26,
+        86
       ],
       "activityId": "act_038_09_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 52,
       "missingWordPosition": 2,
       "options": [
-        "عَبْدَنَآ",
-        "ٱلْأَيْدِ ۖ",
-        "وَمِثْلَهُم",
-        "ٱلطَّرْفِ"
+        "قَٰصِرَٰتُ",
+        "ٱلۡأَيۡدِۖ",
+        "وَمِثۡلَهُم",
+        "لَّمَّا"
       ],
       "activityId": "act_038_09_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 52,
       "correctNextAyahNumber": 53,
-      "options": [
-        {
-          "ayahNumber": 49,
-          "text": "هَـٰذَا ذِكْرٌۭ ۚ وَإِنَّ"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "هَـٰذَا مَا تُوعَدُونَ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "وَإِنَّ لَهُۥ عِندَنَا"
-        },
-        {
-          "ayahNumber": 15,
-          "text": "وَمَا يَنظُرُ هَـٰٓؤُلَآءِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        49,
+        40,
+        15
       ],
       "activityId": "act_038_09_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 53,
       "missingWordPosition": 3,
       "options": [
-        "لَشَىْءٌ",
+        "تُوعَدُونَ",
         "تَتَّبِعِ",
-        "خَيْرٌۭ",
-        "لِيَوْمِ"
+        "خَيۡرٞ",
+        "أَخِي"
       ],
       "activityId": "act_038_09_09"
     }

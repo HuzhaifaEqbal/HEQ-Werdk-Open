@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 1,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "ٱلْقُرْءَانِ",
         "أَتُمِدُّونَنِ",
@@ -18,33 +18,20 @@
       "activityId": "act_027_01_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 1,
       "correctNextAyahNumber": 2,
-      "options": [
-        {
-          "ayahNumber": 2,
-          "text": "هُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ"
-        },
-        {
-          "ayahNumber": 77,
-          "text": "وَإِنَّهُۥ لَهُدًۭى وَرَحْمَةٌۭ"
-        },
-        {
-          "ayahNumber": 3,
-          "text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "إِنَّ ٱلَّذِينَ لَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        77,
+        3,
+        4
       ],
       "activityId": "act_027_01_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 2,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "لِلْمُؤْمِنِينَ",
         "تَسْتَعْجِلُونَ",
@@ -54,33 +41,20 @@
       "activityId": "act_027_01_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 2,
       "correctNextAyahNumber": 3,
-      "options": [
-        {
-          "ayahNumber": 3,
-          "text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ"
-        },
-        {
-          "ayahNumber": 5,
-          "text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ لَهُمْ"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "وَأَنجَيْنَا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 67,
-          "text": "وَقَالَ ٱلَّذِينَ كَفَرُوٓا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        5,
+        53,
+        67
       ],
       "activityId": "act_027_01_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 3,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "بِٱلْـَٔاخِرَةِ",
         "بِهَدِيَّتِكُمْ",
@@ -90,33 +64,20 @@
       "activityId": "act_027_01_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 3,
       "correctNextAyahNumber": 4,
-      "options": [
-        {
-          "ayahNumber": 4,
-          "text": "إِنَّ ٱلَّذِينَ لَا"
-        },
-        {
-          "ayahNumber": 76,
-          "text": "إِنَّ هَـٰذَا ٱلْقُرْءَانَ"
-        },
-        {
-          "ayahNumber": 78,
-          "text": "إِنَّ رَبَّكَ يَقْضِى"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "فَلَمَّا جَآءَهَا نُودِىَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        76,
+        78,
+        8
       ],
       "activityId": "act_027_01_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 4,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "بِٱلْـَٔاخِرَةِ",
         "تَقَاسَمُوا۟",
@@ -126,33 +87,20 @@
       "activityId": "act_027_01_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 4,
       "correctNextAyahNumber": 5,
-      "options": [
-        {
-          "ayahNumber": 5,
-          "text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ لَهُمْ"
-        },
-        {
-          "ayahNumber": 3,
-          "text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "وَأَنجَيْنَا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 67,
-          "text": "وَقَالَ ٱلَّذِينَ كَفَرُوٓا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        3,
+        53,
+        67
       ],
       "activityId": "act_027_01_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 5,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "ٱلْأَخْسَرُونَ",
         "لَنُبَيِّتَنَّهُۥ",
@@ -162,33 +110,20 @@
       "activityId": "act_027_01_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 5,
       "correctNextAyahNumber": 6,
-      "options": [
-        {
-          "ayahNumber": 6,
-          "text": "وَإِنَّكَ لَتُلَقَّى ٱلْقُرْءَانَ"
-        },
-        {
-          "ayahNumber": 1,
-          "text": "طسٓ ۚ تِلْكَ ءَايَـٰتُ"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "إِلَّا مَن ظَلَمَ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "وَحُشِرَ لِسُلَيْمَـٰنَ جُنُودُهُۥ"
-        }
+      "wrongOptionsAyahNumbers": [
+        1,
+        11,
+        17
       ],
       "activityId": "act_027_01_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 6,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "ٱلْقُرْءَانَ",
         "بِٱلْـَٔاخِرَةِ",

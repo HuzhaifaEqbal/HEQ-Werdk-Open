@@ -10,34 +10,21 @@
       "ayahNumber": 11,
       "missingWordPosition": 5,
       "options": [
-        "طِينٍۢ",
-        "جَنَّـٰتُ",
-        "وُكِّلَ",
-        "شِئْنَا"
+        "ٱلَّذِي",
+        "جَنَّٰتُ",
+        "شِئۡنَا",
+        "وَجَعَلۡنَٰهُ"
       ],
       "activityId": "act_032_03_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 11,
       "correctNextAyahNumber": 12,
-      "options": [
-        {
-          "ayahNumber": 30,
-          "text": "فَأَعْرِضْ عَنْهُمْ وَٱنتَظِرْ"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "أَوَلَمْ يَرَوْا۟ أَنَّا"
-        },
-        {
-          "ayahNumber": 12,
-          "text": "وَلَوْ تَرَىٰٓ إِذِ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَلَوْ شِئْنَا لَـَٔاتَيْنَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        30,
+        27,
+        13
       ],
       "activityId": "act_032_03_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 12,
       "missingWordPosition": 8,
       "options": [
-        "يَقُولُونَ",
-        "ٱلْفَتْحُ",
-        "مُؤْمِنًۭا",
-        "رَبَّنَآ"
+        "رَبِّهِمۡ",
+        "ٱلۡفَتۡحُ",
+        "مُؤۡمِنٗا",
+        "ٱلصَّٰلِحَٰتِ"
       ],
       "activityId": "act_032_03_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 12,
       "correctNextAyahNumber": 13,
-      "options": [
-        {
-          "ayahNumber": 3,
-          "text": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ ۚ"
-        },
-        {
-          "ayahNumber": 25,
-          "text": "إِنَّ رَبَّكَ هُوَ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَلَوْ شِئْنَا لَـَٔاتَيْنَا"
-        },
-        {
-          "ayahNumber": 10,
-          "text": "وَقَالُوٓا۟ أَءِذَا ضَلَلْنَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        3,
+        25,
+        10
       ],
       "activityId": "act_032_03_04"
     },
@@ -82,41 +56,28 @@
       "ayahNumber": 13,
       "missingWordPosition": 8,
       "options": [
-        "تَعْلَمُ",
-        "تَأْكُلُ",
-        "هَـٰذَآ",
-        "ٱلْقَوْلُ"
+        "حَقَّ",
+        "تَأۡكُلُ",
+        "هَٰذَآ",
+        "يُبۡصِرُونَ"
       ],
       "activityId": "act_032_03_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 13,
       "correctNextAyahNumber": 14,
-      "options": [
-        {
-          "ayahNumber": 22,
-          "text": "وَمَنْ أَظْلَمُ مِمَّن"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "فَأَعْرِضْ عَنْهُمْ وَٱنتَظِرْ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "ذَٰلِكَ عَـٰلِمُ ٱلْغَيْبِ"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "فَذُوقُوا۟ بِمَا نَسِيتُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        22,
+        30,
+        6
       ],
       "activityId": "act_032_03_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 14,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "نَسِينَـٰكُمْ ۖ",
         "لَـَٔايَـٰتٍ ۖ",
@@ -126,26 +87,13 @@
       "activityId": "act_032_03_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 14,
       "correctNextAyahNumber": 15,
-      "options": [
-        {
-          "ayahNumber": 11,
-          "text": "۞ قُلْ يَتَوَفَّىٰكُم مَّلَكُ"
-        },
-        {
-          "ayahNumber": 15,
-          "text": "إِنَّمَا يُؤْمِنُ بِـَٔايَـٰتِنَا"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَلَوْ شِئْنَا لَـَٔاتَيْنَا"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "ٱللَّهُ ٱلَّذِى خَلَقَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        11,
+        13,
+        4
       ],
       "activityId": "act_032_03_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 15,
       "missingWordPosition": 7,
       "options": [
-        "نَاكِسُوا۟",
-        "خَرُّوا۟",
-        "ٱلْعَزِيزُ",
-        "بِحَمْدِ"
+        "بِهَا",
+        "ٱلۡعَزِيزُ",
+        "مَتَىٰ",
+        "عَٰلِمُ"
       ],
       "activityId": "act_032_03_09"
     }

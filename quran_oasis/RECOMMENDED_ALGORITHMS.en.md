@@ -109,7 +109,7 @@ When testing a learner on a node or a surah, the wrong options (distractors) sho
 
 ### TypeScript / JavaScript example
 
-`QuizActivity` below is an app-side model. Map the node activities (`fill_in_the_blank`, `next_ayah`, `next_ayah_sequence`) to it first.
+`QuizActivity` below is an app-side model. Map the node activities (`fill_in_the_blank`, `next_ayah`) to it first.
 
 ```typescript
 interface QuizActivity {

@@ -10,41 +10,28 @@
       "ayahNumber": 16,
       "missingWordPosition": 3,
       "options": [
-        "نَعْمَلْ",
+        "يُذۡهِبۡكُمۡ",
         "كَبِيرٌ",
-        "وَيَأْتِ",
-        "مِنْهُمْ"
+        "مِنۡهُمۡ",
+        "ٱلدُّنۡيَا"
       ],
       "activityId": "act_035_04_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 16,
       "correctNextAyahNumber": 17,
-      "options": [
-        {
-          "ayahNumber": 17,
-          "text": "وَمَا ذَٰلِكَ عَلَى"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ"
-        },
-        {
-          "ayahNumber": 15,
-          "text": "۞ يَـٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ"
-        },
-        {
-          "ayahNumber": 39,
-          "text": "هُوَ ٱلَّذِى جَعَلَكُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        19,
+        15,
+        39
       ],
       "activityId": "act_035_04_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 17,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "عَلَى",
         "أَنتُمُ",
@@ -54,26 +41,13 @@
       "activityId": "act_035_04_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 17,
       "correctNextAyahNumber": 18,
-      "options": [
-        {
-          "ayahNumber": 18,
-          "text": "وَلَا تَزِرُ وَازِرَةٌۭ"
-        },
-        {
-          "ayahNumber": 21,
-          "text": "وَلَا ٱلظِّلُّ وَلَا"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "أَفَمَن زُيِّنَ لَهُۥ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "إِنَّ ٱلشَّيْطَـٰنَ لَكُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        21,
+        8,
+        6
       ],
       "activityId": "act_035_04_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 18,
       "missingWordPosition": 18,
       "options": [
-        "تُرْجَعُ",
+        "قُرۡبَىٰٓۗ",
         "وَتَرَى",
-        "عَذْبٌۭ",
+        "عَذۡبٞ",
         "إِنَّمَا"
       ],
       "activityId": "act_035_04_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 18,
       "correctNextAyahNumber": 19,
-      "options": [
-        {
-          "ayahNumber": 1,
-          "text": "ٱلْحَمْدُ لِلَّهِ فَاطِرِ"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "وَمَا ذَٰلِكَ عَلَى"
-        },
-        {
-          "ayahNumber": 25,
-          "text": "وَإِن يُكَذِّبُوكَ فَقَدْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        1,
+        17,
+        25
       ],
       "activityId": "act_035_04_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 19,
       "missingWordPosition": 2,
       "options": [
-        "وَأَنفَقُوا۟",
-        "ٱلْكِتَـٰبَ",
-        "ٱلْأَعْمَىٰ",
-        "عَدُوًّا ۚ"
+        "يَسۡتَوِي",
+        "ٱلۡكِتَٰبِ",
+        "عَدُوًّاۚ",
+        "وَٱلۡأَرۡضِ"
       ],
       "activityId": "act_035_04_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 19,
       "correctNextAyahNumber": 20,
-      "options": [
-        {
-          "ayahNumber": 32,
-          "text": "ثُمَّ أَوْرَثْنَا ٱلْكِتَـٰبَ"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "أَفَمَن زُيِّنَ لَهُۥ"
-        },
-        {
-          "ayahNumber": 28,
-          "text": "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ"
-        },
-        {
-          "ayahNumber": 20,
-          "text": "وَلَا ٱلظُّلُمَـٰتُ وَلَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        32,
+        8,
+        28
       ],
       "activityId": "act_035_04_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 20,
       "missingWordPosition": 2,
       "options": [
-        "كُنَّا",
+        "ٱلظُّلُمَٰتُ",
         "عِندَ",
         "وَلَا",
-        "جُدَدٌۢ"
+        "جُدَدُۢ"
       ],
       "activityId": "act_035_04_09"
     }

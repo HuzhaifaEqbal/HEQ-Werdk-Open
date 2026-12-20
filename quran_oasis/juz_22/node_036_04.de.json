@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 19,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "ذُكِّرْتُم ۚ",
         "ٱلْمُبِينُ",
@@ -18,26 +18,13 @@
       "activityId": "act_036_04_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 19,
       "correctNextAyahNumber": 20,
-      "options": [
-        {
-          "ayahNumber": 14,
-          "text": "إِذْ أَرْسَلْنَآ إِلَيْهِمُ"
-        },
-        {
-          "ayahNumber": 66,
-          "text": "وَلَوْ نَشَآءُ لَطَمَسْنَا"
-        },
-        {
-          "ayahNumber": 20,
-          "text": "وَجَآءَ مِنْ أَقْصَا"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "إِنَّمَا تُنذِرُ مَنِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        14,
+        66,
+        11
       ],
       "activityId": "act_036_04_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 20,
       "missingWordPosition": 5,
       "options": [
-        "إِمَامٍۢ",
-        "يَسْعَىٰ",
-        "مَرَّةٍۢ ۖ",
-        "مِّنْهُ"
+        "رَجُلٞ",
+        "مَرَّةٖۖ",
+        "مِنۡهُ",
+        "أَنزَلَ"
       ],
       "activityId": "act_036_04_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 20,
       "correctNextAyahNumber": 21,
-      "options": [
-        {
-          "ayahNumber": 40,
-          "text": "لَا ٱلشَّمْسُ يَنۢبَغِى"
-        },
-        {
-          "ayahNumber": 21,
-          "text": "ٱتَّبِعُوا۟ مَن لَّا"
-        },
-        {
-          "ayahNumber": 53,
-          "text": "إِن كَانَتْ إِلَّا"
-        },
-        {
-          "ayahNumber": 46,
-          "text": "وَمَا تَأْتِيهِم مِّنْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        40,
+        53,
+        46
       ],
       "activityId": "act_036_04_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 21,
       "missingWordPosition": 4,
       "options": [
-        "يَسْعَىٰ",
-        "مِّمَّا",
-        "سَلَـٰمٌۭ",
-        "أَجْرًۭا"
+        "يَسۡـَٔلُكُمۡ",
+        "مِمَّا",
+        "سَلَٰمٞ",
+        "أَفَلَمۡ"
       ],
       "activityId": "act_036_04_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 21,
       "correctNextAyahNumber": 22,
-      "options": [
-        {
-          "ayahNumber": 74,
-          "text": "وَٱتَّخَذُوا۟ مِن دُونِ"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "إِنَّمَا تُنذِرُ مَنِ"
-        },
-        {
-          "ayahNumber": 60,
-          "text": "۞ أَلَمْ أَعْهَدْ إِلَيْكُمْ"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "وَمَا لِىَ لَآ"
-        }
+      "wrongOptionsAyahNumbers": [
+        74,
+        11,
+        60
       ],
       "activityId": "act_036_04_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 22,
       "missingWordPosition": 4,
       "options": [
-        "وَخَشِىَ",
-        "وَهُمْ",
-        "۞ وَمَآ",
-        "ٱلَّذِى"
+        "ٱلَّذِي",
+        "وَهُم",
+        "وَمَآ",
+        "حَبّٗا"
       ],
       "activityId": "act_036_04_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 22,
       "correctNextAyahNumber": 23,
-      "options": [
-        {
-          "ayahNumber": 82,
-          "text": "إِنَّمَآ أَمْرُهُۥٓ إِذَآ"
-        },
-        {
-          "ayahNumber": 46,
-          "text": "وَمَا تَأْتِيهِم مِّنْ"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "قَالُوا۟ طَـٰٓئِرُكُم مَّعَكُمْ ۚ"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "ءَأَتَّخِذُ مِن دُونِهِۦٓ"
-        }
+      "wrongOptionsAyahNumbers": [
+        82,
+        46,
+        19
       ],
       "activityId": "act_036_04_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 23,
-      "missingWordPosition": 8,
+      "missingWordPosition": 9,
       "options": [
         "لَّا",
         "إِنْ",

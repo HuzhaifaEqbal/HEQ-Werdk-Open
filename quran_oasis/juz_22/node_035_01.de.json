@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 1,
-      "missingWordPosition": 11,
+      "missingWordPosition": 12,
       "options": [
         "وَثُلَـٰثَ",
         "دُعَآءَكُمْ",
@@ -18,26 +18,13 @@
       "activityId": "act_035_01_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 1,
       "correctNextAyahNumber": 2,
-      "options": [
-        {
-          "ayahNumber": 39,
-          "text": "هُوَ ٱلَّذِى جَعَلَكُمْ"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "لِيُوَفِّيَهُمْ أُجُورَهُمْ وَيَزِيدَهُم"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ"
-        },
-        {
-          "ayahNumber": 2,
-          "text": "مَّا يَفْتَحِ ٱللَّهُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        39,
+        30,
+        19
       ],
       "activityId": "act_035_01_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 2,
       "missingWordPosition": 10,
       "options": [
-        "يُضِلُّ",
-        "يُمْسِكْ",
+        "وَمَا",
+        "يُمۡسِكُ",
         "خَلَقَكُم",
-        "أَحَدٍۢ"
+        "أَحَدٖ"
       ],
       "activityId": "act_035_01_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 2,
       "correctNextAyahNumber": 3,
-      "options": [
-        {
-          "ayahNumber": 1,
-          "text": "ٱلْحَمْدُ لِلَّهِ فَاطِرِ"
-        },
-        {
-          "ayahNumber": 3,
-          "text": "يَـٰٓأَيُّهَا ٱلنَّاسُ ٱذْكُرُوا۟"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "ٱلَّذِىٓ أَحَلَّنَا دَارَ"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "وَٱللَّهُ ٱلَّذِىٓ أَرْسَلَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        1,
+        35,
+        9
       ],
       "activityId": "act_035_01_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 3,
       "missingWordPosition": 10,
       "options": [
-        "أَسَاوِرَ",
-        "كُذِّبَتْ",
-        "ٱللَّهِ",
-        "سِرًّۭا"
+        "غَيۡرُ",
+        "كُذِّبَتۡ",
+        "ٱللَّهَ",
+        "سِرّٗا"
       ],
       "activityId": "act_035_01_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 3,
       "correctNextAyahNumber": 4,
-      "options": [
-        {
-          "ayahNumber": 24,
-          "text": "إِنَّآ أَرْسَلْنَـٰكَ بِٱلْحَقِّ"
-        },
-        {
-          "ayahNumber": 4,
-          "text": "وَإِن يُكَذِّبُوكَ فَقَدْ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "يُولِجُ ٱلَّيْلَ فِى"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "أَفَمَن زُيِّنَ لَهُۥ"
-        }
+      "wrongOptionsAyahNumbers": [
+        24,
+        13,
+        8
       ],
       "activityId": "act_035_01_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 4,
       "missingWordPosition": 5,
       "options": [
-        "مِلْحٌ",
-        "مِّن",
-        "مِنَ",
-        "وَلَوْ"
+        "رُسُلٞ",
+        "وَلَوۡ",
+        "يَصۡنَعُونَ",
+        "أَلۡوَٰنُهَاۚ"
       ],
       "activityId": "act_035_01_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 4,
       "correctNextAyahNumber": 5,
-      "options": [
-        {
-          "ayahNumber": 5,
-          "text": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّ"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "وَهُمْ يَصْطَرِخُونَ فِيهَا"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "وَٱللَّهُ خَلَقَكُم مِّن"
-        },
-        {
-          "ayahNumber": 31,
-          "text": "وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        37,
+        11,
+        31
       ],
       "activityId": "act_035_01_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 5,
       "missingWordPosition": 7,
       "options": [
-        "وَجَآءَكُمُ",
-        "مُّخْتَلِفًا",
-        "تَغُرَّنَّكُمُ",
-        "ءَاتَيْنَـٰهُمْ"
+        "فَلَا",
+        "مُّخۡتَلِفًا",
+        "ءَاتَيۡنَٰهُمۡ",
+        "ٱلصُّدُورِ"
       ],
       "activityId": "act_035_01_09"
     }

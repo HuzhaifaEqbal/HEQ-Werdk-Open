@@ -115,9 +115,8 @@ Beispiel aus `juz_30/node_112_01.de.json` (gekürzt; die Datei enthält 9 Übung
 
 | `type` | Was der Lernende tut |
 |---|---|
-| `fill_in_the_blank` | Wählt aus `options` das fehlende Wort an Position `missingWordPosition` im Vers `ayahNumber`. |
+| `fill_in_the_blank` | Wählt aus `options` das fehlende Wort an Position `missingWordPosition` im Vers `ayahNumber`. Die richtige Antwort ist `options[0]`; die Optionen also vor dem Anzeigen mischen. Die Position zählt ab 1 über die Wörter von `text_uthmani`: an jedem Leerraum trennen (die Versnummer ist durch ein geschütztes Leerzeichen U+00A0 getrennt), die Versnummer weglassen und ein Pausenzeichen (etwa ۖ ۗ ۞) an das Wort davor anhängen; am Versanfang entfällt es. |
 | `next_ayah` | Wählt den Vers, der auf `currentAyahNumber` folgt; die falschen Antworten sind als Versnummern angegeben (`wrongOptionsAyahNumbers`). |
-| `next_ayah_sequence` | Wählt den Vers, der auf `currentAyahNumber` folgt, aus `options`; jede Option hat eine `ayahNumber` und die ersten Wörter dieses Verses. |
 | `voice_challenge` | Rezitiert eine ganze Sure auswendig. Kommt einmal vor, in `juz_30/node_078_09_voice.json` (Sure an-Nabaʾ). |
 
 Hinweise zu `tutorContext`:

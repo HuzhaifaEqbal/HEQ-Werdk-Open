@@ -10,41 +10,28 @@
       "ayahNumber": 6,
       "missingWordPosition": 5,
       "options": [
-        "إِنَّهُۥ",
-        "فَٱنظُرُوا۟",
-        "وَعْدَهُۥ",
-        "أَكْثَرَ"
+        "ٱللَّهُ",
+        "فَٱنظُرُواْ",
+        "أَكۡثَرَ",
+        "ٱلدُّنۡيَا"
       ],
       "activityId": "act_030_02_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 6,
       "correctNextAyahNumber": 7,
-      "options": [
-        {
-          "ayahNumber": 7,
-          "text": "يَعْلَمُونَ ظَـٰهِرًۭا مِّنَ"
-        },
-        {
-          "ayahNumber": 35,
-          "text": "أَمْ أَنزَلْنَا عَلَيْهِمْ"
-        },
-        {
-          "ayahNumber": 58,
-          "text": "وَلَقَدْ ضَرَبْنَا لِلنَّاسِ"
-        },
-        {
-          "ayahNumber": 31,
-          "text": "۞ مُنِيبِينَ إِلَيْهِ وَٱتَّقُوهُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        35,
+        58,
+        31
       ],
       "activityId": "act_030_02_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 7,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "وَهُمْ",
         "يَشَآءُ",
@@ -54,26 +41,13 @@
       "activityId": "act_030_02_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 7,
       "correctNextAyahNumber": 8,
-      "options": [
-        {
-          "ayahNumber": 19,
-          "text": "يُخْرِجُ ٱلْحَىَّ مِنَ"
-        },
-        {
-          "ayahNumber": 8,
-          "text": "أَوَلَمْ يَتَفَكَّرُوا۟ فِىٓ"
-        },
-        {
-          "ayahNumber": 40,
-          "text": "ٱللَّهُ ٱلَّذِى خَلَقَكُمْ"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "وَإِذَا مَسَّ ٱلنَّاسَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        19,
+        40,
+        33
       ],
       "activityId": "act_030_02_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 8,
       "missingWordPosition": 11,
       "options": [
-        "مِمَّا",
+        "بَيۡنَهُمَآ",
         "إِلَّا",
-        "وَإِذَآ",
+        "وَإِذَا",
         "إِنَّهُۥ"
       ],
       "activityId": "act_030_02_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 8,
       "correctNextAyahNumber": 9,
-      "options": [
-        {
-          "ayahNumber": 9,
-          "text": "أَوَلَمْ يَسِيرُوا۟ فِى"
-        },
-        {
-          "ayahNumber": 45,
-          "text": "لِيَجْزِىَ ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "فَسُبْحَـٰنَ ٱللَّهِ حِينَ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "بَلِ ٱتَّبَعَ ٱلَّذِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        45,
+        17,
+        29
       ],
       "activityId": "act_030_02_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 9,
       "missingWordPosition": 17,
       "options": [
-        "يَتَفَرَّقُونَ",
-        "أَلْسِنَتِكُمْ",
-        "يَعْلَمُونَ",
-        "وَعَمَرُوهَآ"
+        "ٱلۡأَرۡضَ",
+        "أَلۡسِنَتِكُمۡ",
+        "يَعۡلَمُونَ",
+        "أَرۡسَلۡنَا"
       ],
       "activityId": "act_030_02_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 9,
       "correctNextAyahNumber": 10,
-      "options": [
-        {
-          "ayahNumber": 10,
-          "text": "ثُمَّ كَانَ عَـٰقِبَةَ"
-        },
-        {
-          "ayahNumber": 54,
-          "text": "۞ ٱللَّهُ ٱلَّذِى خَلَقَكُم"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "وَمِنْ ءَايَـٰتِهِۦ خَلْقُ"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "مَن كَفَرَ فَعَلَيْهِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        54,
+        22,
+        44
       ],
       "activityId": "act_030_02_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 10,
       "missingWordPosition": 7,
       "options": [
-        "ٱلْأَرْضَ",
-        "يَكْفُرُونَ",
-        "كَذَّبُوا۟",
-        "وَٱلنَّهَارِ"
+        "أَن",
+        "يَكۡفُرُونَ",
+        "وَٱلنَّهَارِ",
+        "يَوۡمٞ"
       ],
       "activityId": "act_030_02_09"
     }

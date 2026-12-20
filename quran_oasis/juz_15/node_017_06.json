@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 31,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "وَإِيَّاكُمْ ۚ",
         "مُطْمَئِنِّينَ",
@@ -18,33 +18,20 @@
       "activityId": "act_017_06_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 31,
       "correctNextAyahNumber": 32,
-      "options": [
-        {
-          "ayahNumber": 32,
-          "text": "وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ ۖ"
-        },
-        {
-          "ayahNumber": 34,
-          "text": "وَلَا تَقْرَبُوا۟ مَالَ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "وَلَا تَجْعَلْ يَدَكَ"
-        },
-        {
-          "ayahNumber": 36,
-          "text": "وَلَا تَقْفُ مَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        34,
+        29,
+        36
       ],
       "activityId": "act_017_06_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 32,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "تَقْرَبُوا۟",
         "بِعَبْدِهِۦ",
@@ -54,33 +41,20 @@
       "activityId": "act_017_06_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 32,
       "correctNextAyahNumber": 33,
-      "options": [
-        {
-          "ayahNumber": 33,
-          "text": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ"
-        },
-        {
-          "ayahNumber": 31,
-          "text": "وَلَا تَقْتُلُوٓا۟ أَوْلَـٰدَكُمْ"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "وَلَا تَمْشِ فِى"
-        },
-        {
-          "ayahNumber": 34,
-          "text": "وَلَا تَقْرَبُوا۟ مَالَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        31,
+        37,
+        34
       ],
       "activityId": "act_017_06_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 33,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "تَقْتُلُوا۟",
         "بِٱلْـَٔايَـٰتِ",
@@ -90,33 +64,20 @@
       "activityId": "act_017_06_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 33,
       "correctNextAyahNumber": 34,
-      "options": [
-        {
-          "ayahNumber": 34,
-          "text": "وَلَا تَقْرَبُوا۟ مَالَ"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ ۖ"
-        },
-        {
-          "ayahNumber": 36,
-          "text": "وَلَا تَقْفُ مَا"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "وَلَا تَمْشِ فِى"
-        }
+      "wrongOptionsAyahNumbers": [
+        32,
+        36,
+        37
       ],
       "activityId": "act_017_06_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 34,
-      "missingWordPosition": 12,
+      "missingWordPosition": 13,
       "options": [
         "بِٱلْعَهْدِ ۖ",
         "نُفُوسِكُمْ ۚ",
@@ -126,33 +87,20 @@
       "activityId": "act_017_06_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 34,
       "correctNextAyahNumber": 35,
-      "options": [
-        {
-          "ayahNumber": 35,
-          "text": "وَأَوْفُوا۟ ٱلْكَيْلَ إِذَا"
-        },
-        {
-          "ayahNumber": 75,
-          "text": "إِذًۭا لَّأَذَقْنَـٰكَ ضِعْفَ"
-        },
-        {
-          "ayahNumber": 43,
-          "text": "سُبْحَـٰنَهُۥ وَتَعَـٰلَىٰ عَمَّا"
-        },
-        {
-          "ayahNumber": 44,
-          "text": "تُسَبِّحُ لَهُ ٱلسَّمَـٰوَٰتُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        75,
+        43,
+        44
       ],
       "activityId": "act_017_06_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 35,
-      "missingWordPosition": 6,
+      "missingWordPosition": 7,
       "options": [
         "ٱلْمُسْتَقِيمِ ۚ",
         "وَبِٱلْوَٰلِدَيْنِ",
@@ -162,33 +110,20 @@
       "activityId": "act_017_06_09"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 35,
       "correctNextAyahNumber": 36,
-      "options": [
-        {
-          "ayahNumber": 36,
-          "text": "وَلَا تَقْفُ مَا"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "وَلَا تَجْعَلْ يَدَكَ"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "وَلَا تَمْشِ فِى"
-        }
+      "wrongOptionsAyahNumbers": [
+        33,
+        29,
+        37
       ],
       "activityId": "act_017_06_10"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 36,
-      "missingWordPosition": 10,
+      "missingWordPosition": 11,
       "options": [
         "وَٱلْفُؤَادَ",
         "وَأَخْرِجْنِى",

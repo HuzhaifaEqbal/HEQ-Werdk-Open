@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 55,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "لَيَسْتَخْلِفَنَّهُمْ",
         "۞ وَأَقْسَمُوا۟",
@@ -18,33 +18,20 @@
       "activityId": "act_024_10_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 55,
       "correctNextAyahNumber": 56,
-      "options": [
-        {
-          "ayahNumber": 56,
-          "text": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟"
-        },
-        {
-          "ayahNumber": 37,
-          "text": "رِجَالٌۭ لَّا تُلْهِيهِمْ"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "وَلْيَسْتَعْفِفِ ٱلَّذِينَ لَا"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "وَأَنكِحُوا۟ ٱلْأَيَـٰمَىٰ مِنكُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        37,
+        33,
+        32
       ],
       "activityId": "act_024_10_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 56,
-      "missingWordPosition": 0,
+      "missingWordPosition": 1,
       "options": [
         "وَأَقِيمُوا۟",
         "يَقُولُونَ ۖ",
@@ -54,33 +41,20 @@
       "activityId": "act_024_10_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 56,
       "correctNextAyahNumber": 57,
-      "options": [
-        {
-          "ayahNumber": 57,
-          "text": "لَا تَحْسَبَنَّ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "لَّا تَجْعَلُوا۟ دُعَآءَ"
-        },
-        {
-          "ayahNumber": 33,
-          "text": "وَلْيَسْتَعْفِفِ ٱلَّذِينَ لَا"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        63,
+        33,
+        27
       ],
       "activityId": "act_024_10_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 57,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "وَمَأْوَىٰهُمُ",
         "ٱسْتَـْٔذَنُوكَ",
@@ -90,33 +64,20 @@
       "activityId": "act_024_10_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 57,
       "correctNextAyahNumber": 58,
-      "options": [
-        {
-          "ayahNumber": 58,
-          "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا"
-        },
-        {
-          "ayahNumber": 62,
-          "text": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 55,
-          "text": "وَعَدَ ٱللَّهُ ٱلَّذِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        27,
+        62,
+        55
       ],
       "activityId": "act_024_10_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 58,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "لِيَسْتَـْٔذِنكُمُ",
         "وَٱلزَّانِيَةُ",
@@ -126,33 +87,20 @@
       "activityId": "act_024_10_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 58,
       "correctNextAyahNumber": 59,
-      "options": [
-        {
-          "ayahNumber": 59,
-          "text": "وَإِذَا بَلَغَ ٱلْأَطْفَـٰلُ"
-        },
-        {
-          "ayahNumber": 48,
-          "text": "وَإِذَا دُعُوٓا۟ إِلَى"
-        },
-        {
-          "ayahNumber": 32,
-          "text": "وَأَنكِحُوا۟ ٱلْأَيَـٰمَىٰ مِنكُمْ"
-        },
-        {
-          "ayahNumber": 29,
-          "text": "لَّيْسَ عَلَيْكُمْ جُنَاحٌ"
-        }
+      "wrongOptionsAyahNumbers": [
+        48,
+        32,
+        29
       ],
       "activityId": "act_024_10_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 59,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "فَلْيَسْتَـْٔذِنُوا۟",
         "وَتَسْبِيحَهُۥ ۗ",

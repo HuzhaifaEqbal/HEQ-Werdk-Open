@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 15,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "وَجَعَلْنَـٰهَآ",
         "مُسْتَبْصِرِينَ",
@@ -18,26 +18,13 @@
       "activityId": "act_029_04_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 15,
       "correctNextAyahNumber": 16,
-      "options": [
-        {
-          "ayahNumber": 16,
-          "text": "وَإِبْرَٰهِيمَ إِذْ قَالَ"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "أَوَلَمْ يَرَوْا۟ كَيْفَ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "وَلَئِن سَأَلْتَهُم مَّن"
-        },
-        {
-          "ayahNumber": 9,
-          "text": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟"
-        }
+      "wrongOptionsAyahNumbers": [
+        19,
+        63,
+        9
       ],
       "activityId": "act_029_04_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 16,
       "missingWordPosition": 6,
       "options": [
-        "ٱلْـَٔاخِرَةَ",
-        "وَٱتَّقُوهُ ۖ",
-        "ظَـٰلِمِينَ",
-        "ٱمْرَأَتَكَ"
+        "ٱللَّهَ",
+        "ظَٰلِمِينَ",
+        "ٱمۡرَأَتَكَ",
+        "وَإِلَٰهُنَا"
       ],
       "activityId": "act_029_04_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 16,
       "correctNextAyahNumber": 17,
-      "options": [
-        {
-          "ayahNumber": 54,
-          "text": "يَسْتَعْجِلُونَكَ بِٱلْعَذَابِ وَإِنَّ"
-        },
-        {
-          "ayahNumber": 50,
-          "text": "وَقَالُوا۟ لَوْلَآ أُنزِلَ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "إِنَّمَا تَعْبُدُونَ مِن"
-        },
-        {
-          "ayahNumber": 59,
-          "text": "ٱلَّذِينَ صَبَرُوا۟ وَعَلَىٰ"
-        }
+      "wrongOptionsAyahNumbers": [
+        54,
+        50,
+        59
       ],
       "activityId": "act_029_04_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 17,
       "missingWordPosition": 15,
       "options": [
-        "وَٱلْكِتَـٰبَ",
-        "يَمْلِكُونَ",
-        "ٱلْحَكِيمُ",
-        "يَعْلَمُونَ"
+        "لَا",
+        "ٱلۡحَكِيمُ",
+        "يَعۡلَمُونَ",
+        "لُوطٞۘ"
       ],
       "activityId": "act_029_04_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 17,
       "correctNextAyahNumber": 18,
-      "options": [
-        {
-          "ayahNumber": 31,
-          "text": "وَلَمَّا جَآءَتْ رُسُلُنَآ"
-        },
-        {
-          "ayahNumber": 1,
-          "text": "الٓمٓ"
-        },
-        {
-          "ayahNumber": 10,
-          "text": "وَمِنَ ٱلنَّاسِ مَن"
-        },
-        {
-          "ayahNumber": 18,
-          "text": "وَإِن تُكَذِّبُوا۟ فَقَدْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        31,
+        1,
+        10
       ],
       "activityId": "act_029_04_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 18,
       "missingWordPosition": 6,
       "options": [
-        "ٱلنَّارِ ۚ",
-        "أَئِنَّكُمْ",
-        "قَبْلِكُمْ ۖ",
-        "مُهْلِكُوٓا۟"
+        "مِّن",
+        "أَئِنَّكُمۡ",
+        "مُهۡلِكُوٓاْ",
+        "أَفَبِٱلۡبَٰطِلِ"
       ],
       "activityId": "act_029_04_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 18,
       "correctNextAyahNumber": 19,
-      "options": [
-        {
-          "ayahNumber": 19,
-          "text": "أَوَلَمْ يَرَوْا۟ كَيْفَ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "إِنَّمَا تَعْبُدُونَ مِن"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "وَلَئِن سَأَلْتَهُم مَّن"
-        },
-        {
-          "ayahNumber": 30,
-          "text": "قَالَ رَبِّ ٱنصُرْنِى"
-        }
+      "wrongOptionsAyahNumbers": [
+        17,
+        63,
+        30
       ],
       "activityId": "act_029_04_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 19,
-      "missingWordPosition": 6,
+      "missingWordPosition": 11,
       "options": [
         "عَلَى",
         "شَىْءٍ",

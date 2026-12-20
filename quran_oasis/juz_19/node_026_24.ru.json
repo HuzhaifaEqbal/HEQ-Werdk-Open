@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 138,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "بِمُعَذَّبِينَ",
         "أَفَرَءَيْتُم",
@@ -18,33 +18,20 @@
       "activityId": "act_026_24_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 138,
       "correctNextAyahNumber": 139,
-      "options": [
-        {
-          "ayahNumber": 139,
-          "text": "فَكَذَّبُوهُ فَأَهْلَكْنَـٰهُمْ ۗ إِنَّ"
-        },
-        {
-          "ayahNumber": 189,
-          "text": "فَكَذَّبُوهُ فَأَخَذَهُمْ عَذَابُ"
-        },
-        {
-          "ayahNumber": 158,
-          "text": "فَأَخَذَهُمُ ٱلْعَذَابُ ۗ إِنَّ"
-        },
-        {
-          "ayahNumber": 190,
-          "text": "إِنَّ فِى ذَٰلِكَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        189,
+        158,
+        190
       ],
       "activityId": "act_026_24_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 139,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "فَأَهْلَكْنَـٰهُمْ ۗ",
         "ٱلْمَرْجُومِينَ",
@@ -54,33 +41,20 @@
       "activityId": "act_026_24_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 139,
       "correctNextAyahNumber": 140,
-      "options": [
-        {
-          "ayahNumber": 140,
-          "text": "وَإِنَّ رَبَّكَ لَهُوَ"
-        },
-        {
-          "ayahNumber": 122,
-          "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ"
-        },
-        {
-          "ayahNumber": 159,
-          "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ"
-        },
-        {
-          "ayahNumber": 217,
-          "text": "وَتَوَكَّلْ عَلَى ٱلْعَزِيزِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        122,
+        159,
+        217
       ],
       "activityId": "act_026_24_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 140,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "ٱلْعَزِيزُ",
         "ٱلْأَلِيمَ",
@@ -90,33 +64,20 @@
       "activityId": "act_026_24_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 140,
       "correctNextAyahNumber": 141,
-      "options": [
-        {
-          "ayahNumber": 141,
-          "text": "كَذَّبَتْ ثَمُودُ ٱلْمُرْسَلِينَ"
-        },
-        {
-          "ayahNumber": 123,
-          "text": "كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ"
-        },
-        {
-          "ayahNumber": 160,
-          "text": "كَذَّبَتْ قَوْمُ لُوطٍ"
-        },
-        {
-          "ayahNumber": 105,
-          "text": "كَذَّبَتْ قَوْمُ نُوحٍ"
-        }
+      "wrongOptionsAyahNumbers": [
+        123,
+        160,
+        105
       ],
       "activityId": "act_026_24_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 141,
-      "missingWordPosition": 2,
+      "missingWordPosition": 3,
       "options": [
         "ٱلْمُرْسَلِينَ",
         "ٱلْمُسْتَقِيمِ",
@@ -126,33 +87,20 @@
       "activityId": "act_026_24_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 141,
       "correctNextAyahNumber": 142,
-      "options": [
-        {
-          "ayahNumber": 142,
-          "text": "إِذْ قَالَ لَهُمْ"
-        },
-        {
-          "ayahNumber": 124,
-          "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ"
-        },
-        {
-          "ayahNumber": 161,
-          "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ لُوطٌ"
-        },
-        {
-          "ayahNumber": 106,
-          "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ نُوحٌ"
-        }
+      "wrongOptionsAyahNumbers": [
+        124,
+        161,
+        106
       ],
       "activityId": "act_026_24_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 142,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "أَخُوهُمْ",
         "فَعْلَتَكَ",

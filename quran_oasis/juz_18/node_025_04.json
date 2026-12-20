@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 16,
-      "missingWordPosition": 3,
+      "missingWordPosition": 4,
       "options": [
         "يَشَآءُونَ",
         "تَتْبِيرًۭا",
@@ -18,33 +18,20 @@
       "activityId": "act_025_04_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 16,
       "correctNextAyahNumber": 17,
-      "options": [
-        {
-          "ayahNumber": 17,
-          "text": "وَيَوْمَ يَحْشُرُهُمْ وَمَا"
-        },
-        {
-          "ayahNumber": 25,
-          "text": "وَيَوْمَ تَشَقَّقُ ٱلسَّمَآءُ"
-        },
-        {
-          "ayahNumber": 27,
-          "text": "وَيَوْمَ يَعَضُّ ٱلظَّالِمُ"
-        },
-        {
-          "ayahNumber": 56,
-          "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا"
-        }
+      "wrongOptionsAyahNumbers": [
+        25,
+        27,
+        56
       ],
       "activityId": "act_025_04_02"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 17,
-      "missingWordPosition": 1,
+      "missingWordPosition": 2,
       "options": [
         "يَحْشُرُهُمْ",
         "تَفْسِيرًا",
@@ -54,33 +41,20 @@
       "activityId": "act_025_04_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 17,
       "correctNextAyahNumber": 18,
-      "options": [
-        {
-          "ayahNumber": 18,
-          "text": "قَالُوا۟ سُبْحَـٰنَكَ مَا"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "وَقَدِمْنَآ إِلَىٰ مَا"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "لَّهُمْ فِيهَا مَا"
-        },
-        {
-          "ayahNumber": 57,
-          "text": "قُلْ مَآ أَسْـَٔلُكُمْ"
-        }
+      "wrongOptionsAyahNumbers": [
+        23,
+        16,
+        57
       ],
       "activityId": "act_025_04_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 18,
-      "missingWordPosition": 14,
+      "missingWordPosition": 15,
       "options": [
         "وَءَابَآءَهُمْ",
         "ٱلْمُتَّقُونَ ۚ",
@@ -90,33 +64,20 @@
       "activityId": "act_025_04_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 18,
       "correctNextAyahNumber": 19,
-      "options": [
-        {
-          "ayahNumber": 19,
-          "text": "فَقَدْ كَذَّبُوكُم بِمَا"
-        },
-        {
-          "ayahNumber": 75,
-          "text": "أُو۟لَـٰٓئِكَ يُجْزَوْنَ ٱلْغُرْفَةَ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "وَيَوْمَ يَحْشُرُهُمْ وَمَا"
-        },
-        {
-          "ayahNumber": 24,
-          "text": "أَصْحَـٰبُ ٱلْجَنَّةِ يَوْمَئِذٍ"
-        }
+      "wrongOptionsAyahNumbers": [
+        75,
+        17,
+        24
       ],
       "activityId": "act_025_04_06"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 19,
-      "missingWordPosition": 5,
+      "missingWordPosition": 6,
       "options": [
         "تَسْتَطِيعُونَ",
         "لِّلْمُجْرِمِينَ",
@@ -126,33 +87,20 @@
       "activityId": "act_025_04_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 19,
       "correctNextAyahNumber": 20,
-      "options": [
-        {
-          "ayahNumber": 20,
-          "text": "وَمَآ أَرْسَلْنَا قَبْلَكَ"
-        },
-        {
-          "ayahNumber": 56,
-          "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا"
-        },
-        {
-          "ayahNumber": 70,
-          "text": "إِلَّا مَن تَابَ"
-        },
-        {
-          "ayahNumber": 17,
-          "text": "وَيَوْمَ يَحْشُرُهُمْ وَمَا"
-        }
+      "wrongOptionsAyahNumbers": [
+        56,
+        70,
+        17
       ],
       "activityId": "act_025_04_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 20,
-      "missingWordPosition": 4,
+      "missingWordPosition": 5,
       "options": [
         "ٱلْمُرْسَلِينَ",
         "ٱسْتَكْبَرُوا۟",

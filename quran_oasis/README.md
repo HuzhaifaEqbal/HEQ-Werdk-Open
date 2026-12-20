@@ -111,9 +111,8 @@ https://cdn.jsdelivr.net/gh/HuzhaifaEqbal/HEQ-Werdk-Open@main/quran_oasis/manife
 
 | `type` | ما يفعله المتعلّم |
 |---|---|
-| `fill_in_the_blank` | يختار من `options` الكلمة الناقصة في الموضع `missingWordPosition` من الآية `ayahNumber`. |
+| `fill_in_the_blank` | يختار من `options` الكلمة الناقصة في الموضع `missingWordPosition` من الآية `ayahNumber`. الجواب الصحيح هو `options[0]`، فاخلط الخيارات قبل عرضها. يُعدّ الموضع من 1 على كلمات `text_uthmani`: قسّم الآية على أي مسافة (رقم الآية مفصول بمسافة غير منكسرة U+00A0)، واحذف رقم الآية، وضُمّ علامة الوقف (مثل ۖ ۗ ۞) إلى الكلمة التي قبلها، وتُحذف إن جاءت في أول الآية. |
 | `next_ayah` | يختار الآية التي تلي `currentAyahNumber`، والخيارات الخاطئة مذكورة بأرقام الآيات (`wrongOptionsAyahNumbers`). |
-| `next_ayah_sequence` | يختار الآية التي تلي `currentAyahNumber` من `options`، وكل خيار فيه `ayahNumber` والكلمات الأولى من تلك الآية. |
 | `voice_challenge` | يتلو سورة كاملة من حفظه. يرد مرة واحدة في `juz_30/node_078_09_voice.json` (سورة النبأ). |
 
 ملاحظات حول `tutorContext`:

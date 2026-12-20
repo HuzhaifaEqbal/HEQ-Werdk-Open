@@ -10,34 +10,21 @@
       "ayahNumber": 163,
       "missingWordPosition": 12,
       "options": [
-        "ٱلْعَذَابِ ۚ",
+        "إِلَىٰٓ",
         "جُلُودُهُم",
-        "إِبْرَٰهِيمَ",
-        "بِعَذَابِكُمْ"
+        "إِبۡرَٰهِيمَ",
+        "بِعَذَابِكُمۡ"
       ],
       "activityId": "act_004_34_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 163,
       "correctNextAyahNumber": 164,
-      "options": [
-        {
-          "ayahNumber": 41,
-          "text": "فَكَيْفَ إِذَا جِئْنَا"
-        },
-        {
-          "ayahNumber": 164,
-          "text": "وَرُسُلًۭا قَدْ قَصَصْنَـٰهُمْ"
-        },
-        {
-          "ayahNumber": 6,
-          "text": "وَٱبْتَلُوا۟ ٱلْيَتَـٰمَىٰ حَتَّىٰٓ"
-        },
-        {
-          "ayahNumber": 118,
-          "text": "لَّعَنَهُ ٱللَّهُ ۘ وَقَالَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        41,
+        6,
+        118
       ],
       "activityId": "act_004_34_02"
     },
@@ -46,41 +33,28 @@
       "ayahNumber": 164,
       "missingWordPosition": 7,
       "options": [
-        "مَّطَرٍ",
-        "لَّمْ",
-        "مِّن",
-        "بَعْدِ"
+        "وَرُسُلٗا",
+        "بَعۡدِ",
+        "غَيۡرَهَا",
+        "خَصِيمٗا"
       ],
       "activityId": "act_004_34_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 164,
       "correctNextAyahNumber": 165,
-      "options": [
-        {
-          "ayahNumber": 165,
-          "text": "رُّسُلًۭا مُّبَشِّرِينَ وَمُنذِرِينَ"
-        },
-        {
-          "ayahNumber": 25,
-          "text": "وَمَن لَّمْ يَسْتَطِعْ"
-        },
-        {
-          "ayahNumber": 46,
-          "text": "مِّنَ ٱلَّذِينَ هَادُوا۟"
-        },
-        {
-          "ayahNumber": 28,
-          "text": "يُرِيدُ ٱللَّهُ أَن"
-        }
+      "wrongOptionsAyahNumbers": [
+        25,
+        46,
+        28
       ],
       "activityId": "act_004_34_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 165,
-      "missingWordPosition": 7,
+      "missingWordPosition": 8,
       "options": [
         "ٱللَّهِ",
         "فَسَوْفَ",
@@ -90,26 +64,13 @@
       "activityId": "act_004_34_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 165,
       "correctNextAyahNumber": 166,
-      "options": [
-        {
-          "ayahNumber": 156,
-          "text": "وَبِكُفْرِهِمْ وَقَوْلِهِمْ عَلَىٰ"
-        },
-        {
-          "ayahNumber": 171,
-          "text": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لَا"
-        },
-        {
-          "ayahNumber": 72,
-          "text": "وَإِنَّ مِنكُمْ لَمَن"
-        },
-        {
-          "ayahNumber": 166,
-          "text": "لَّـٰكِنِ ٱللَّهُ يَشْهَدُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        156,
+        171,
+        72
       ],
       "activityId": "act_004_34_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 166,
       "missingWordPosition": 6,
       "options": [
-        "قَامُوٓا۟",
-        "شَهِدُوا۟",
-        "أَنزَلَهُۥ",
-        "قِيَـٰمًۭا"
+        "إِلَيۡكَۖ",
+        "شَهِدُواْ",
+        "قِيَٰمٗا",
+        "مِنۡهَا"
       ],
       "activityId": "act_004_34_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 166,
       "correctNextAyahNumber": 167,
-      "options": [
-        {
-          "ayahNumber": 162,
-          "text": "لَّـٰكِنِ ٱلرَّٰسِخُونَ فِى"
-        },
-        {
-          "ayahNumber": 74,
-          "text": "۞ فَلْيُقَـٰتِلْ فِى سَبِيلِ"
-        },
-        {
-          "ayahNumber": 167,
-          "text": "إِنَّ ٱلَّذِينَ كَفَرُوا۟"
-        },
-        {
-          "ayahNumber": 121,
-          "text": "أُو۟لَـٰٓئِكَ مَأْوَىٰهُمْ جَهَنَّمُ"
-        }
+      "wrongOptionsAyahNumbers": [
+        162,
+        74,
+        121
       ],
       "activityId": "act_004_34_08"
     },
@@ -154,10 +102,10 @@
       "ayahNumber": 167,
       "missingWordPosition": 6,
       "options": [
-        "شَاكِرًا",
-        "وَقُلْنَا",
-        "إِلَىٰ",
-        "ٱللَّهِ"
+        "سَبِيلِ",
+        "وَقُلۡنَا",
+        "إِلَىٰٓ",
+        "ٱللَّهَ"
       ],
       "activityId": "act_004_34_09"
     }

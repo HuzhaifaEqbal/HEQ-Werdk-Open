@@ -10,34 +10,21 @@
       "ayahNumber": 10,
       "missingWordPosition": 16,
       "options": [
-        "عَنْهُمْ",
-        "جَآءَ",
+        "وَلَئِن",
         "أَجَلَ",
-        "لَوْلَآ"
+        "لَوۡلَآ",
+        "لَنُبَوِّئَنَّهُم"
       ],
       "activityId": "act_029_03_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 10,
       "correctNextAyahNumber": 11,
-      "options": [
-        {
-          "ayahNumber": 68,
-          "text": "وَمَنْ أَظْلَمُ مِمَّنِ"
-        },
-        {
-          "ayahNumber": 66,
-          "text": "لِيَكْفُرُوا۟ بِمَآ ءَاتَيْنَـٰهُمْ"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "وَلَقَدْ أَرْسَلْنَا نُوحًا"
-        },
-        {
-          "ayahNumber": 11,
-          "text": "وَلَيَعْلَمَنَّ ٱللَّهُ ٱلَّذِينَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        68,
+        66,
+        14
       ],
       "activityId": "act_029_03_02"
     },
@@ -46,41 +33,28 @@
       "ayahNumber": 11,
       "missingWordPosition": 3,
       "options": [
-        "ٱلسَّمِيعُ",
-        "أَكْبَرُ ۗ",
+        "ٱلَّذِينَ",
+        "أَكۡبَرُۗ",
         "وَعَلَىٰ",
-        "ءَامَنُوا۟"
+        "ءَامَنُواْ"
       ],
       "activityId": "act_029_03_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 11,
       "correctNextAyahNumber": 12,
-      "options": [
-        {
-          "ayahNumber": 52,
-          "text": "قُلْ كَفَىٰ بِٱللَّهِ"
-        },
-        {
-          "ayahNumber": 12,
-          "text": "وَقَالَ ٱلَّذِينَ كَفَرُوا۟"
-        },
-        {
-          "ayahNumber": 62,
-          "text": "ٱللَّهُ يَبْسُطُ ٱلرِّزْقَ"
-        },
-        {
-          "ayahNumber": 51,
-          "text": "أَوَلَمْ يَكْفِهِمْ أَنَّآ"
-        }
+      "wrongOptionsAyahNumbers": [
+        52,
+        62,
+        51
       ],
       "activityId": "act_029_03_04"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 12,
-      "missingWordPosition": 8,
+      "missingWordPosition": 9,
       "options": [
         "خَطَـٰيَـٰكُمْ",
         "أَعْمَـٰلَهُمْ",
@@ -90,26 +64,13 @@
       "activityId": "act_029_03_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 12,
       "correctNextAyahNumber": 13,
-      "options": [
-        {
-          "ayahNumber": 61,
-          "text": "وَلَئِن سَأَلْتَهُم مَّنْ"
-        },
-        {
-          "ayahNumber": 58,
-          "text": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِ"
-        },
-        {
-          "ayahNumber": 13,
-          "text": "وَلَيَحْمِلُنَّ أَثْقَالَهُمْ وَأَثْقَالًۭا"
-        }
+      "wrongOptionsAyahNumbers": [
+        61,
+        58,
+        23
       ],
       "activityId": "act_029_03_06"
     },
@@ -118,41 +79,28 @@
       "ayahNumber": 13,
       "missingWordPosition": 5,
       "options": [
-        "ٱلظَّـٰلِمُونَ",
-        "ٱلْمُفْسِدِينَ",
-        "وَلَيُسْـَٔلُنَّ",
-        "وَلَيَحْمِلُنَّ"
+        "أَثۡقَالِهِمۡۖ",
+        "ٱلۡمُفۡسِدِينَ",
+        "مَثۡوٗى",
+        "وَقُولُوٓاْ"
       ],
       "activityId": "act_029_03_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 13,
       "correctNextAyahNumber": 14,
-      "options": [
-        {
-          "ayahNumber": 23,
-          "text": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِ"
-        },
-        {
-          "ayahNumber": 22,
-          "text": "وَمَآ أَنتُم بِمُعْجِزِينَ"
-        },
-        {
-          "ayahNumber": 50,
-          "text": "وَقَالُوا۟ لَوْلَآ أُنزِلَ"
-        },
-        {
-          "ayahNumber": 14,
-          "text": "وَلَقَدْ أَرْسَلْنَا نُوحًا"
-        }
+      "wrongOptionsAyahNumbers": [
+        23,
+        22,
+        50
       ],
       "activityId": "act_029_03_08"
     },
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 14,
-      "missingWordPosition": 8,
+      "missingWordPosition": 9,
       "options": [
         "سَنَةٍ",
         "أَظْلَمُ",

@@ -8,7 +8,7 @@
     {
       "type": "fill_in_the_blank",
       "ayahNumber": 22,
-      "missingWordPosition": 9,
+      "missingWordPosition": 10,
       "options": [
         "رَّبِّهِۦ ۚ",
         "ٱلْأَرْضُ",
@@ -18,26 +18,13 @@
       "activityId": "act_039_05_01"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 22,
       "correctNextAyahNumber": 23,
-      "options": [
-        {
-          "ayahNumber": 58,
-          "text": "أَوْ تَقُولَ حِينَ"
-        },
-        {
-          "ayahNumber": 50,
-          "text": "قَدْ قَالَهَا ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 63,
-          "text": "لَّهُۥ مَقَالِيدُ ٱلسَّمَـٰوَٰتِ"
-        },
-        {
-          "ayahNumber": 23,
-          "text": "ٱللَّهُ نَزَّلَ أَحْسَنَ"
-        }
+      "wrongOptionsAyahNumbers": [
+        58,
+        50,
+        63
       ],
       "activityId": "act_039_05_02"
     },
@@ -46,34 +33,21 @@
       "ayahNumber": 23,
       "missingWordPosition": 16,
       "options": [
-        "فَيُنَبِّئُكُم",
-        "تَقْنَطُوا۟",
-        "عِبَادَهُۥ ۚ",
-        "وَقُلُوبُهُمْ"
+        "جُلُودُهُمۡ",
+        "تَقۡنَطُواْ",
+        "عِبَادَهُۥۚ",
+        "ٱلۡكِتَٰبِ"
       ],
       "activityId": "act_039_05_03"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 23,
       "correctNextAyahNumber": 24,
-      "options": [
-        {
-          "ayahNumber": 47,
-          "text": "وَلَوْ أَنَّ لِلَّذِينَ"
-        },
-        {
-          "ayahNumber": 70,
-          "text": "وَوُفِّيَتْ كُلُّ نَفْسٍۢ"
-        },
-        {
-          "ayahNumber": 74,
-          "text": "وَقَالُوا۟ ٱلْحَمْدُ لِلَّهِ"
-        },
-        {
-          "ayahNumber": 24,
-          "text": "أَفَمَن يَتَّقِى بِوَجْهِهِۦ"
-        }
+      "wrongOptionsAyahNumbers": [
+        47,
+        70,
+        74
       ],
       "activityId": "act_039_05_04"
     },
@@ -82,34 +56,21 @@
       "ayahNumber": 24,
       "missingWordPosition": 6,
       "options": [
-        "مُّسْوَدَّةٌ ۚ",
+        "يَوۡمَ",
         "وَيُخَوِّفُونَكَ",
-        "وَأَنَابُوٓا۟",
-        "ٱلْقِيَـٰمَةِ ۚ"
+        "وَأَنَابُوٓاْ",
+        "ٱلۡقِيَٰمَةِۗ"
       ],
       "activityId": "act_039_05_05"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 24,
       "correctNextAyahNumber": 25,
-      "options": [
-        {
-          "ayahNumber": 36,
-          "text": "أَلَيْسَ ٱللَّهُ بِكَافٍ"
-        },
-        {
-          "ayahNumber": 16,
-          "text": "لَهُم مِّن فَوْقِهِمْ"
-        },
-        {
-          "ayahNumber": 72,
-          "text": "قِيلَ ٱدْخُلُوٓا۟ أَبْوَٰبَ"
-        },
-        {
-          "ayahNumber": 25,
-          "text": "كَذَّبَ ٱلَّذِينَ مِن"
-        }
+      "wrongOptionsAyahNumbers": [
+        36,
+        16,
+        72
       ],
       "activityId": "act_039_05_06"
     },
@@ -118,34 +79,21 @@
       "ayahNumber": 25,
       "missingWordPosition": 5,
       "options": [
-        "بِٱلْحَقِّ",
-        "ٱللَّهِ ۖ",
-        "ثَلَـٰثٍۢ ۚ",
-        "ٱلْعَذَابُ"
+        "فَأَتَىٰهُمُ",
+        "ٱللَّهِ",
+        "ثَلَٰثٖۚ",
+        "ٱلۡعَذَابِ"
       ],
       "activityId": "act_039_05_07"
     },
     {
-      "type": "next_ayah_sequence",
+      "type": "next_ayah",
       "currentAyahNumber": 25,
       "correctNextAyahNumber": 26,
-      "options": [
-        {
-          "ayahNumber": 61,
-          "text": "وَيُنَجِّى ٱللَّهُ ٱلَّذِينَ"
-        },
-        {
-          "ayahNumber": 12,
-          "text": "وَأُمِرْتُ لِأَنْ أَكُونَ"
-        },
-        {
-          "ayahNumber": 26,
-          "text": "فَأَذَاقَهُمُ ٱللَّهُ ٱلْخِزْىَ"
-        },
-        {
-          "ayahNumber": 19,
-          "text": "أَفَمَنْ حَقَّ عَلَيْهِ"
-        }
+      "wrongOptionsAyahNumbers": [
+        61,
+        12,
+        19
       ],
       "activityId": "act_039_05_08"
     },
